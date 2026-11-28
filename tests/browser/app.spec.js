@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { isolateRemoteData } from './fixtures/network.js';
+import { saveSelectedProgram } from './fixtures/setup.js';
 import { StorageKeys, progressStorageKey } from '../../src/shared/storage-keys.ts';
 
 const TEST_AUTH_SESSION = JSON.stringify({
@@ -49,6 +50,7 @@ test('karşılama portalı ilk açılışı sade tutar ve program seçimini ders
   await page.locator('#btnProfileEditMode').click();
   await page.locator('#profileProgramSelector [data-program="AOF"]').click();
   await expect(page.locator('#profileProgramSelector [data-program="AOF"]')).toHaveClass(/active/);
+  await saveSelectedProgram(page);
   await page.locator('#btnBottomQuestions').click();
   await page.locator('#topCenterBadge').click();
   await expect(page.locator('#drawerOverlay')).toHaveClass(/open/);

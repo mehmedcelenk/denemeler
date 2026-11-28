@@ -5,7 +5,7 @@ import { StorageKeys, type ProgressOwner } from '../shared/storage-keys.ts';
 import * as storage from './storage.ts';
 
 export type * from './state-types.ts';
-import type { AppState, MutableAppState, LibraryTab, ContentViewMode, InstitutionQuestionStat, RoomQuestionStat } from './state-types.ts';
+import type { AppState, MutableAppState, LibraryTab, ContentViewMode, InstitutionQuestionStat, RoomQuestionStat, AccountRole } from './state-types.ts';
 export { onStateChange, notifyStateChange } from './state-events.ts';
 export type { StateEventType } from './state-events.ts';
 
@@ -17,6 +17,7 @@ const _state: MutableAppState = {
   currentSubject: 'TDE',
   programMode: 'AOIHL',
   mascotId: DEFAULT_MASCOT_ID,
+  accountRole: 'student',
   responsibleCourses: {},
   selectedCourses: new Set(),
   courseFilterMode: 'OR',
@@ -73,6 +74,10 @@ export const store = {
     _state.roomQuestionStats = {};
   },
   setProgramMode(mode: 'AOIHL' | 'AOO' | 'AOF' | 'TYT' | 'AYT' | 'YDT' | 'ILMIHAL' | 'GIRISIMCILIK'): void { _state.programMode = mode; },
+  setAccountRole(role: AccountRole, persist = true): void {
+    _state.accountRole = role === 'teacher' ? 'teacher' : 'student';
+    if (persist) storage.writeString(StorageKeys.ACCOUNT_ROLE, _state.accountRole);
+  },
   setMascotId(id: MascotId, persist = true): void {
     const clean = normalizeMascotId(id);
     _state.mascotId = clean;

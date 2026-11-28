@@ -1,0 +1,88 @@
+[
+  {
+    "id": "cog_79678ea9336ea7d8",
+    "base_id": "cog_79678ea9336ea7d8",
+    "term": "Denizlerin tuzluluk oranı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Deniz suyunda çözünmüş halde bulunan tuz miktarının toplam suya oranıdır; buharlaşmanın fazla olduğu ekvator çevresi ve subtropikal enlemlerde yüksektir.\n💡 İpucu: Tuzluluk buharlaşma arttıkça ve tatlı su girişi azaldıkça yükselir.",
+    "baglam_farki": null,
+    "pattern": "\\btuzluluk oran(ı|ının)\\b",
+    "aliases": [
+      "tuzluluk"
+    ]
+  },
+  {
+    "id": "cog_382fbbf3342bd761",
+    "base_id": "cog_382fbbf3342bd761",
+    "term": "Ortak saat",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ülkenin tamamında kullanılmak üzere resmî olarak seçilen tek saat uygulamasıdır.\n💡 İpucu: Doğu-batı yönünde geniş ülkeler (Rusya, ABD, Kanada) çok saat dilimi kullanır; Belçika gibi küçük ülkeler tek saat kullanır.",
+    "baglam_farki": null,
+    "pattern": "\\bortak saat\\b",
+    "aliases": [
+      "ulusal saat",
+      "tek ortak saat"
+    ]
+  },
+  {
+    "id": "cog_f9e48045a25788dd",
+    "base_id": "cog_f9e48045a25788dd",
+    "term": "Tropikal rüzgârlar",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tropikal kuşakta görülen, genellikle şiddetli ve yıkıcı özellikte olan rüzgârlardır.\n💡 İpucu: Kasırga ve tayfun gibi olaylar tropikal rüzgârların örnekleridir.",
+    "baglam_farki": null,
+    "pattern": "\\btropikal rüzgâ?rlar\\b",
+    "aliases": [
+      "tropikal rüzgârlar"
+    ]
+  },
+  {
+    "id": "cog_b9cbd65d587fce4d",
+    "base_id": "cog_b9cbd65d587fce4d",
+    "term": "Basra Termik Alçak Basıncı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazın Basra Körfezi çevresinde aşırı ısınmanın etkisiyle oluşan ısı (termik) kaynaklı alçak basınç merkezidir.\n💡 İpucu: Yazın Türkiye'nin güneydoğusunda sıcak ve kurak havalara neden olur; kışın etkisini kaybeder.",
+    "baglam_farki": null,
+    "pattern": "\\bBasra Termik Alçak Basıncı\\b",
+    "aliases": [
+      "Basra alçak basıncı"
+    ]
+  },
+  {
+    "id": "cog_5501b5afd7e1a4c9",
+    "base_id": "cog_5501b5afd7e1a4c9",
+    "term": "İlk Çağ",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazının icadından (MÖ 3200) Roma İmparatorluğu'nun bölünmesine (MS 395) kadar süren tarihi dönemdir.\n💡 İpucu: Ege Havzası, Mezopotamya ve Mısır bu dönemin önemli yerleşim ve uygarlık alanlarıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bİlk Çağ\\b",
+    "aliases": [
+      "İlkçağ"
+    ]
+  }
+]

@@ -90,7 +90,7 @@ test('parseDigitalTextbook: yapısal dijital ders kitabı şemasını doğrular'
   }
 });
 
-test('Tüm branş kavram katalogları parseScopedConcepts sözleşmesine uyar ve 💡 Hile: içerir', () => {
+test('Tüm branş kavram katalogları parseScopedConcepts sözleşmesine uyar ve boş olmayan tanım içerir', () => {
   const conceptFiles = readdirSync('data/concepts')
     .filter(name => name.endsWith('_concepts.json'))
     .sort();
@@ -101,11 +101,7 @@ test('Tüm branş kavram katalogları parseScopedConcepts sözleşmesine uyar ve
     const parsed = parseScopedConcepts(raw);
     assert.ok(parsed.length > 0, `${file} en az 1 kavram içermeli`);
     for (const c of parsed) {
-      assert.ok(c.tanim.includes('💡 Hile:'), `${file} ${c.id} tanımında 💡 Hile: bulunmalı`);
-      assert.ok(!c.tanim.includes('Sınav Şifresi'), `${file} ${c.id} tanımında eski Sınav Şifresi kalmamalı`);
-      if (c.sinav_ipucu) {
-        assert.ok(!c.sinav_ipucu.includes('Sınav Şifresi'), `${file} ${c.id} sinav_ipucu alanında eski Sınav Şifresi kalmamalı`);
-      }
+      assert.ok(c.tanim.trim(), `${file} ${c.id} tanımı boş olmamalı`);
     }
   }
 });

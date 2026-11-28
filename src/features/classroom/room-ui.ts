@@ -64,19 +64,25 @@ function updateTopRoomPill(state: RoomState): void {
 
   const pill = document.getElementById('topRoomPill');
   if (!pill) return;
-  pill.style.display = 'none';
+  pill.style.display = '';
+  pill.hidden = false;
   pill.dataset.connection = state.connection;
   pill.dataset.role = state.isHost ? 'host' : 'participant';
+  pill.dataset.action = inRoom ? 'toggle-teacher-drawer' : 'welcome-open-online';
   const text = pill.querySelector('.room-pill-text');
   if (text) {
-    const role = state.isHost ? 'Öğretmen' : 'Katılımcı';
-    const pending = state.connection === 'connected' ? '' : ' • Bağlantı bekleniyor';
-    const fullDetail = `${state.roomName} • ${role} • ${state.participantCount} kişi${pending}`;
-    text.textContent = state.roomId
-      ? `${state.roomName} • ${state.participantCount} kişi`
-      : state.error || '';
-    pill.title = state.error || fullDetail || 'Sınıf oturumu';
-    pill.setAttribute('aria-label', `Oturum: ${fullDetail || 'Sınıf oturumu'}`);
+    if (inRoom) {
+      const role = state.isHost ? 'Öğretmen' : 'Katılımcı';
+      const pending = state.connection === 'connected' ? '' : ' • Bağlantı bekleniyor';
+      const fullDetail = `${state.roomName} • ${role} • ${state.participantCount} kişi${pending}`;
+      text.textContent = `${state.roomName} • ${state.participantCount} kişi`;
+      pill.title = state.error || fullDetail;
+      pill.setAttribute('aria-label', `Oturum: ${fullDetail}`);
+    } else {
+      text.textContent = 'Çevrim İçi';
+      pill.title = 'Çevrim İçi Odalar';
+      pill.setAttribute('aria-label', 'Çevrim İçi Odalar');
+    }
   }
 }
 

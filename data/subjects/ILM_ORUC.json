@@ -18,7 +18,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıda verilen oruç çeşitlerinden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span> oruçlar içerisinde yer almaz?"
   },
   {
     "id": 60278,
@@ -165,7 +166,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "B": "Zilhiccenin onuncu günü oruç tutmak <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">haramdır</span>.",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Haram</span> aylarda perşembe, cuma ve cumartesi günleri oruç tutmak müstehâptır."
+    }
   },
   {
     "id": 60285,
@@ -291,7 +296,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Ramazan orucu ne zaman <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span> kılınmıştır?"
   },
   {
     "id": 60291,
@@ -312,7 +318,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Haram</span>"
+    }
   },
   {
     "id": 60292,
@@ -585,7 +594,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Mükellefin</span> oruç yerine fidye ödemesine ne ad verilir?"
   },
   {
     "id": 60305,

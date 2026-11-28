@@ -39,8 +39,9 @@ export function renderWelcomePortal(options: WelcomeViewOptions): void {
 
       <!-- GİRİŞ / KAYIT BÖLÜMÜ (Giriş yapılmamışken direkt ekranda görünür) -->
       <section class="welcome-auth-section" id="welcomeAuthSection" aria-label="Kullanıcı Girişi">
+        <h2 id="authRecoveryTitle" hidden>Yeni Şifre Belirle</h2>
         <p class="welcome-auth-lead" id="authNoticeText">Hesabınla giriş yap veya misafir olarak çalış.</p>
-        <div class="welcome-auth-tabs" role="tablist">
+        <div class="welcome-auth-tabs" id="authTabs" role="tablist">
           <button type="button" class="welcome-auth-tab is-active" id="btnTabSignin" data-action="welcome-set-auth-signin" role="tab" aria-selected="true">Giriş Yap</button>
           <button type="button" class="welcome-auth-tab" id="btnTabSignup" data-action="welcome-set-auth-signup" role="tab" aria-selected="false">Kayıt Ol</button>
         </div>
@@ -52,7 +53,9 @@ export function renderWelcomePortal(options: WelcomeViewOptions): void {
           <p class="welcome-name-error" id="authDialogError" role="alert" aria-live="polite"></p>
           <button type="button" class="welcome-name-confirm" id="btnAuthSubmit" data-action="welcome-submit-auth">Giriş Yap →</button>
         </div>
-        <button type="button" class="welcome-action-row" data-action="welcome-enter-guest">Misafir Olarak Devam Et</button>
+        <button type="button" id="btnForgotPassword" class="welcome-auth-toggle-btn" data-action="welcome-set-auth-forgot">Şifremi Unuttum</button>
+        <button type="button" id="btnAuthBackToSignin" class="welcome-auth-toggle-btn" data-action="welcome-set-auth-signin" hidden>Giriş ekranına dön</button>
+        <button type="button" id="btnGuestContinue" class="welcome-action-row" data-action="welcome-enter-guest">Misafir Olarak Devam Et</button>
       </section>
 
       <!-- Bireysel erişim: gerçek hesap veya yerel misafir -->

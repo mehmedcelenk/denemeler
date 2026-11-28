@@ -60,7 +60,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "Muhtazar, meyyit, teşyî’, teçhîz, tekfîn, telkîn, <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">defin</span>.",
+      "B": "Muhtazar, meyyit, teçhîz, gasil, tekfîn, teşyî’, <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">defin</span>.",
+      "C": "Meyyit, muhtazar, teşyî’,gasil, tekfîn, teçhîz, <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">defin</span>.",
+      "D": "Muhtazar, meyyit, tekfîn, gasil, teçhîz, teşyî, <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">defin</span>."
+    }
   },
   {
     "id": 60245,
@@ -81,7 +87,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "Hanbelîlere göre <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span>-ı ayndır.",
+      "B": "Mâlikîlere göre <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span>-ı ayndır.",
+      "C": "Şâfiîlere göre <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span>-ı kifâyedir.",
+      "D": "Hanefîlere göre <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">sünnettir</span>."
+    }
   },
   {
     "id": 60246,
@@ -102,7 +114,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">Cenaze namazı</span> en az kaç kişi ile kılınabilir?"
   },
   {
     "id": 60247,
@@ -123,7 +136,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "B": "Cenaze mescidin ön tarafına konularak imam ile cemaatin bir kısmı cenaze ile bir kısmı da mescid içinde durur ve saflar bitişik olursa, <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">cenaze namazı</span> <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">mekruh</span> olmaz.",
+      "C": "Kerâhet vakitlerinde <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">cenaze namazı</span> <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">mekruh</span> değildir."
+    }
   },
   {
     "id": 60248,
@@ -165,7 +182,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakiler hangisi cenâze namazının <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">sünnetlerinden</span> biri değildir?"
   },
   {
     "id": 60250,
@@ -207,7 +225,12 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Sünnet</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Müstehap</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Mübah</span>"
+    }
   },
   {
     "id": 60252,
@@ -228,7 +251,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Farz</span>, <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Vacip</span>, <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Sünnet</span>, <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Mekruh</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Vacip</span>, <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Farz</span>, <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Sünnet</span>, <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Mekruh</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Farz</span>, <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Mekruh</span>, <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Vacip</span>, <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Sünnet</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Farz</span>, <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Sünnet</span>, <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Vacip</span>, <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Mekruh</span>"
+    }
   },
   {
     "id": 60253,
@@ -270,7 +299,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "Kefen-i <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">sünnet</span>"
+    }
   },
   {
     "id": 60255,
@@ -312,7 +344,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">Farz-ı kifaye</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Farz</span>-ı ayn",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Vacip</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Sünnet</span>"
+    }
   },
   {
     "id": 60257,
@@ -333,7 +371,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">Cenaze namazı</span>, beş vakit namaz gibi mutlak bir namazdır.",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Mekruh</span> vakitlerde <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">cenaze namazı</span> kılmak meruhtur, fakat iade edilmesi gerekmez.",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Mekruh</span> vakitlerde cenaze defni <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">mekruh</span> değildir.",
+      "D": "Hanefî ve Mâlikîlere göre gıyabî <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">cenaze namazı</span> câiz değildir. Şâfiîler'e göre ise câizdir."
+    }
   },
   {
     "id": 60258,
@@ -354,7 +398,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "B": "Anasını veya babasını kasten öldüren kimselerin <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">cenaze namazı</span> kılınmaz.",
+      "C": "Çatışma da öldürülen teröristlerin ve soyguncuların <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">cenaze namazı</span> kılınmaz."
+    }
   },
   {
     "id": 60259,
@@ -417,7 +465,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "Kefen-i <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">sünnet</span>"
+    }
   },
   {
     "id": 60262,
@@ -438,7 +489,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "Kefen-i <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">sünnet</span>"
+    }
   },
   {
     "id": 60263,
@@ -459,7 +513,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakiler hangisi cenâze namazının <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">sünnetlerinden</span> biri değildir?"
   },
   {
     "id": 60264,
@@ -480,7 +535,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">Tekfin</span>"
+    }
   },
   {
     "id": 60265,
@@ -543,7 +601,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "Definden sonra bir ay içinde gaip üzerine <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">cenaze namazı</span> kılınabilir."
+    }
   },
   {
     "id": 60268,
@@ -585,7 +646,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "“Ölünün yakınlarına \"Allah rahmet eylesin, mekânı cennet olsun\", \"Başınız sağ olsun! Allah geride kalanlara ömür versin!\" gibi üzüntüsünün paylaşıldığını göstermekten ibaret olan <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">taziye</span> ile ilgili olarak seçeneklerde söylenenlerden hangisi yanlıştır?"
   },
   {
     "id": 60270,
@@ -606,7 +668,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "C": "Hükmî şehidin <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">cenaze namazı</span> kılınır.",
+      "D": "Şâfiî, Mâlikî ve Hanbelîlere göre ise, şehidler yıkanmaz ve üzerlerine <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">cenaze namazı</span> kılınmaz."
+    }
   },
   {
     "id": 60271,
@@ -669,7 +735,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Şıklarda verilenlerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">ahiret</span> şehîdi kategorisinde yer almaz?"
   },
   {
     "id": 60274,
@@ -690,7 +757,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "‘<span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">Ahiret</span> şehidine’ uygulanacak ahkâm hangi seçenkete doğru olarak verilmiştir?",
+    "secenekler_xray": {
+      "D": "Bunlar <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">ahirette</span>, şehîd sevabı bulamazlar."
+    }
   },
   {
     "id": 60275,
@@ -711,7 +782,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">Ahirette</span> şehid muamelesi göremezler.",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">Ahirette</span> şehid muamelesi görürler."
+    }
   },
   {
     "id": 60276,

@@ -1,5 +1,7 @@
+import { getPendingRecoveryToken, submitRecovery } from './auth-recovery.ts';
+import { reconcileRequiredSetup, requireResponsibleCourses } from './profile-screen.ts';
+import { hydrateAccountRole } from './account-role.ts';
 import { state, onStateChange } from '../../app/state.ts';
-import { openProfileScreen } from './profile-screen.ts';
 import { canStudyLocally, isGuest, isStudyGeneration } from './study-session.ts';
 import { writeString } from '../../app/storage.ts';
 import { StorageKeys } from '../../shared/storage-keys.ts';
@@ -31,9 +33,10 @@ export function requireAuth(onAuthenticated: () => void, promptMessage?: string)
   showAuthModal('signin', promptMessage || 'Bu özelliği kullanmak için lütfen oturum açın.');
 }
 
-let authMode: 'signin' | 'signup' = 'signin';
+type AuthMode = 'signin' | 'signup' | 'forgot' | 'reset';
+let authMode: AuthMode = 'signin';
 
-export function setAuthMode(mode: 'signin' | 'signup'): void {
+export function setAuthMode(mode: AuthMode): void {
   authMode = mode;
   if (typeof document === 'undefined') return;
 
@@ -44,7 +47,16 @@ export function setAuthMode(mode: 'signin' | 'signup'): void {
     el?.setAttribute('aria-selected', String(active));
   };
   setTab('btnTabSignin', isSign);
-  setTab('btnTabSignup', !isSign);
+  setTab('btnTabSignup', mode === 'signup');
+  const setHidden = (id: string, hidden: boolean) => {
+    const el = document.getElementById(id);
+    if (el) el.hidden = hidden;
+  };
+  setHidden('authTabs', mode === 'forgot' || mode === 'reset');
+  setHidden('btnForgotPassword', !isSign);
+  setHidden('btnAuthBackToSignin', mode !== 'forgot' && mode !== 'reset');
+  setHidden('btnGuestContinue', mode === 'reset');
+  setHidden('authRecoveryTitle', mode !== 'reset');
 
   const userInput = document.getElementById('authUsernameInput') as HTMLInputElement | null;
   const emailInput = document.getElementById('authEmailInput') as HTMLInputElement | null;
@@ -55,16 +67,27 @@ export function setAuthMode(mode: 'signin' | 'signup'): void {
   const errorEl = document.getElementById('authDialogError');
 
   if (errorEl) errorEl.textContent = '';
-  if (userInput) userInput.hidden = isSign;
-  if (passConfirmInput) passConfirmInput.hidden = isSign;
-  if (emailInput) emailInput.placeholder = isSign ? 'Kullanıcı adı veya E-posta' : 'E-posta adresiniz (örn: emin@mail.com)';
-  if (passInput) passInput.placeholder = isSign ? 'Şifreniz' : 'Şifreniz (en az 6 karakter)';
-  if (submitBtn) submitBtn.textContent = isSign ? 'Giriş Yap →' : 'Kayıt Ol →';
-  if (noticeEl) noticeEl.textContent = isSign ? 'Hesabınla giriş yap veya misafir olarak çalış.' : 'Yeni bir hesap oluşturup hemen başlayın.';
-  (isSign ? emailInput : userInput)?.focus();
+  noticeEl?.classList?.remove('is-success');
+  if (userInput) userInput.hidden = mode !== 'signup';
+  if (passConfirmInput) {
+    passConfirmInput.hidden = mode !== 'signup' && mode !== 'reset';
+    passConfirmInput.placeholder = mode === 'reset' ? 'Yeni şifrenizi tekrar girin' : 'Şifrenizi Tekrar Girin';
+  }
+  if (emailInput) {
+    emailInput.hidden = mode === 'reset';
+    emailInput.placeholder = mode === 'forgot' ? 'Kayıtlı e-posta adresiniz' : isSign ? 'Kullanıcı adı veya E-posta' : 'E-posta adresiniz (örn: emin@mail.com)';
+  }
+  if (passInput) {
+    passInput.hidden = mode === 'forgot';
+    passInput.placeholder = mode === 'reset' ? 'Yeni şifreniz (en az 6 karakter)' : isSign ? 'Şifreniz' : 'Şifreniz (en az 6 karakter)';
+    passInput.autocomplete = mode === 'reset' ? 'new-password' : 'current-password';
+  }
+  if (submitBtn) submitBtn.textContent = mode === 'forgot' ? 'Sıfırlama Bağlantısı Gönder →' : mode === 'reset' ? 'Şifreyi Güncelle →' : isSign ? 'Giriş Yap →' : 'Kayıt Ol →';
+  if (noticeEl) noticeEl.textContent = isSign ? 'Hesabınla giriş yap veya misafir olarak çalış.' : mode === 'signup' ? 'Yeni bir hesap oluşturup hemen başlayın.' : mode === 'forgot' ? 'Şifre sıfırlama bağlantısı için e-posta adresinizi girin.' : 'Yeni şifrenizi belirleyin.';
+  (mode === 'signup' ? userInput : mode === 'reset' ? passInput : emailInput)?.focus();
 }
 
-export function showAuthModal(mode: 'signin' | 'signup' = 'signin', notice = ''): void {
+export function showAuthModal(mode: AuthMode = 'signin', notice = ''): void {
   setAuthMode(mode);
   if (typeof document === 'undefined') return;
   if (notice) {
@@ -81,7 +104,7 @@ export function showAuthModal(mode: 'signin' | 'signup' = 'signin', notice = '')
     portal.setAttribute('aria-hidden', 'false');
   }
   document.body.classList.add('welcome-active');
-  document.getElementById(mode === 'signin' ? 'authEmailInput' : 'authUsernameInput')?.focus();
+  document.getElementById(mode === 'signup' ? 'authUsernameInput' : mode === 'reset' ? 'authPasswordInput' : 'authEmailInput')?.focus();
 }
 
 export function hideAuthModal(): void {
@@ -97,6 +120,11 @@ let isSubmitting = false;
 
 export async function submitAuth(): Promise<void> {
   if (isSubmitting) return;
+  if (authMode === 'forgot' || authMode === 'reset') {
+    isSubmitting = true;
+    try { await submitRecovery(authMode, () => setAuthMode('signin')); } finally { isSubmitting = false; }
+    return;
+  }
   getActiveSession();
   const generation = state.studyGeneration;
   const emailInput = document.getElementById('authEmailInput') as HTMLInputElement | null;
@@ -187,11 +215,11 @@ export async function submitAuth(): Promise<void> {
     if (passConfirmInput) passConfirmInput.value = '';
     hideAuthModal();
     updateAuthUiState();
-    await syncCloudProgress();
-    if (isSignupFlow && typeof document !== 'undefined') {
-      const hasAnyResponsible = Object.values(state.responsibleCourses).some(list => list.length > 0);
-      if (!hasAnyResponsible) openProfileScreen(true);
-    }
+    requireResponsibleCourses();
+    const activeGeneration = state.studyGeneration;
+    await Promise.all([syncCloudProgress().then(reconcileRequiredSetup), hydrateAccountRole().then(reconcileRequiredSetup)]);
+    if (!isStudyGeneration(activeGeneration)) return;
+    reconcileRequiredSetup();
   } finally {
     isSubmitting = false;
     if (submitBtn) {
@@ -212,18 +240,19 @@ export function updateAuthUiState(): void {
   const trigger = document.getElementById('welcomeAuthTrigger');
   trigger?.classList.toggle('is-authenticated', Boolean(session));
   document.querySelectorAll('.auth-status-dot').forEach(el => el.classList.toggle('is-online', Boolean(session)));
-  if (authSection) authSection.hidden = Boolean(session) || guest;
-  if (mainSection) mainSection.hidden = !session && !guest;
+  const recovering = Boolean(getPendingRecoveryToken()) && authMode === 'reset';
+  if (authSection) authSection.hidden = !recovering && (Boolean(session) || guest);
+  if (mainSection) mainSection.hidden = recovering || (!session && !guest);
   if (!session && !guest) document.body?.classList?.add('auth-gate-active');
   else document.body?.classList?.remove('auth-gate-active');
   if (userDisplay && guest) userDisplay.textContent = 'Misafir';
   document.querySelectorAll<HTMLElement>('[data-guest-notice]').forEach(el => { el.hidden = !guest; });
-  document.querySelectorAll<HTMLElement>('[data-account-only]').forEach(el => { el.hidden = guest; });
+  document.querySelectorAll<HTMLElement>('[data-account-only]').forEach(el => { el.hidden = !session; });
   document.querySelectorAll<HTMLElement>('[data-guest-only]').forEach(el => { el.hidden = !guest; });
   if (userDisplay && session) {
     userDisplay.textContent = session.user.displayName || session.user.username || session.user.email || 'Kullanıcı';
   }
-  if (!session) setAuthMode('signin');
+  if (!session && !getPendingRecoveryToken() && authMode !== 'reset' && authMode !== 'forgot') setAuthMode('signin');
 }
 
 onStateChange('auth:expired', () => {

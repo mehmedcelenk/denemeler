@@ -1,0 +1,44 @@
+import { test, expect } from '@playwright/test';
+import { isolateRemoteData } from './fixtures/network.js';
+
+test('şifremi unuttum isteği genel onay gösterir ve kayıt alanları korunur', async ({ context, page }) => {
+  await isolateRemoteData(context);
+  let body;
+  await context.route('**/auth/v1/recover', async route => {
+    body = route.request().postDataJSON();
+    await route.fulfill({ status: 200, json: {} });
+  });
+  await page.goto('/');
+  await page.locator('#btnTabSignup').click();
+  await expect(page.locator('#authUsernameInput')).toBeVisible();
+  await expect(page.locator('#authPasswordConfirmInput')).toBeVisible();
+  await page.locator('#btnTabSignin').click();
+  await page.locator('#btnForgotPassword').click();
+  await expect(page.locator('#authPasswordInput')).toBeHidden();
+  await page.locator('#authEmailInput').fill('student@example.test');
+  await page.locator('#btnAuthSubmit').click();
+  await expect(page.locator('#authNoticeText')).toContainText('Eğer bu e-posta adresiyle kayıtlı bir hesabınız varsa');
+  expect(body.email).toBe('student@example.test');
+});
+
+test('kurtarma bağlantısı yeni şifre ekranını açar ve şifreyi günceller', async ({ context, page }) => {
+  await isolateRemoteData(context);
+  let request;
+  await context.route('**/auth/v1/user', async route => {
+    request = { method: route.request().method(), auth: route.request().headers().authorization, body: route.request().postDataJSON() };
+    await route.fulfill({ json: { id: 'user1', email: 'student@example.test' } });
+  });
+  await page.goto('/#access_token=rec-tok-1&type=recovery');
+  await expect(page.locator('#authRecoveryTitle')).toBeVisible();
+  await expect(page).toHaveURL(/\/$/);
+  await expect(page.locator('#btnGuestContinue')).toBeHidden();
+  await page.locator('#authPasswordInput').fill('password123');
+  await page.locator('#authPasswordConfirmInput').fill('different');
+  await page.locator('#btnAuthSubmit').click();
+  await expect(page.locator('#authDialogError')).toContainText('eşleşmiyor');
+  await page.locator('#authPasswordConfirmInput').fill('password123');
+  await page.locator('#btnAuthSubmit').click();
+  await expect(page.locator('#authNoticeText')).toContainText('Şifreniz güncellendi!');
+  await expect(page.locator('#btnTabSignin')).toBeVisible();
+  expect(request).toEqual({ method: 'PUT', auth: 'Bearer rec-tok-1', body: { password: 'password123' } });
+});

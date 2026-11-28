@@ -43,16 +43,13 @@ test('dar ekranda oda rozeti alt çubuğu taşırmaz', async ({ page }) => {
   await expect(page.locator('#btnUnifiedRematch')).toBeVisible();
 });
 
-test('görünen ad düzenleyicisi hesapta açılır', async ({ page }) => {
+test('hesabın görünen adı profil özetinde gösterilir', async ({ page }) => {
   await page.goto('/');
   await page.locator('#btnMasterConsole').click();
   await page.locator('#btnOpenProfileScreen').click();
+  await expect(page.locator('#profileUserNameDisplay')).toHaveText('Ali');
   await page.locator('#btnProfileEditMode').click();
-  await page.locator('[data-action="welcome-edit-name"]').click();
-  await expect(page.locator('#displayNameInput')).toHaveValue('Ali');
-  await page.locator('#displayNameInput').fill('');
-  await page.locator('[data-action="welcome-save-name"]').click();
-  await expect(page.locator('#displayNameError')).toContainText('1 ile 80');
+  await expect(page.locator('#profileProgramSelector')).toBeVisible();
 });
 
 test('dar pencerede sütunlar okunabilir kalırken tercih ve yazdırma korunur', async ({ page }) => {

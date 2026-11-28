@@ -37,7 +37,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Zihnin kendi ürettiği düşünceye geri dönüp onu **eleştirel süzgeçten** geçirmesidir; sinemadaki **flashback** gibi düşüncenin kendi geçmişine bakıp &#x27;ben bunu neden böyle düşündüm?&#x27; demesi.\n💡 İpucu: &#x27;Düşünce üzerine düşünme&#x27; veya &#x27;kendine dönme&#x27; ifadesi = refleksif; başkasını değil kendini sorgular.\" data-note=\"Refleksif Olma (Düşünce Üzerine Düşünme)\" onclick=\"showVocabBubble(this, event)\">Refleksif olma</span>"
+    }
   },
   {
     "id": 52318,
@@ -57,7 +60,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"**Hümanizm** insanı ve aklı merkeze alır; **Bacon** &#x27;bilgi güçtür&#x27; diyerek tümevarımla doğayı denetlemeyi, **Descartes** ise her şeyden şüphe ederek &#x27;Düşünüyorum öyleyse varım&#x27; (Cogito) ile kesin bilgiye ulaşmayı ve ruh-madde düalizmini savunur.\n💡 İpucu: &#x27;Bilgi güçtür + tümevarım&#x27; = Bacon, &#x27;Cogito + şüphe yöntemi&#x27; = Descartes. İkisini karıştırma!\" data-note=\"Rönesans, Hümanizm, Bacon ve Descartes\" onclick=\"showVocabBubble(this, event)\">Hümanizm</span>; yazgısını kendisi dışında hiçbir güce emanet etmemesi gereken insanın, \"insana yaraşır bir yaşam\"a ancak kendi çabasıyla, kendi aklıyla ulaşabileceğini savunan görüş olarak betimlenebilir. Her şeyden önce, <span class=\"vocab-word concept-word\" data-tr=\"**Hümanizm** insanı ve aklı merkeze alır; **Bacon** &#x27;bilgi güçtür&#x27; diyerek tümevarımla doğayı denetlemeyi, **Descartes** ise her şeyden şüphe ederek &#x27;Düşünüyorum öyleyse varım&#x27; (Cogito) ile kesin bilgiye ulaşmayı ve ruh-madde düalizmini savunur.\n💡 İpucu: &#x27;Bilgi güçtür + tümevarım&#x27; = Bacon, &#x27;Cogito + şüphe yöntemi&#x27; = Descartes. İkisini karıştırma!\" data-note=\"Rönesans, Hümanizm, Bacon ve Descartes\" onclick=\"showVocabBubble(this, event)\">hümanizm</span> salt bir düşünce okulu değildir; daha çok, salt insan olmayı bir \"değer\" olarak başköşeye yerleştiren bir dünya görüşüdür. Buna göre tüm yapıp etmelerde insanın söz konusu değeri her zaman göz önünde tutulmalıdır. Bu değerin göz ardı edilmesi insanın karşılaştığı pek çok entelektüel sorunun kökenini oluşturmaktadır.\n\nBuna göre aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"**Hümanizm** insanı ve aklı merkeze alır; **Bacon** &#x27;bilgi güçtür&#x27; diyerek tümevarımla doğayı denetlemeyi, **Descartes** ise her şeyden şüphe ederek &#x27;Düşünüyorum öyleyse varım&#x27; (Cogito) ile kesin bilgiye ulaşmayı ve ruh-madde düalizmini savunur.\n💡 İpucu: &#x27;Bilgi güçtür + tümevarım&#x27; = Bacon, &#x27;Cogito + şüphe yöntemi&#x27; = Descartes. İkisini karıştırma!\" data-note=\"Rönesans, Hümanizm, Bacon ve Descartes\" onclick=\"showVocabBubble(this, event)\">Hümanizm</span> düşüncesiyle çelişen bir yargıdır?"
   },
   {
     "id": 52319,
@@ -77,7 +81,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "İdeal bir toplum arayışının kurgusal bir sonucu olan <span class=\"vocab-word concept-word\" data-tr=\"**İstenen ütopyalar** ideal toplum tasarılarıdır (Platon&#x27;un Devleti, Farabi&#x27;nin El-Medinetü&#x27;l-Fazıla&#x27;sı, More&#x27;un Ütopya&#x27;sı, Campanella&#x27;nın Güneş Ülkesi); **distopyalar** ise totaliter geleceğe karşı uyarıdır (Huxley&#x27;in Cesur Yeni Dünyası, Orwell&#x27;in 1984&#x27;ü).\n💡 İpucu: &#x27;1984 ve Cesur Yeni Dünya&#x27; görürsen = distopya (korku ütopyası). &#x27;El-Medinetü&#x27;l-Fazıla&#x27; = Farabi&#x27;nin ideal devleti.\" data-note=\"İstenen ve İstenmeyen (Korku / Distopya) Ütopyalar\" onclick=\"showVocabBubble(this, event)\">ütopyalar</span>, dönemlerinin var olan siyasal ve toplumsal kurumlarını eleştirerek toplumları kötülüklerden arındırıp huzurlu kılacak değişmez değerler ve ilkeler ortaya koymayı amaçlamışlardır. Ancak 20. asırda yaşanan büyük savaşlar, bilimsel ve teknolojik gelişmelerin insan yaşamında meydana getirdiği olumsuz etkiler, insanların daha iyi bir topluma olan inançlarını köreltmiş ve iyimser bir <span class=\"vocab-word concept-word\" data-tr=\"**İstenen ütopyalar** ideal toplum tasarılarıdır (Platon&#x27;un Devleti, Farabi&#x27;nin El-Medinetü&#x27;l-Fazıla&#x27;sı, More&#x27;un Ütopya&#x27;sı, Campanella&#x27;nın Güneş Ülkesi); **distopyalar** ise totaliter geleceğe karşı uyarıdır (Huxley&#x27;in Cesur Yeni Dünyası, Orwell&#x27;in 1984&#x27;ü).\n💡 İpucu: &#x27;1984 ve Cesur Yeni Dünya&#x27; görürsen = distopya (korku ütopyası). &#x27;El-Medinetü&#x27;l-Fazıla&#x27; = Farabi&#x27;nin ideal devleti.\" data-note=\"İstenen ve İstenmeyen (Korku / Distopya) Ütopyalar\" onclick=\"showVocabBubble(this, event)\">ütopya</span> anlayışı yerini karamsar olan istenmeyen ütopyalara bırakmıştır.\n\nBuna göre \"istenmeyen <span class=\"vocab-word concept-word\" data-tr=\"**İstenen ütopyalar** ideal toplum tasarılarıdır (Platon&#x27;un Devleti, Farabi&#x27;nin El-Medinetü&#x27;l-Fazıla&#x27;sı, More&#x27;un Ütopya&#x27;sı, Campanella&#x27;nın Güneş Ülkesi); **distopyalar** ise totaliter geleceğe karşı uyarıdır (Huxley&#x27;in Cesur Yeni Dünyası, Orwell&#x27;in 1984&#x27;ü).\n💡 İpucu: &#x27;1984 ve Cesur Yeni Dünya&#x27; görürsen = distopya (korku ütopyası). &#x27;El-Medinetü&#x27;l-Fazıla&#x27; = Farabi&#x27;nin ideal devleti.\" data-note=\"İstenen ve İstenmeyen (Korku / Distopya) Ütopyalar\" onclick=\"showVocabBubble(this, event)\">ütopya</span>\"lara aşağıdakilerden hangisi neden olmuştur?"
   },
   {
     "id": 52320,
@@ -757,7 +762,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Mantık disipliniyle ilgili,\n\nI. Tartışılan konu üzerinde ortaya konan bilginin doğru olup olmadığını denetler.\n\nII. Tartışılan konuya ilişkin kavramların tanımlarına uygun kullanılıp kullanılmadığını denetler.\n\nIII. Tartışılan konuyla ilgili ortaya konan <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önermeler</span> arası çıkarım ilişkilerini denetler.\n\nyargılarından hangileri söylenebilir?"
   },
   {
     "id": 52354,
@@ -777,7 +783,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Aşağıdakilerden hangisi bir <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önerme</span> değildir?"
   },
   {
     "id": 52355,
@@ -837,7 +844,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Hafta sonu Kuğulu Park'a gittim. Orada yedi kuğu dolaşıyordu ve yedisi de beyazdı. Parkta otururken çocukluğumda hayvanat bahçesinde gördüğüm kuğuları anımsadım. Onlar da beyazdı. Parktan kalkıp bir kitapçıya gittim. Orada hayvanlar üzerine bir kitap gördüm ve kitapta iki kuğunun resmi vardı. Bu resimdeki her iki kuğu da beyaz renkteydi.\n\nBu parçadan <span class=\"vocab-word concept-word\" data-tr=\"**Tek tek gözlemlerden genel yasaya** ulaşan, sonucu öncülleri aştığı için **olasılıklı** bilgi veren yöntemdir; tıpkı her gün güneşin doğmasını gözleyip &#x27;güneş her gün doğar&#x27; yasasına varmak gibi.\n💡 İpucu: &#x27;Özelden genele&#x27; + &#x27;olasılık&#x27; = tümevarım; kesinlik yoktur, deney ve gözlem vardır.\" data-note=\"Tümevarım (Endüksiyon)\" onclick=\"showVocabBubble(this, event)\">tümevarım</span> yöntemi kullanılarak akıl yürütülürse aşağıdaki sonuçlardan hangisine ulaşılır?"
   },
   {
     "id": 52358,
@@ -857,7 +865,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"**Tek tek gözlemlerden genel yasaya** ulaşan, sonucu öncülleri aştığı için **olasılıklı** bilgi veren yöntemdir; tıpkı her gün güneşin doğmasını gözleyip &#x27;güneş her gün doğar&#x27; yasasına varmak gibi.\n💡 İpucu: &#x27;Özelden genele&#x27; + &#x27;olasılık&#x27; = tümevarım; kesinlik yoktur, deney ve gözlem vardır.\" data-note=\"Tümevarım (Endüksiyon)\" onclick=\"showVocabBubble(this, event)\">Tümevarım</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"**Genelden özele** inen, öncüller doğruysa sonucun **zorunlu** çıktığı akıl yürütmedir; Harezmi&#x27;nin cebirde genel kuraldan özel sayıya inmesi gibi.\n💡 İpucu: &#x27;Bütün insanlar ölümlü → Sokrates insan → Sokrates ölümlü&#x27; klasik tümdengelim; &#x27;zorunlu sonuç&#x27; ve &#x27;genelden özele&#x27; ifadeleri anahtar.\" data-note=\"Tümdengelim (Dedüksiyon)\" onclick=\"showVocabBubble(this, event)\">Tümdengelim</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"İki farklı şey arasındaki **benzerlikten** yola çıkarak birindeki özelliği diğerine taşıma akıl yürütmesidir; tıpkı &#x27;kalp pompa gibidir&#x27; derken organı makineye benzetmemiz gibi.\n💡 İpucu: &#x27;Benzeşim&#x27; kelimesi = analoji; kesinlik iddiası yoktur, benzerlikten hareket eder, olasılıklıdır.\" data-note=\"Analoji (Benzeşim)\" onclick=\"showVocabBubble(this, event)\">Analoji</span>"
+    }
   },
   {
     "id": 52359,
@@ -877,7 +890,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Mantıkta çeşitli akıl yürütme biçimleri vardır. Bu biçimlerin her birinin uygulanma alanları bulunmaktadır. Söz gelimi birden çok örneği ya da bileşeni bulunan bir olay veya olgu hakkında genel bir yargıya varabilmek için yeterli miktarda verinin ortaya konulması gerekir. <span class=\"vocab-word concept-word\" data-tr=\"**Tek tek gözlemlerden genel yasaya** ulaşan, sonucu öncülleri aştığı için **olasılıklı** bilgi veren yöntemdir; tıpkı her gün güneşin doğmasını gözleyip &#x27;güneş her gün doğar&#x27; yasasına varmak gibi.\n💡 İpucu: &#x27;Özelden genele&#x27; + &#x27;olasılık&#x27; = tümevarım; kesinlik yoktur, deney ve gözlem vardır.\" data-note=\"Tümevarım (Endüksiyon)\" onclick=\"showVocabBubble(this, event)\">Tümevarım</span> olarak da adlandırılan bu akıl yürütme, eksik ve tam <span class=\"vocab-word concept-word\" data-tr=\"**Tek tek gözlemlerden genel yasaya** ulaşan, sonucu öncülleri aştığı için **olasılıklı** bilgi veren yöntemdir; tıpkı her gün güneşin doğmasını gözleyip &#x27;güneş her gün doğar&#x27; yasasına varmak gibi.\n💡 İpucu: &#x27;Özelden genele&#x27; + &#x27;olasılık&#x27; = tümevarım; kesinlik yoktur, deney ve gözlem vardır.\" data-note=\"Tümevarım (Endüksiyon)\" onclick=\"showVocabBubble(this, event)\">tümevarım</span> olarak ikiye ayrılmaktadır.\n\nAşağıdakilerden hangisi eksik tümevarıma örnek olabilecek bir akıl yürütmedir?"
   },
   {
     "id": 52360,
@@ -897,7 +911,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"**Genelden özele** inen, öncüller doğruysa sonucun **zorunlu** çıktığı akıl yürütmedir; Harezmi&#x27;nin cebirde genel kuraldan özel sayıya inmesi gibi.\n💡 İpucu: &#x27;Bütün insanlar ölümlü → Sokrates insan → Sokrates ölümlü&#x27; klasik tümdengelim; &#x27;zorunlu sonuç&#x27; ve &#x27;genelden özele&#x27; ifadeleri anahtar.\" data-note=\"Tümdengelim (Dedüksiyon)\" onclick=\"showVocabBubble(this, event)\">tümdengelim</span> akıl yürütmesine örnek olabilir?"
   },
   {
     "id": 52361,
@@ -977,7 +992,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "Felsefe, <span class=\"vocab-word concept-word\" data-tr=\"Felsefi iddiaların **akıl yürütme kurallarına** uygun temellendirilmesi (rasyonellik) ve bir sistemin önermelerinin birbiriyle **çelişmemesi** (tutarlılık) demektir; tıpkı bir yapay zekâ algoritmasının kendi kodlarıyla çelişmemesi gibi.\n💡 İpucu: &#x27;Akla uygunluk&#x27; = rasyonellik, &#x27;kendi içinde çelişmezlik&#x27; = tutarlılık; ikisini karıştırma, biri akıl diğeri ahenk.\" data-note=\"Rasyonel Olma ve Mantıksal Tutarlılık\" onclick=\"showVocabBubble(this, event)\">rasyonel</span> ve sistematik olduğunda felsefe olmuştur."
+    }
   },
   {
     "id": 52365,
@@ -997,7 +1015,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Zihnin kendi ürettiği düşünceye geri dönüp onu **eleştirel süzgeçten** geçirmesidir; sinemadaki **flashback** gibi düşüncenin kendi geçmişine bakıp &#x27;ben bunu neden böyle düşündüm?&#x27; demesi.\n💡 İpucu: &#x27;Düşünce üzerine düşünme&#x27; veya &#x27;kendine dönme&#x27; ifadesi = refleksif; başkasını değil kendini sorgular.\" data-note=\"Refleksif Olma (Düşünce Üzerine Düşünme)\" onclick=\"showVocabBubble(this, event)\">Refleksif olma</span> - Evrensel olma",
+      "B": "Sorgulayıcı olma - <span class=\"vocab-word concept-word\" data-tr=\"Felsefede yeni görüşler eskileri **çürütmez**, aksine üst üste yığılarak zenginleşir; tıpkı Orhun Yazıtları&#x27;ndan günümüze Türk düşüncesinin katman katman birikmesi gibi.\n💡 İpucu: Bilimde &#x27;eskiyi çürütme&#x27;, felsefede &#x27;yan yana birikme&#x27; — &#x27;yığılımlı/kümülatif&#x27; kelimesi felsefenin anahtarıdır.\" data-note=\"Yığılımlı (Kümülatif) İlerleme\" onclick=\"showVocabBubble(this, event)\">Yığılımlı</span> olma",
+      "E": "Eleştirel olma - <span class=\"vocab-word concept-word\" data-tr=\"Felsefi iddiaların **akıl yürütme kurallarına** uygun temellendirilmesi (rasyonellik) ve bir sistemin önermelerinin birbiriyle **çelişmemesi** (tutarlılık) demektir; tıpkı bir yapay zekâ algoritmasının kendi kodlarıyla çelişmemesi gibi.\n💡 İpucu: &#x27;Akla uygunluk&#x27; = rasyonellik, &#x27;kendi içinde çelişmezlik&#x27; = tutarlılık; ikisini karıştırma, biri akıl diğeri ahenk.\" data-note=\"Rasyonel Olma ve Mantıksal Tutarlılık\" onclick=\"showVocabBubble(this, event)\">Rasyonel olma</span>"
+    }
   },
   {
     "id": 52366,
@@ -1077,7 +1100,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Felsefi düşünüş, kişinin doğru olduğunu varsaydığı gerçeklere ve nicedir destekleyip onun için sarsılmaz gerçekler hâline gelen düşüncelere kuşkuyla baktığı an başlar. Nitekim <span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Sokrates</span> de insanlar ulu orta adalet üstüne konuşuyorken onlara yaklaşıp alçak sesle: “Nedir o sözünü ettiğiniz şey?” diyordu. “Hayat ve ölüm sorunlarını sana böyle kolayca çözümleyiveren, o soyut sözlerin anlamını söyler misin bana? Onur, erdem, ahlak, yurtseverlik dediğin nedir? ‘Kendim’ dediğin nedir?” diye sorarak varsayılan doğrulara yönelik bir irdeleme yürütmekteydi.\n\nBu parçadan aşağıdaki yargıların hangisine ulaşılabilir?"
   },
   {
     "id": 52370,
@@ -1157,7 +1181,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Zihnin kendi ürettiği düşünceye geri dönüp onu **eleştirel süzgeçten** geçirmesidir; sinemadaki **flashback** gibi düşüncenin kendi geçmişine bakıp &#x27;ben bunu neden böyle düşündüm?&#x27; demesi.\n💡 İpucu: &#x27;Düşünce üzerine düşünme&#x27; veya &#x27;kendine dönme&#x27; ifadesi = refleksif; başkasını değil kendini sorgular.\" data-note=\"Refleksif Olma (Düşünce Üzerine Düşünme)\" onclick=\"showVocabBubble(this, event)\">Refleksif olma</span>"
+    }
   },
   {
     "id": 52374,
@@ -1217,7 +1244,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Bir felsefe öğretmeni çalıştığı okulda boş bir sınıfı felsefe öğreniminde kullanılacak materyaller ile düzenlemek ister. Öğrencilerine \"Dersi daha iyi anlayabilmeniz için bu odanın içinde belirli bir kritere göre dört ayrı bölüm oluşturalım ve filozofların isim kartlarını uygun oldukları bölümlere yerleştirelim.\" der. Buna göre sınıfta oluşturulan bölümler ve filozof isim kartları aşağıdaki gibidir:\n\n1. Bölüm: <span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Thales</span>, Anaksimenes, <span class=\"vocab-word concept-word\" data-tr=\"**Arkhe**, evrenin kendisinden türediği ilk maddedir: Thales için **su**, Anaksimandros için **apeiron (sınırsız)**, Empedokles için **4 unsur + Sevgi/Nefret**, Herakleitos için **ateş ve oluş**, Parmenides için ise **değişmez tek varlık** (değişim yanılsamadır).\n💡 İpucu: &#x27;Su-Thales, Ateş-Oluş-Herakleitos, Değişim yok-Parmenides&#x27; üçlüsünü kodla; Parmenides&#x27;te &#x27;yokluk yoktur&#x27; cümlesi ayırt edici anahtardır.\" data-note=\"Arkhe ve İlk Neden (Thales, Herakleitos, Parmenides)\" onclick=\"showVocabBubble(this, event)\">Parmenides</span>\n\n2. Bölüm: Aquinalı Thomas, Ockhamlı William, <span class=\"vocab-word concept-word\" data-tr=\"**Meşşâiye**, Beytü&#x27;l-Hikme çevirileriyle Antik felsefeyi akılcı yorumlayan İslam okuludur (El-Kindi, Farabi, İbn Sina, İbn Rüşd); İbn Sina varlığı **Zorunlu Varlık (Tanrı)** ve **Mümkün Varlık (yaratılanlar)** olarak ayırır.\n💡 İpucu: &#x27;Vacibü&#x27;l-Vücud = Tanrı, Mümkün = evren&#x27;. Meşşâiye = &#x27;Aristoteles&#x27;i Arapça okuyan akılcı ekol&#x27;.\" data-note=\"İslam Felsefesi ve Meşşâiye Ekolü\" onclick=\"showVocabBubble(this, event)\">İbn Rüşd</span>\n\n3. Bölüm: <span class=\"vocab-word concept-word\" data-tr=\"**Hümanizm** insanı ve aklı merkeze alır; **Bacon** &#x27;bilgi güçtür&#x27; diyerek tümevarımla doğayı denetlemeyi, **Descartes** ise her şeyden şüphe ederek &#x27;Düşünüyorum öyleyse varım&#x27; (Cogito) ile kesin bilgiye ulaşmayı ve ruh-madde düalizmini savunur.\n💡 İpucu: &#x27;Bilgi güçtür + tümevarım&#x27; = Bacon, &#x27;Cogito + şüphe yöntemi&#x27; = Descartes. İkisini karıştırma!\" data-note=\"Rönesans, Hümanizm, Bacon ve Descartes\" onclick=\"showVocabBubble(this, event)\">Descartes</span>, Spinoza, Hobbes\n\n4. Bölüm: <span class=\"vocab-word concept-word\" data-tr=\"Varoluşçuluk, insanın somut varoluşunu soyut sistemlerin önüne koyar; Sartre&#x27;a göre **&#x27;varoluş özden önce gelir&#x27;** — insan önce var olur, sonra seçimleriyle özünü inşa eder ve bu özgürlüğün sorumluluğunu taşır.\n💡 İpucu: Sartre = &#x27;VAROLUŞ ÖZDEN ÖNCE GELİR&#x27; + özgürlük ve sorumluluk. Kierkegaard = varoluşçuluğun öncüsü. &#x27;İnsan özünü kendi seçer&#x27; cümlesi Sartre&#x27;ı verir!\" data-note=\"Varoluşçuluk (Egzistansiyalizm: Kierkegaard ve Sartre)\" onclick=\"showVocabBubble(this, event)\">Sartre</span>, Karl Popper, Edmund <span class=\"vocab-word concept-word\" data-tr=\"Husserl&#x27;in fenomenolojisi, bir nesnenin **saf özüne (fenomen)** ulaşmak için ön yargıları, renk-şekil gibi özellikleri ve tarihsel kabulleri bir kenara bırakma yöntemidir; buna **&#x27;paranteze alma / Epokhe&#x27;** denir.\n💡 İpucu: Husserl = FENOMENOLOJİ + EPOKHE (paranteze alma). &#x27;Öze ulaşmak için askıya al&#x27; formülünü hatırla!\" data-note=\"Fenomenoloji ve Husserl (Paranteze Alma / Epokhe)\" onclick=\"showVocabBubble(this, event)\">Husserl</span>\n\nBu bölümlerde yer alan filozoflar aşağıdakilerden hangisine göre yerleştirilmiştir?"
   },
   {
     "id": 52377,
@@ -1317,7 +1345,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "Uygunluk - <span class=\"vocab-word concept-word\" data-tr=\"Felsefi iddiaların **akıl yürütme kurallarına** uygun temellendirilmesi (rasyonellik) ve bir sistemin önermelerinin birbiriyle **çelişmemesi** (tutarlılık) demektir; tıpkı bir yapay zekâ algoritmasının kendi kodlarıyla çelişmemesi gibi.\n💡 İpucu: &#x27;Akla uygunluk&#x27; = rasyonellik, &#x27;kendi içinde çelişmezlik&#x27; = tutarlılık; ikisini karıştırma, biri akıl diğeri ahenk.\" data-note=\"Rasyonel Olma ve Mantıksal Tutarlılık\" onclick=\"showVocabBubble(this, event)\">Tutarlılık</span> - Yarar",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Bir bilginin doğru olup olmadığını nasıl anlarız? **Uygunluk** (nesnesine uyuyor mu), **Tutarlılık** (kendi içinde çelişkisiz mi), **Tümel Uzlaşım** (herkes onaylıyor mu), **Yarar** (işe yarıyor mu) ve **Apaçıklık** (kuşku duyulamayacak kadar net mi) ölçütleriyle test ederiz.\n💡 İpucu: &#x27;Çelişkisizlik&#x27; → Tutarlılık. &#x27;Çoğunluk onayı&#x27; → Tümel Uzlaşım. &#x27;Kuşku duyulmaz/net&#x27; → Apaçıklık (Descartes&#x27;ın &#x27;açık ve seçik&#x27; kavramı).\" data-note=\"Doğruluk Ölçütleri ve Apaçıklık\" onclick=\"showVocabBubble(this, event)\">Apaçıklık</span> - <span class=\"vocab-word concept-word\" data-tr=\"Bir bilginin doğru olup olmadığını nasıl anlarız? **Uygunluk** (nesnesine uyuyor mu), **Tutarlılık** (kendi içinde çelişkisiz mi), **Tümel Uzlaşım** (herkes onaylıyor mu), **Yarar** (işe yarıyor mu) ve **Apaçıklık** (kuşku duyulamayacak kadar net mi) ölçütleriyle test ederiz.\n💡 İpucu: &#x27;Çelişkisizlik&#x27; → Tutarlılık. &#x27;Çoğunluk onayı&#x27; → Tümel Uzlaşım. &#x27;Kuşku duyulmaz/net&#x27; → Apaçıklık (Descartes&#x27;ın &#x27;açık ve seçik&#x27; kavramı).\" data-note=\"Doğruluk Ölçütleri ve Apaçıklık\" onclick=\"showVocabBubble(this, event)\">Tümel uzlaşım</span> - Yarar",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Felsefi iddiaların **akıl yürütme kurallarına** uygun temellendirilmesi (rasyonellik) ve bir sistemin önermelerinin birbiriyle **çelişmemesi** (tutarlılık) demektir; tıpkı bir yapay zekâ algoritmasının kendi kodlarıyla çelişmemesi gibi.\n💡 İpucu: &#x27;Akla uygunluk&#x27; = rasyonellik, &#x27;kendi içinde çelişmezlik&#x27; = tutarlılık; ikisini karıştırma, biri akıl diğeri ahenk.\" data-note=\"Rasyonel Olma ve Mantıksal Tutarlılık\" onclick=\"showVocabBubble(this, event)\">Tutarlılık</span> - Yarar - <span class=\"vocab-word concept-word\" data-tr=\"Bir bilginin doğru olup olmadığını nasıl anlarız? **Uygunluk** (nesnesine uyuyor mu), **Tutarlılık** (kendi içinde çelişkisiz mi), **Tümel Uzlaşım** (herkes onaylıyor mu), **Yarar** (işe yarıyor mu) ve **Apaçıklık** (kuşku duyulamayacak kadar net mi) ölçütleriyle test ederiz.\n💡 İpucu: &#x27;Çelişkisizlik&#x27; → Tutarlılık. &#x27;Çoğunluk onayı&#x27; → Tümel Uzlaşım. &#x27;Kuşku duyulmaz/net&#x27; → Apaçıklık (Descartes&#x27;ın &#x27;açık ve seçik&#x27; kavramı).\" data-note=\"Doğruluk Ölçütleri ve Apaçıklık\" onclick=\"showVocabBubble(this, event)\">Tümel uzlaşım</span>",
+      "D": "Uygunluk - <span class=\"vocab-word concept-word\" data-tr=\"Bir bilginin doğru olup olmadığını nasıl anlarız? **Uygunluk** (nesnesine uyuyor mu), **Tutarlılık** (kendi içinde çelişkisiz mi), **Tümel Uzlaşım** (herkes onaylıyor mu), **Yarar** (işe yarıyor mu) ve **Apaçıklık** (kuşku duyulamayacak kadar net mi) ölçütleriyle test ederiz.\n💡 İpucu: &#x27;Çelişkisizlik&#x27; → Tutarlılık. &#x27;Çoğunluk onayı&#x27; → Tümel Uzlaşım. &#x27;Kuşku duyulmaz/net&#x27; → Apaçıklık (Descartes&#x27;ın &#x27;açık ve seçik&#x27; kavramı).\" data-note=\"Doğruluk Ölçütleri ve Apaçıklık\" onclick=\"showVocabBubble(this, event)\">Apaçıklık</span> - <span class=\"vocab-word concept-word\" data-tr=\"Bir bilginin doğru olup olmadığını nasıl anlarız? **Uygunluk** (nesnesine uyuyor mu), **Tutarlılık** (kendi içinde çelişkisiz mi), **Tümel Uzlaşım** (herkes onaylıyor mu), **Yarar** (işe yarıyor mu) ve **Apaçıklık** (kuşku duyulamayacak kadar net mi) ölçütleriyle test ederiz.\n💡 İpucu: &#x27;Çelişkisizlik&#x27; → Tutarlılık. &#x27;Çoğunluk onayı&#x27; → Tümel Uzlaşım. &#x27;Kuşku duyulmaz/net&#x27; → Apaçıklık (Descartes&#x27;ın &#x27;açık ve seçik&#x27; kavramı).\" data-note=\"Doğruluk Ölçütleri ve Apaçıklık\" onclick=\"showVocabBubble(this, event)\">Tümel uzlaşım</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Felsefi iddiaların **akıl yürütme kurallarına** uygun temellendirilmesi (rasyonellik) ve bir sistemin önermelerinin birbiriyle **çelişmemesi** (tutarlılık) demektir; tıpkı bir yapay zekâ algoritmasının kendi kodlarıyla çelişmemesi gibi.\n💡 İpucu: &#x27;Akla uygunluk&#x27; = rasyonellik, &#x27;kendi içinde çelişmezlik&#x27; = tutarlılık; ikisini karıştırma, biri akıl diğeri ahenk.\" data-note=\"Rasyonel Olma ve Mantıksal Tutarlılık\" onclick=\"showVocabBubble(this, event)\">Tutarlılık</span> - Uygunluk - <span class=\"vocab-word concept-word\" data-tr=\"Bir bilginin doğru olup olmadığını nasıl anlarız? **Uygunluk** (nesnesine uyuyor mu), **Tutarlılık** (kendi içinde çelişkisiz mi), **Tümel Uzlaşım** (herkes onaylıyor mu), **Yarar** (işe yarıyor mu) ve **Apaçıklık** (kuşku duyulamayacak kadar net mi) ölçütleriyle test ederiz.\n💡 İpucu: &#x27;Çelişkisizlik&#x27; → Tutarlılık. &#x27;Çoğunluk onayı&#x27; → Tümel Uzlaşım. &#x27;Kuşku duyulmaz/net&#x27; → Apaçıklık (Descartes&#x27;ın &#x27;açık ve seçik&#x27; kavramı).\" data-note=\"Doğruluk Ölçütleri ve Apaçıklık\" onclick=\"showVocabBubble(this, event)\">Apaçıklık</span>"
+    }
   },
   {
     "id": 52382,
@@ -1497,7 +1532,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"**Tek tek gözlemlerden genel yasaya** ulaşan, sonucu öncülleri aştığı için **olasılıklı** bilgi veren yöntemdir; tıpkı her gün güneşin doğmasını gözleyip &#x27;güneş her gün doğar&#x27; yasasına varmak gibi.\n💡 İpucu: &#x27;Özelden genele&#x27; + &#x27;olasılık&#x27; = tümevarım; kesinlik yoktur, deney ve gözlem vardır.\" data-note=\"Tümevarım (Endüksiyon)\" onclick=\"showVocabBubble(this, event)\">Tümevarım</span> - <span class=\"vocab-word concept-word\" data-tr=\"İki farklı şey arasındaki **benzerlikten** yola çıkarak birindeki özelliği diğerine taşıma akıl yürütmesidir; tıpkı &#x27;kalp pompa gibidir&#x27; derken organı makineye benzetmemiz gibi.\n💡 İpucu: &#x27;Benzeşim&#x27; kelimesi = analoji; kesinlik iddiası yoktur, benzerlikten hareket eder, olasılıklıdır.\" data-note=\"Analoji (Benzeşim)\" onclick=\"showVocabBubble(this, event)\">analoji</span> - <span class=\"vocab-word concept-word\" data-tr=\"**Genelden özele** inen, öncüller doğruysa sonucun **zorunlu** çıktığı akıl yürütmedir; Harezmi&#x27;nin cebirde genel kuraldan özel sayıya inmesi gibi.\n💡 İpucu: &#x27;Bütün insanlar ölümlü → Sokrates insan → Sokrates ölümlü&#x27; klasik tümdengelim; &#x27;zorunlu sonuç&#x27; ve &#x27;genelden özele&#x27; ifadeleri anahtar.\" data-note=\"Tümdengelim (Dedüksiyon)\" onclick=\"showVocabBubble(this, event)\">tümdengelim</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"İki farklı şey arasındaki **benzerlikten** yola çıkarak birindeki özelliği diğerine taşıma akıl yürütmesidir; tıpkı &#x27;kalp pompa gibidir&#x27; derken organı makineye benzetmemiz gibi.\n💡 İpucu: &#x27;Benzeşim&#x27; kelimesi = analoji; kesinlik iddiası yoktur, benzerlikten hareket eder, olasılıklıdır.\" data-note=\"Analoji (Benzeşim)\" onclick=\"showVocabBubble(this, event)\">Analoji</span> - <span class=\"vocab-word concept-word\" data-tr=\"**Genelden özele** inen, öncüller doğruysa sonucun **zorunlu** çıktığı akıl yürütmedir; Harezmi&#x27;nin cebirde genel kuraldan özel sayıya inmesi gibi.\n💡 İpucu: &#x27;Bütün insanlar ölümlü → Sokrates insan → Sokrates ölümlü&#x27; klasik tümdengelim; &#x27;zorunlu sonuç&#x27; ve &#x27;genelden özele&#x27; ifadeleri anahtar.\" data-note=\"Tümdengelim (Dedüksiyon)\" onclick=\"showVocabBubble(this, event)\">tümdengelim</span> - <span class=\"vocab-word concept-word\" data-tr=\"**Tek tek gözlemlerden genel yasaya** ulaşan, sonucu öncülleri aştığı için **olasılıklı** bilgi veren yöntemdir; tıpkı her gün güneşin doğmasını gözleyip &#x27;güneş her gün doğar&#x27; yasasına varmak gibi.\n💡 İpucu: &#x27;Özelden genele&#x27; + &#x27;olasılık&#x27; = tümevarım; kesinlik yoktur, deney ve gözlem vardır.\" data-note=\"Tümevarım (Endüksiyon)\" onclick=\"showVocabBubble(this, event)\">tümevarım</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"**Genelden özele** inen, öncüller doğruysa sonucun **zorunlu** çıktığı akıl yürütmedir; Harezmi&#x27;nin cebirde genel kuraldan özel sayıya inmesi gibi.\n💡 İpucu: &#x27;Bütün insanlar ölümlü → Sokrates insan → Sokrates ölümlü&#x27; klasik tümdengelim; &#x27;zorunlu sonuç&#x27; ve &#x27;genelden özele&#x27; ifadeleri anahtar.\" data-note=\"Tümdengelim (Dedüksiyon)\" onclick=\"showVocabBubble(this, event)\">Tümdengelim</span> - <span class=\"vocab-word concept-word\" data-tr=\"İki farklı şey arasındaki **benzerlikten** yola çıkarak birindeki özelliği diğerine taşıma akıl yürütmesidir; tıpkı &#x27;kalp pompa gibidir&#x27; derken organı makineye benzetmemiz gibi.\n💡 İpucu: &#x27;Benzeşim&#x27; kelimesi = analoji; kesinlik iddiası yoktur, benzerlikten hareket eder, olasılıklıdır.\" data-note=\"Analoji (Benzeşim)\" onclick=\"showVocabBubble(this, event)\">analoji</span> - <span class=\"vocab-word concept-word\" data-tr=\"**Tek tek gözlemlerden genel yasaya** ulaşan, sonucu öncülleri aştığı için **olasılıklı** bilgi veren yöntemdir; tıpkı her gün güneşin doğmasını gözleyip &#x27;güneş her gün doğar&#x27; yasasına varmak gibi.\n💡 İpucu: &#x27;Özelden genele&#x27; + &#x27;olasılık&#x27; = tümevarım; kesinlik yoktur, deney ve gözlem vardır.\" data-note=\"Tümevarım (Endüksiyon)\" onclick=\"showVocabBubble(this, event)\">tümevarım</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"İki farklı şey arasındaki **benzerlikten** yola çıkarak birindeki özelliği diğerine taşıma akıl yürütmesidir; tıpkı &#x27;kalp pompa gibidir&#x27; derken organı makineye benzetmemiz gibi.\n💡 İpucu: &#x27;Benzeşim&#x27; kelimesi = analoji; kesinlik iddiası yoktur, benzerlikten hareket eder, olasılıklıdır.\" data-note=\"Analoji (Benzeşim)\" onclick=\"showVocabBubble(this, event)\">Analoji</span> - <span class=\"vocab-word concept-word\" data-tr=\"**Tek tek gözlemlerden genel yasaya** ulaşan, sonucu öncülleri aştığı için **olasılıklı** bilgi veren yöntemdir; tıpkı her gün güneşin doğmasını gözleyip &#x27;güneş her gün doğar&#x27; yasasına varmak gibi.\n💡 İpucu: &#x27;Özelden genele&#x27; + &#x27;olasılık&#x27; = tümevarım; kesinlik yoktur, deney ve gözlem vardır.\" data-note=\"Tümevarım (Endüksiyon)\" onclick=\"showVocabBubble(this, event)\">tümevarım</span> - <span class=\"vocab-word concept-word\" data-tr=\"**Genelden özele** inen, öncüller doğruysa sonucun **zorunlu** çıktığı akıl yürütmedir; Harezmi&#x27;nin cebirde genel kuraldan özel sayıya inmesi gibi.\n💡 İpucu: &#x27;Bütün insanlar ölümlü → Sokrates insan → Sokrates ölümlü&#x27; klasik tümdengelim; &#x27;zorunlu sonuç&#x27; ve &#x27;genelden özele&#x27; ifadeleri anahtar.\" data-note=\"Tümdengelim (Dedüksiyon)\" onclick=\"showVocabBubble(this, event)\">tümdengelim</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"**Tek tek gözlemlerden genel yasaya** ulaşan, sonucu öncülleri aştığı için **olasılıklı** bilgi veren yöntemdir; tıpkı her gün güneşin doğmasını gözleyip &#x27;güneş her gün doğar&#x27; yasasına varmak gibi.\n💡 İpucu: &#x27;Özelden genele&#x27; + &#x27;olasılık&#x27; = tümevarım; kesinlik yoktur, deney ve gözlem vardır.\" data-note=\"Tümevarım (Endüksiyon)\" onclick=\"showVocabBubble(this, event)\">Tümevarım</span> - <span class=\"vocab-word concept-word\" data-tr=\"**Genelden özele** inen, öncüller doğruysa sonucun **zorunlu** çıktığı akıl yürütmedir; Harezmi&#x27;nin cebirde genel kuraldan özel sayıya inmesi gibi.\n💡 İpucu: &#x27;Bütün insanlar ölümlü → Sokrates insan → Sokrates ölümlü&#x27; klasik tümdengelim; &#x27;zorunlu sonuç&#x27; ve &#x27;genelden özele&#x27; ifadeleri anahtar.\" data-note=\"Tümdengelim (Dedüksiyon)\" onclick=\"showVocabBubble(this, event)\">tümdengelim</span> - <span class=\"vocab-word concept-word\" data-tr=\"İki farklı şey arasındaki **benzerlikten** yola çıkarak birindeki özelliği diğerine taşıma akıl yürütmesidir; tıpkı &#x27;kalp pompa gibidir&#x27; derken organı makineye benzetmemiz gibi.\n💡 İpucu: &#x27;Benzeşim&#x27; kelimesi = analoji; kesinlik iddiası yoktur, benzerlikten hareket eder, olasılıklıdır.\" data-note=\"Analoji (Benzeşim)\" onclick=\"showVocabBubble(this, event)\">analoji</span>"
+    }
   },
   {
     "id": 52391,
@@ -1517,7 +1559,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"İnsan özgür mü? **Determinizm** &#x27;hayır, nedenler zinciri var&#x27; der, **Fatalizm** &#x27;hayır, kader önceden yazıldı&#x27; der, **İndeterminizm** &#x27;evet, tamamen özgür&#x27; der, **Otodeterminizm** ise &#x27;kendini eğittikçe özgürleşir&#x27; der.\n💡 İpucu: &#x27;Kaderci&#x27; → Fatalizm. &#x27;Neden-sonuç zorunluluğu&#x27; → Determinizm. &#x27;Kendini geliştirdikçe özgürleşme&#x27; → Otodeterminizm (ahlaki olgunlaşma vurgusu).\" data-note=\"Ahlaki Özgürlük (Determinizm, Fatalizm, Otodeterminizm)\" onclick=\"showVocabBubble(this, event)\">Belirlenimcilik</span> (<span class=\"vocab-word concept-word\" data-tr=\"İnsan özgür mü? **Determinizm** &#x27;hayır, nedenler zinciri var&#x27; der, **Fatalizm** &#x27;hayır, kader önceden yazıldı&#x27; der, **İndeterminizm** &#x27;evet, tamamen özgür&#x27; der, **Otodeterminizm** ise &#x27;kendini eğittikçe özgürleşir&#x27; der.\n💡 İpucu: &#x27;Kaderci&#x27; → Fatalizm. &#x27;Neden-sonuç zorunluluğu&#x27; → Determinizm. &#x27;Kendini geliştirdikçe özgürleşme&#x27; → Otodeterminizm (ahlaki olgunlaşma vurgusu).\" data-note=\"Ahlaki Özgürlük (Determinizm, Fatalizm, Otodeterminizm)\" onclick=\"showVocabBubble(this, event)\">determinizm</span>), evrende meydana gelen bütün olayların daha önce gerçekleşmiş başka olayların sonuçları olduğunu, dolayısıyla olaylar arasında neden sonuç bağıntısı bulunduğunu savunur. Bu bakımdan gelecekte ortaya çıkacak olaylar, geçmişte ortaya çıkan olayların kesinliği ve değiştirilemezliği oranında kesin ve değiştirilemezdir. William James'in \"demirden evren\" dediği tam da böyle bir evrendir. Evrendeki her şey olması gerektiği gibi olur. Her sonuç, zorunlu ve değiştirilemez olan nedene bağlıdır.\n\nBu parçadan aşağıdaki yargıların hangisine ulaşılabilir?"
   },
   {
     "id": 52392,
@@ -1657,7 +1700,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"**Meşşâiye**, Beytü&#x27;l-Hikme çevirileriyle Antik felsefeyi akılcı yorumlayan İslam okuludur (El-Kindi, Farabi, İbn Sina, İbn Rüşd); İbn Sina varlığı **Zorunlu Varlık (Tanrı)** ve **Mümkün Varlık (yaratılanlar)** olarak ayırır.\n💡 İpucu: &#x27;Vacibü&#x27;l-Vücud = Tanrı, Mümkün = evren&#x27;. Meşşâiye = &#x27;Aristoteles&#x27;i Arapça okuyan akılcı ekol&#x27;.\" data-note=\"İslam Felsefesi ve Meşşâiye Ekolü\" onclick=\"showVocabBubble(this, event)\">İbn Sina</span>, evrenin zaman içinde ve yoktan yaratıldığı görüşüne karşı çıkarak evrenin ezelî olduğunu ve Tanrı'nın kendi özünü düşünmesi sonucu Tanrı'dan zorunlu bir şekilde taşarak ortaya çıktığını söyler. Bu ezelî yaratım kavramı ile hem Yunan düşüncesindeki maddenin ezelîliği görüşünü hem de İslam'da evrenin Tanrı'nın eseri olduğu anlayışını korumak ister. Gazali ise <span class=\"vocab-word concept-word\" data-tr=\"**Meşşâiye**, Beytü&#x27;l-Hikme çevirileriyle Antik felsefeyi akılcı yorumlayan İslam okuludur (El-Kindi, Farabi, İbn Sina, İbn Rüşd); İbn Sina varlığı **Zorunlu Varlık (Tanrı)** ve **Mümkün Varlık (yaratılanlar)** olarak ayırır.\n💡 İpucu: &#x27;Vacibü&#x27;l-Vücud = Tanrı, Mümkün = evren&#x27;. Meşşâiye = &#x27;Aristoteles&#x27;i Arapça okuyan akılcı ekol&#x27;.\" data-note=\"İslam Felsefesi ve Meşşâiye Ekolü\" onclick=\"showVocabBubble(this, event)\">İbn Sina</span> gibi düşünüldüğünde Tanrı'nın hakiki anlamda evrenin faili veya fail nedeni olduğunu söyleyemeyeceğimizi ileri sürer çünkü bu görüşte bir eserin nedeninden zorunlu olarak çıkması vardır, bir karar ya da irade ile meydana gelmesi yoktur. Oysa Gazali'ye göre Tanrı, evreni özgür iradesi ile yaratmıştır.\n\nBu parçada <span class=\"vocab-word concept-word\" data-tr=\"**Meşşâiye**, Beytü&#x27;l-Hikme çevirileriyle Antik felsefeyi akılcı yorumlayan İslam okuludur (El-Kindi, Farabi, İbn Sina, İbn Rüşd); İbn Sina varlığı **Zorunlu Varlık (Tanrı)** ve **Mümkün Varlık (yaratılanlar)** olarak ayırır.\n💡 İpucu: &#x27;Vacibü&#x27;l-Vücud = Tanrı, Mümkün = evren&#x27;. Meşşâiye = &#x27;Aristoteles&#x27;i Arapça okuyan akılcı ekol&#x27;.\" data-note=\"İslam Felsefesi ve Meşşâiye Ekolü\" onclick=\"showVocabBubble(this, event)\">İbn Sina</span> ile Gazali'nin hangi konudaki fikir ayrılığı vurgulanmaktadır?"
   },
   {
     "id": 52399,
@@ -1797,7 +1841,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Platon</span> insan için “İki ayaklı ve tüysüz bir canlıdır.” diye bir tanım getirip bununla büyük bir övgü toplayınca Diogenes bir horoz bulup tüylerini yoldu ve okula getirip “İşte <span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Platon</span>’un insanı!” diye gösterdi.\n\nBu kısa hikâyede Diogenes’in <span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Platon</span>’un insan tanımına yönelik eleştirisi aşağıdakilerden hangisiyle ifade edilebilir?"
   },
   {
     "id": 52406,
@@ -1837,7 +1882,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Aşağıdakilerden hangisi klasik mantıkta bileşik <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önerme</span> olarak kabul edilemez?"
   },
   {
     "id": 52408,
@@ -1857,7 +1903,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Sanat nedir? **Taklit (Mimesis)** &#x27;doğanın yansımasıdır&#x27; der (Platon, Aristoteles), **Yaratma** &#x27;sanatçının özgün hayal gücüdür&#x27; der (Croce), **Oyun** ise &#x27;insanı kaygılardan arındıran özgür etkinliktir&#x27; der (Schiller).\n💡 İpucu: &#x27;Mimesis/doğanın yansıması&#x27; → Taklit kuramı. &#x27;Özgün hayal gücü/sezgi&#x27; → Yaratma (Croce). &#x27;Günlük kaygılardan arınma/özgür oyun&#x27; → Schiller.\" data-note=\"Sanat Kuramları (Taklit, Yaratma, Oyun Olarak Sanat)\" onclick=\"showVocabBubble(this, event)\">Estetik değer</span> taşıması"
+    }
   },
   {
     "id": 52409,
@@ -1877,7 +1926,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önerme</span> değildir?"
   },
   {
     "id": 52410,
@@ -2037,7 +2087,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"**Genelden özele** inen, öncüller doğruysa sonucun **zorunlu** çıktığı akıl yürütmedir; Harezmi&#x27;nin cebirde genel kuraldan özel sayıya inmesi gibi.\n💡 İpucu: &#x27;Bütün insanlar ölümlü → Sokrates insan → Sokrates ölümlü&#x27; klasik tümdengelim; &#x27;zorunlu sonuç&#x27; ve &#x27;genelden özele&#x27; ifadeleri anahtar.\" data-note=\"Tümdengelim (Dedüksiyon)\" onclick=\"showVocabBubble(this, event)\">Tümdengelim</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"**Tek tek gözlemlerden genel yasaya** ulaşan, sonucu öncülleri aştığı için **olasılıklı** bilgi veren yöntemdir; tıpkı her gün güneşin doğmasını gözleyip &#x27;güneş her gün doğar&#x27; yasasına varmak gibi.\n💡 İpucu: &#x27;Özelden genele&#x27; + &#x27;olasılık&#x27; = tümevarım; kesinlik yoktur, deney ve gözlem vardır.\" data-note=\"Tümevarım (Endüksiyon)\" onclick=\"showVocabBubble(this, event)\">Tümevarım</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"İki farklı şey arasındaki **benzerlikten** yola çıkarak birindeki özelliği diğerine taşıma akıl yürütmesidir; tıpkı &#x27;kalp pompa gibidir&#x27; derken organı makineye benzetmemiz gibi.\n💡 İpucu: &#x27;Benzeşim&#x27; kelimesi = analoji; kesinlik iddiası yoktur, benzerlikten hareket eder, olasılıklıdır.\" data-note=\"Analoji (Benzeşim)\" onclick=\"showVocabBubble(this, event)\">Analoji</span>"
+    }
   },
   {
     "id": 52418,
@@ -2057,7 +2112,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Sokrates</span>'e göre insanlar doğaları gereği mutlu olmayı ister. Dünyada insanı mutlu kılan ne varsa o şey özce iyi bir şey olduğuna göre insanların mutsuzluğa neden olan kötüyü istemeleri olanaksızdır. Buna karşın insanların sık sık kötü, zararlı ve değersiz bir şeyin peşine düştükleri olur ancak bu durum yalnızca onların bilgisizliklerinden kaynaklanmaktadır. Yani insan kötü bir eylemde bulunduysa o eylemin iyi olduğunu zannettiği için yapmıştır.\n\nBu parçadan <span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Sokrates</span>'in ahlak anlayışıyla ilgili aşağıdaki yargıların hangisine ulaşılabilir?"
   },
   {
     "id": 52419,
@@ -2137,7 +2193,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Nasıl ki duyusal algı konusunda insanın bireysel algısı doğrunun tek ölçüsü ise aynı şekilde insan; hakikatin, ahlaki iyinin ve adaletin de ölçüsüdür. Güzel veya çirkin, iyi veya kötü, adil veya adaletsiz olan bir şey, onu bu şekilde gören insan için öyledir. Bu konularda bireyden bireye olduğu gibi toplumdan topluma da bir bilgelik farkı yoktur. Bu yüzden ahlaki ilkeler de ne ilahi bir otoritenin değişmez buyruğudur ne de herkes için geçerlidir. Onlar sadece ve sadece toplumsal uzlaşının ürünüdür ve bu iradenin değişmesine paralel olarak da değişirler.\n\nBu parçadaki görüşleriyle <span class=\"vocab-word concept-word\" data-tr=\"Sofistler bilgiyi kişiye göre değişen **göreli (rölativist)** bir şey sayar (&#x27;İnsan her şeyin ölçüsüdür&#x27; - Protagoras); Sokrates ise bilginin **doğuştan** geldiğini ve erdemin kaynağı olduğunu savunur.\n💡 İpucu: &#x27;Ölçü insan&#x27; = Sofist/Protagoras, &#x27;Bilerek kötülük yapılmaz&#x27; = Sokrates. Bu iki cümle şıkları ayırır.\" data-note=\"Sofistler (Rölativizm) ve Sokrates\" onclick=\"showVocabBubble(this, event)\">Protagoras</span>'ın aşağıdaki sorulardan hangisini tartıştığı söylenebilir?"
   },
   {
     "id": 52423,
@@ -2217,7 +2274,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Ben, yavaş ve dürtülmesi gereken bir atı andıran toplumu yerinden oynatmak için gönderilmiş bir at sineğiyim. Sizi her gün her yerde dürtüyor, uyarıyor, rahatsız ediyor ve ardınızı bırakmıyorum. Benim gibi bir at sineğini bir daha kolay kolay bulamazsınız. Ama belki de uykusundan birden uyandırılan biri gibi canınız sıkılarak, çok düşünmeden, benden kolayca kurtulabileceğiniz sanısına kapılabilirsiniz. Tanrı size acıyıp benim yerime başka bir at sineği gönderinceye kadar yaşamınızın geri kalan bölümünde yine uykuya dalarsınız.\n\n**<span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Sokrates</span>'in Savunması** adlı eserden alınan bu parçada <span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Sokrates</span>, hangi özelliğini vurgulamak için at sineği benzetmesine başvurmaktadır?",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Felsefi iddiaların **akıl yürütme kurallarına** uygun temellendirilmesi (rasyonellik) ve bir sistemin önermelerinin birbiriyle **çelişmemesi** (tutarlılık) demektir; tıpkı bir yapay zekâ algoritmasının kendi kodlarıyla çelişmemesi gibi.\n💡 İpucu: &#x27;Akla uygunluk&#x27; = rasyonellik, &#x27;kendi içinde çelişmezlik&#x27; = tutarlılık; ikisini karıştırma, biri akıl diğeri ahenk.\" data-note=\"Rasyonel Olma ve Mantıksal Tutarlılık\" onclick=\"showVocabBubble(this, event)\">Rasyonel</span> ve tutarlı çıkarımlar yapma"
+    }
   },
   {
     "id": 52427,
@@ -2297,7 +2358,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Hareket ediyormuş gibi görünen bir aslan heykeline bakan Ayşe, hayranlıkla \"Ne güzel! Kim yaptı acaba bunu?\" der. Sonra merakı daha da artarak \"Heykeltraş hareket eden bir aslan biçimini buna nasıl verdi?\", \"Peki bunu yapmaktaki amacı neydi?\", \"Bu heykeli yaparken hangi malzemeyi kullandı?\" sorularını peşpeşe sorar. Orada bulunan heykeltraş, Ayşe'nin yanına yaklaşıp \"Gördüğüm kadarıyla <span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Aristoteles</span>'in varlık anlayışını gayet iyi kavramışsınız.\" der. Ayşe'nin hayranlığına bir de şaşkınlık ifadesi eklenir.\n\n**Bu parçada heykeltraş, Ayşe'nin sorularından hareketle <span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Aristoteles</span>'in hangi düşüncesine gönderme yapmaktadır?**",
+    "secenekler_xray": {
+      "D": "Bilginin sanıdan (<span class=\"vocab-word concept-word\" data-tr=\"Platon evreni ikiye böler: değişken ve yanıltıcı **Duyulur Dünya (sanı/doksa)** ile ebedî ve gerçek **İdealar Dünyası (episteme)**; bunu **Mağara Alegorisi** ile anlatır (mağaradaki gölgeler = duyulur dünya).\n💡 İpucu: &#x27;Gölge = sanı, Güneş/idealar = gerçek bilgi&#x27;. Mağara benzetmesi görürsen cevap Platon&#x27;dur.\" data-note=\"Platon: İdealar Kuramı ve Mağara Alegorisi\" onclick=\"showVocabBubble(this, event)\">doksa</span>) farklı olduğu görüşüne",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Aristoteles bir şeyi açıklamak için **4 neden** ister: **Maddi** (neyden), **Formel** (biçim), **Fail** (yapan), **Ereksel** (amaç); erdem ise iki uç arasındaki **Altın Orta (itidal)** yolunu bulmaktır.\n💡 İpucu: &#x27;Heykel örneği&#x27; klasiktir: mermer=maddi, şekil=formel, heykeltıraş=fail, güzellik/ibadet=ereksel. &#x27;Aşırılık ve eksiklik arası orta&#x27; = Altın Orta.\" data-note=\"Aristoteles: Dört Neden ve Altın Orta (İtidallik)\" onclick=\"showVocabBubble(this, event)\">Dört neden</span> görüşüne"
+    }
   },
   {
     "id": 52431,
@@ -2377,7 +2443,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Bu dünyadaki en iyi şeyin mutluluk olduğu konusunda insanlar uzlaşmış gibi görünmekteyken mutluluğun ne olduğu veya nasıl elde edileceği konusunda tam bir fikir birliğinden söz etmek mümkün değildir. <span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Aristoteles</span>'e göre de mutluluk, insan için en iyi şeydir. Herhangi bir şeyin iyi olabilmesi için de özünün gerektirdiği işi doğru yapması gerekir. Peki \"İnsanın işi nedir?\". Marangozun, ayakkabıcının belli işleri ve yaptıkları vardır da, insanın bir işi yok mudur? Bu iş yaşamak olsa bitkiler de yaşıyor, besleniyor, büyüyor ve çoğalıyor. Duyumsama ise hayvanlarda da olan bir özellik. O hâlde insana bir tek düşünerek eylemde bulunmasını sağlayan akıl kalıyor.\n\n<span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Aristoteles</span>'in bu düşüncelerine göre insan nasıl mutlu olur?"
   },
   {
     "id": 52435,
@@ -2497,7 +2564,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">Önermeler</span> mantığı tanımlarına göre aşağıdaki ifadelerden hangisi yanlıştır?",
+    "secenekler_xray": {
+      "B": "Her geçerli <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önerme</span> aynı zamanda tutarlı bir önermedir.",
+      "D": "Ön bileşeni geçerli bir <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önerme</span> olan bütün koşullu <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önermeler</span> doğrudur.",
+      "E": "Art bileşeni geçerli bir <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önerme</span> olan bütün koşullu <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önermeler</span> doğrudur."
+    }
   },
   {
     "id": 52441,
@@ -2577,7 +2650,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"**Hümanizm** insanı ve aklı merkeze alır; **Bacon** &#x27;bilgi güçtür&#x27; diyerek tümevarımla doğayı denetlemeyi, **Descartes** ise her şeyden şüphe ederek &#x27;Düşünüyorum öyleyse varım&#x27; (Cogito) ile kesin bilgiye ulaşmayı ve ruh-madde düalizmini savunur.\n💡 İpucu: &#x27;Bilgi güçtür + tümevarım&#x27; = Bacon, &#x27;Cogito + şüphe yöntemi&#x27; = Descartes. İkisini karıştırma!\" data-note=\"Rönesans, Hümanizm, Bacon ve Descartes\" onclick=\"showVocabBubble(this, event)\">Descartes</span>, Felsefenin İlkeleri adlı eserinde: \"Gerçeği arayanın yaşamında bir kez tüm şeylerden gücü yettiği ölçüde kuşku duyması gerekir.\" ve \"Bu nedenle kendilerinden kuşku duyulan tüm şeylere yanlış gözüyle bakmak da yararlı olur.\" der. Böylelikle o, en ufak bir kuşku içeren her şeyin yanlış kabul edildiği bir başlangıç noktası belirler. Bu, hiçbir konuda kesin ve doğru bilgi diye bir şeyin olmadığını öne süren İlk Çağ kuşkucularının yaklaşımından farklıdır.\n\nBuna göre <span class=\"vocab-word concept-word\" data-tr=\"**Hümanizm** insanı ve aklı merkeze alır; **Bacon** &#x27;bilgi güçtür&#x27; diyerek tümevarımla doğayı denetlemeyi, **Descartes** ise her şeyden şüphe ederek &#x27;Düşünüyorum öyleyse varım&#x27; (Cogito) ile kesin bilgiye ulaşmayı ve ruh-madde düalizmini savunur.\n💡 İpucu: &#x27;Bilgi güçtür + tümevarım&#x27; = Bacon, &#x27;Cogito + şüphe yöntemi&#x27; = Descartes. İkisini karıştırma!\" data-note=\"Rönesans, Hümanizm, Bacon ve Descartes\" onclick=\"showVocabBubble(this, event)\">Descartes</span>'ı İlk Çağ kuşkucularından ayıran özelliği aşağıdakilerden hangisidir?"
   },
   {
     "id": 52445,
@@ -2737,7 +2811,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Rönesans ile birlikte Orta Çağ'ın erekselci bilim anlayışı, yerini olgu ve olayları nedensel bir bakış açısıyla daha iyi açıklayan ve geleceği kestirmede daha başarılı olan yeni bilim anlayışına bıraktı. Orta Çağ'da bilim, kilisenin hizmetindeydi ve bir açıklamanın doğruluğunu, geçerliliğini saptamak onun <span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Platon</span> ve <span class=\"vocab-word concept-word\" data-tr=\"Thales arkhe&#x27;yi su sayar; Sokrates sorgulama ustasıdır; Platon İdealar dünyasını; Aristoteles Madde-Form ve Altın Orta&#x27;yı savunur.\n💡 İpucu: Arkhe = Su diyen ilk filozof = **Thales**. &#x27;Bildiğim tek şey hiçbir şey bilmediğimdir&#x27; = **Sokrates**. İdealar Mağarası = **Platon**. Mantığın kurucusu ve Altın Orta = **Aristoteles**.\" data-note=\"İlk Çağ Filozofları (Thales, Sokrates, Platon, Aristoteles)\" onclick=\"showVocabBubble(this, event)\">Aristoteles</span>'in Hristiyanlıkça benimsenmiş düşüncelerine uygunluğunu araştırmaktan geçmekteydi. Dolayısıyla eski bilimin yıkılması; düşüncede söz konusu yetkelerin bir doğruluk ölçütü olmaktan çıkmasına ve dogmaların terk edilerek düşünsel özgürlüğün filizlenmesine yol açtı. Modern bilim anlayışıyla birlikte açıklamaların doğruluğu yeni bir ölçüte göre saptanıyordu: Ussallık.\n\nBuna göre aşağıdakilerden hangisi modern bilim anlayışıyla birlikte bilimsel bilginin temel kaynağı hâline gelmiştir?"
   },
   {
     "id": 52453,
@@ -2797,7 +2872,15 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Birden fazla önermenin birbiriyle tutarlı olması, bu önermeleri birlikte doğru kılan ortak doğrulayıcı yorumun bulunmasıyla mümkündür.\n\nBuna göre bir arada tutarsız olan,\n\nI. Ali evdedir veya iş yerindedir.\n\nII. Ali evde değildir.\n\nIII. Ali iş yerinde değildir.\n\nönermelerinde aşağıdaki değişikliklerden hangisi yapılırsa <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önermeler</span> birbirleri ile tutarlı hâle gelir?",
+    "secenekler_xray": {
+      "A": "I. <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önerme</span> \"Ali hem evdedir, hem iş yerindedir.\" olursa",
+      "B": "I. <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önerme</span> \"Ali evde değildir ama iş yerindedir.\" olursa",
+      "C": "II. <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önerme</span> \"Ali evdedir.\" olursa",
+      "D": "II. ve III. <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önermeler</span> yer değiştirilirse",
+      "E": "III. <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önerme</span> \"Ali evde olmadığı için iş yerinde değildir.\" olursa"
+    }
   },
   {
     "id": 52456,
@@ -2817,7 +2900,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Bilginin kaynağı akıldır diyen Rasyonalizm; deneydir diyen Empirizm (Locke: Tabula rasa); akıl ile deneyi birleştiren Kritisizmdir (Kant).\n💡 İpucu: Akıl = **Rasyonalizm**. Zihin boş levhadır (Tabula rasa) = **Empirizm**. İkisini birleştiren (&#x27;Kavramsız görüler kördür&#x27;) = **Kant (Kritisizm)**.\" data-note=\"Bilgi Felsefesi Akımları (Rasyonalizm, Empirizm, Kritisizm)\" onclick=\"showVocabBubble(this, event)\">Kant</span>'ın amacı, metafizikte de bilimlerdeki gibi bilgilerin elde edilip edilemeyeceğini göstermektir. Bunun için önce bilginin oluşumunu açıklamaya çalışır. O, aklın kullanımını teorik ve pratik olarak ikiye ayırır. Teorik aklın sınırları içindeki doğa bilgimizin temelinde şekilsiz bir sıvıya benzeyen duyu verileri bulunur. Bu duyu verileri, anlama yetimizde önceden hazır olarak bulunan (apriori) ve bir kap gibi iş gören kategorilere yerleştirilerek bilgi hâline getirilir. Teorik akıl; ruh, tanrı vb. ideler üzerinde düşünmeye başladığındaysa çelişkilere düşer. Çünkü bu ideler duyularla algılanamadığından kategorilerle de biçimlendirilemez. Artık duyular üstüyle ilgili olan pratik aklın alanına girilmiş demektir.\n\nBu parçadan aşağıdaki yargıların hangisi çıkarılamaz?"
   },
   {
     "id": 52457,
@@ -2877,7 +2961,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "I. Bir <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önerme</span>, doğru ve yanlış dışında başka bir değer daha alabilir.\n\nII. Bütün tümel <span class=\"vocab-word concept-word\" data-tr=\"**Bilgi**, bilen özne (süje) ile bilinen nesne (obje) arasındaki bağdan doğar; **önerme** ise kesin yargı bildiren ve &#x27;doğru/yanlış&#x27; değeri alabilen cümledir (soru, ünlem, istek cümleleri önerme değildir).\n💡 İpucu: &#x27;Doğru-yanlış değeri alabilen yargı cümlesi&#x27; = önerme; &#x27;Hava nasıl?&#x27; önerme değil, &#x27;Hava güzel.&#x27; önermedir.\" data-note=\"Bilgi, Önerme ve Doğruluk\" onclick=\"showVocabBubble(this, event)\">önermeler</span> geçersizdir.\n\nIII. Geçerlilik denetimi yapılamaz.\n\nIV. Bir önermenin doğruluk değeri, olasılık olarak ifade edilebilir.\n\nYukarıdaki ifadelerden hangileri çok değerli mantığın özelliklerindendir?"
   },
   {
     "id": 52460,
@@ -2897,7 +2982,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Bilginin kaynağı akıldır diyen Rasyonalizm; deneydir diyen Empirizm (Locke: Tabula rasa); akıl ile deneyi birleştiren Kritisizmdir (Kant).\n💡 İpucu: Akıl = **Rasyonalizm**. Zihin boş levhadır (Tabula rasa) = **Empirizm**. İkisini birleştiren (&#x27;Kavramsız görüler kördür&#x27;) = **Kant (Kritisizm)**.\" data-note=\"Bilgi Felsefesi Akımları (Rasyonalizm, Empirizm, Kritisizm)\" onclick=\"showVocabBubble(this, event)\">Kant</span>'a göre eylemin yalnızca kendisine bakıp ahlaki olup olmadığını çıkarmak mümkün değildir. Örneğin Ahmet ve Mehmet adında iki manav düşünelim. Ahmet'in hayattaki esas gayesi zenginleşmektir. Bu nedenle müşterilerine hakkaniyetli davrandığına dair bir izlenim oluşturursa uzun vadede daha çok para kazanacağını düşünür. Dolayısıyla müşterilerine her zaman para üstü vermek için titiz davranır. Mehmet ise müşterilerini dolandırmanın ahlaken yanlış olacağına hükmetmiştir. Bu karar onun her zaman doğru para üstü verme davranışını benimsemesine yol açmıştır. Böyle davrandığında çok para kazanıp kazanmayacağı da umrunda değildir. Dışarıdan bakıldığında bu iki manavın \"doğru para üstü verme\" eylemleri birbirinden farksız görünebilir. Oysa <span class=\"vocab-word concept-word\" data-tr=\"Bilginin kaynağı akıldır diyen Rasyonalizm; deneydir diyen Empirizm (Locke: Tabula rasa); akıl ile deneyi birleştiren Kritisizmdir (Kant).\n💡 İpucu: Akıl = **Rasyonalizm**. Zihin boş levhadır (Tabula rasa) = **Empirizm**. İkisini birleştiren (&#x27;Kavramsız görüler kördür&#x27;) = **Kant (Kritisizm)**.\" data-note=\"Bilgi Felsefesi Akımları (Rasyonalizm, Empirizm, Kritisizm)\" onclick=\"showVocabBubble(this, event)\">Kant</span> açısından ahlaki olan Mehmet'in eylemidir.\n\nBu parçaya göre <span class=\"vocab-word concept-word\" data-tr=\"Bilginin kaynağı akıldır diyen Rasyonalizm; deneydir diyen Empirizm (Locke: Tabula rasa); akıl ile deneyi birleştiren Kritisizmdir (Kant).\n💡 İpucu: Akıl = **Rasyonalizm**. Zihin boş levhadır (Tabula rasa) = **Empirizm**. İkisini birleştiren (&#x27;Kavramsız görüler kördür&#x27;) = **Kant (Kritisizm)**.\" data-note=\"Bilgi Felsefesi Akımları (Rasyonalizm, Empirizm, Kritisizm)\" onclick=\"showVocabBubble(this, event)\">Kant</span>'ta bir eylemin ahlaki olması temel olarak neye bağlıdır?"
   },
   {
     "id": 52461,
@@ -3017,7 +3103,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Bilimsel devrim dönemlerinde, olağan bilimsel gelenek değiştiği zaman, bilim insanı çevresini algılamayı yeni baştan öğrenmek zorundadır yani tanıdığı koşullar içinde yeni kalıplar görmeyi öğrenmesi gerekmektedir. Bunu yaptıktan sonra araştırma dünyası birçok noktada eskiden yaşadığı dünyayla bağdaşmayan ölçüler taşıyacaktır. Farklı paradigmaların içinde gelişen ekollerin her zaman birbirlerine biraz ters düşen amaçlar benimsemelerinin bir başka nedeni de budur.\n\n<span class=\"vocab-word concept-word\" data-tr=\"**Paradigma** (Kuhn), bir dönemin bilim insanlarının ortak kabul ettiği düşünce çerçevesidir — tıpkı bir işletim sisteminin tüm uygulamaları şekillendirmesi gibi; **sözde bilim** ise test edilemeyen, yanlışlanamayan iddialardır (astroloji, numeroloji).\n💡 İpucu: Kuhn + &#x27;ortak inanç/yöntem çerçevesi&#x27; → Paradigma. &#x27;Yanlışlanamaz/test edilemez&#x27; → Sözde Bilim. Astroloji ve numeroloji sınavda sözde bilim örneğidir.\" data-note=\"Paradigma (Thomas Kuhn) ve Sözde Bilim\" onclick=\"showVocabBubble(this, event)\">Thomas Kuhn</span>'un bu parçada öne sürdüğü bilim anlayışının temel savı aşağıdakilerden hangisidir?"
   },
   {
     "id": 52467,
@@ -3057,7 +3144,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "H. G. <span class=\"vocab-word concept-word\" data-tr=\"Hermeneutik, insanın tarihsel-kültürel ürünlerini **anlama ve yorumlama** felsefesidir; Dilthey doğa bilimlerinin **&#x27;açıklama&#x27;**, insan/tin bilimlerinin **&#x27;anlama&#x27;** yaptığını, Gadamer ise anlamanın **tarihsel ufukların kaynaşmasıyla** oluştuğunu söyler.\n💡 İpucu: Dilthey = AÇIKLAMA (doğa) vs ANLAMA (tin); Gadamer = UFUK KAYNAŞMASI. &#x27;Yorum sanatı&#x27; = hermeneutik!\" data-note=\"Hermeneutik (Yorum Sorunu: Dilthey ve Gadamer)\" onclick=\"showVocabBubble(this, event)\">Gadamer</span>'e göre <span class=\"vocab-word concept-word\" data-tr=\"Hermeneutik, insanın tarihsel-kültürel ürünlerini **anlama ve yorumlama** felsefesidir; Dilthey doğa bilimlerinin **&#x27;açıklama&#x27;**, insan/tin bilimlerinin **&#x27;anlama&#x27;** yaptığını, Gadamer ise anlamanın **tarihsel ufukların kaynaşmasıyla** oluştuğunu söyler.\n💡 İpucu: Dilthey = AÇIKLAMA (doğa) vs ANLAMA (tin); Gadamer = UFUK KAYNAŞMASI. &#x27;Yorum sanatı&#x27; = hermeneutik!\" data-note=\"Hermeneutik (Yorum Sorunu: Dilthey ve Gadamer)\" onclick=\"showVocabBubble(this, event)\">hermeneutik</span>, tarihin ve kültürün bütünü hakkında konuşmanın olanağı olarak \"anlamın anlamı\" üzerine düşünmeyi ifade etmektedir. Bu düşünmeyi gerçekleştiren özne; düşünmesini belirleyen koşullardan bağımsız değildir, öznenin tarihi ve kültürü anlamasını sağlayacak araçlar olan dilsel eserler ve metinler de aynı koşullar içinde şekillenmektedir. Dolayısıyla <span class=\"vocab-word concept-word\" data-tr=\"Hermeneutik, insanın tarihsel-kültürel ürünlerini **anlama ve yorumlama** felsefesidir; Dilthey doğa bilimlerinin **&#x27;açıklama&#x27;**, insan/tin bilimlerinin **&#x27;anlama&#x27;** yaptığını, Gadamer ise anlamanın **tarihsel ufukların kaynaşmasıyla** oluştuğunu söyler.\n💡 İpucu: Dilthey = AÇIKLAMA (doğa) vs ANLAMA (tin); Gadamer = UFUK KAYNAŞMASI. &#x27;Yorum sanatı&#x27; = hermeneutik!\" data-note=\"Hermeneutik (Yorum Sorunu: Dilthey ve Gadamer)\" onclick=\"showVocabBubble(this, event)\">hermeneutik</span>, öznenin sahip olduğu anlam oluşturma araçlarının ve kendisine nüfuz edilecek kültürle tarihin bir arada ele alınmasını gerektirmektedir.\n\nBu parçadan hermeneutikle ilgili aşağıdaki yargıların hangisine ulaşılamaz?"
   },
   {
     "id": 52469,
@@ -3137,7 +3225,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Hartmann&#x27;ın yeni ontolojisi, bilginin varlığa dayandığını savunur ve varlığı **inorganik (fizik) → organik (biyoloji) → ruhsal (psikoloji) → tinsel (felsefe, din, sanat, ahlak)** olmak üzere dört katmana ayırır.\n💡 İpucu: Hartmann = YENİ ONTOLOJİ + 4 KATMAN (inorganik-organik-ruhsal-tinsel). Katman sırası sorulursa en üstte TİNSEL katman!\" data-note=\"Yeni Ontoloji (Nicolai Hartmann)\" onclick=\"showVocabBubble(this, event)\">Nicolai Hartmann</span>, modern felsefeyle başlayan özne merkezli varlık anlayışına karşı çıkarak \"<span class=\"vocab-word concept-word\" data-tr=\"Hartmann&#x27;ın yeni ontolojisi, bilginin varlığa dayandığını savunur ve varlığı **inorganik (fizik) → organik (biyoloji) → ruhsal (psikoloji) → tinsel (felsefe, din, sanat, ahlak)** olmak üzere dört katmana ayırır.\n💡 İpucu: Hartmann = YENİ ONTOLOJİ + 4 KATMAN (inorganik-organik-ruhsal-tinsel). Katman sırası sorulursa en üstte TİNSEL katman!\" data-note=\"Yeni Ontoloji (Nicolai Hartmann)\" onclick=\"showVocabBubble(this, event)\">yeni ontoloji</span>\" adını verdiği öğretisini ortaya koyar. Ona göre insanın kendisini dünyanın merkezine koyarak varlıklara yaklaştığı eski ontolojilerin en büyük yanılgısı, varlığa dolayımlı bakarak var olanların nesnelliğini gözden kaçırmalarıdır. <span class=\"vocab-word concept-word\" data-tr=\"Hartmann&#x27;ın yeni ontolojisi, bilginin varlığa dayandığını savunur ve varlığı **inorganik (fizik) → organik (biyoloji) → ruhsal (psikoloji) → tinsel (felsefe, din, sanat, ahlak)** olmak üzere dört katmana ayırır.\n💡 İpucu: Hartmann = YENİ ONTOLOJİ + 4 KATMAN (inorganik-organik-ruhsal-tinsel). Katman sırası sorulursa en üstte TİNSEL katman!\" data-note=\"Yeni Ontoloji (Nicolai Hartmann)\" onclick=\"showVocabBubble(this, event)\">Hartmann</span>; insana dünyanın merkezi değil, yalnızca bir parçası olarak yaklaşıldığında nesnelerin varlığının insana bağlı olmadığının anlaşılacağını ileri sürer. O, sadece bu yolla varlığa ve bilgiye dair çözülemez görünen sorunların üstesinden gelinebileceği düşüncesindedir.\n\nBu parçadan aşağıdaki yargıların hangisine ulaşılabilir?"
   },
   {
     "id": 52473,
@@ -3197,7 +3286,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"**Hümanizm** insanı ve aklı merkeze alır; **Bacon** &#x27;bilgi güçtür&#x27; diyerek tümevarımla doğayı denetlemeyi, **Descartes** ise her şeyden şüphe ederek &#x27;Düşünüyorum öyleyse varım&#x27; (Cogito) ile kesin bilgiye ulaşmayı ve ruh-madde düalizmini savunur.\n💡 İpucu: &#x27;Bilgi güçtür + tümevarım&#x27; = Bacon, &#x27;Cogito + şüphe yöntemi&#x27; = Descartes. İkisini karıştırma!\" data-note=\"Rönesans, Hümanizm, Bacon ve Descartes\" onclick=\"showVocabBubble(this, event)\">Hümanizm</span>"
+    }
   },
   {
     "id": 52476,
@@ -3217,7 +3309,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Aklın karşısına tutkuyu, bilmenin karşısına kişisel deneyimi koyan <span class=\"vocab-word concept-word\" data-tr=\"Varoluşçuluk, insanın somut varoluşunu soyut sistemlerin önüne koyar; Sartre&#x27;a göre **&#x27;varoluş özden önce gelir&#x27;** — insan önce var olur, sonra seçimleriyle özünü inşa eder ve bu özgürlüğün sorumluluğunu taşır.\n💡 İpucu: Sartre = &#x27;VAROLUŞ ÖZDEN ÖNCE GELİR&#x27; + özgürlük ve sorumluluk. Kierkegaard = varoluşçuluğun öncüsü. &#x27;İnsan özünü kendi seçer&#x27; cümlesi Sartre&#x27;ı verir!\" data-note=\"Varoluşçuluk (Egzistansiyalizm: Kierkegaard ve Sartre)\" onclick=\"showVocabBubble(this, event)\">Kierkegaard</span>, felsefe tarihinde alışılmadık bir hakikat anlatısına imza atmış, aklın egemenliğini sarsan yaklaşımıyla varoluşçuluğun öncülerinden olmuştur. Ona göre evrensel ahlak yasaları ve onlarla ilgili kuramsal fikirler, hakikatin kavranması bağlamında kişiye ışık tutamaz. Hakikatin kendisi olan Tanrı'ya ulaşmanın biricik yolu imandır. İman ise aklı aşan, anlatılamaz ve öğretilemez bir yaşamsal güç olması dolayısıyla biricik bir ruhsal durumdur. Düşüncenin içinde değil ötesinde konumlanan imanın, bir bulunuşa ve olmaya işaret etmesi onu dile gelmez ve paylaşılamaz kılmaktadır.\n\nBuna göre <span class=\"vocab-word concept-word\" data-tr=\"Varoluşçuluk, insanın somut varoluşunu soyut sistemlerin önüne koyar; Sartre&#x27;a göre **&#x27;varoluş özden önce gelir&#x27;** — insan önce var olur, sonra seçimleriyle özünü inşa eder ve bu özgürlüğün sorumluluğunu taşır.\n💡 İpucu: Sartre = &#x27;VAROLUŞ ÖZDEN ÖNCE GELİR&#x27; + özgürlük ve sorumluluk. Kierkegaard = varoluşçuluğun öncüsü. &#x27;İnsan özünü kendi seçer&#x27; cümlesi Sartre&#x27;ı verir!\" data-note=\"Varoluşçuluk (Egzistansiyalizm: Kierkegaard ve Sartre)\" onclick=\"showVocabBubble(this, event)\">Kierkegaard</span>'ın varoluşçuluğuyla ilgili aşağıdakilerden hangisi söylenebilir?"
   },
   {
     "id": 52477,

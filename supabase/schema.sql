@@ -144,6 +144,8 @@ CREATE TABLE IF NOT EXISTS user_profiles (
     created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
     updated_at TIMESTAMPTZ NOT NULL DEFAULT now(),
 
+    account_role text NOT NULL DEFAULT 'student',
+    CONSTRAINT chk_user_profiles_account_role CHECK (account_role IN ('student', 'teacher')),
     CONSTRAINT chk_user_profiles_mascot_id CHECK (mascot_id IN ('cat', 'dog', 'fish', 'bird', 'owl', 'raven', 'drone', 'none'))
 );
 

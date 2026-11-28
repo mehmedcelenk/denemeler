@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { isolateRemoteData } from './fixtures/network.js';
+import { saveSelectedProgram } from './fixtures/setup.js';
 import { StorageKeys } from '../../src/shared/storage-keys.ts';
 
 const TEST_AUTH_SESSION = JSON.stringify({
@@ -40,6 +41,7 @@ test('Welcome portal 5 program butonunu içerir ve TYT/AYT/YDT akışını doğr
   // TYT Seçimi
   await page.locator('#profileProgramSelector [data-program="TYT"]').click();
   await expect(page.locator('#profileProgramSelector [data-program="TYT"]')).toHaveClass(/active/);
+  await saveSelectedProgram(page);
   await page.locator('#btnBottomQuestions').click();
   await page.locator('#topCenterBadge').click();
   await expect(page.locator('#drawerOverlay')).toHaveClass(/open/);
@@ -64,6 +66,7 @@ test('Welcome portal 5 program butonunu içerir ve TYT/AYT/YDT akışını doğr
   await page.locator('#btnProfileEditMode').click();
   await page.locator('#profileProgramSelector [data-program="AYT"]').click();
   await expect(page.locator('#profileProgramSelector [data-program="AYT"]')).toHaveClass(/active/);
+  await saveSelectedProgram(page);
   await page.locator('#btnBottomQuestions').click();
   await page.locator('#topCenterBadge').click();
   await expect(page.locator('#drawerOverlay')).toHaveClass(/open/);

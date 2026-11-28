@@ -19,12 +19,12 @@ test('cevabı göster gözü yalnızca sunucunun oda kurucusu dediği kullanıc�
     initClassroomCardHook();
     assert.doesNotMatch(renderCardHeader(question, 1, false), /data-action="toggle-answer-reveal"/);
     fixture.snapshot.hostId = fixture.auth.user.id;
-    await roomService.joinOrCreateRoom('HOOK');
+    await roomService.createRoom('HOOK');
     assert.match(renderCardHeader(question, 1, false), /data-action="toggle-answer-reveal"[^>]*data-qid="77101"/);
     await roomService.leaveRoom();
     assert.doesNotMatch(renderCardHeader(question, 1, false), /data-action="toggle-answer-reveal"/);
     fixture.snapshot.hostId = 'another-host';
-    await roomService.joinOrCreateRoom('HOOK');
+    await roomService.joinRoom({ name: 'HOOK' });
     assert.doesNotMatch(renderCardHeader(question, 1, false), /data-action="toggle-answer-reveal"/);
   });
 });

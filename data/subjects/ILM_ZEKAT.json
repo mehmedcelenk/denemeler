@@ -18,7 +18,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâtın</span> mal ile ilgili şartlarıyla alakalı olarak aşağıda yapılan açıklamalardan hangisi yanlıştır?",
+    "secenekler_xray": {
+      "A": "Havâic-i asliye: <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâta</span> tâbî malların ihtiyaç fazlası olmasıdır.",
+      "C": "Havalenü’l-havl: <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâta</span> tâbî malların üzerinden bir kamerî yıl geçmiş olma şartıdır.",
+      "D": "Tam mülkiyet: <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâta</span> tâbî olacak malın, hem kendisinin, hem de menfaatlerinin, malın sahibinin tasarruf, kudret ve salâhiyeti altında olmasıdır."
+    }
   },
   {
     "id": 60308,
@@ -39,7 +45,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Hangisi <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> olarak verilecek malda aranan şartlardan değildir?"
   },
   {
     "id": 60309,
@@ -60,7 +67,14 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdaki <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> örneklerinden hangisi ile <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> borcu edâ edilmiş olmaz?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> vermekle sorumlu kişinin niyet etmeden <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> borcunu vermesi ve henüz mal fakirin elindeyken niyet etmesi durumu.",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Mükellef</span> kişinin <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtını</span>, yoksul ve âcizlere bakmak için oluşturulan kurumlara vermesi durumu.",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâtla</span> <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">mükellef</span> kişi, niyet ederek fakir kimseyi yedirmesi durumu.",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> borcunu parça parça ödeyecek kimsenin sadece bir kez niyet etmesi durumu."
+    }
   },
   {
     "id": 60310,
@@ -81,7 +95,14 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâtla</span> ilgili aşağıdaki hükümlerden hangisi yanlıştır?",
+    "secenekler_xray": {
+      "A": "Altın, gümüş ve ticaret mallarındaki <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> % 2,5 oranındadır.",
+      "B": "Rikazda 1/5 oranında <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilir.",
+      "C": "Balda <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> 1/10 oranında <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilir.",
+      "D": "Balık türlerinde 1/40 oranında <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilir."
+    }
   },
   {
     "id": 60311,
@@ -102,7 +123,14 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Bir çiftçinin, sütünü satmak amacıyla mandırada beslediği ve senenin ancak beş ayında meralarda otlattığı otuz ineği var. Bu çiftçi, <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> konusunda aşağıdakilerden hangisini yapmalıdır?",
+    "secenekler_xray": {
+      "A": "Otuz ineğine karşılık iki yaşında bir buzağıyı <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> olarak vermesi.",
+      "B": "Otuz ineğin parasal toplam değerini hesaplayıp bu değerin 1/40’ını <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> olarak vermesi.",
+      "C": "Otuz ineğin her yıl bir tanesini <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> olarak vermesi.",
+      "D": "Bu ineklerden <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> gerekmeyeceğinden sattığı süt nisâba ulaşıyorsa 1/40’ını <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> olarak vermesi."
+    }
   },
   {
     "id": 60312,
@@ -123,7 +151,14 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi hayvanların <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtı</span> ile ilgili yanlış bir bilgidir?",
+    "secenekler_xray": {
+      "A": "9 devede 1 koyun <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilir.",
+      "B": "100 koyunda 1 koyun <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilir.",
+      "C": "10 devede 1 koyun <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilir.",
+      "D": "40 koyunda 1 koyun <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilir."
+    }
   },
   {
     "id": 60313,
@@ -144,7 +179,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "Kadınların altın ve gümüşten yapılan zînet eşyaları <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâta</span> tâbî mallar arasında iken erkeklerinki <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâta</span> tâbî değildir.",
+      "B": "Mâdenî ve kâğıt paralar, altın ve gümüş hükmünde olup, değer olarak bunların nisâplarına ulaştığında bile kendilerinden <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> gerekmez.",
+      "C": "Kâğıt paraların <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtı</span>, kendileri hakîkî para olmamakla birlikte üzerlerinden bir yıl geçmesi halinde % 2,5’tur.",
+      "D": "Ticaret mallarından <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilirken, demirbaşlara varıncaya kadar, ticarethanede bulunan bütün urûz, <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> matrahına dâhildir."
+    }
   },
   {
     "id": 60314,
@@ -165,7 +206,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "Altın, gümüş ve parada, ticaret malları ve hayvanlarda <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span>, bir kamerî yılın tamamlanması ile <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span> olurken, toprak ürünlerinin <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtı</span> malın üzerinden geçecek süre önemli olmaksızın arazide bir senede kaç kere ürün alındığına bakılarak ödenir.",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> borcu, <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâta</span> tâbî malın üzerinden bir yıl geçtikten sonra ancak ramazan ayından sonra ödenmelidir.",
+      "C": "Bir malda <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> borcu doğ duktan sonra, bu borç ödenmeden önce o mal çalınmak, kaybolmak, gasbedilmek gibi yollarla helâk olsa Hanefîlere göre <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> borcu dü şmektedir.",
+      "D": "Hanefîlere göre <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">mükellefin</span> ölmesiyle <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> borcu da düşmektedir."
+    }
   },
   {
     "id": 60315,
@@ -249,7 +296,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Bir kimse <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtını</span> aşağıdakilerden hangisine veremez?"
   },
   {
     "id": 60319,
@@ -270,7 +318,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "160 koyunu olan biri kaç koyunu <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> olarak vermelidir?"
   },
   {
     "id": 60320,
@@ -291,7 +340,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekata</span> tabi mallarda o malın üzerinden bir kameri yılın geçmiş olması şartı fıkıh ilminde hangi kavramla ifade edilir?"
   },
   {
     "id": 60321,
@@ -312,7 +362,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekat</span> hicretin kaçıncı yılında <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span> kılınmıştır?"
   },
   {
     "id": 60322,
@@ -333,7 +384,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Akıl ve baliğ olmayan çocukların öşür dışında mallarından <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> yoktur görüşü kime aittir?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Mezhepler dinin kendisi değil, coğrafi ve kültürel farklılıklarla oluşan **dini anlama biçimleridir**.\n• **İnanç (İtikadi) Mezhepleri:** **Mâtürîdîlik** (Ebu Mansur el-Mâtürîdî), **Eş&#x27;arîlik** ve **Şia**.\n• **İbadet/Hukuk (Ameli-Fıkhi) Mezhepleri:** **Hanefilik** (İmam-ı Azam Ebu Hanife — *Fıkh-ı Ekber*), **Şafiilik** (İmam Şafii — *er-Risâle*), **Malikilik** (İmam Malik — *el-Muvatta*), **Hanbelilik** (Ahmed bin Hanbel — *el-Müsned*) ve **Caferilik**.\n💡 İpucu: **Mâtürîdîlik ve Eş&#x27;arîlik İnanç (İtikat)**; **Hanefi, Şafii, Maliki, Hanbeli ise Ameli (Fıkıh)** mezhebidir!\" data-note=\"İslam Düşüncesinde Yorumlar (İtikadi ve Fıkhi Mezhepler)\" onclick=\"showVocabBubble(this, event)\">Ebu Hanife</span>"
+    }
   },
   {
     "id": 60323,
@@ -396,7 +451,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Bir malda <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtın</span> <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span> olabilmesi için, o malın hem sene başında ve hem de sene sonunda nisaba ulaşmış olması şarttır görüşü kime aittir?"
   },
   {
     "id": 60326,
@@ -438,7 +494,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Malü’d Dımar da <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> vardır görüşü kime aittir?"
   },
   {
     "id": 60328,
@@ -459,7 +516,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisinde <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> gerekir?"
   },
   {
     "id": 60329,
@@ -480,7 +538,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "Malı yanında olmayan yolcu <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtla</span> <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">mükelleftir</span>",
+      "B": "Satın alınıp da teslim alınmamış mallar <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâta</span> tâbi değildir",
+      "C": "Rehin alınan malından dolayı mal sahibi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtla</span> yükümlü olmaz",
+      "D": "Borçlu, borcuna karşılık olan malından dolayı <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">mükellefi</span> olmaz"
+    }
   },
   {
     "id": 60330,
@@ -501,7 +565,14 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Ebu Hanefiye göre mehri müeccelde <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> durumu nasıldır?",
+    "secenekler_xray": {
+      "A": "Akit ile <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> gerekir",
+      "B": "Hiç <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> gerekmez",
+      "C": "Teslimiyette <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> gerekir",
+      "D": "Halvet ile <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> gerekir."
+    }
   },
   {
     "id": 60331,
@@ -522,7 +593,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Hangi alacaklardan geçen yıllara ait <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> gerekmez?"
   },
   {
     "id": 60332,
@@ -564,7 +636,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Deyn-i Mutavassıtta <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatın</span> mecburi olması için ne kadarı tahsil edilmesi gerekir?"
   },
   {
     "id": 60334,
@@ -585,7 +658,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatın</span> kelime anlamları arasında yoktur?"
   },
   {
     "id": 60335,
@@ -606,7 +680,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisine <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> düşer?"
   },
   {
     "id": 60336,
@@ -732,7 +807,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> ölçüsü değildir?"
   },
   {
     "id": 60342,
@@ -774,7 +850,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâtında</span>; borcun etkili olacağında ittifak edilen mallara ne ad verilir?"
   },
   {
     "id": 60344,
@@ -816,7 +893,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdaki hangi borçlar <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> mallarının nisabını düşürürse, bu mallarda <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> gerçekleşmez.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekat</span>"
+    }
   },
   {
     "id": 60346,
@@ -837,7 +918,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Borç hangi neviden olursa olsun,hangi mallarda <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtın</span> vücûbuna mani değildir."
   },
   {
     "id": 60347,
@@ -858,7 +940,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Borcun hiçbir malda <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtın</span> vücûbuna engel olmadığını savunan aşağıdakilerden hangisidir?"
   },
   {
     "id": 60348,
@@ -879,7 +962,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Borç sadece parada <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtın</span> vücûbuna engeldir, nisabı düşürürse <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span> olmaz. Görüşü kime aittir?"
   },
   {
     "id": 60349,
@@ -900,7 +984,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatın</span> geçerlilik şartlarındandır?"
   },
   {
     "id": 60350,
@@ -921,7 +1006,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâtı</span>,ehil olanlara vermek yani onlann mülkiyetlerine geçirmeğe ne ad verilir?"
   },
   {
     "id": 60351,
@@ -942,7 +1028,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "Fakirin hesabına geçirilen <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span>",
+      "B": "Borçlunun borcuna karşılık verilen <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span>",
+      "C": "İslamı yaymak amaçlı yere verilen <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span>",
+      "D": "Evi olamayana <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatı</span> ile yapılan ev"
+    }
   },
   {
     "id": 60352,
@@ -963,7 +1055,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekat</span> vermede en öncelik aşağıdakilerden hangisidir?"
   },
   {
     "id": 60353,
@@ -984,7 +1077,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> verirken uygun görülmeyen davranıştır?"
   },
   {
     "id": 60354,
@@ -1005,7 +1099,14 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> vermenin adabından değildir?",
+    "secenekler_xray": {
+      "A": "Müslüman <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> verdiğine sık sık hatırlatmalıdır.",
+      "B": "Müslüman mükelef temiz ve helal kazancından <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> vermelidir",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekatı</span> ''Başa kalkmadan\"ve \"Eza vermeden\"yerine getirmelidir",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekat</span> ibadetini eda etmeden acele davranmalı"
+    }
   },
   {
     "id": 60355,
@@ -1026,7 +1127,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi altın ve gümüş <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatında</span> doğru değildir?",
+    "secenekler_xray": {
+      "C": "Altın ve gümüşte <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> oranı 1/40 dır"
+    }
   },
   {
     "id": 60356,
@@ -1047,7 +1152,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Kadın zinet eşyasını <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekata</span> tabii tutan mezheb hangisidir?"
   },
   {
     "id": 60357,
@@ -1068,7 +1174,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Hanefi mezhebinde ticaret mallarının <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekata</span> tabii olması için aşağıdakilerden hangisi doğru değildir?"
   },
   {
     "id": 60358,
@@ -1089,7 +1196,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisinin <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> oaranı diğerlerinden farklıdır?"
   },
   {
     "id": 60359,
@@ -1110,7 +1218,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Hangi mal <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâta</span> tâbi ise <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtın</span> o maldan çıkarılıp verilmesi gerekir görüşü kime aittir?"
   },
   {
     "id": 60360,
@@ -1131,7 +1240,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Toprak ürünlerinde çıkan mahsülün bir yıl dayanıklı olması gerekir görüşüne muhalefet ederek çıkan her mahsülden <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> gerekir görüşü kime aittir?",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Mezhepler dinin kendisi değil, coğrafi ve kültürel farklılıklarla oluşan **dini anlama biçimleridir**.\n• **İnanç (İtikadi) Mezhepleri:** **Mâtürîdîlik** (Ebu Mansur el-Mâtürîdî), **Eş&#x27;arîlik** ve **Şia**.\n• **İbadet/Hukuk (Ameli-Fıkhi) Mezhepleri:** **Hanefilik** (İmam-ı Azam Ebu Hanife — *Fıkh-ı Ekber*), **Şafiilik** (İmam Şafii — *er-Risâle*), **Malikilik** (İmam Malik — *el-Muvatta*), **Hanbelilik** (Ahmed bin Hanbel — *el-Müsned*) ve **Caferilik**.\n💡 İpucu: **Mâtürîdîlik ve Eş&#x27;arîlik İnanç (İtikat)**; **Hanefi, Şafii, Maliki, Hanbeli ise Ameli (Fıkıh)** mezhebidir!\" data-note=\"İslam Düşüncesinde Yorumlar (İtikadi ve Fıkhi Mezhepler)\" onclick=\"showVocabBubble(this, event)\">Ebu Hanife</span>"
+    }
   },
   {
     "id": 60361,
@@ -1152,7 +1265,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Mezhepler dinin kendisi değil, coğrafi ve kültürel farklılıklarla oluşan **dini anlama biçimleridir**.\n• **İnanç (İtikadi) Mezhepleri:** **Mâtürîdîlik** (Ebu Mansur el-Mâtürîdî), **Eş&#x27;arîlik** ve **Şia**.\n• **İbadet/Hukuk (Ameli-Fıkhi) Mezhepleri:** **Hanefilik** (İmam-ı Azam Ebu Hanife — *Fıkh-ı Ekber*), **Şafiilik** (İmam Şafii — *er-Risâle*), **Malikilik** (İmam Malik — *el-Muvatta*), **Hanbelilik** (Ahmed bin Hanbel — *el-Müsned*) ve **Caferilik**.\n💡 İpucu: **Mâtürîdîlik ve Eş&#x27;arîlik İnanç (İtikat)**; **Hanefi, Şafii, Maliki, Hanbeli ise Ameli (Fıkıh)** mezhebidir!\" data-note=\"İslam Düşüncesinde Yorumlar (İtikadi ve Fıkhi Mezhepler)\" onclick=\"showVocabBubble(this, event)\">Ebu Hanife</span>"
+    }
   },
   {
     "id": 60362,
@@ -1194,7 +1310,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "20 de bir <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> olarak verilmelidir",
+      "B": "10 de bir <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> olarak verilmelidir",
+      "C": "Ek giderler <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> matrahından düşülmelidir.",
+      "D": "Ek giderler <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> miktarından düşülmelidir"
+    }
   },
   {
     "id": 60364,
@@ -1215,7 +1337,12 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "Toprak ürünlerinin <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtı</span>, hububatta harman vaktinde, meyvelerde ise toplandığında verilir.",
+      "B": "Ziraî mahsullerin <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtı</span> sahiplerinin vefat etmeleri ile düşmez, vârislerinden alınır.",
+      "D": "Bir sene içinde kaç defa mahsul alınırsa bir defasında <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilmesi gerekir."
+    }
   },
   {
     "id": 60365,
@@ -1236,7 +1363,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Arazi ekilmek üzere belli bir ücretle kiralanmış ise de <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> arazi sahibinden alınır görüşü kime aittir?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Mezhepler dinin kendisi değil, coğrafi ve kültürel farklılıklarla oluşan **dini anlama biçimleridir**.\n• **İnanç (İtikadi) Mezhepleri:** **Mâtürîdîlik** (Ebu Mansur el-Mâtürîdî), **Eş&#x27;arîlik** ve **Şia**.\n• **İbadet/Hukuk (Ameli-Fıkhi) Mezhepleri:** **Hanefilik** (İmam-ı Azam Ebu Hanife — *Fıkh-ı Ekber*), **Şafiilik** (İmam Şafii — *er-Risâle*), **Malikilik** (İmam Malik — *el-Muvatta*), **Hanbelilik** (Ahmed bin Hanbel — *el-Müsned*) ve **Caferilik**.\n💡 İpucu: **Mâtürîdîlik ve Eş&#x27;arîlik İnanç (İtikat)**; **Hanefi, Şafii, Maliki, Hanbeli ise Ameli (Fıkıh)** mezhebidir!\" data-note=\"İslam Düşüncesinde Yorumlar (İtikadi ve Fıkhi Mezhepler)\" onclick=\"showVocabBubble(this, event)\">Ebu Hanife</span>"
+    }
   },
   {
     "id": 60366,
@@ -1257,7 +1388,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Mal sahibi nisaba ulaşmış mallarının <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatını</span> önceden verme konusunda hangisi yanlıştır?"
   },
   {
     "id": 60367,
@@ -1299,7 +1431,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "Bir zengin vadeli alacağına dair bir senedi fakire <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> olarak verebilir",
+      "B": "Taksitli olarak <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilemez",
+      "C": "Ticaret malının <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtı</span> kendi cinsinden ödenebilir",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> vermenin belli bir zamanı olmayıp, <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span> olduğu andan itibaren verilmesi gerekir."
+    }
   },
   {
     "id": 60369,
@@ -1320,7 +1458,14 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> için doğrudur?",
+    "secenekler_xray": {
+      "A": "Alacaklar <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâta</span> mahsup edilebilir",
+      "B": "Her ticaret malının <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> kendi cinsinden ödenemez",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekatın</span> o yılın Ramazan ayında verilmesi efdaldir",
+      "D": "Arazi, yarıcılık (müzâraa) usulü ile kiralanmışsa, mal sahibi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatı</span> verir"
+    }
   },
   {
     "id": 60370,
@@ -1341,7 +1486,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Balın <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatıyla</span> ilgili hangisi yanlıştır?",
+    "secenekler_xray": {
+      "C": "Şafii ve Malikilere göre <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> verilmez"
+    }
   },
   {
     "id": 60371,
@@ -1383,7 +1532,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Mevat topraklarda veya sahibi bilinmeyen topraklarda bulunan rikazların <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatı</span> nasıl verilir?"
   },
   {
     "id": 60373,
@@ -1404,7 +1554,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Madenlerin <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatıyla</span> ilgili hangisi yanlıştır?",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekatı</span> 1/5 devlete fey hükmüne verilir"
+    }
   },
   {
     "id": 60374,
@@ -1446,7 +1600,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "-<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekatı</span> ehil olanlara vermek aşağıdakilerden hangisi ile ifade edilir?"
   },
   {
     "id": 60376,
@@ -1467,7 +1622,14 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakileden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> vergiye benzemez?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekat</span> da vergide toplumsal yaşamın gereklerinden olup icbaridir",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekatı</span> kaide olarak devlet tahsil etmez ve vergiyi devlet tahsil ederek ilgili yerlere sarf eder",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekat</span> <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">mükellef</span> bu farizayı yerine getirirken kendisi için özel bir menfaat gözetmez.Vergi <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">mükellefi</span> de vergisi karşılığında doğrudan kendisine bir menfaat beklemez",
+      "D": "Hem <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatın</span> hem verginin malı hedefleri yanında iktisadi içtimai hedefleri de vardır"
+    }
   },
   {
     "id": 60377,
@@ -1488,7 +1650,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekatın</span> kimlere verileceğini beyan eden Ayeti Kerime hangisidir?"
   },
   {
     "id": 60378,
@@ -1509,7 +1672,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisine <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span> değildir?"
   },
   {
     "id": 60379,
@@ -1530,7 +1694,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Kullanılmayan mücevherat nisap miktarını aşıyorsa <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilir” hükmü hangi mezhebe aittir?"
   },
   {
     "id": 60380,
@@ -1572,7 +1737,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Madenlerde <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> miktarı mezheplere göre aşağıdakilerden hangisi yanlıştır?"
   },
   {
     "id": 60382,
@@ -1593,7 +1759,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Anberde <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> oranı ne kadardır?"
   },
   {
     "id": 60383,
@@ -1635,7 +1802,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "8 devede ne kadar <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> gerekir?"
   },
   {
     "id": 60385,
@@ -1656,7 +1824,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "121 Koyuna kaç koyun <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> verilir?"
   },
   {
     "id": 60386,
@@ -1677,7 +1846,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "45 Sığıra gerek <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> aşağıdakilerden hangisidir?"
   },
   {
     "id": 60387,
@@ -1698,7 +1868,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Sığırlarda 1/ 30 <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> olması için aranan şart aşağıdakilerden hangisidir?"
   },
   {
     "id": 60388,
@@ -1719,7 +1890,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Genel görüşlerin aksine atlarda saime olması şartıyla 1/40 <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> gerekir diyan kimdir?"
   },
   {
     "id": 60389,
@@ -1740,7 +1912,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Sanai mallarında <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> miktarı oranı hangisidir?"
   },
   {
     "id": 60390,
@@ -1761,7 +1934,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> oranı diğerlerden farklıdır?"
   },
   {
     "id": 60391,
@@ -1782,7 +1956,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekat</span> verilecek grup içinde yer almaz?"
   },
   {
     "id": 60392,
@@ -1824,7 +1999,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Artıcı özellikte nisab miktarı mala sahip olmayan nisab miktarı mala sahip olan vermeyi gerektirme-mekle beraber <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> almaya mani olan duruma ne ad verilir?"
   },
   {
     "id": 60394,
@@ -1845,7 +2021,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Hanefîler Fakir ve miskinlere bir defada verilebilecek âzami <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> miktarını ne kadar olarak belirlemişlerdir?"
   },
   {
     "id": 60395,
@@ -1866,7 +2043,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Hangi görğşe göre, fakirin fakirliğini ortadan kaldıracak, ona bir ömür boyu sürekli yetecek ve bir daha <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> almaya muhtaç etmeyecek kadar <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilmesi caizdir?"
   },
   {
     "id": 60396,
@@ -1908,7 +2086,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> alması <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">haramdır</span>.",
+      "B": "Fitre vermesi <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">vaciptir</span>.",
+      "C": "Kurban kesmesi <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">vaciptir</span>.",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekat</span> vermesi <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farzdır</span>"
+    }
   },
   {
     "id": 60398,
@@ -1950,7 +2134,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> gelirlerini toplamak ve dağıtmakla görevlendirilen kişiye aşağıdaki isimlerden hangisi verilmez?"
   },
   {
     "id": 60400,
@@ -1971,7 +2156,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "D": "Çevresinde sözü geçen, İslâm'ı tam benimsememiş kimselere <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilerek onları ajan olarak kullanmak."
+    }
   },
   {
     "id": 60401,
@@ -2034,7 +2222,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Kendi ihtiyaçları için borçlanan kişiye <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilebilmesi hangi şart aranır?",
+    "secenekler_xray": {
+      "A": "Borçlanma hangi tür olusa olsun <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> verilebilir."
+    }
   },
   {
     "id": 60404,
@@ -2055,7 +2247,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Hz. Peygamber&#x27;in görevleri: Vahyi eksiksiz iletmesi **Tebliğ**, kapalı ayetleri açıklaması **Tebyin**, dinî hüküm koyması **Teşri**, yaşayarak örnek olması **Temsil (Üsve-i Hasene)** ve peygamberlerin sonuncusu olması **Hâtemü&#x27;l-Enbiyâ**&#x27;dır.\n💡 İpucu: **Tebliğ** = İletmek, **Tebyin** = Açıklamak/Beyan etmek, **Teşri** = Hüküm koymak!\" data-note=\"Hz. Muhammed&#x27;in Peygamberlik Yönü (Tebliğ, Tebyin, Teşri, Temsil)\" onclick=\"showVocabBubble(this, event)\">Tebliğ</span> faaliyetleri"
+    }
   },
   {
     "id": 60405,
@@ -2097,7 +2292,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Gurbette, herhangi bir sebeple muhtaç duruma düşen kişi memleketinde malı da olsa, o maldan yararlanamadığı sürece <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> verilecek kişilerden hangi sınıfa girer?"
   },
   {
     "id": 60407,
@@ -2118,7 +2314,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangis <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> verilemeyenlerden usul kapsamındadır?"
   },
   {
     "id": 60408,
@@ -2139,7 +2336,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> verilen guruptur?"
   },
   {
     "id": 60409,
@@ -2160,7 +2358,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekat</span> hangi haklar kapsamındadır?"
   },
   {
     "id": 60410,
@@ -2181,7 +2380,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Hangi mezhebe göre <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span>, sahibi veya vekili tarafından dağıtılıyorsa, <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> işin¬de çalışanlar (el-âmilîn) dışında yedi sınıftan bulunabilenlere eşit olarak dağıtılmalı ve her sınıftan en az üç kişiye verilmelidir. Çünkü âyette <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> ve¬rilecek sınıfların ayrı ayrı hak sahibi oldukları belirtilmek istenmiştir"
   },
   {
     "id": 60411,
@@ -2202,7 +2402,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatın</span> ödeme zamanı değildir?"
   },
   {
     "id": 60412,
@@ -2223,7 +2424,12 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Hanefilere göre ölen kişi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> borcunun ödenmesini vasiyyet etmemişse varisleri ödediğinde hangi sonuç ortaya çıkar?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekat</span> borcu ödenmiş olur",
+      "B": "O senenin <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> borcu ödenebilir"
+    }
   },
   {
     "id": 60413,
@@ -2244,7 +2450,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "\"<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâtü</span>'r-re's\" olarak bilinen <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">infak</span> çeşidine ne ad verilir?",
+    "secenekler_xray": {
+      "B": "Ramazan <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatı</span>"
+    }
   },
   {
     "id": 60414,
@@ -2286,7 +2496,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "C": "Fıtır sadakası <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> verilen kişilere verilir."
+    }
   },
   {
     "id": 60416,
@@ -2307,7 +2520,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "İnsanın <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> için ayırdığı ve yanında hazır bulunan malına ne denir?"
   },
   {
     "id": 60417,
@@ -2328,7 +2542,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisine <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> verilmez?"
   },
   {
     "id": 60418,
@@ -2349,7 +2564,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">mükellefidir</span>?",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Allah&#x27;ın zatında, sıfatlarında ve fiillerinde bir ve tek olduğunu kabul etmek Tevhid; O&#x27;na ortak koşmak ise Şirk&#x27;tir.\n💡 İpucu: &#x27;Lâ ilâhe illallâh&#x27; = TEVHİD (Birleme). Allah&#x27;a denk veya aracı güç tanımak = ŞİRK (Ortak koşma).\" data-note=\"Tevhid ve Şirk\" onclick=\"showVocabBubble(this, event)\">Şirketlere</span> ortak olan ve geliri nisabtan fazla olan her hangi bir ortak"
+    }
   },
   {
     "id": 60419,
@@ -2370,7 +2589,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Farklı ayarlarda altını olan <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekatını</span> hesab eder?"
   },
   {
     "id": 60420,
@@ -2391,7 +2611,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekat</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">İnfak</span>"
+    }
   },
   {
     "id": 60421,
@@ -2433,7 +2657,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Kişi aşağıdakilerden hangisine <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> veremez?"
   },
   {
     "id": 60423,
@@ -2454,7 +2679,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verecek kişide bulunması gereken şartlardan biri değildir?"
   },
   {
     "id": 60424,
@@ -2475,7 +2701,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> yapılışı bakımından nasıl bir ibadettir?"
   },
   {
     "id": 60425,
@@ -2496,7 +2723,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâtı</span> öncelikle yakın akraba ve komşuya vermeliyiz.",
+      "B": "Arazi ürünlerinin de <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtı</span> verilir.",
+      "C": "Kişi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtını</span> anne babasına verebilir.",
+      "D": "Ticaret mallarının da <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtı</span> verilir."
+    }
   },
   {
     "id": 60426,
@@ -2517,7 +2750,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Toprak ürünlerinin <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> oranı aşağıdakilerden hangisidir?"
   },
   {
     "id": 60427,
@@ -2538,7 +2772,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Bir kişi aşağıdakilerden hangisine <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verebilir?"
   },
   {
     "id": 60428,
@@ -2559,7 +2794,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span>"
+    }
   },
   {
     "id": 60429,
@@ -2601,7 +2839,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekat</span>"
+    }
   },
   {
     "id": 60431,
@@ -2622,7 +2863,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdaki malların hangisinden <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilmez?"
   },
   {
     "id": 60432,
@@ -2643,7 +2885,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisine <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> veremeyiz?"
   },
   {
     "id": 60433,
@@ -2664,7 +2907,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> vermenin amaçlarından değildir?"
   },
   {
     "id": 60434,
@@ -2685,7 +2929,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerin hangisinden <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilmez?"
   },
   {
     "id": 60435,
@@ -2706,7 +2951,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Hac</span>"
+    }
   },
   {
     "id": 60436,
@@ -2727,7 +2976,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "İslam dininin yayıldığı toplumlarda çok sayıda vakıf kurulmuştur. <span class=\"vocab-word concept-word\" data-tr=\"İslam medeniyetinde eğitim, gözlem ve sağlık gibi alanlarda kurulan Beytü&#x27;l-Hikme (tercüme ve araştırma akademisi), Rasathane (gözlemevi) ve Darüşşifa (hastane) gibi bilim kurumları ile Hoca Ahmet Yesevi, Hacı Bektaş Veli, Mevlânâ ve Yunus Emre gibi Anadolu erenlerinin eserleriyle şekillenen, Musahiplik (yol kardeşliği) ve Semah gibi uygulamalarla somutlaşan iç arınma ve nefis terbiyesi temelli tasavvuf anlayışını kapsayan bütüncül alandır.\n💡 İpucu: Tasavvuf ve Alevilik-Bektaşilikte **Hoca Ahmet Yesevi** (*Dîvân-ı Hikmet*), **Hacı Bektaş Veli** (*Makâlât*), **Mevlânâ** (*Mesnevî*), **Yunus Emre** (*Risâletü&#x27;n-Nushiyye*); dede-talip ikrarına **Musahiplik (Yol Kardeşliği)**, zikir halkasına **Semah** denir.\" data-note=\"İslam Bilim Kurumları, Anadolu Erenleri ve Tasavvuf\" onclick=\"showVocabBubble(this, event)\">Medreseler</span>, camiler, aş evleri, hastaneler gibi sosyal kurumların giderleri bu vakıflar tarafından karşılanmıştır. Vakıflar devlet tarafından kurulabildiği gibi genelde toplumun ileri gelen zenginleri tarafından oluşturulmuştur. Yukarıdaki bilgilerde İslam toplumlarının hangi alana verdikleri önemden bahsedilmiştir?"
   },
   {
     "id": 60437,
@@ -2748,7 +2998,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> veren insanlar hem ibadet yapmış olurlar hem de toplumda zor durumda bulunan insanlara karşı görevlerini yapmış olurlar. <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> ekonomik yönden durumları iyi olan insanların içlerinden gelerek yoksul, düşkün ve borçlu insanlara yardım etmelerine aracılık eder. Buna göre, aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtın</span> toplumda yerine getirdiği işlevlerden biri değildir?"
   },
   {
     "id": 60438,
@@ -2769,7 +3020,14 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> ibadetinin hükmü nedir?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Sünnet</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Haram</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Vacip</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">Farz</span>"
+    }
   },
   {
     "id": 60439,
@@ -2790,7 +3048,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "121 tane büyükbaş hayvanı olan bir çiftçi, bir yılın sonunda bu hayvanlardan kaç tanesini <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> olarak vermelidir?"
   },
   {
     "id": 60440,
@@ -2811,7 +3070,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi sadece zenginler için <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span> olan bir ibadettir?",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> vermek"
+    }
   },
   {
     "id": 60441,
@@ -2832,7 +3095,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi için <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilmez?"
   },
   {
     "id": 60442,
@@ -2853,7 +3117,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtın</span> toplumsal faydalarından değildir?",
+    "secenekler_xray": {
+      "D": "Zenginlerle fakirler arasındaki gelir <span class=\"vocab-word concept-word\" data-tr=\"Her hak sahibine hakkını vermek, aşırılıktan uzak durup dengede olmak ve zulme asla rıza göstermemektir.\n💡 İpucu: &#x27;Her şeyi layık olduğu yere koymak ve hakkını vermek&#x27; → ADALET. Zulmün tam zıddıdır.\" data-note=\"Adalet\" onclick=\"showVocabBubble(this, event)\">adaletsizliğini</span> engeller."
+    }
   },
   {
     "id": 60443,
@@ -2874,7 +3142,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Dinimizde <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> dışında yapılan maddi yardımlara ne ad verilir?"
   },
   {
     "id": 60444,
@@ -2895,7 +3164,14 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâtla</span> ilgili aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâtı</span> dinimizin zengin kabul ettiği kişiler verir.",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> verirken ilk önce yakın çevresindeki fakirler gözetilir.",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> yoksulluğun ortadan kalkmasına yardımcı olur.",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> verebilmek için kişinin asli ihtiyaçlarını karşılaması yeterlidir."
+    }
   },
   {
     "id": 60445,
@@ -2916,7 +3192,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangi guruba <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekat</span> verilmez?"
   },
   {
     "id": 60446,
@@ -2937,7 +3214,12 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâtın</span> aşağıdaki hangi tarzda verilmesi uygun olur?",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> verilen kimse minnet altında bırakılmalıdır.",
+      "D": "Verilen <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> karşılığında fakirler ücretsiz olarak çalıştırılmalıdır."
+    }
   },
   {
     "id": 60447,
@@ -2958,7 +3240,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtın</span> kişiye <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span> olmasının şartlarından değildir?"
   },
   {
     "id": 60448,
@@ -2979,7 +3262,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span>"
+    }
   },
   {
     "id": 60449,
@@ -3000,7 +3286,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> mala karşı aşırı düşkünlük ve cimrilik kusurlarını temizler.",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> malın hayırlı ve bereketli olmasına ve artmasına sebep olur.",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> insanların sevgisini ve yakınlığını sağlar.",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> zengini daha zengin, fakiri daha fakir yapar."
+    }
   },
   {
     "id": 60450,
@@ -3021,7 +3313,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "İslam dini Müslümanlara <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> ibadetini <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span> kılmakla öncelikle aşağıdakilerden hangisini hedeflemiştir?"
   },
   {
     "id": 60451,
@@ -3042,7 +3335,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span>"
+    }
   },
   {
     "id": 60452,
@@ -3063,7 +3359,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "Toprak ürünlerinden onda bir oranında <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilir.",
+      "B": "Her beş deve için bir koyun veya keçi <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> olarak verilir.",
+      "C": "Büyükbaş hayvanlardan kırkta bir oranında <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilir.",
+      "D": "Altın, para ve ticaret mallarından kırkta bir oranında <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilir."
+    }
   },
   {
     "id": 60453,
@@ -3084,7 +3386,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span>"
+    }
   },
   {
     "id": 60454,
@@ -3105,7 +3410,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> vermek için temel ihtiyaçlarımız karşılamamızı gerekir. Aşağıdakilerdenhangisi <span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">zekâtı</span> verilmeyen te mel ihtiyaçlardandır?"
   },
   {
     "id": 60455,
@@ -3147,7 +3453,11 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Kişi öldükten sonra da amel defterini açık tutan, sevabı kesintisiz devam eden kalıcı kamu hayırlarıdır (okul, çeşme, cami, faydalı ilim).\n💡 İpucu: Akan çeşme gibi sevabı ölümden sonra da kesintisiz &#x27;akmaya devam eden&#x27; kalıcı hayır → SADAKA-İ CARİYE.\" data-note=\"Sadaka-i Cariye\" onclick=\"showVocabBubble(this, event)\">Sadaka-i cariye</span> (sürekli sadaka)",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span>"
+    }
   },
   {
     "id": 60457,
@@ -3168,7 +3478,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdaki malların hangisinden <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilmez?"
   },
   {
     "id": 60458,
@@ -3189,7 +3500,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangisine <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> verilmez?"
   },
   {
     "id": 60459,
@@ -3210,7 +3522,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Altın, gümüş, para, küçükbaş hayvanlar ve ticaret mallarının <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> oranı ne kadardır?"
   },
   {
     "id": 60460,
@@ -3231,7 +3544,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "Aşağıdakilerden hangi ikisi birbirine <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> veremez?"
   },
   {
     "id": 60461,
@@ -3252,7 +3566,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> zenginle fakir arasındaki sevgi ve saygıyı artırır",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> insanı bencillikten kurtarır.",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> vermekle malımızda eksilme olur.",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâtı</span> verilen mal manevi kirlerden arınmış olur."
+    }
   },
   {
     "id": 60462,
@@ -3273,7 +3593,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "B": "Zengin Müslümanların fitre vermeleri <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">vaciptir</span>."
+    }
   },
   {
     "id": 60463,
@@ -3294,7 +3617,8 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "I - İnsanlar bir bedenin farklı organları gibidirler; bir organ rahatsızlanırsa diğerleri de rahatsız olur. II - Komşusu açken tok yatan bizden değildir” III - Fakirleri araştırıp bulunuz, görüp gözetiniz IV - Her kim eli dar olan borçluya kolaylık gösterirse, Allah da dünya ve <span class=\"vocab-word concept-word\" data-tr=\"Ölümden yeniden dirilişe kadar geçen kabir hayatına **Berzah**; İsrafil&#x27;in Sûr&#x27;a ikinci üflemesiyle dirilişe **Ba&#x27;s**; toplanma meydanına **Mahşer (Haşr)**; sevap-günah terazisine **Mizan** denir.\n💡 İpucu: Vefat eden Müslüman&#x27;ın yıkanması (**Techiz/Gasil**), kefenlenmesi (**Tekfin**), **rükû ve secdesi olmayan** cenaze namazı (**Farz-ı Kifaye**) ve defnedilmesi (**Defin**).\" data-note=\"Ahiret Hayatının Aşamaları (Berzah, Ba&#x27;s, Haşr, Mizan) ve Cenaze\" onclick=\"showVocabBubble(this, event)\">ahirette</span> ona kolaylık gösterir Yukarıda verilen hadislerden hangileri dinimizin yardımlaşma ve dayanışmaya verdiği önemi gösterir?"
   },
   {
     "id": 60464,
@@ -3315,7 +3639,13 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "“Dinimizde <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Hac</span> <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">farz</span>, Umre <span class=\"vocab-word concept-word\" data-tr=\"Akıllı ve ergenlik çağına ulaşmış (**Mükellef**) Müslüman&#x27;ın davranış hükümleridir:\n• **Farz:** Kesin delille emredilenler (Namaz, oruç, zekât — *Farz-ı Ayn*; Cenaze namazı — *Farz-ı Kifaye*).\n• **Vacip:** Farz kadar kesin olmayan delille emredilenler (**Kurban, Vitir ve Bayram namazı, Fıtır sadakası**).\n💡 İpucu: Hoş görülmeyene **Mekruh**, serbest olana **Mübah (Câiz)**, yalnızca Allah rızası için samimiyetle yapmaya **İhlas** (gösterişe **Riya**) denir!\" data-note=\"Ef&#x27;âl-i Mükellefîn (Farz, Vacip, Sünnet, Mübah, Mekruh, Haram)\" onclick=\"showVocabBubble(this, event)\">sünnettir</span>.” Böyle bir ilişki aşağıdaki hangi iki ibadetimizde vardır?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span>-Fidye",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span>-Fitre",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span>-Sadaka"
+    }
   },
   {
     "id": 60465,
@@ -3336,7 +3666,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span>"
+    }
   },
   {
     "id": 60466,
@@ -3357,7 +3690,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> vermek"
+    }
   },
   {
     "id": 60467,
@@ -3378,7 +3714,10 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Nisap miktarı mala sahip zenginin yılda bir kez malının kırkta birini (%2,5) vermesi farz olan ibadet Zekat; Allah yolunda yapılan her türlü maddi harcama İnfak&#x27;tır.\n💡 İpucu: İNFAK genel çatı kavramdır; ZEKAT ise yılda 1 kez ve 1/40 (%2.5) oranıyla verilen FARZ mali ibadettir.\" data-note=\"Zekât ve İnfak\" onclick=\"showVocabBubble(this, event)\">Zekâtı</span> verilecek olan para veya malın bir yıl boyunca o kişide kalması gerekir"
+    }
   },
   {
     "id": 60468,
@@ -3399,7 +3738,12 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> verirken dikkat edilmesi gereken durumlar vardır. Aşağıdakilerden hangisi bunlardan biri olamaz?",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> verilen kişilerin onurları zedelenmemelidir",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">Zekât</span> verdiğimizi herkese göstermeliyiz"
+    }
   },
   {
     "id": 60469,
@@ -3441,6 +3785,9 @@
     "sinav_adi": "İlmihal Çalışma Soruları",
     "kredi": 2,
     "puan": 1,
-    "sekilli": false
+    "sekilli": false,
+    "secenekler_xray": {
+      "D": "Zenginler mallarından <span class=\"vocab-word concept-word\" data-tr=\"Camide imamın namaz kıldırdığı kıble oyuğu **Mihrap**, Cuma/Bayram hutbesi okunan yüksek merdivenli yer **Minber**, sohbet edilen **Vaaz Kürsüsü**, avludaki abdest yeri **Şadırvan**&#x27;dır.\n💡 İpucu: Güzel yazı sanatı **Hüsnühat**, altınlama süsleme **Tezhip**, su üstünde boya sanatı **Ebru**&#x27;dur. Hicaz (Mekke-Medine), Kudüs ve Endülüs (Kurtuba) İslam medeniyetinin kalbidir.\" data-note=\"Cami Mimarisi, İslam Sanatları ve Klasik Eserler\" onclick=\"showVocabBubble(this, event)\">zekât</span> vermelidirler."
+    }
   }
 ]

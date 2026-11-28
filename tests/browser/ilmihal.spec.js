@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { isolateRemoteData } from './fixtures/network.js';
+import { saveSelectedProgram } from './fixtures/setup.js';
 import { StorageKeys } from '../../src/shared/storage-keys.ts';
 
 const TEST_AUTH_SESSION = JSON.stringify({
@@ -30,6 +31,7 @@ test('Welcome portal İlmihal program seçimini doğru yükler ve konuları list
   await expect(ilmihalBtn).toHaveText('İlmihal');
   await ilmihalBtn.click();
   await expect(ilmihalBtn).toHaveClass(/active/);
+  await saveSelectedProgram(page);
   await page.locator('#btnBottomQuestions').click();
   await page.locator('#topCenterBadge').click();
   await expect(page.locator('#drawerOverlay')).toHaveClass(/open/);
@@ -56,6 +58,7 @@ test('Welcome portal Girişimcilik seçimini doğru yükler', async ({ page }) =
   await expect(girBtn).toHaveText('Girişimcilik');
   await girBtn.click();
   await expect(girBtn).toHaveClass(/active/);
+  await saveSelectedProgram(page);
   await page.locator('#btnBottomQuestions').click();
   await page.locator('#topCenterBadge').click();
   await expect(page.locator('#drawerOverlay')).toHaveClass(/open/);

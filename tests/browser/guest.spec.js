@@ -2,8 +2,8 @@ import { test, expect } from '@playwright/test';
 import { StorageKeys, progressStorageKey } from '../../src/shared/storage-keys.ts';
 import { isolateRemoteData } from './fixtures/network.js';
 
-async function server(context) {
-  await isolateRemoteData(context);
+async function server(context, options) {
+  await isolateRemoteData(context, options);
   const rows = new Map();
   const writes = [];
   const authRequests = [];
@@ -99,6 +99,27 @@ const row = (page, qid, choice) => page.locator(`.booklet-question[data-qid="${q
 const saved = (page, owner) => page.evaluate(key => JSON.parse(localStorage.getItem(key) || '{}'),
   progressStorageKey(StorageKeys.USER_CHOICES, owner));
 
+test('ders seçmeyen misafir analiz yerine kayıt çağrısı görür ve soru çözer', async ({ context, page }) => {
+  await server(context, { responsibleCourses: false });
+  await page.goto('/');
+  await page.locator('[data-action="welcome-enter-guest"]').click();
+  const report = page.locator('#welcomeArenaReport');
+  await expect(report).toContainText('Başarı analizi ve ilerleme takibi için kayıt ol');
+  await expect(report.locator('.arena-total, .sky-rank-strip')).toHaveCount(0);
+  await expect(page.locator('#welcomeArenaSubjects')).toBeEmpty();
+  await report.locator('[data-action="welcome-open-auth"]').click();
+  await expect(page.locator('#welcomeAuthSection')).toBeVisible();
+  await page.locator('[data-action="welcome-enter-guest"]').click();
+  await startStudy(page);
+  await expect(page.locator('#profileScreen')).toBeHidden();
+  await answerFirst(page);
+  await home(page);
+  await expect(report).toContainText('Başarı analizi ve ilerleme takibi için kayıt ol');
+  await expect(page.locator('#welcomeArenaSubjects')).toBeEmpty();
+  await resume(page);
+  await expect(page.locator('.booklet-question').first()).toBeVisible();
+});
+
 test('misafir soru çözer; yenileme ve yeni sekmede ilerleme korunur, bulut/oda yazılmaz', async ({ context, page }) => {
   const remote = await server(context);
   await page.goto('/');
@@ -114,11 +135,8 @@ test('misafir soru çözer; yenileme ve yeni sekmede ilerleme korunur, bulut/oda
   await resume(page);
   await expect(row(page, qid, choice)).toHaveClass(/marked-(correct|incorrect)/);
   await home(page);
-  await page.locator('#btnMasterConsole').click();
-  await page.locator('#btnWelcomeTeamToggle').click();
-  await page.locator('#welcomeRoomId').fill('misafir-oda');
-  await page.locator('[data-action="welcome-join-room"]').click();
-  await expect(page.locator('#authNoticeText')).toContainText('gerçek hesabınla giriş yap');
+  await page.locator('#topRoomPill').click();
+  await expect(page.locator('#authNoticeText')).toContainText('giriş yap');
   await expect(page.locator('#welcomeAuthSection')).toBeVisible();
   const reopened = await context.newPage();
   await page.close();
@@ -141,7 +159,7 @@ test('misafir → hesap → misafir geçişleri cevapları ayırır; öğrenci b
   remote.rows.set('student', { choices: { [qid]: accountChoice }, starred: [], rematch: [] });
   await home(page);
   await page.locator('#btnMasterConsole').click();
-  await page.locator('[data-action="welcome-open-auth"]').click();
+  await page.locator('#consoleMenuPopup [data-action="welcome-open-auth"]').click();
   await signIn(page, 'student');
   await expect.poll(() => saved(page, 'account:student')).toEqual({ [qid]: accountChoice });
   await startStudy(page);
@@ -171,7 +189,7 @@ test('başka sekmede giriş misafir cevaplarını hesaba taşımaz; misafir sekm
   const accountPage = await context.newPage();
   await accountPage.goto('/');
   await accountPage.locator('#btnMasterConsole').click();
-  await accountPage.locator('[data-action="welcome-open-auth"]').click();
+  await accountPage.locator('#consoleMenuPopup [data-action="welcome-open-auth"]').click();
   await signIn(accountPage, 'student');
   await expect.poll(() => remote.writes.length).toBeGreaterThan(0);
   await page.bringToFront();
@@ -195,7 +213,7 @@ test('geciken hesap senkronizasyonu misafire dönüşte ilerlemeyi ezmez', async
   const gate = remote.holdRead();
   await home(page);
   await page.locator('#btnMasterConsole').click();
-  await page.locator('[data-action="welcome-open-auth"]').click();
+  await page.locator('#consoleMenuPopup [data-action="welcome-open-auth"]').click();
   await signIn(page, 'student');
   await gate.requested;
   await page.locator('#btnMasterConsole').click();
@@ -218,7 +236,7 @@ test('misafire geri dönülünce geciken giriş yanıtı hesap oturumu açamaz',
   const { qid, choice } = await answerFirst(page);
   await home(page);
   await page.locator('#btnMasterConsole').click();
-  await page.locator('[data-action="welcome-open-auth"]').click();
+  await page.locator('#consoleMenuPopup [data-action="welcome-open-auth"]').click();
   const gate = remote.holdAuth();
   await page.locator('#authEmailInput').fill('student@example.test');
   await page.locator('#authPasswordInput').fill('password123');

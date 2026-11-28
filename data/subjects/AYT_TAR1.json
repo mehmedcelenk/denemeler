@@ -17,7 +17,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarih araştırmalarında</span> yazılı kaynakların doğruluk derecesinin ve güvenirliğinin araştırıldığı aşama aşağıdakilerden hangisidir?"
   },
   {
     "id": 51976,
@@ -37,7 +38,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"**Nil Nehri** çevresinde kurulan Mısır Medeniyeti; **Nom** adlı şehir devletleri, **Firavun** tanrı-kralları, **hieroglif** yazısı, **papirüs**, **mumyalama** sayesinde gelişen tıp/anatomi ve **güneş takvimi** ile özgün bir uygarlıktır. Nil&#x27;in düzenli taşması onlara hem tarım hem takvim hem de &#x27;ölümden sonra yaşam&#x27; inancını (mumya) getirdi.\n💡 İpucu: &#x27;Nil + Nom + Firavun + hieroglif + papirüs + mumya + güneş takvimi&#x27; yedi haneli Mısır şifresidir; &#x27;Nom&#x27; kelimesi Mısır&#x27;ı diğerlerinden ayırır.\" data-note=\"Mısır Medeniyeti\" onclick=\"showVocabBubble(this, event)\">Mısır</span> Uygarlığı'nın özelliklerinden biri değildir?",
+    "secenekler_xray": {
+      "C": "Hititlerle <span class=\"vocab-word concept-word\" data-tr=\"Hititler ile Mısırlıların **Kuzey Suriye** egemenliği için yaptığı savaşın ardından MÖ 1280&#x27;de imzalanan, tarihte bilinen **ilk yazılı barış antlaşmasıdır**. Bugün iki ülkenin savaşı bitirip &#x27;ortak bildiri&#x27; imzalaması gibi düşün; ama bu, tarihte ilk kez kâğıda dökülen barıştır.\n💡 İpucu: &#x27;İlk yazılı barış&#x27; + &#x27;Hitit-Mısır&#x27; + &#x27;Kuzey Suriye&#x27; üçlüsü Kadeş&#x27;i kodlar; &#x27;ilk yazılı antlaşma&#x27; ifadesi asla başka kavrama gitmez.\" data-note=\"Kadeş Antlaşması (MÖ 1280)\" onclick=\"showVocabBubble(this, event)\">Kadeş Antlaşması</span>'nı yapmışlardır.",
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Eski Mısırlıların kullandığı, resim ve sembollerden oluşan yazı sistemidir.\n💡 İpucu: &#x27;Hiyero&#x27; kutsal, &#x27;glif&#x27; oyma demektir; yani &#x27;kutsal oyma yazı&#x27;.\" data-note=\"Hiyeroglif\" onclick=\"showVocabBubble(this, event)\">Hiyeroglif</span> adı verilen resim yazısını kullanmışlardır.",
+      "B": "Nom adı verilen <span class=\"vocab-word concept-word\" data-tr=\"Bir şehir ve çevresinin kendi başına bağımsız bir devlet gibi yönetilmesidir.\n💡 İpucu: İyonyalılar gibi topluluklar bu yapıda örgütlenmiştir.\" data-note=\"Şehir devleti\" onclick=\"showVocabBubble(this, event)\">şehir devletleri</span> kurmuşlardır."
+    }
   },
   {
     "id": 51977,
@@ -57,7 +64,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "B": "Anadolu'ya yazının <span class=\"vocab-word concept-word\" data-tr=\"**Anadolu&#x27;ya yazıyı getiren** Mezopotamya uygarlığıdır; tüccarlar gibi Kültepe&#x27;de (Kaniş) ticaret kolonileri kurup **çivi yazısını** Anadolu&#x27;ya taşıdılar, başkent Ninova&#x27;da ise tarihin ilk kütüphanesini (Asurbanipal) açtılar.\n💡 İpucu: &quot;Anadolu&#x27;ya yazıyı getiren&quot; + &quot;Kültepe/Kaniş&quot; + &quot;ilk kütüphane Ninova&quot; üçlüsü Asurları işaret eder; yazının Anadolu&#x27;ya gelişi = **Tarih Devirlerinin başlangıcı**.\" data-note=\"Asurlar\" onclick=\"showVocabBubble(this, event)\">Asur</span> ticaret kolonileri tarafından getirilmesi"
+    }
   },
   {
     "id": 51978,
@@ -97,7 +107,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Başkenti **Gordion (Ankara)** olan Frigler, tarım ve hayvancılığı korumak için **öküz öldürenin idam edildiği** sert yasalar çıkarmış, **Kibele** bereketiyle, **Fibula** çengelli iğnesiyle ve **Tapates** halılarıyla ünlenmiştir. Bugün tarımı korumak için ağır cezalar koyan devlet gibi: ekmeğin kaynağını korumak hayati sayılırdı.\n💡 İpucu: &#x27;Gordion + öküz idamı + Fibula + Tapates + Kibele&#x27; beşlisi Frigler&#x27;in parmak izidir; özellikle &#x27;öküz öldürenin idamı&#x27; tek başına yeter.\" data-note=\"Frigler\" onclick=\"showVocabBubble(this, event)\">Frigler</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Başkenti **Sardes (Manisa)** olan Lidyalılar, **Efes&#x27;ten Mezopotamya&#x27;ya** uzanan **Kral Yolu**&#x27;nda ticaret yapmış ve tarihte **ilk kez madeni parayı (sikkeyi)** icat etmiştir. Bugün nasıl banka kartı hayatı kolaylaştırdıysa, o dönem de para takası kolaylaştıran devrimdi.\n💡 İpucu: &#x27;Sardes + Kral Yolu + ilk madeni para&#x27; üçlüsü Lidyalılar&#x27;ı verir; &#x27;parayı ilk bulan&#x27; ifadesi başka uygarlığa gitmez.\" data-note=\"Lidyalılar\" onclick=\"showVocabBubble(this, event)\">Lidyalılar</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Başkenti **Tuşpa (Van)** olan Urartular, **taş işçiliği, kale mimarisi, maden işlemeciliği** ve **Şamran sulama kanalları** ile tanınan Doğu Anadolu uygarlığıdır. Bugün Van&#x27;da hâlâ akan o kanallar, onların &#x27;su mühendisliği&#x27; mirasıdır.\n💡 İpucu: &#x27;Tuşpa + Van + kale + Şamran kanalı&#x27; dörtlüsü Urartular&#x27;ı kodlar; &#x27;sulama kanalı&#x27; geçen şıkta gözün Urartu&#x27;ya gitmeli.\" data-note=\"Urartular\" onclick=\"showVocabBubble(this, event)\">Urartular</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Anadolu&#x27;nun ilk büyük devleti olan Hititler, **Hattuşaş (Çorum)** başkentli, kralın yanında **Pankuş meclisi** ve **Tavananna** adlı kraliçenin söz sahibi olduğu, tanrılara hesap vermek için **tarafsız &#x27;Anal&#x27; (yıllık)** yazan ve Mısır&#x27;la **Kadeş** barışını imzalayan uygarlıktır. Tıpkı bir şirketin yönetim kurulu (Pankuş) ve denetçi raporları (Anal) gibi düşün: kral tek başına değil, meclis ve kayıtla yönetirdi.\n💡 İpucu: &#x27;Pankuş + Tavananna + Anal + Kadeş&#x27; dörtlüsünü görürsen şık Hititler&#x27;dir; Anal&#x27;ın &#x27;tarafsız&#x27; olması diğerlerinden ayırt edici anahtardır.\" data-note=\"Hititler\" onclick=\"showVocabBubble(this, event)\">Hititler</span>"
+    }
   },
   {
     "id": 51980,
@@ -117,7 +133,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Birinci <span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti onlu sistemi kurdu; Göktürkler ilk Türk alfabesini kullandı; Uygurlar Maniheizm ile yerleşik hayata geçti.\n💡 İpucu: &#x27;Göçebe + Onlu sistem&#x27; = **Hun**. &#x27;Türk adı + İlk alfabe/yazıt&#x27; = **Göktürk**. &#x27;Maniheizm + Yerleşik hayat + Matbaa + Minyatür&#x27; = **Uygur**.\" data-note=\"İlk Türk Devletleri (Hun, Göktürk, Uygur)\" onclick=\"showVocabBubble(this, event)\">Göktürk</span> Devleti Dönemi'nde Budizm'i kabul ederek bu dinin halk arasında yayılmasını sağlamaya çalıştığı için tepki çeken hükümdar aşağıdakilerden hangisidir?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"552&#x27;de Avar egemenliğine son vererek **Ötüken merkezli I. Kök Türk Devleti&#x27;ni** kuran ve **&#x27;Türk&#x27; adını ilk kez devlet adı olarak** kullanan kurucu hakandır. Tıpkı bir **startup&#x27;ı kuran CEO** gibi, markayı (Türk adını) tescil ettirmiştir.\n💡 İpucu: **&#x27;552&#x27;** + **&#x27;Avar egemenliğine son&#x27;** + **&#x27;Türk adını ilk kez devlet adı yapan&#x27;** üçlüsü Bumin Kağan&#x27;ın imzasıdır.\" data-note=\"Bumin Kağan (İl Kağan)\" onclick=\"showVocabBubble(this, event)\">Bumin Kağan</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"I. Kök Türk&#x27;e en parlak dönemini yaşatan; **İpek Yolu hakimiyeti** için Ak Hunlara karşı Sasanilerle, Sasanilere karşı Bizans&#x27;la **ittifak kuran** büyük kağandır. Tıpkı bir **diplomasi satrancı** oynar gibi, düşmanının düşmanıyla iş birliği yapmıştır.\n💡 İpucu: **&#x27;İpek Yolu&#x27;** + **&#x27;Ak Hunlara karşı Sasaniler&#x27;** + **&#x27;Sasanilere karşı Bizans&#x27;** üçlü ittifak zinciri Mukan Kağan&#x27;ı işaret eder.\" data-note=\"Mukan Kağan\" onclick=\"showVocabBubble(this, event)\">Mukan Kağan</span>"
+    }
   },
   {
     "id": 51981,
@@ -137,7 +158,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Oğuz Kağan altı oğlu ile birlikte dünyayı fethedip cihangir olduktan sonra ana yurduna döndü. Büyük bir <span class=\"vocab-word concept-word\" data-tr=\"İlk Türk devletlerinde siyasi, askerî, ekonomik ve töreye dair kararların görüşüldüğü; **boy beyleri, hanedan üyeleri ve Hatun**un katıldığı danışma ve yönetim meclisi (Toy/Kengeş).\n💡 İpucu: Katılımcı üçlüsü: **Boy beyleri + Hanedan + Hatun**. &#x27;Hatun&#x27;un katılımı&#x27; kurultayı diğer meclislerden ayıran altın anahtar; &#x27;danışma + karar&#x27; işlevi de toy/kengeş eş anlamlısı.\" data-note=\"Kurultay (Toy / Kengeş)\" onclick=\"showVocabBubble(this, event)\">kurultay</span> topladı ve halka şölen verdi. Üç büyük oğlu \"Bozoklar\" sağda, üç küçük oğlu \"Üçoklar\" solda oturdu. Oğuz Kağan oğullarına şöyle seslendi: \"Ey oğullarım, ben çok savaştım, artık çok yaşlandım. Düşmanlarımı ağlattım; dostlarımı sevindirdim.\" Daha sonra Oğuz Kağan yurdunu oğulları arasında taksim etti. Ok-yay münasebetine göre Üçokların Bozoklara bağlı olduğunu bildirdi. Töreye ve birliğe bağlı kalmalarını vasiyet etti. Oğuz Kağan Destanı'ndaki bu ifadelere göre Oğuzlarla ilgili aşağıdakilerden hangisi söylenemez?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Geniş toprakların yönetimini kolaylaştırmak için devletin **Doğu (asıl kağan)** ve **Batı (Yabgu)** olarak ikiye ayrılarak yönetilmesi geleneğidir. Tıpkı bir **şirketin merkez ve şube yönetimi** gibi, doğu merkez, batı ise bağlı şube konumundadır.\n💡 İpucu: **&#x27;Doğu = asıl kağan&#x27;** + **&#x27;Batı = Yabgu&#x27;** eşleştirmesi bu kavramın kalbidir; Yabgu&#x27;nun kağana **bağlı** olduğunu unutma.\" data-note=\"İkili Teşkilat (Doğu-Batı Yönetimi)\" onclick=\"showVocabBubble(this, event)\">İkili teşkilat</span> yapısına sahip oldukları"
+    }
   },
   {
     "id": 51982,
@@ -157,7 +182,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "\"Yüeçileri ve yirmi altı kavmi; göğün yardımı, subaylarımın muharipliği, atalarımın kudretiyle yendim ve hâkimiyetim altına aldım. Yay çekebilen tüm kavimler tek bir aile gibi birleştiler. Kuzeydeki memleketlerde asayişi kurdum. Sonunda herkes barış içinde yaşayabilecektir. Çin İmparatoru Hunlarımın Çin Seddi'ne yaklaşmasını istemiyorsa elçimin oraya gelişine kadar geri çekilmesi lazımdır.\" Çin İmparatoruna bu mektubu yazan <span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti&#x27;ni güçlendirip bütün Türk boylarını ilk kez tek hâkimiyet altında toplayan hükümdardır.\n💡 İpucu: &quot;Tüm Türk boylarını ilk kez birleştiren&quot; ifadesi doğrudan Mete&#x27;yi işaret eder.\" data-note=\"Mete\" onclick=\"showVocabBubble(this, event)\">Mete</span> (Maotun) ile ilgili; I. teşkilatçı bir karaktere sahip olduğu, II. milletinin mücadele gücüne inandığı, III. Çin devletini ortadan kaldırmak istediği yargılarından hangilerine ulaşılabilir?"
   },
   {
     "id": 51983,
@@ -197,7 +223,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Orta Asya&#x27;da kurulan **ilk Müslüman Türk devleti** (Satuk Buğra Han İslam&#x27;ı kabul etti); **resmî dili Türkçe**, ribat-kervansaraylar, ilk posta ve hastane teşkilatı; **Kutadgu Bilig** ve **Divanü Lugati&#x27;t-Türk** bu dönemde yazıldı. Türkçeyi resmî dil yapmak, devletin &#x27;resmî dil&#x27; ayarını Türkçeye çekmesidir.\n💡 İpucu: **İlk Müslüman Türk devleti + Türkçe resmî dil + Kutadgu Bilig = Karahanlılar**. &#x27;İlk&#x27; kelimesi bu kavramın anahtarıdır.\" data-note=\"Karahanlılar (Afrasiyapoğulları)\" onclick=\"showVocabBubble(this, event)\">Karahanlı</span> Devleti'nde, devletin iki ana kısma ayrılarak yönetilmesi uygulaması bulunmaktadır. Bu; Arslan <span class=\"vocab-word concept-word\" data-tr=\"**Ribat**, ilk olarak **Karahanlılar**da sınır boylarında askerî güvenlik için kurulan kale; zamanla ticaret yollarında kervanların güvenliğini ve konaklamasını sağlayan kervansaraya dönüşen yapı.\n💡 İpucu: Kurucu = **Karahanlılar**, ilk amaç = **askerî güvenlik (sınır)**, sonraki işlev = **ticaret + konaklama**. &#x27;Ribat&#x27; denince Karahanlı + sınır kalesi; &#x27;kervansaray&#x27; denince konaklama aklına gelsin.\" data-note=\"Ribat ve Kervansaray\" onclick=\"showVocabBubble(this, event)\">Han</span>, Buğra <span class=\"vocab-word concept-word\" data-tr=\"**Ribat**, ilk olarak **Karahanlılar**da sınır boylarında askerî güvenlik için kurulan kale; zamanla ticaret yollarında kervanların güvenliğini ve konaklamasını sağlayan kervansaraya dönüşen yapı.\n💡 İpucu: Kurucu = **Karahanlılar**, ilk amaç = **askerî güvenlik (sınır)**, sonraki işlev = **ticaret + konaklama**. &#x27;Ribat&#x27; denince Karahanlı + sınır kalesi; &#x27;kervansaray&#x27; denince konaklama aklına gelsin.\" data-note=\"Ribat ve Kervansaray\" onclick=\"showVocabBubble(this, event)\">Han</span>, İlek <span class=\"vocab-word concept-word\" data-tr=\"**Ribat**, ilk olarak **Karahanlılar**da sınır boylarında askerî güvenlik için kurulan kale; zamanla ticaret yollarında kervanların güvenliğini ve konaklamasını sağlayan kervansaraya dönüşen yapı.\n💡 İpucu: Kurucu = **Karahanlılar**, ilk amaç = **askerî güvenlik (sınır)**, sonraki işlev = **ticaret + konaklama**. &#x27;Ribat&#x27; denince Karahanlı + sınır kalesi; &#x27;kervansaray&#x27; denince konaklama aklına gelsin.\" data-note=\"Ribat ve Kervansaray\" onclick=\"showVocabBubble(this, event)\">Han</span> vb. unvanlarla hanedana mensup hükümdarların hüküm sürmesinden de anlaşılmaktadır.\n\nBu uygulamanın bir benzeri Karahanlılardan önce, aşağıdaki devletlerin hangisinde görülmüştür?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti onlu sistemi kurdu; Göktürkler ilk Türk alfabesini kullandı; Uygurlar Maniheizm ile yerleşik hayata geçti.\n💡 İpucu: &#x27;Göçebe + Onlu sistem&#x27; = **Hun**. &#x27;Türk adı + İlk alfabe/yazıt&#x27; = **Göktürk**. &#x27;Maniheizm + Yerleşik hayat + Matbaa + Minyatür&#x27; = **Uygur**.\" data-note=\"İlk Türk Devletleri (Hun, Göktürk, Uygur)\" onclick=\"showVocabBubble(this, event)\">Göktürkler</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"**Alp Tigin** tarafından Gazne merkezli kurulan devlet; **Sultan Mahmut** Hindistan&#x27;a **17 sefer** düzenledi ve Abbasi halifesinden tarihte **ilk kez &#x27;Sultan&#x27; unvanını** aldı. Bir komutanın başarılarıyla generallikten mareşalliğe yükselmesi gibi.\n💡 İpucu: **17 sefer + ilk &#x27;Sultan&#x27; unvanı = Gazneliler**. &#x27;Hindistan seferleri&#x27; geçiyorsa Gazne&#x27;yi işaretle.\" data-note=\"Gazneliler\" onclick=\"showVocabBubble(this, event)\">Gazneliler</span>"
+    }
   },
   {
     "id": 51985,
@@ -237,7 +268,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Temeli İslam devletlerine dayanan, <span class=\"vocab-word concept-word\" data-tr=\"**Alp Tigin** tarafından Gazne merkezli kurulan devlet; **Sultan Mahmut** Hindistan&#x27;a **17 sefer** düzenledi ve Abbasi halifesinden tarihte **ilk kez &#x27;Sultan&#x27; unvanını** aldı. Bir komutanın başarılarıyla generallikten mareşalliğe yükselmesi gibi.\n💡 İpucu: **17 sefer + ilk &#x27;Sultan&#x27; unvanı = Gazneliler**. &#x27;Hindistan seferleri&#x27; geçiyorsa Gazne&#x27;yi işaretle.\" data-note=\"Gazneliler\" onclick=\"showVocabBubble(this, event)\">Gazneli</span> ve Selçuklu gibi Türk-İslam devletlerinde de görülen \"<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;da saray ve devlet hizmetinde yetiştirilen köle kökenli görevlilerdir.\n💡 İpucu: Devşirme sistemiyle ilişkilidir.\" data-note=\"Gulâm sistemi\" onclick=\"showVocabBubble(this, event)\">gulâm sistemi</span>\" aşağıdakilerden hangisini ifade eder?",
+    "secenekler_xray": {
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Ahi Evran&#x27;ın Kırşehir&#x27;de kurduğu; esnaf arasında **meslek ahlakı, dayanışma ve narh (fiyat) kontrolü** sağlayan, fütüvvet ruhuyla gerektiğinde vatan savunan sosyo-ekonomik teşkilattır — bugünün **esnaf odası + tüketici hakem heyeti** karışımı.\n💡 İpucu: &#x27;Ahi&#x27; = esnaf + ahlak + narh; kurucusu Ahi Evran, merkezi Kırşehir.\" data-note=\"Ahilik Teşkilatı ve Ahi Evran\" onclick=\"showVocabBubble(this, event)\">Ahilik</span> geleneğinin sosyal ve ekonomik hayatın canlandırılmasında rol oynamasını",
+      "A": "Savaşta ele geçirilen esirlerin veya satın alınan <span class=\"vocab-word concept-word\" data-tr=\"Bir insanın başka birinin malı sayılıp özgürlüğünden yoksun bırakılmasıdır.\n💡 İpucu: Antik Roma hukukunda kölenin cezası özgürden ağırdı.\" data-note=\"Kölelik\" onclick=\"showVocabBubble(this, event)\">kölelerin</span> askerî ve idari hizmetlerde kullanılmasını",
+      "D": "Anadolu'nun Türkleşmesi için <span class=\"vocab-word concept-word\" data-tr=\"Hayvan sürülerine otlak ve su bulmak için sürekli yer değiştiren, yerleşik olmayan yaşam biçimidir.\n💡 İpucu: Orta Asya&#x27;nın sert iklimi ve hayvancılıkla geçim bu yaşamı doğurmuştur.\" data-note=\"Konargöçer yaşam\" onclick=\"showVocabBubble(this, event)\">konargöçer</span> grupların akınlarda bulunmasını"
+    }
   },
   {
     "id": 51987,
@@ -257,7 +294,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"XI-XIII. yüzyıllarda Avrupalıların kutsal toprakları ele geçirmek için düzenlediği seferlerdir.\n💡 İpucu: Doğu ile Batı arasında bilgi, kültür ve ticaret alışverişini hızlandırmıştır.\" data-note=\"Haçlı Seferleri\" onclick=\"showVocabBubble(this, event)\">Haçlı Seferleri</span> sırasında birçok soylunun ölmesi Avrupa'daki toprakların sahipsiz kalmasına neden olmuştur. İstanbul 1204'te Latinlerin egemenliğine girmiştir. Hristiyanlarca kutsal kabul edilen yerler Türklerin mücadeleleri sayesinde Müslümanların egemenliğinde kalmıştır.\n\nBuna göre, <span class=\"vocab-word concept-word\" data-tr=\"XI-XIII. yüzyıllarda Avrupalıların kutsal toprakları ele geçirmek için düzenlediği seferlerdir.\n💡 İpucu: Doğu ile Batı arasında bilgi, kültür ve ticaret alışverişini hızlandırmıştır.\" data-note=\"Haçlı Seferleri\" onclick=\"showVocabBubble(this, event)\">Haçlı Seferleri</span>'nin sonuçlarının aşağıdaki gelişmelerden hangisi üzerinde etkili olduğu söylenemez?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Toprağın ve siyasi gücün derebeyler arasında paylaşıldığı Orta Çağ toplum düzeni.\n💡 İpucu: Serflik ve toprak bağımlılığına dayanan, merkezî otoritenin zayıf olduğu düzendir.\" data-note=\"feodal düzen\" onclick=\"showVocabBubble(this, event)\">Feodal düzenin</span> zayıflamasında",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Din adamlarından oluşan ve dinî yetkileri elinde tutan toplumsal kesim.\n💡 İpucu: Orta Çağ Avrupası&#x27;nda kilise hiyerarşisini oluşturan din görevlileridir.\" data-note=\"ruhban sınıfı\" onclick=\"showVocabBubble(this, event)\">Ruhban sınıfının</span> halk üzerindeki inandırıcılığının azalmasında",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Doğu Roma İmparatorluğu olarak da bilinen, başkenti İstanbul olan devlettir.\n💡 İpucu: Osmanlı&#x27;nın batı sınırındaki başlıca rakiptir.\" data-note=\"Bizans\" onclick=\"showVocabBubble(this, event)\">Bizans</span> İmparatorluğu'nun zayıflamasında"
+    }
   },
   {
     "id": 51988,
@@ -277,7 +320,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"1914-1918 arasında yaşanan büyük küresel savaş.\n💡 İpucu: Osmanlı Devleti&#x27;nin sonunu hazırlayan süreçtir.\" data-note=\"Birinci Dünya Savaşı\" onclick=\"showVocabBubble(this, event)\">Birinci Dünya Savaşı</span> sırasında, 1915-1917 yılları arasında Osmanlı topraklarının savaş sonunda paylaşılmasına yönelik gizli antlaşmalar yapılmıştır.\n\nAşağıdaki devletlerden hangisi, bu gizli antlaşmaların taraflarından biri değildir?"
   },
   {
     "id": 51989,
@@ -297,7 +341,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Mustafa Kemal Paşa, <span class=\"vocab-word concept-word\" data-tr=\"1914-1918 arasında yaşanan büyük küresel savaş.\n💡 İpucu: Osmanlı Devleti&#x27;nin sonunu hazırlayan süreçtir.\" data-note=\"Birinci Dünya Savaşı\" onclick=\"showVocabBubble(this, event)\">Birinci Dünya Savaşı</span> başladığında aşağıdaki görevlerden hangisini yapmaktaydı?",
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı sonunda Mustafa Kemal&#x27;in üstlendiği, birkaç ordudan oluşan büyük askerî birliğin komutanlığıdır.\n💡 İpucu: &#x27;Grup komutanlığı&#x27; birden çok orduyu yöneten üst düzey askerî görevdir.\" data-note=\"Yıldırım Orduları Grup Komutanlığı\" onclick=\"showVocabBubble(this, event)\">Yıldırım Orduları Grup Komutanlığı</span>"
+    }
   },
   {
     "id": 51990,
@@ -317,7 +365,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"1918&#x27;de Osmanlı Devleti ile İtilaf Devletleri arasında imzalanan ateşkes antlaşması.\n💡 İpucu: İşgallerin hukuki dayanağı olan 7. maddeyi içerir.\" data-note=\"Mondros Ateşkes Antlaşması\" onclick=\"showVocabBubble(this, event)\">Mondros</span> Mütarekesi'nin imzalanmasının ardından Mustafa Kemal Paşa, 6 Kasım 1918 tarihinde İstanbul'a <span class=\"vocab-word concept-word\" data-tr=\"Padişahtan sonra **devletin en yetkili kişisi**; padişahın **mutlak vekili ve mührünün taşıyıcısı**, ordu başında sefere çıktığında **&#x27;Serdar-ı Ekrem&#x27;** unvanını alan hükümet başkanı.\n💡 İpucu: **&#x27;Sadrazam = mühür + vekil + Serdar-ı Ekrem&#x27;**; &#x27;padişah mührü&#x27; ifadesi görürsen Sadrazam.\" data-note=\"Sadrazam (Veziriazam)\" onclick=\"showVocabBubble(this, event)\">Sadrazam</span> Ahmet İzzet Paşa'ya gönderdiği telgrafında \"Orduları terhis edecek ve İngilizlerin her dediğine boyun eğecek olursak ihtirasların önüne geçmeye imkân olmayacaktır.\" demiştir.\n\nBuna göre Mustafa Kemal Paşa;\n\nI. Mütareke şartlarının uygulanmaması,\n\nII. <span class=\"vocab-word concept-word\" data-tr=\"ABD Başkanı Wilson&#x27;un 1918&#x27;de açıkladığı, uluslararası barışı ve self-determinasyonu öngören on iki maddelik ilkelerdir.\n💡 İpucu: ABD Başkanı Wilson&#x27;un adını taşır; savaş sonrası barışın temel ilkelerini belirleyen maddelerdir.\" data-note=\"Wilson İlkeleri\" onclick=\"showVocabBubble(this, event)\">Wilson İlkeleri</span>'nin reddedilmesi,\n\nIII. teslimiyetçi politikalardan vazgeçilmesi\n\ntaleplerinden hangilerini dile getirmiştir?"
   },
   {
     "id": 51991,
@@ -337,7 +386,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Çanakkale Cephesi'ni denizden geçmeye çalışan İtilaf donanmasının 18 Mart 1915'te büyük kayıplar vererek geri çekilmek zorunda kalması üzerine, <span class=\"vocab-word concept-word\" data-tr=\"Birinci Dünya Savaşı&#x27;nda Almanya ve müttefiklerine karşı birlikte savaşan devletler grubudur; başlıca İngiltere, Fransa ve Rusya&#x27;dan oluşur.\n💡 İpucu: &#x27;İtilaf&#x27; kelimesi &#x27;anlaşma&#x27; anlamına gelir; bu grup savaşta anlaşarak bir araya gelmiştir.\" data-note=\"İtilaf Devletleri\" onclick=\"showVocabBubble(this, event)\">İtilaf Devletleri</span> aşağıdakilerden hangisini uygulamaya koymuştur?"
   },
   {
     "id": 51992,
@@ -357,7 +407,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Mustafa Kemal, <span class=\"vocab-word concept-word\" data-tr=\"1914-1918 arasında yaşanan büyük küresel savaş.\n💡 İpucu: Osmanlı Devleti&#x27;nin sonunu hazırlayan süreçtir.\" data-note=\"Birinci Dünya Savaşı\" onclick=\"showVocabBubble(this, event)\">Birinci Dünya Savaşı</span> sırasında İngiliz ve Fransız kuvvetleri ile sömürgelerinden getirilen birliklere karşı yapılan mücadeleyi anlatırken \"Karşılıklı siperler arasında mesafe 8 metre. Yani ölüm muhakkak. (...) Fakat ne kadar imrenilecek soğukkanlılık ve tevekkül ki (...) en ufak sarsılma, çekilme, korku ve endişe belirtisi yok.\" ifadelerini kullanmıştır.\n\nMustafa Kemal'in Anafartalar Grup Komutanı olarak görev aldığı ve yapılan mücadeleyi bu sözlerle ifade ettiği cephe aşağıdakilerden hangisidir?"
   },
   {
     "id": 51993,
@@ -377,7 +428,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı toplumu **ırk veya dil** esasına göre değil, **din ve mezhep** aidiyetine göre cemaatlere (Müslümanlar, Ortodoks, Ermeni, Yahudi) ayrılarak yönetilirdi; bu hoşgörü sistemi her cemaate kendi dini ve hukuki işlerinde özerklik tanırdı.\n💡 İpucu: **&quot;Din/mezhep esası&quot;** → Millet Sistemi. &quot;Irk/dil esası&quot; şıkkı tuzaktır, Osmanlı&#x27;da millet = din demektir.\" data-note=\"Osmanlı Millet Sistemi\" onclick=\"showVocabBubble(this, event)\">Millet</span> Mekteplerinin faaliyete geçmesini"
+    }
   },
   {
     "id": 51994,
@@ -397,7 +451,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Ege Denizi&#x27;ndeki, Türkiye ile Yunanistan arasında egemenlik tartışmalarına konu olan adalar.\n💡 İpucu: Silahlandırılmaları iki ülke arasında sorun oluşturur.\" data-note=\"Ege adaları\" onclick=\"showVocabBubble(this, event)\">Ege Adaları</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Irak&#x27;ın kuzeyinde, petrol bakımından zengin şehir.\n💡 İpucu: Mondros sonrası ilk işgal edilen yerlerdendir.\" data-note=\"Musul\" onclick=\"showVocabBubble(this, event)\">Musul</span>"
+    }
   },
   {
     "id": 51995,
@@ -437,7 +495,8 @@
     "sinav_adi": "AYT",
     "sekilli": true,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 22. soruyu cevaplayınız."
   },
   {
     "id": 51997,
@@ -457,7 +516,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 23. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Roma&#x27;da soylu **Patriciler** ile halk **Plepler** arasındaki sınıf çatışmasını önlemek için hazırlanan **12 Levha Kanunları**, modern Avrupa özel hukukunun temeli sayılan **ilk yazılı Roma kanunlarıdır**. Bugün anayasanın halka açık panolarda ilan edilmesi gibi: hukuku herkesin görebileceği hale getirmek.\n💡 İpucu: &#x27;Patrici-Plep çatışması + 12 Levha + ilk yazılı Roma kanunu&#x27; üçlüsü bu kavramı kodlar; &#x27;12 Levha&#x27; ifadesi Justinianus&#x27;tan ayırt edici anahtardır.\" data-note=\"Roma Hukuku ve 12 Levha Kanunları\" onclick=\"showVocabBubble(this, event)\">12 Levha Kanunları</span>",
+      "B": "Cengiz <span class=\"vocab-word concept-word\" data-tr=\"**Ribat**, ilk olarak **Karahanlılar**da sınır boylarında askerî güvenlik için kurulan kale; zamanla ticaret yollarında kervanların güvenliğini ve konaklamasını sağlayan kervansaraya dönüşen yapı.\n💡 İpucu: Kurucu = **Karahanlılar**, ilk amaç = **askerî güvenlik (sınır)**, sonraki işlev = **ticaret + konaklama**. &#x27;Ribat&#x27; denince Karahanlı + sınır kalesi; &#x27;kervansaray&#x27; denince konaklama aklına gelsin.\" data-note=\"Ribat ve Kervansaray\" onclick=\"showVocabBubble(this, event)\">Han</span> Yasası",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Anadolu&#x27;nun ilk büyük devleti olan Hititler, **Hattuşaş (Çorum)** başkentli, kralın yanında **Pankuş meclisi** ve **Tavananna** adlı kraliçenin söz sahibi olduğu, tanrılara hesap vermek için **tarafsız &#x27;Anal&#x27; (yıllık)** yazan ve Mısır&#x27;la **Kadeş** barışını imzalayan uygarlıktır. Tıpkı bir şirketin yönetim kurulu (Pankuş) ve denetçi raporları (Anal) gibi düşün: kral tek başına değil, meclis ve kayıtla yönetirdi.\n💡 İpucu: &#x27;Pankuş + Tavananna + Anal + Kadeş&#x27; dörtlüsünü görürsen şık Hititler&#x27;dir; Anal&#x27;ın &#x27;tarafsız&#x27; olması diğerlerinden ayırt edici anahtardır.\" data-note=\"Hititler\" onclick=\"showVocabBubble(this, event)\">Hitit</span> Kanunları"
+    }
   },
   {
     "id": 51998,
@@ -477,7 +542,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 24. soruyu cevaplayınız."
   },
   {
     "id": 51999,
@@ -497,7 +563,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 25. soruyu cevaplayınız."
   },
   {
     "id": 52000,
@@ -517,7 +584,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 26. soruyu cevaplayınız."
   },
   {
     "id": 52001,
@@ -537,7 +605,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 27. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti onlu sistemi kurdu; Göktürkler ilk Türk alfabesini kullandı; Uygurlar Maniheizm ile yerleşik hayata geçti.\n💡 İpucu: &#x27;Göçebe + Onlu sistem&#x27; = **Hun**. &#x27;Türk adı + İlk alfabe/yazıt&#x27; = **Göktürk**. &#x27;Maniheizm + Yerleşik hayat + Matbaa + Minyatür&#x27; = **Uygur**.\" data-note=\"İlk Türk Devletleri (Hun, Göktürk, Uygur)\" onclick=\"showVocabBubble(this, event)\">Asya Hun</span>",
+      "B": "II. <span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti onlu sistemi kurdu; Göktürkler ilk Türk alfabesini kullandı; Uygurlar Maniheizm ile yerleşik hayata geçti.\n💡 İpucu: &#x27;Göçebe + Onlu sistem&#x27; = **Hun**. &#x27;Türk adı + İlk alfabe/yazıt&#x27; = **Göktürk**. &#x27;Maniheizm + Yerleşik hayat + Matbaa + Minyatür&#x27; = **Uygur**.\" data-note=\"İlk Türk Devletleri (Hun, Göktürk, Uygur)\" onclick=\"showVocabBubble(this, event)\">Göktürk</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti onlu sistemi kurdu; Göktürkler ilk Türk alfabesini kullandı; Uygurlar Maniheizm ile yerleşik hayata geçti.\n💡 İpucu: &#x27;Göçebe + Onlu sistem&#x27; = **Hun**. &#x27;Türk adı + İlk alfabe/yazıt&#x27; = **Göktürk**. &#x27;Maniheizm + Yerleşik hayat + Matbaa + Minyatür&#x27; = **Uygur**.\" data-note=\"İlk Türk Devletleri (Hun, Göktürk, Uygur)\" onclick=\"showVocabBubble(this, event)\">Uygur</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"7-10. yüzyıllarda Hazar Denizi çevresinde hüküm süren, ticaret ve hoşgörüyle tanınan Türk devleti. Farklı dinlere mensup halkları bir arada yaşatmıştır.\n💡 İpucu: Ticaret yolları üzerinde kurulmuş, adalet ve güvenliğiyle ünlüdür.\" data-note=\"Hazar\" onclick=\"showVocabBubble(this, event)\">Hazar</span>"
+    }
   },
   {
     "id": 52002,
@@ -557,7 +632,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 28. soruyu cevaplayınız."
   },
   {
     "id": 52003,
@@ -577,7 +653,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 29. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"İlk Türk devletlerinde hükümdarlık yetkisinin **Gök Tengri** tarafından verildiğine inanılan **kut**; kan bağıyla tüm hanedan erkeklerine geçtiği için taht kavgalarının ve devletin bölünmesinin ana sebebi oldu.\n💡 İpucu: **Kut = Gök Tengri vergisi + hanedanın tüm erkeklerine geçer** → sonuç: **taht kavgası ve bölünme**. &#x27;Yönetme yetkisi ilahi kaynaklı&#x27; ifadesi kutun, &#x27;her hanedan üyesinin hakkı&#x27; ifadesi kavganın şifresi.\" data-note=\"Kut Anlayışı\" onclick=\"showVocabBubble(this, event)\">Kut</span> inancı",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"İlk Türk devletlerinde siyasi, askerî, ekonomik ve töreye dair kararların görüşüldüğü; **boy beyleri, hanedan üyeleri ve Hatun**un katıldığı danışma ve yönetim meclisi (Toy/Kengeş).\n💡 İpucu: Katılımcı üçlüsü: **Boy beyleri + Hanedan + Hatun**. &#x27;Hatun&#x27;un katılımı&#x27; kurultayı diğer meclislerden ayıran altın anahtar; &#x27;danışma + karar&#x27; işlevi de toy/kengeş eş anlamlısı.\" data-note=\"Kurultay (Toy / Kengeş)\" onclick=\"showVocabBubble(this, event)\">Kurultay</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Türklerde dünyayı adalet ve barışla yönetme, her yerde Türk töresini geçerli kılma düşüncesi. Fetihlerin ideolojik temelini oluşturur.\n💡 İpucu: &#x27;Dünyayı huzur ve barışa kavuşturma&#x27; ifadesi bu ülküyü anlatır.\" data-note=\"cihan hâkimiyeti ülküsü\" onclick=\"showVocabBubble(this, event)\">Cihan hâkimiyeti</span>"
+    }
   },
   {
     "id": 52004,
@@ -597,7 +679,15 @@
     "sinav_adi": "AYT",
     "sekilli": true,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 30. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "Hunların batıya doğru ilerlemesiyle <span class=\"vocab-word concept-word\" data-tr=\"375&#x27;te **Kuzey Hunları**nın Batı&#x27;ya ittiği Germen kavimlerinin Roma topraklarına akın etmesiyle başlayan domino etkisi; Roma&#x27;yı ikiye böldü, Batı Roma&#x27;yı yıktı ve Avrupa&#x27;yı **Feodalite + Skolastik** karanlığına soktu.\n💡 İpucu: **375** tarihi + **Hun** tetikleyici + sonuç zinciri: Roma bölünür → Batı Roma yıkılır → Feodalite doğar. &#x27;Kavimler Göçü&#x27;nün başlatıcısı Hunlar, mağduru Germenler, fatura Roma&#x27;ya.\" data-note=\"Kavimler Göçü (375)\" onclick=\"showVocabBubble(this, event)\">Kavimler Göçü</span>'nün yaşanması",
+      "B": "Tuna Bulgarlarının Boris <span class=\"vocab-word concept-word\" data-tr=\"**Ribat**, ilk olarak **Karahanlılar**da sınır boylarında askerî güvenlik için kurulan kale; zamanla ticaret yollarında kervanların güvenliğini ve konaklamasını sağlayan kervansaraya dönüşen yapı.\n💡 İpucu: Kurucu = **Karahanlılar**, ilk amaç = **askerî güvenlik (sınır)**, sonraki işlev = **ticaret + konaklama**. &#x27;Ribat&#x27; denince Karahanlı + sınır kalesi; &#x27;kervansaray&#x27; denince konaklama aklına gelsin.\" data-note=\"Ribat ve Kervansaray\" onclick=\"showVocabBubble(this, event)\">Han</span> döneminde Hristiyanlığı benimsemesi",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti&#x27;ni güçlendirip bütün Türk boylarını ilk kez tek hâkimiyet altında toplayan hükümdardır.\n💡 İpucu: &quot;Tüm Türk boylarını ilk kez birleştiren&quot; ifadesi doğrudan Mete&#x27;yi işaret eder.\" data-note=\"Mete\" onclick=\"showVocabBubble(this, event)\">Mete</span> <span class=\"vocab-word concept-word\" data-tr=\"**Ribat**, ilk olarak **Karahanlılar**da sınır boylarında askerî güvenlik için kurulan kale; zamanla ticaret yollarında kervanların güvenliğini ve konaklamasını sağlayan kervansaraya dönüşen yapı.\n💡 İpucu: Kurucu = **Karahanlılar**, ilk amaç = **askerî güvenlik (sınır)**, sonraki işlev = **ticaret + konaklama**. &#x27;Ribat&#x27; denince Karahanlı + sınır kalesi; &#x27;kervansaray&#x27; denince konaklama aklına gelsin.\" data-note=\"Ribat ve Kervansaray\" onclick=\"showVocabBubble(this, event)\">Han</span>'ın Türk topluluklarını Hun hâkimiyeti altında toplaması",
+      "E": "Türklerin Çinlilere üstünlük sağlayarak <span class=\"vocab-word concept-word\" data-tr=\"Çin&#x27;den Akdeniz&#x27;e uzanan **İpek Yolu**&#x27;nda kervan ticaretini ve tüccar kolonilerini yöneten en etkili İran kökenli topluluk **Soğdlular**dır; adeta Orta Çağ&#x27;ın &#x27;küresel lojistik ağı&#x27; işletmecileriydi.\n💡 İpucu: &#x27;İpek Yolu tüccarı&#x27; sorusunda **Soğd** cevabı; &#x27;İran kökenli, tüccar kolonileri kuran&#x27; ifadesi Soğdluları diğer kavimlerden ayıran kod.\" data-note=\"İpek Yolu ve Soğdlular\" onclick=\"showVocabBubble(this, event)\">İpek Yolu</span>'na hâkim olması",
+      "C": "Doğu Roma İmparatorluğu ile <span class=\"vocab-word concept-word\" data-tr=\"VI. yüzyılda Orta Asya&#x27;da kurulan ve Orhun Kitabeleri&#x27;ni diken ilk Türk devletidir. Bumin Kağan tarafından kurulmuştur.\n💡 İpucu: Orhun Kitabeleri bu devletin en önemli yazılı kaynağıdır.\" data-note=\"Kök Türkler\" onclick=\"showVocabBubble(this, event)\">Kök Türklerin</span>, Sasanilere karşı ittifak kurması"
+    }
   },
   {
     "id": 52005,
@@ -617,7 +707,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 31. soruyu cevaplayınız."
   },
   {
     "id": 52006,
@@ -637,7 +728,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 32. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"**İç karışıklıklar dönemi**: Cemel Vakası, Sıffîn Savaşı ve Hakem Olayı yaşandı; İslam dünyasında ilk kez **Şii-Emevi-Harici** siyasi ayrılıkları doğdu. Bir ailenin miras kavgasıyla üç ayrı kola bölünmesi gibi.\n💡 İpucu: **Cemel + Sıffîn + Hakem = Hz. Ali**. &#x27;İlk siyasi ayrılıklar/fırkalar&#x27; ifadesi bu dönemin imzasıdır.\" data-note=\"Hz. Ali Dönemi (656-661)\" onclick=\"showVocabBubble(this, event)\">Cemel Vakası</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"**İç karışıklıklar dönemi**: Cemel Vakası, Sıffîn Savaşı ve Hakem Olayı yaşandı; İslam dünyasında ilk kez **Şii-Emevi-Harici** siyasi ayrılıkları doğdu. Bir ailenin miras kavgasıyla üç ayrı kola bölünmesi gibi.\n💡 İpucu: **Cemel + Sıffîn + Hakem = Hz. Ali**. &#x27;İlk siyasi ayrılıklar/fırkalar&#x27; ifadesi bu dönemin imzasıdır.\" data-note=\"Hz. Ali Dönemi (656-661)\" onclick=\"showVocabBubble(this, event)\">Sıffin</span> Savaşı",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"**İç karışıklıklar dönemi**: Cemel Vakası, Sıffîn Savaşı ve Hakem Olayı yaşandı; İslam dünyasında ilk kez **Şii-Emevi-Harici** siyasi ayrılıkları doğdu. Bir ailenin miras kavgasıyla üç ayrı kola bölünmesi gibi.\n💡 İpucu: **Cemel + Sıffîn + Hakem = Hz. Ali**. &#x27;İlk siyasi ayrılıklar/fırkalar&#x27; ifadesi bu dönemin imzasıdır.\" data-note=\"Hz. Ali Dönemi (656-661)\" onclick=\"showVocabBubble(this, event)\">Hakem Olayı</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"629 yılında Müslümanlarla Bizans kuvvetleri arasında yapılan ilk karşılaşmadır.\n💡 İpucu: Bizans&#x27;la ilk temas; Hz. Peygamber döneminde oldu.\" data-note=\"Mute Savaşı\" onclick=\"showVocabBubble(this, event)\">Mute</span> Savaşı"
+    }
   },
   {
     "id": 52007,
@@ -657,7 +755,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 33. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"**İç karışıklıklar dönemi**: Cemel Vakası, Sıffîn Savaşı ve Hakem Olayı yaşandı; İslam dünyasında ilk kez **Şii-Emevi-Harici** siyasi ayrılıkları doğdu. Bir ailenin miras kavgasıyla üç ayrı kola bölünmesi gibi.\n💡 İpucu: **Cemel + Sıffîn + Hakem = Hz. Ali**. &#x27;İlk siyasi ayrılıklar/fırkalar&#x27; ifadesi bu dönemin imzasıdır.\" data-note=\"Hz. Ali Dönemi (656-661)\" onclick=\"showVocabBubble(this, event)\">Cemel Vakası</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"**İç karışıklıklar dönemi**: Cemel Vakası, Sıffîn Savaşı ve Hakem Olayı yaşandı; İslam dünyasında ilk kez **Şii-Emevi-Harici** siyasi ayrılıkları doğdu. Bir ailenin miras kavgasıyla üç ayrı kola bölünmesi gibi.\n💡 İpucu: **Cemel + Sıffîn + Hakem = Hz. Ali**. &#x27;İlk siyasi ayrılıklar/fırkalar&#x27; ifadesi bu dönemin imzasıdır.\" data-note=\"Hz. Ali Dönemi (656-661)\" onclick=\"showVocabBubble(this, event)\">Hakem Olayı</span>",
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Hz. Muhammed&#x27;in 622 yılında Mekkeli müşriklerin baskısı nedeniyle Medine&#x27;ye göç etmesidir.\n💡 İpucu: Hicret, İslami takvimin başlangıcı kabul edilir.\" data-note=\"hicret\" onclick=\"showVocabBubble(this, event)\">Hicret</span>"
+    }
   },
   {
     "id": 52008,
@@ -677,7 +781,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 34. soruyu cevaplayınız."
   },
   {
     "id": 52009,
@@ -697,7 +802,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 35. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Mısır&#x27;da kurulan iki Türk devleti: **Tolunoğulları** (Mısır&#x27;daki **ilk Türk devleti**, Tolunoğlu Ahmet Camii) ve **İhşidiler/Akşitler** (**Hicaz ile Mekke-Medine&#x27;ye hâkim olan ilk Türk devleti**). İki kardeş şirketin biri Mısır&#x27;da kurulur, diğeri kutsal topraklara uzanır.\n💡 İpucu: **Mısır&#x27;da ilk Türk devleti = Tolunoğulları; Hicaz&#x27;a hâkim ilk Türk devleti = İhşidiler**. &#x27;İlk&#x27; sıfatlarını devletle eşleştir.\" data-note=\"Mısır&#x27;da Kurulan Türk Devletleri (Tolunoğulları / İhşidiler)\" onclick=\"showVocabBubble(this, event)\">Tolunoğulları</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Mısır&#x27;da kurulan iki Türk devleti: **Tolunoğulları** (Mısır&#x27;daki **ilk Türk devleti**, Tolunoğlu Ahmet Camii) ve **İhşidiler/Akşitler** (**Hicaz ile Mekke-Medine&#x27;ye hâkim olan ilk Türk devleti**). İki kardeş şirketin biri Mısır&#x27;da kurulur, diğeri kutsal topraklara uzanır.\n💡 İpucu: **Mısır&#x27;da ilk Türk devleti = Tolunoğulları; Hicaz&#x27;a hâkim ilk Türk devleti = İhşidiler**. &#x27;İlk&#x27; sıfatlarını devletle eşleştir.\" data-note=\"Mısır&#x27;da Kurulan Türk Devletleri (Tolunoğulları / İhşidiler)\" onclick=\"showVocabBubble(this, event)\">İhşidiler</span>"
+    }
   },
   {
     "id": 52010,
@@ -717,7 +827,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 36. soruyu cevaplayınız."
   },
   {
     "id": 52011,
@@ -737,7 +848,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 37. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"**Nil Nehri** çevresinde kurulan Mısır Medeniyeti; **Nom** adlı şehir devletleri, **Firavun** tanrı-kralları, **hieroglif** yazısı, **papirüs**, **mumyalama** sayesinde gelişen tıp/anatomi ve **güneş takvimi** ile özgün bir uygarlıktır. Nil&#x27;in düzenli taşması onlara hem tarım hem takvim hem de &#x27;ölümden sonra yaşam&#x27; inancını (mumya) getirdi.\n💡 İpucu: &#x27;Nil + Nom + Firavun + hieroglif + papirüs + mumya + güneş takvimi&#x27; yedi haneli Mısır şifresidir; &#x27;Nom&#x27; kelimesi Mısır&#x27;ı diğerlerinden ayırır.\" data-note=\"Mısır Medeniyeti\" onclick=\"showVocabBubble(this, event)\">Mısır</span>"
+    }
   },
   {
     "id": 52012,
@@ -757,7 +872,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 38. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Mısır&#x27;da kurulan, **&#x27;başarılı her komutan sultan olabilir&#x27;** ilkesiyle hanedan kuralını yıkan devlet; **1260 Ayn Calut&#x27;ta Baybars** komutasında **Moğolları ilk kez** yendi. Şirkette liyakat esaslı terfi sistemi gibi: koltuk babadan oğula değil, başarıya gider.\n💡 İpucu: **Ayn Calut = Moğolları ilk yenen + Baybars + Memlûkler**. &#x27;Liyakat/komutan sultan olur&#x27; ifadesi Memlûk imzasıdır.\" data-note=\"Memlûkler ve Ayn Calut Savaşı (1260)\" onclick=\"showVocabBubble(this, event)\">Memlûkler</span>"
+    }
   },
   {
     "id": 52013,
@@ -777,7 +896,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 39. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Doğu Roma İmparatorluğu olarak da bilinen, başkenti İstanbul olan devlettir.\n💡 İpucu: Osmanlı&#x27;nın batı sınırındaki başlıca rakiptir.\" data-note=\"Bizans\" onclick=\"showVocabBubble(this, event)\">Bizans</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"7-10. yüzyıllarda Hazar Denizi çevresinde hüküm süren, ticaret ve hoşgörüyle tanınan Türk devleti. Farklı dinlere mensup halkları bir arada yaşatmıştır.\n💡 İpucu: Ticaret yolları üzerinde kurulmuş, adalet ve güvenliğiyle ünlüdür.\" data-note=\"Hazar\" onclick=\"showVocabBubble(this, event)\">Hazar</span>"
+    }
   },
   {
     "id": 52014,
@@ -797,7 +921,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 40. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"624 yılında Müslümanların Mekkeli müşriklere karşı kazandığı ilk büyük savaştır.\n💡 İpucu: Müslümanların ilk zaferi; Hicret&#x27;in 2. yılında oldu.\" data-note=\"Bedir Savaşı\" onclick=\"showVocabBubble(this, event)\">Bedir</span> Savaşı",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"628&#x27;de Mekkeli müşrikler ile Müslümanlar arasında imzalanan, İslam Devleti&#x27;nin Mekkelilerce resmen tanınmasını sağlayan antlaşma.\n💡 İpucu: &#x27;Resmen tanınma&#x27; ifadesi doğrudan bu antlaşmayı işaret eder.\" data-note=\"Hudeybiye Antlaşması\" onclick=\"showVocabBubble(this, event)\">Hudeybiye Antlaşması</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"627 yılında Medine çevresine hendek kazılarak Mekkelilerin saldırısının püskürtüldüğü savunma savaşıdır.\n💡 İpucu: Adını kazılan hendekten alır; savunma savaşıdır.\" data-note=\"Hendek Savaşı\" onclick=\"showVocabBubble(this, event)\">Hendek</span> Savaşı"
+    }
   },
   {
     "id": 52015,
@@ -817,7 +947,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 41. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Hz. Muhammed&#x27;in Medine&#x27;de farklı topluluklar arasında imzaladığı, birlikte yaşama esaslarını belirleyen sözleşme.\n💡 İpucu: Medine&#x27;deki topluluklar arası anlaşmadır; Mekkelilerle değildir.\" data-note=\"Medine Sözleşmesi\" onclick=\"showVocabBubble(this, event)\">Medine Sözleşmesi</span>'nde"
+    }
   },
   {
     "id": 52016,
@@ -837,7 +971,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 42. soruyu cevaplayınız."
   },
   {
     "id": 52017,
@@ -857,7 +992,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 43. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "C": "Selçukluların, <span class=\"vocab-word concept-word\" data-tr=\"Doğu Roma İmparatorluğu olarak da bilinen, başkenti İstanbul olan devlettir.\n💡 İpucu: Osmanlı&#x27;nın batı sınırındaki başlıca rakiptir.\" data-note=\"Bizans\" onclick=\"showVocabBubble(this, event)\">Bizans</span> ve Haçlılara karşı mücadele ettiği",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Anadolu&#x27;da kurulan, Osmanlı&#x27;ya en uzun direnen beyliklerden biridir.\n💡 İpucu: Anadolu birliğinin tamamlanmasında son engeldi.\" data-note=\"Karamanoğulları\" onclick=\"showVocabBubble(this, event)\">Karamanoğulları</span> Beyliği'nin Konya'da yönetimi ele geçirdiği"
+    }
   },
   {
     "id": 52018,
@@ -877,7 +1017,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 44. soruyu cevaplayınız."
   },
   {
     "id": 52019,
@@ -897,7 +1038,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 45. soruyu cevaplayınız."
   },
   {
     "id": 52020,
@@ -917,7 +1059,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 46. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"I. Murad Dönemi&#x27;nde 1371&#x27;de Osmanlı&#x27;nın Sırp kuvvetlerini yendiği savaştır.\n💡 İpucu: Balkanlar&#x27;daki Osmanlı ilerleyişini hızlandıran zaferlerden biridir.\" data-note=\"Çirmen Savaşı\" onclick=\"showVocabBubble(this, event)\">Çirmen Savaşı</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"1396&#x27;da Yıldırım Bayezid&#x27;in Haçlı ordusunu yenilgiye uğrattığı savaştır.\n💡 İpucu: Bu zafer Osmanlı&#x27;nın Balkanlar&#x27;daki üstünlüğünü pekiştirmiştir.\" data-note=\"Niğbolu Muharebesi\" onclick=\"showVocabBubble(this, event)\">Niğbolu</span> Savaşı"
+    }
   },
   {
     "id": 52021,
@@ -937,7 +1084,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 47. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "C": "Anadolu ve Rumeli'de sistemli bir göç ve <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;nın fethettiği Balkan topraklarına Anadolu&#x27;dan **konargöçer Türkmen aileleri** yerleştirerek bölgeyi hem Türkleştirme hem de güvenli hale getirme projesidir; tıpkı bir oyun şirketinin yeni sunucuya **yerleşimci oyuncular** gönderip haritayı sahiplenmesi gibi.\n💡 İpucu: **&quot;Konargöçer Türkmen aileleri&quot;** + **&quot;Balkanlar&quot;** + **&quot;Türkleşme ve güvenlik&quot;** üçlüsü; şıklarda &#x27;sürgün&#x27; veya &#x27;devşirme&#x27; ile karıştırma — iskân **gönüllü/teşvikli yerleştirme**dir.\" data-note=\"İskân Politikası\" onclick=\"showVocabBubble(this, event)\">iskân politikası</span> izlemesi",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Tımar ile hazineden para harcanmadan atlı ordu beslendi; Devşirme ile Yeniçeriler yetiştirildi; Divan-ı Hümayun en yüksek karar organıydı.\n💡 İpucu: Para harcamadan atlı sipahi yetiştirme = **Tımar**. Hristiyan çocukları yetiştirip asker/sadrazam yapma = **Devşirme**. Bakanlar kurulu = **Divan-ı Hümayun**.\" data-note=\"Osmanlı Kurumları (Tımar, Devşirme, Divan-ı Hümayun)\" onclick=\"showVocabBubble(this, event)\">Timar sistemi</span> sayesinde yerel beylerin güçlenmesini önlemesi",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Tımar ile hazineden para harcanmadan atlı ordu beslendi; Devşirme ile Yeniçeriler yetiştirildi; Divan-ı Hümayun en yüksek karar organıydı.\n💡 İpucu: Para harcamadan atlı sipahi yetiştirme = **Tımar**. Hristiyan çocukları yetiştirip asker/sadrazam yapma = **Devşirme**. Bakanlar kurulu = **Divan-ı Hümayun**.\" data-note=\"Osmanlı Kurumları (Tımar, Devşirme, Divan-ı Hümayun)\" onclick=\"showVocabBubble(this, event)\">Devşirme</span> usulüyle padişaha bağlı <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;da padişaha bağlı, maaşlı merkez ordusudur.\n💡 İpucu: Yeniçeriler bu ordunun en bilinen koludur.\" data-note=\"Kapıkulu\" onclick=\"showVocabBubble(this, event)\">kapıkulu</span> ocaklarını kurması",
+      "B": "Türkmen aşiretlerinin <span class=\"vocab-word concept-word\" data-tr=\"Hayvan sürülerine otlak ve su bulmak için sürekli yer değiştiren, yerleşik olmayan yaşam biçimidir.\n💡 İpucu: Orta Asya&#x27;nın sert iklimi ve hayvancılıkla geçim bu yaşamı doğurmuştur.\" data-note=\"Konargöçer yaşam\" onclick=\"showVocabBubble(this, event)\">konargöçer</span> faaliyetlerini desteklemesi"
+    }
   },
   {
     "id": 52022,
@@ -957,7 +1111,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 48. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"1396&#x27;da Yıldırım Bayezid&#x27;in Haçlı ordusunu yenilgiye uğrattığı savaştır.\n💡 İpucu: Bu zafer Osmanlı&#x27;nın Balkanlar&#x27;daki üstünlüğünü pekiştirmiştir.\" data-note=\"Niğbolu Muharebesi\" onclick=\"showVocabBubble(this, event)\">Niğbolu</span> Savaşı",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"I. Murad Dönemi&#x27;nde 1371&#x27;de Osmanlı&#x27;nın Sırp kuvvetlerini yendiği savaştır.\n💡 İpucu: Balkanlar&#x27;daki Osmanlı ilerleyişini hızlandıran zaferlerden biridir.\" data-note=\"Çirmen Savaşı\" onclick=\"showVocabBubble(this, event)\">Çirmen Savaşı</span>"
+    }
   },
   {
     "id": 52023,
@@ -977,7 +1136,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 49. soruyu cevaplayınız."
   },
   {
     "id": 52024,
@@ -997,7 +1157,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 50. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;da şehzadelerin yönetici olarak görev yaptığı idari birim.\n💡 İpucu: Şehzadeler burada devlet tecrübesi kazanırdı.\" data-note=\"Sancak\" onclick=\"showVocabBubble(this, event)\">Sancak</span>"
+    }
   },
   {
     "id": 52025,
@@ -1017,7 +1181,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 51. soruyu cevaplayınız."
   },
   {
     "id": 52026,
@@ -1037,7 +1202,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 52. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"**Nil Nehri** çevresinde kurulan Mısır Medeniyeti; **Nom** adlı şehir devletleri, **Firavun** tanrı-kralları, **hieroglif** yazısı, **papirüs**, **mumyalama** sayesinde gelişen tıp/anatomi ve **güneş takvimi** ile özgün bir uygarlıktır. Nil&#x27;in düzenli taşması onlara hem tarım hem takvim hem de &#x27;ölümden sonra yaşam&#x27; inancını (mumya) getirdi.\n💡 İpucu: &#x27;Nil + Nom + Firavun + hieroglif + papirüs + mumya + güneş takvimi&#x27; yedi haneli Mısır şifresidir; &#x27;Nom&#x27; kelimesi Mısır&#x27;ı diğerlerinden ayırır.\" data-note=\"Mısır Medeniyeti\" onclick=\"showVocabBubble(this, event)\">Mısır</span>'ın alınması"
+    }
   },
   {
     "id": 52027,
@@ -1057,7 +1226,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 53. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"**Barbaros Hayreddin Paşa&#x27;nın** Andrea Doria komutasındaki Haçlı donanmasını bozguna uğrattığı (1538) ve Akdeniz&#x27;i **kesin olarak Türk gölü** yapan büyük zafer; bugün hâlâ **Donanma Günü** olarak kutlanır.\n💡 İpucu: **&#x27;Preveze = Barbaros = Akdeniz Türk gölü&#x27;**; &#x27;kesin&#x27; + &#x27;Barbaros&#x27; kelimeleri bir aradaysa Preveze.\" data-note=\"Preveze Deniz Zaferi (1538)\" onclick=\"showVocabBubble(this, event)\">Preveze Deniz Savaşı</span>'nda Haçlı donanmasının mağlup edilmesi",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;da bir esnafın iş yerini açma ve o mesleği yapma hakkını gösteren belgedir.\n💡 İpucu: &quot;Gedik&quot; bir iş kolunda yer edinme hakkıdır; dükkân açma izni gibi düşünülebilir.\" data-note=\"Gedik\" onclick=\"showVocabBubble(this, event)\">Gedik</span> Ahmet Paşa komutasında Otranto'ya çıkarma yapılması",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Ege Denizi&#x27;nde, Anadolu&#x27;nun güneybatısında bulunan büyük bir adadır. Uşi Antlaşması&#x27;yla İtalya&#x27;ya bırakılan adalar arasındadır.\n💡 İpucu: Rodos, On İki Ada&#x27;nın en büyüğüdür; 1522&#x27;de Kanuni tarafından fethedilmişti.\" data-note=\"Rodos\" onclick=\"showVocabBubble(this, event)\">Rodos</span>'un fethiyle <span class=\"vocab-word concept-word\" data-tr=\"Ege Denizi&#x27;nde, Anadolu&#x27;nun güneybatısında bulunan büyük bir adadır. Uşi Antlaşması&#x27;yla İtalya&#x27;ya bırakılan adalar arasındadır.\n💡 İpucu: Rodos, On İki Ada&#x27;nın en büyüğüdür; 1522&#x27;de Kanuni tarafından fethedilmişti.\" data-note=\"Rodos\" onclick=\"showVocabBubble(this, event)\">Rodos</span> Şövalyelerinin bertaraf edilmesi"
+    }
   },
   {
     "id": 52028,
@@ -1077,7 +1252,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 54. soruyu cevaplayınız."
   },
   {
     "id": 52029,
@@ -1097,7 +1273,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 55. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"**Nil Nehri** çevresinde kurulan Mısır Medeniyeti; **Nom** adlı şehir devletleri, **Firavun** tanrı-kralları, **hieroglif** yazısı, **papirüs**, **mumyalama** sayesinde gelişen tıp/anatomi ve **güneş takvimi** ile özgün bir uygarlıktır. Nil&#x27;in düzenli taşması onlara hem tarım hem takvim hem de &#x27;ölümden sonra yaşam&#x27; inancını (mumya) getirdi.\n💡 İpucu: &#x27;Nil + Nom + Firavun + hieroglif + papirüs + mumya + güneş takvimi&#x27; yedi haneli Mısır şifresidir; &#x27;Nom&#x27; kelimesi Mısır&#x27;ı diğerlerinden ayırır.\" data-note=\"Mısır Medeniyeti\" onclick=\"showVocabBubble(this, event)\">Mısır</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Yunanistan sınırları içinde kalan, yoğun Türk nüfusu barındıran bölge.\n💡 İpucu: Türk azınlığın hakları iki ülke arasında sorun oluşturur.\" data-note=\"Batı Trakya\" onclick=\"showVocabBubble(this, event)\">Batı Trakya</span>",
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı hâkimiyetinden çıkınca Karadeniz ve Boğazlar&#x27;ı Rus tehdidine açan yarımadadır.\n💡 İpucu: 1774 Küçük Kaynarca ile bağımsız hâle gelmiştir.\" data-note=\"Kırım\" onclick=\"showVocabBubble(this, event)\">Kırım</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Balkanlar&#x27;da farklı millet ve dinlerin bir arada yaşadığı, Osmanlı&#x27;nın son döneminde önemli bir bölgedir.\n💡 İpucu: Mustafa Kemal&#x27;in doğup büyüdüğü bölge olarak bilinir.\" data-note=\"Makedonya\" onclick=\"showVocabBubble(this, event)\">Makedonya</span>"
+    }
   },
   {
     "id": 52030,
@@ -1117,7 +1300,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 56. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;da padişaha bağlı, maaşlı merkez ordusudur.\n💡 İpucu: Yeniçeriler bu ordunun en bilinen koludur.\" data-note=\"Kapıkulu\" onclick=\"showVocabBubble(this, event)\">Kapıkulu</span> Ocaklarına usulsüz ve gereğinden çok asker alınması"
+    }
   },
   {
     "id": 52031,
@@ -1137,7 +1324,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 57. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"**I. Murad** döneminde **Pençik ve Devşirme** sistemiyle Hristiyan çocukların eğitilip dönüştürüldüğü, padişaha bağlı, **üç ayda bir &#x27;Ulufe&#x27;** alan merkezî daimi ordudur; tıpkı devletin kendi bünyesinde yetiştirdiği **profesyonel özel kuvvetler** gibi.\n💡 İpucu: **&quot;I. Murad + Devşirme + Ulufe (3 ayda bir)&quot;** üçlüsü; Tımar/Cebelü ile ayırt et — Kapıkulu **maaşlı ve merkezî**, Tımar **toprak gelirli ve taşralı**dır.\" data-note=\"Kapıkulu Ocakları ve Yeniçeriler\" onclick=\"showVocabBubble(this, event)\">Yeniçeri</span> Ocağının kaldırılması",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Sultan Abdülmecid&#x27;in 1839&#x27;da Mustafa Reşit Paşa&#x27;ya okuttuğu bu ferman, padişahın **kendi gücünün üstünde kanun** olduğunu ilk kez kabul ettiği &#x27;demokrasiye ilk adım&#x27; belgesidir; tıpkı bir kralın &#x27;artık ben de kurallara uyacağım&#x27; demesi gibi.\n💡 İpucu: **Gülhane Hatt-ı Hümayunu = 1839 = Abdülmecid + Mustafa Reşit Paşa**. Ayrıt edici: **Meclis YOK** (sadece ferman), &#x27;kanun üstünlüğü ilk kez&#x27;.\" data-note=\"Tanzimat Fermanı (Gülhane Hatt-ı Hümayunu - 1839)\" onclick=\"showVocabBubble(this, event)\">Tanzimat Fermanı</span>'nın ilan edilmesi",
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"1833&#x27;te Osmanlı ile Rusya arasında imzalanan savunma antlaşmasıdır.\n💡 İpucu: Rusya&#x27;ya Boğazlar üzerinde söz hakkı vermesiyle tartışılmıştır.\" data-note=\"Hünkar İskelesi Antlaşması\" onclick=\"showVocabBubble(this, event)\">Hünkar İskelesi Antlaşması</span>'nın imzalanması",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"1807&#x27;de Nizam-ı Cedit yeniliklerine karşı çıkan ayaklanmadır.\n💡 İpucu: III. Selim&#x27;in tahttan indirilmesine yol açmıştır.\" data-note=\"Kabakçı Mustafa İsyanı\" onclick=\"showVocabBubble(this, event)\">Kabakçı Mustafa İsyanı</span>'nın bastırılması"
+    }
   },
   {
     "id": 52032,
@@ -1157,7 +1351,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 58. soruyu cevaplayınız."
   },
   {
     "id": 52033,
@@ -1177,7 +1372,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 59. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Tımar ile hazineden para harcanmadan atlı ordu beslendi; Devşirme ile Yeniçeriler yetiştirildi; Divan-ı Hümayun en yüksek karar organıydı.\n💡 İpucu: Para harcamadan atlı sipahi yetiştirme = **Tımar**. Hristiyan çocukları yetiştirip asker/sadrazam yapma = **Devşirme**. Bakanlar kurulu = **Divan-ı Hümayun**.\" data-note=\"Osmanlı Kurumları (Tımar, Devşirme, Divan-ı Hümayun)\" onclick=\"showVocabBubble(this, event)\">Divan-ı Hümayun</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;da halk tarafından seçilen üyelerden oluşan yasama meclisidir.\n💡 İpucu: 1909 değişiklikleriyle hükûmete karşı güvenoyu yetkisi kazanmıştır.\" data-note=\"Meclis-i Mebusan\" onclick=\"showVocabBubble(this, event)\">Meclis-i Mebusan</span>"
+    }
   },
   {
     "id": 52034,
@@ -1197,7 +1397,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 60. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Sultan Abdülmecid&#x27;in 1839&#x27;da Mustafa Reşit Paşa&#x27;ya okuttuğu bu ferman, padişahın **kendi gücünün üstünde kanun** olduğunu ilk kez kabul ettiği &#x27;demokrasiye ilk adım&#x27; belgesidir; tıpkı bir kralın &#x27;artık ben de kurallara uyacağım&#x27; demesi gibi.\n💡 İpucu: **Gülhane Hatt-ı Hümayunu = 1839 = Abdülmecid + Mustafa Reşit Paşa**. Ayrıt edici: **Meclis YOK** (sadece ferman), &#x27;kanun üstünlüğü ilk kez&#x27;.\" data-note=\"Tanzimat Fermanı (Gülhane Hatt-ı Hümayunu - 1839)\" onclick=\"showVocabBubble(this, event)\">Tanzimat Fermanı</span>'nın ilan edilmesiyle ülkede yeni siyasi partiler kurulmuştur.",
+      "D": "Birinci <span class=\"vocab-word concept-word\" data-tr=\"1876&#x27;da II. Abdülhamid&#x27;in ilan ettiği **ilk yazılı anayasa**; halk ilk kez sandıkla yönetime katıldı, Meclis-i Mebusan (seçilen) + Meclis-i Ayan (atanan) iki kanatlı bir parlamento kuruldu.\n💡 İpucu: **1876 = Kanun-ı Esasî = I. Meşrutiyet = II. Abdülhamid**. Kodlama: **&#x27;İlk anayasa + ilk meclis&#x27;** — Mebusan seçilir, Ayan atanır.\" data-note=\"Kanun-ı Esasî ve I. Meşrutiyet (1876)\" onclick=\"showVocabBubble(this, event)\">Meşrutiyet</span>'in ilan edilmesiyle anayasalı ve parlamentolu rejime geçilmiştir.",
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"1808&#x27;de padişah ile ayanlar arasında imzalanan yetki paylaşımı belgesidir.\n💡 İpucu: Padişahın yetkilerini ilk kez sınırlayan belge sayılır.\" data-note=\"Sened-i İttifak\" onclick=\"showVocabBubble(this, event)\">Sened-i İttifak</span>'ın imzalanmasıyla ayanlara birtakım hak ve imtiyazlar verilmiştir.",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"1856&#x27;da ilan edilen, gayrimüslimlere geniş haklar tanıyan Osmanlı fermanıdır.\n💡 İpucu: &#x27;Islahat&#x27; iyileştirme demektir; azınlık haklarını genişleten düzenlemedir.\" data-note=\"Islahat Fermanı\" onclick=\"showVocabBubble(this, event)\">Islahat Fermanı</span>'nın ilan edilmesiyle gayrimüslimlere verilen haklar genişletilmiştir."
+    }
   },
   {
     "id": 52035,
@@ -1217,7 +1424,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 61. soruyu cevaplayınız."
   },
   {
     "id": 52036,
@@ -1237,7 +1445,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 62. soruyu cevaplayınız."
   },
   {
     "id": 52037,
@@ -1257,7 +1466,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 63. soruyu cevaplayınız."
   },
   {
     "id": 52038,
@@ -1277,7 +1487,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "Osmanlı Devleti'nin <span class=\"vocab-word concept-word\" data-tr=\"1914-1918 arasında yaşanan büyük küresel savaş.\n💡 İpucu: Osmanlı Devleti&#x27;nin sonunu hazırlayan süreçtir.\" data-note=\"Birinci Dünya Savaşı\" onclick=\"showVocabBubble(this, event)\">Birinci Dünya Savaşı</span>'na katılması",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"1912-1913&#x27;te Osmanlı ile Balkan devletleri arasında yaşanan savaşlardır.\n💡 İpucu: Balkan devletlerinin Osmanlı&#x27;ya karşı birleşmesiyle başlamıştır.\" data-note=\"Balkan Savaşları\" onclick=\"showVocabBubble(this, event)\">Balkan Savaşları</span> sırasındaki deniz muharebeleri",
+      "D": "İtalyanların <span class=\"vocab-word concept-word\" data-tr=\"Ege Denizi&#x27;nin güneydoğusunda, Anadolu kıyılarına yakın adalar grubudur. Uşi Antlaşması&#x27;yla geçici olarak İtalya&#x27;ya bırakılmış, 1947&#x27;de Yunanistan&#x27;a devredilmiştir.\n💡 İpucu: Adaların sayısı adından gelir; &#x27;geçici&#x27; bırakılması Osmanlı&#x27;nın geri almayı umduğunu gösterir.\" data-note=\"On İki Ada\" onclick=\"showVocabBubble(this, event)\">On İki Ada</span> ve Çanakkale Boğazı'ndaki faaliyetleri"
+    }
   },
   {
     "id": 52039,
@@ -1297,7 +1512,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 65. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Ege Denizi&#x27;nin güneydoğusunda, Anadolu kıyılarına yakın adalar grubudur. Uşi Antlaşması&#x27;yla geçici olarak İtalya&#x27;ya bırakılmış, 1947&#x27;de Yunanistan&#x27;a devredilmiştir.\n💡 İpucu: Adaların sayısı adından gelir; &#x27;geçici&#x27; bırakılması Osmanlı&#x27;nın geri almayı umduğunu gösterir.\" data-note=\"On İki Ada\" onclick=\"showVocabBubble(this, event)\">On İki Ada</span>'nın Yunanistan'a verilmesi",
+      "E": "Rusya'ya karşı <span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı&#x27;nda Osmanlı&#x27;nın Kafkas cephesinde Ruslara karşı giriştiği ve ağır kayıplarla sonuçlanan harekâttır.\n💡 İpucu: Kış şartlarında Kafkas cephesinde yaşanan bu harekât büyük kayıpla anılır.\" data-note=\"Sarıkamış Harekâtı\" onclick=\"showVocabBubble(this, event)\">Sarıkamış Harekâtı</span>'nın düzenlenmesi"
+    }
   },
   {
     "id": 52040,
@@ -1317,7 +1537,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 66. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı sonrasında 1919&#x27;da Paris&#x27;te toplanan ve barış antlaşmalarının koşullarını belirleyen konferanstır.\n💡 İpucu: Adından da anlaşılacağı gibi Paris&#x27;te yapılan ve barış koşullarını görüşen bir toplantıdır.\" data-note=\"Paris Barış Konferansı\" onclick=\"showVocabBubble(this, event)\">Paris Barış Konferansı</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı sonrası İtilaf Devletlerinin Osmanlı topraklarını paylaşma kararlarını görüştüğü 1920 konferansıdır.\n💡 İpucu: İtalya&#x27;nın San Remo kentinde yapıldı; Sevr Antlaşması&#x27;nın temelini attı.\" data-note=\"San Remo Konferansı\" onclick=\"showVocabBubble(this, event)\">San Remo Konferansı</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı sonunda Osmanlı Devleti&#x27;ne imzalatılmak istenen, ağır şartlar içeren ve Türk milleti tarafından kabul edilmeyen antlaşmadır. Osmanlı Mebusan Meclisi&#x27;nde onaylanmadığı için hukuken geçersizdir.\n💡 İpucu: &#x27;Hukuken geçersiz antlaşma&#x27; sorusu geldiğinde Sevr&#x27;i düşün.\" data-note=\"Sevr Antlaşması\" onclick=\"showVocabBubble(this, event)\">Sevr Antlaşması</span>"
+    }
   },
   {
     "id": 52041,
@@ -1337,7 +1563,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 67. soruyu cevaplayınız."
   },
   {
     "id": 52042,
@@ -1357,7 +1584,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 68. soruyu cevaplayınız."
   },
   {
     "id": 52043,
@@ -1377,7 +1605,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 69. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Amasya Genelgesi ile amaç ve yöntem belirlendi; Erzurum&#x27;da manda ilk kez reddedildi; Sivas&#x27;ta tüm cemiyetler birleştirildi.\n💡 İpucu: Kurtuluş Savaşı&#x27;nın amacı, gerekçesi ve yöntemi = **Amasya Genelgesi**. Toplanış bölgesel, kararlar ulusal = **Erzurum Kongresi**. Manda kesin reddedildi ve tüm cemiyetler tek çatı oldu = **Sivas Kongresi**.\" data-note=\"Millî Mücadele Genelge ve Kongreleri\" onclick=\"showVocabBubble(this, event)\">Sivas Kongresi</span>'nin toplanması"
+    }
   },
   {
     "id": 52044,
@@ -1397,7 +1629,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 70. soruyu cevaplayınız."
   },
   {
     "id": 52045,
@@ -1417,7 +1650,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 71. soruyu cevaplayınız."
   },
   {
     "id": 52046,
@@ -1437,7 +1671,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 72. soruyu cevaplayınız."
   },
   {
     "id": 52047,
@@ -1457,7 +1692,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 73. soruyu cevaplayınız."
   },
   {
     "id": 52048,
@@ -1477,7 +1713,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 74. soruyu cevaplayınız."
   },
   {
     "id": 52049,
@@ -1497,7 +1734,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 75. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı sonunda Osmanlı Devleti&#x27;ne imzalatılmak istenen, ağır şartlar içeren ve Türk milleti tarafından kabul edilmeyen antlaşmadır. Osmanlı Mebusan Meclisi&#x27;nde onaylanmadığı için hukuken geçersizdir.\n💡 İpucu: &#x27;Hukuken geçersiz antlaşma&#x27; sorusu geldiğinde Sevr&#x27;i düşün.\" data-note=\"Sevr Antlaşması\" onclick=\"showVocabBubble(this, event)\">Sevr Antlaşması</span>'nın imzalanması"
+    }
   },
   {
     "id": 52050,
@@ -1517,7 +1758,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 76. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"1918&#x27;de Osmanlı Devleti ile İtilaf Devletleri arasında imzalanan ateşkes antlaşması.\n💡 İpucu: İşgallerin hukuki dayanağı olan 7. maddeyi içerir.\" data-note=\"Mondros Ateşkes Antlaşması\" onclick=\"showVocabBubble(this, event)\">Mondros</span> Mütarekesi sonrasında işgallerin başlaması",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı sonunda Osmanlı Devleti&#x27;ne imzalatılmak istenen, ağır şartlar içeren ve Türk milleti tarafından kabul edilmeyen antlaşmadır. Osmanlı Mebusan Meclisi&#x27;nde onaylanmadığı için hukuken geçersizdir.\n💡 İpucu: &#x27;Hukuken geçersiz antlaşma&#x27; sorusu geldiğinde Sevr&#x27;i düşün.\" data-note=\"Sevr Antlaşması\" onclick=\"showVocabBubble(this, event)\">Sevr Antlaşması</span>'nın imzalanması",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Son Osmanlı Mebusan Meclisi&#x27;nde Millî Mücadele yanlılarının oluşturduğu gruptur; I. TBMM grupları arasında yer almaz.\n💡 İpucu: Meclis-i Mebusan&#x27;da kuruldu, TBMM&#x27;de değil.\" data-note=\"Felah-ı Vatan\" onclick=\"showVocabBubble(this, event)\">Felah-ı Vatan</span> Grubunun oluşturulması"
+    }
   },
   {
     "id": 52051,
@@ -1537,7 +1784,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 77. soruyu cevaplayınız."
   },
   {
     "id": 52052,
@@ -1557,7 +1805,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 78. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Birinci Dünya Savaşı&#x27;nda Almanya ve müttefiklerine karşı birlikte savaşan devletler grubudur; başlıca İngiltere, Fransa ve Rusya&#x27;dan oluşur.\n💡 İpucu: &#x27;İtilaf&#x27; kelimesi &#x27;anlaşma&#x27; anlamına gelir; bu grup savaşta anlaşarak bir araya gelmiştir.\" data-note=\"İtilaf Devletleri\" onclick=\"showVocabBubble(this, event)\">İtilaf Devletleri</span> kuvvetlerinin İstanbul ve Boğazları boşaltması"
+    }
   },
   {
     "id": 52053,
@@ -1577,7 +1829,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 79. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Son Osmanlı Mebusan Meclisi&#x27;nde Millî Mücadele yanlılarının oluşturduğu gruptur; I. TBMM grupları arasında yer almaz.\n💡 İpucu: Meclis-i Mebusan&#x27;da kuruldu, TBMM&#x27;de değil.\" data-note=\"Felah-ı Vatan\" onclick=\"showVocabBubble(this, event)\">Felah-ı Vatan</span> Grubunun kurulmasını"
+    }
   },
   {
     "id": 52054,
@@ -1597,7 +1853,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 80. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Ege Denizi&#x27;ndeki, Türkiye ile Yunanistan arasında egemenlik tartışmalarına konu olan adalar.\n💡 İpucu: Silahlandırılmaları iki ülke arasında sorun oluşturur.\" data-note=\"Ege adaları\" onclick=\"showVocabBubble(this, event)\">Ege Adaları</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Irak&#x27;ın kuzeyinde, petrol bakımından zengin şehir.\n💡 İpucu: Mondros sonrası ilk işgal edilen yerlerdendir.\" data-note=\"Musul\" onclick=\"showVocabBubble(this, event)\">Musul</span> ve Kerkük"
+    }
   },
   {
     "id": 52055,
@@ -1617,7 +1878,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 81. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"ABD&#x27;li General Harbord&#x27;un Anadolu&#x27;daki incelemeleri sonucu hazırladığı, Millî Mücadele&#x27;nin haklılığını ortaya koyan rapordur.\n💡 İpucu: Amerikalı bir generalin kaleminden çıkmıştır.\" data-note=\"General Harbord Raporu\" onclick=\"showVocabBubble(this, event)\">General Harbord Raporu</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"ABD Başkanı Wilson&#x27;un 1918&#x27;de açıkladığı, uluslararası barışı ve self-determinasyonu öngören on iki maddelik ilkelerdir.\n💡 İpucu: ABD Başkanı Wilson&#x27;un adını taşır; savaş sonrası barışın temel ilkelerini belirleyen maddelerdir.\" data-note=\"Wilson İlkeleri\" onclick=\"showVocabBubble(this, event)\">Wilson İlkeleri</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"ABD&#x27;li Amiral Bristol&#x27;un Batı Anadolu&#x27;daki gözlemlerine dayanan, Türklerin haklılığını belgeleyen rapordur.\n💡 İpucu: İzmir ve Batı Anadolu gözlemlerine dayanır.\" data-note=\"Amiral Bristol Raporu\" onclick=\"showVocabBubble(this, event)\">Amiral Bristol Raporu</span>"
+    }
   },
   {
     "id": 52056,
@@ -1637,7 +1904,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 82. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"**Afyon Dumlupınar&#x27;da** Yunan ordusunun kesin hezimete uğratıldığı, Batı Anadolu&#x27;nun işgalden kurtarıldığı ve **Mudanya Ateşkesi → Lozan** yolunu açan taarruz zaferi; Mustafa Kemal&#x27;in **&#x27;Ordular, ilk hedefiniz Akdeniz&#x27;dir, ileri!&#x27;** emri bu harekâtın simgesidir.\n💡 İpucu: **&#x27;Dumlupınar&#x27; + &#x27;Başkomutanlık&#x27; + &#x27;Akdeniz&#x27;e ileri emri&#x27; = Büyük Taarruz (1922)**; Mudanya ve Lozan&#x27;ın kapısını açan zaferdir.\" data-note=\"Büyük Taarruz ve Başkomutanlık Meydan Muharebesi (1922)\" onclick=\"showVocabBubble(this, event)\">Büyük Taarruz</span>'da Türk kuvvetlerinin elde ettiği başarıdan",
+      "D": "Halkın, <span class=\"vocab-word concept-word\" data-tr=\"Sakarya Meydan Muharebesi öncesinde, ordunun ihtiyaçlarını karşılamak için halktan mal, para ve hizmet toplanmasını düzenleyen emirlerdir. 7-8 Ağustos 1921&#x27;de yayımlanmıştır.\n💡 İpucu: &#x27;Tekalif&#x27; yükümlülük demektir; amaç ordu ihtiyaçlarını halk desteğiyle karşılamaktır.\" data-note=\"Tekalif-i Millîye Emirleri\" onclick=\"showVocabBubble(this, event)\">Tekalif-i Milliye</span> Emirleri'ne uygun davrandığından"
+    }
   },
   {
     "id": 52057,
@@ -1657,7 +1929,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 83. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"1914-1918 arasında yaşanan büyük küresel savaş.\n💡 İpucu: Osmanlı Devleti&#x27;nin sonunu hazırlayan süreçtir.\" data-note=\"Birinci Dünya Savaşı\" onclick=\"showVocabBubble(this, event)\">Birinci Dünya Savaşı</span> sırasında tarafsız kalmış olması",
+      "C": "Daha önce <span class=\"vocab-word concept-word\" data-tr=\"Bir devletin yabancı devletlere ticari ve hukuki ayrıcalıklar tanıdığı antlaşmalar.\n💡 İpucu: Osmanlı ekonomisini zamanla zayıflatmıştır.\" data-note=\"Kapitülasyon\" onclick=\"showVocabBubble(this, event)\">kapitülasyonlardan</span> yararlanmamış olması"
+    }
   },
   {
     "id": 52058,
@@ -1677,7 +1954,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 84. soruyu cevaplayınız."
   },
   {
     "id": 52059,
@@ -1697,7 +1975,15 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 85. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Cumhuriyetçilik</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Laiklik</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Halkçılık</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Devletçilik</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Zamanla **eskiyen ve işlevini yitiren kurumların yerine çağdaş, dinamik ve ileri kurumların** getirilmesini ilke edinen anlayıştır. Tıpkı bir **yazılım güncellemesi** gibi, toplumun da çağın gerisinde kalan kurumlarını yenileyip modernleşmesini savunur.\n💡 İpucu: &#x27;Eskiyeniyle değiştir&#x27; → Köklü yenilik, modernleşme, çağdaş kurum. &#x27;Devrimcilik&#x27; ile eş anlamlı; &#x27;eski kurumların kaldırılması&#x27; ifadesi bu ilkeyi ele verir.\" data-note=\"İnkılapçılık İlkesi\" onclick=\"showVocabBubble(this, event)\">İnkılapçılık</span>"
+    }
   },
   {
     "id": 52060,
@@ -1717,7 +2003,15 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 86. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Devletçilik</span> - <span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Laiklik</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Laiklik</span> - <span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Milliyetçilik</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Zamanla **eskiyen ve işlevini yitiren kurumların yerine çağdaş, dinamik ve ileri kurumların** getirilmesini ilke edinen anlayıştır. Tıpkı bir **yazılım güncellemesi** gibi, toplumun da çağın gerisinde kalan kurumlarını yenileyip modernleşmesini savunur.\n💡 İpucu: &#x27;Eskiyeniyle değiştir&#x27; → Köklü yenilik, modernleşme, çağdaş kurum. &#x27;Devrimcilik&#x27; ile eş anlamlı; &#x27;eski kurumların kaldırılması&#x27; ifadesi bu ilkeyi ele verir.\" data-note=\"İnkılapçılık İlkesi\" onclick=\"showVocabBubble(this, event)\">İnkılapçılık</span> - <span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Halkçılık</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Halkçılık</span> - <span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Cumhuriyetçilik</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Cumhuriyetçilik</span> - <span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Devletçilik</span>"
+    }
   },
   {
     "id": 52061,
@@ -1737,7 +2031,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 87. soruyu cevaplayınız."
   },
   {
     "id": 52062,
@@ -1757,7 +2052,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 88. soruyu cevaplayınız."
   },
   {
     "id": 52063,
@@ -1777,6 +2073,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarihsel bilgiye</span> göre 89. soruyu cevaplayınız.",
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı toplumu **ırk veya dil** esasına göre değil, **din ve mezhep** aidiyetine göre cemaatlere (Müslümanlar, Ortodoks, Ermeni, Yahudi) ayrılarak yönetilirdi; bu hoşgörü sistemi her cemaate kendi dini ve hukuki işlerinde özerklik tanırdı.\n💡 İpucu: **&quot;Din/mezhep esası&quot;** → Millet Sistemi. &quot;Irk/dil esası&quot; şıkkı tuzaktır, Osmanlı&#x27;da millet = din demektir.\" data-note=\"Osmanlı Millet Sistemi\" onclick=\"showVocabBubble(this, event)\">Millet</span> Mekteplerinin kurulması"
+    }
   }
 ]

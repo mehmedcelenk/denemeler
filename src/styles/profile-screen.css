@@ -1,3 +1,10 @@
+body.setup-required-active .bottom-navigation,
+body.setup-required-active #consoleMenuPopup,
+body.setup-required-active #unifiedDropdownMenu,
+body.setup-required-active .guest-study-status {
+  display: none !important;
+}
+
 /* Adanmış Profil Ekranı — Editoryal, Tek Sütunlu, Alt Bar Uyumlu */
 body.profile-active #welcomePortal,
 body.profile-active #bookletPagesContainer,

@@ -113,7 +113,7 @@ Son aktiviteleriniz kronolojik sırada listelenir: veri seti oluşturma, etiketl
 
 ## 3.1. Veri Seti Oluşturma
 
-### Yeni Veri Seti — 2 Adımlı Sihirbaz
+### Yeni Veri Seti — 2 Adımlı Kurulum
 
 Sol menüden "Veri Setleri" sayfasına gidin. Sağ üstteki "Yeni Veri Seti" butonuna tıklayın. İlk adımda modalite seçimi yapın: VISION (görüntü/video), AUDIO (ses), NLP (metin) veya MULTIMODAL (karma). İkinci adımda isim, açıklama, görünürlük (Public/Private), lisans (CC-BY-4.0, MIT, Apache-2.0 vb.) ve etiketler (tags, max 10) girin. Slug otomatik oluşturulur.
 

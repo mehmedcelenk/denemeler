@@ -1,4 +1,5 @@
 import { registerActions } from '../../app/actions.ts';
+import { cycleDockPosition, initDockPosition } from './dock-position.ts';
 import { showSiteQr } from './site-qr.ts';
 import {
   cycleAccentColor,
@@ -20,7 +21,9 @@ let initialized = false;
 export function initAppearance(): void {
   if (initialized) return;
   initialized = true;
+  initDockPosition();
   registerActions({
+    'cycle-dock-position': () => { cycleDockPosition(); },
     'reset-canvas-zoom': () => resetBookletCanvasZoom(),
     'zoom-out': () => zoomOut(),
     'zoom-in': () => zoomIn(),

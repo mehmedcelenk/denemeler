@@ -3,7 +3,7 @@ import type { RoomSnapshot } from '../../src/data/classroom.ts';
 export interface LoadParticipant {
   readonly userId: string;
   readonly connectionId: string;
-  join(name: string, roomId?: string | null): Promise<RoomSnapshot>;
+  join(name: string, roomId?: string | null, connectionId?: string, asCreator?: boolean): Promise<RoomSnapshot>;
   rpc(name: string, args: object): Promise<unknown>;
 }
 
@@ -36,7 +36,13 @@ export async function signInPilotClients<T extends { signIn(): Promise<void> }>(
 export async function joinPilotRoom<T extends LoadParticipant>(clients: T[], name: string): Promise<{
   joined: RoomSnapshot[]; roomId: string; host: T;
 }> {
-  const results = await Promise.allSettled(clients.map(client => client.join(name)));
+  const [creator, ...others] = clients;
+  if (!creator) throw new Error('At least one participant is required.');
+  const firstResult = await Promise.allSettled([creator.join(name, null, creator.connectionId, true)]);
+  const restResults = firstResult[0].status === 'fulfilled'
+    ? await Promise.allSettled(others.map(client => client.join(name, firstResult[0].status === 'fulfilled' ? firstResult[0].value.roomId : null, client.connectionId, false)))
+    : await Promise.allSettled(others.map(client => client.join(name, null, client.connectionId, false)));
+  const results = [...firstResult, ...restResults];
   const joined = results.flatMap(result => result.status === 'fulfilled' ? [result.value] : []);
   const consistent = joined.length === clients.length && joined.length > 0
     && new Set(joined.map(s => s.roomId)).size === 1

@@ -68,7 +68,7 @@ test('guest: no identity or network writes; reload and browser reopen restore lo
   scheduleCloudSync(1);
   await syncCloudProgress();
   assert.equal(await saveCloudProgress(), false);
-  await assert.rejects(new RoomService(false).joinOrCreateRoom('12-A'), /oturum açın/);
+  await assert.rejects(new RoomService(false).joinRoom({ name: '12-A' }), /oturum açın/);
   await tick();
   assert.equal(networkCalls, 0);
   for (const reopenBrowser of [false, true]) {
@@ -271,7 +271,7 @@ test('pending debounce, immutable in-flight POST, and queued save cannot cross s
 
 test('room recording rejects guest answers even with an old service connection', () => withClassroom(async fixture => {
   const service = new RoomService(false);
-  await service.joinOrCreateRoom('12-A');
+  await service.joinRoom({ name: '12-A' });
   try {
     enterGuestMode();
     service.logStudentAnswer(969, true);

@@ -181,3 +181,8 @@
   flex-direction: column;
   gap: 20px;
 }
+
+.welcome-auth-tabs[hidden],
+.welcome-auth-toggle-btn[hidden] { display: none !important; }
+
+.welcome-auth-lead.is-success { color: #16803c; }

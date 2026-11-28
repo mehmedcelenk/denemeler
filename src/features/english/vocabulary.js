@@ -164,52 +164,43 @@ export function showVocabBubble(el, event) {
   bubble.innerHTML = mainContent + subContent;
   document.body.appendChild(bubble);
 
-  const rect = el.getBoundingClientRect();
-  const scrollLeft = window.pageXOffset || document.documentElement.scrollLeft;
-  const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+  const positionBubble = () => {
+    const rect = el.getBoundingClientRect();
+    const card = el.closest('.booklet-question');
+    const bounds = card ? card.getBoundingClientRect() : document.documentElement.getBoundingClientRect();
+    const leftBound = Math.max(0, bounds.left);
+    const rightBound = Math.min(window.innerWidth, bounds.right);
+    bubble.style.maxWidth = `${Math.max(0, Math.min(380, rightBound - leftBound - 16))}px`;
+    const bubbleRect = bubble.getBoundingClientRect();
+    const below = rect.top < bubbleRect.height + 8 && window.innerHeight - rect.bottom > rect.top;
+    bubble.classList.toggle('bubble-below', below);
+    bubble.style.top = `${(below ? rect.bottom : rect.top) + window.scrollY}px`;
+    const center = rect.left + rect.width / 2;
+    const left = Math.max(leftBound + bubbleRect.width / 2 + 8,
+      Math.min(center, rightBound - bubbleRect.width / 2 - 8));
+    bubble.style.left = `${left + window.scrollX}px`;
+    bubble.style.setProperty('--arrow-left', `${Math.max(14, Math.min(bubbleRect.width - 14, center - left + bubbleRect.width / 2))}px`);
+  };
+  positionBubble();
 
-  let top = rect.top + scrollTop;
-  const targetCenterX = rect.left + scrollLeft + (rect.width / 2);
-
-  if (rect.top < 65) {
-    bubble.classList.add('bubble-below');
-    top = rect.bottom + scrollTop;
-  }
-
-  bubble.style.top = top + 'px';
-
-  // Kapsayıcı (Soru kartı veya sayfa sütunu) sınırlarına göre genişliği sınırla
-  const questionCard = el.closest('.booklet-question');
-  const containerRect = questionCard ? questionCard.getBoundingClientRect() : document.body.getBoundingClientRect();
-  const containerLeft = containerRect.left + scrollLeft;
-  const containerRight = containerRect.right + scrollLeft;
-  const maxAllowedWidth = Math.min(380, Math.max(220, containerRect.width - 16));
-  bubble.style.maxWidth = `${maxAllowedWidth}px`;
-
-  const bubbleRect = bubble.getBoundingClientRect();
-  const halfWidth = bubbleRect.width / 2;
-
-  // Balon merkezini hedefin üstüne koy, ancak kart sınırlarında kenetle
-  let adjustedLeft = targetCenterX;
-  const minLeft = containerLeft + halfWidth + 8;
-  const maxLeft = containerRight - halfWidth - 8;
-
-  if (adjustedLeft < minLeft) {
-    adjustedLeft = minLeft;
-  } else if (adjustedLeft > maxLeft) {
-    adjustedLeft = maxLeft;
-  }
-  bubble.style.left = adjustedLeft + 'px';
-
-  // Sivri oku doğrudan tıklanan kelimenin merkezine kilitle
-  const arrowPos = Math.max(14, Math.min(bubbleRect.width - 14, targetCenterX - (adjustedLeft - halfWidth)));
-  bubble.style.setProperty('--arrow-left', `${arrowPos}px`);
+  bubble.querySelectorAll('.vocab-bubble-more').forEach((button) => {
+    button.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const tip = button.parentElement.querySelector('.vocab-bubble-tip');
+      tip.hidden = false;
+      button.setAttribute('aria-expanded', 'true');
+      button.hidden = true;
+      positionBubble();
+      clearTimeout(activeVocabTimeout);
+      activeVocabTimeout = setTimeout(closeBubble, 9000);
+    });
+  });
 
   // Kompakt dil bilgisi rozetleri için 3.5 saniye, uzun kavramlar için 9 saniye
   const isLongText = (trText.length + noteText.length) > 30;
   const timeoutMs = grammarLabels ? 3500 : (isLongText ? 9000 : 2800);
 
-  activeVocabTimeout = setTimeout(() => {
+  const closeBubble = () => {
     bubble.style.animation = 'vocabPopOut 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards';
     setTimeout(() => {
       bubble.remove();
@@ -218,7 +209,8 @@ export function showVocabBubble(el, event) {
         activeVocabWordEl = null;
       }
     }, 180);
-  }, timeoutMs);
+  };
+  activeVocabTimeout = setTimeout(closeBubble, timeoutMs);
 }
 
 if (typeof document !== 'undefined') {

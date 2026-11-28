@@ -44,6 +44,7 @@ body:not(.auth-gate-active) .bottom-navigation .btn-square-console,
   line-height: 1.15;
   font-weight: 700;
   cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease;
   transform: none !important;
   touch-action: manipulation;
 }
@@ -141,8 +142,8 @@ body:not(.welcome-active) .bottom-navigation .is-active-tab {
   transform: translateX(-50%) translateY(0) scale(1);
 }
 
-.bottom-navigation .top-room-pill {
-  display: none !important;
+body:not(.in-room-session) .bottom-navigation .top-room-pill .room-dot {
+  display: none;
 }
 
 .bottom-navigation .console-btn-icon-wrap {

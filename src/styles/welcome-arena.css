@@ -211,3 +211,20 @@ body.in-room-session .console-nav-room-panel {
     transition: none;
   }
 }
+
+.console-nav-status {
+  margin-left: auto;
+  font-size: 0.8em;
+  font-weight: 600;
+  opacity: 0.75;
+}
+
+.console-nav-teacher[aria-pressed="true"] {
+  color: var(--brand-accent);
+  background: rgba(125, 125, 125, 0.12);
+}
+
+.console-nav-teacher[aria-pressed="true"] .console-nav-status {
+  opacity: 1;
+}
+

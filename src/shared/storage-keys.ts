@@ -24,9 +24,11 @@ export const StorageKeys = {
   ELIMINATED_WRONG_CHOICES: 'aol_eliminated_wrong_choices',
   AUTH_SESSION: 'aol_auth_session',
   RESPONSIBLE_COURSES: 'aol_responsible_courses_v1',
+  ACCOUNT_ROLE: 'aol_account_role_v1',
   MASCOT_ID: 'aol_mascot_id_v1',
   MASCOT_POS: 'aol_mascot_pos_v1',
   STUDY_MODE: 'aol_study_mode_v1',
+  DOCK_POSITION: 'aol_dock_position_v1',
   PROGRESS_PREFIX: 'aol_progress_v1:',
   LEGACY_PROGRESS_OWNER: 'aol_legacy_progress_owner_v1',
   LEGACY_PROGRESS_COMPLETE: 'aol_legacy_progress_complete_v1',
@@ -45,7 +47,7 @@ export const progressKeys: ReadonlySet<StorageKey> = new Set([
   StorageKeys.STARRED_QUESTIONS, StorageKeys.REMATCH_QUESTIONS,
   StorageKeys.WATER_STREAK, StorageKeys.LAST_STREAK_DATE, StorageKeys.RESUME_STATE,
   StorageKeys.ELIMINATED_CHOICES, StorageKeys.ELIMINATED_WRONG_CHOICES,
-  StorageKeys.RESPONSIBLE_COURSES, StorageKeys.MASCOT_ID,
+  StorageKeys.RESPONSIBLE_COURSES, StorageKeys.MASCOT_ID, StorageKeys.ACCOUNT_ROLE,
 ]);
 
 export function progressStorageKey(key: StorageKey, owner: ProgressOwner): string {

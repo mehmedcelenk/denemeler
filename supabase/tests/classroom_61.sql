@@ -23,14 +23,14 @@ DECLARE s jsonb; r uuid; uid uuid; conn uuid; i integer; cursor_id bigint; last_
   host_conn constant uuid := '32000000-0000-0000-0000-000000000000';
 BEGIN
   PERFORM set_config('request.jwt.claim.sub',host::text,true);
-  s := public.join_or_create_room('Sınıf 61', host_conn, true, NULL);
+  s := public.create_room('Sınıf 61', host_conn, true);
   r := (s->>'roomId')::uuid;
   cursor_id := (s->'events'->-1->>'id')::bigint;
   FOR i IN 1..60 LOOP
     uid := ('31000000-0000-0000-0000-' || lpad(i::text,12,'0'))::uuid;
     conn := ('32000000-0000-0000-0000-' || lpad(i::text,12,'0'))::uuid;
     PERFORM set_config('request.jwt.claim.sub',uid::text,true);
-    s := public.join_or_create_room('sınıf 61',conn,true,NULL);
+    s := public.join_room(r,NULL,conn,true);
     IF (s->>'roomId')::uuid <> r OR (s->>'hostId')::uuid <> host
       OR jsonb_array_length(s->'members') <> 1 OR jsonb_array_length(s->'events') <> 0 THEN
       RAISE EXCEPTION 'Incorrect room/role/privacy for student %', i;

@@ -32,8 +32,15 @@ export interface RoomSnapshot {
   events: RoomEvent[];
 }
 
-export type SnapshotRpc = 'join_or_create_room' | 'update_room_member' | 'get_room_snapshot';
-export type ClassroomRpc = SnapshotRpc | 'leave_room' | 'publish_room_announcement' | 'close_classroom_room';
+export interface OpenRoom {
+  roomId: string;
+  roomName: string;
+  participantCount: number;
+  createdAt: number;
+}
+
+export type SnapshotRpc = 'create_room' | 'join_room' | 'resume_room' | 'update_room_member' | 'get_room_snapshot';
+export type ClassroomRpc = SnapshotRpc | 'list_open_rooms' | 'leave_room' | 'publish_room_announcement' | 'close_classroom_room';
 export interface ClassroomRequestOptions { signal?: AbortSignal; keepalive?: boolean }
 
 export class ClassroomError extends Error {
@@ -45,6 +52,8 @@ export class ClassroomError extends Error {
 
 const messages: Record<string, string> = {
   AUTH_REQUIRED: 'Odaya girmek için yeniden giriş yapın.',
+  ROOM_EXISTS: 'Bu adda açık bir oda zaten var. Katıl butonunu kullanın veya farklı bir ad yazın.',
+  ROOM_NOT_FOUND: 'Bu adda açık bir oda bulunamadı. Yeni kurmak için Kur butonunu kullanın.',
   ROOM_CLOSED: 'Bu oda sonlandırılmış. Yeni bir odaya giriş yapabilirsiniz.',
   CONNECTION_ACTIVE: 'Bu hesap başka bir sekmede veya cihazda odada. Önce oradan ayrılın.',
   CONNECTION_REPLACED: 'Sınıf bağlantınız başka bir oturumla değiştirilmiş. Yeniden katılın.',
@@ -73,6 +82,20 @@ function validEvent(value: unknown): value is RoomEvent {
   return record(value) && typeof value.id === 'string' && /^\d+$/.test(value.id)
     && typeof value.type === 'string' && eventTypes.includes(value.type)
     && typeof value.userId === 'string' && typeof value.name === 'string' && validTime(value.at);
+}
+
+function validOpenRoom(value: unknown): value is OpenRoom {
+  return record(value) && typeof value.roomId === 'string' && value.roomId !== ''
+    && typeof value.roomName === 'string' && value.roomName !== ''
+    && typeof value.participantCount === 'number' && Number.isSafeInteger(value.participantCount)
+    && value.participantCount >= 0 && validTime(value.createdAt);
+}
+
+export function parseOpenRooms(value: unknown): OpenRoom[] {
+  if (Array.isArray(value) && value.every(validOpenRoom)) {
+    return value;
+  }
+  throw new ClassroomError('INVALID_RESPONSE', 'Sınıf sunucusundan geçersiz oda listesi alındı.');
 }
 
 export function parseRoomSnapshot(value: unknown): RoomSnapshot {
@@ -141,4 +164,11 @@ export async function fetchRoomSnapshot(
   options: ClassroomRequestOptions = {},
 ): Promise<RoomSnapshot> {
   return parseRoomSnapshot(await classroomRpc(session, name, args, options));
+}
+
+export async function fetchOpenRooms(
+  session: AuthSession,
+  options: ClassroomRequestOptions = {},
+): Promise<OpenRoom[]> {
+  return parseOpenRooms(await classroomRpc(session, 'list_open_rooms', {}, options));
 }

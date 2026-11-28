@@ -1,6 +1,7 @@
 import type { RoomSnapshot } from '../../data/classroom.ts';
 import type { RoomState } from './types.ts';
 import type { PendingAnswers } from './session-store.ts';
+import { showRoomToast } from './toast.ts';
 
 export function emptyRoomState(): RoomState {
   return { roomId: null, roomName: '', userName: '', isHost: false, connection: 'idle',
@@ -28,6 +29,36 @@ export function snapshotToState(snapshot: RoomSnapshot, userId: string): RoomSta
   state.feedItems = snapshot.events.map(event => ({ id: event.id, type: event.type,
     studentId: event.userId, studentName: event.name, timestamp: event.at }));
   return state;
+}
+
+export function mergeSnapshotIntoState(
+  previous: RoomState,
+  snapshot: RoomSnapshot,
+  userId: string,
+  cursor: bigint,
+  announcementId: string,
+  storageFailed: boolean,
+  initial: boolean,
+): { state: RoomState; eventCursor: bigint; announcementId: string } {
+  const state = snapshotToState(snapshot, userId);
+  if (!initial && state.isHost) {
+    const combined = new Map([...previous.feedItems, ...state.feedItems].map(item => [item.id, item]));
+    state.feedItems = Array.from(combined.values()).slice(-100);
+  }
+  if (storageFailed) state.error = 'Cihazda kayıt yapılamadı. Bu sayfayı kapatmadan bağlantınızı kontrol edin.';
+  let nextCursor = cursor;
+  for (const event of snapshot.events) {
+    const id = BigInt(event.id);
+    if (!initial && id > nextCursor && state.isHost && event.userId !== snapshot.hostId) {
+      showRoomToast(roomEventLabels[event.type], event.name);
+    }
+    if (id > nextCursor) nextCursor = id;
+  }
+  const announcement = snapshot.announcement;
+  if (!initial && announcement && announcement.id !== announcementId && !state.isHost) {
+    showRoomToast('Öğretmen duyurusu', announcement.text);
+  }
+  return { state, eventCursor: nextCursor, announcementId: announcement?.id ?? '' };
 }
 
 /** Only acknowledge the revisions sent: a new click during an HTTP request stays pending. */

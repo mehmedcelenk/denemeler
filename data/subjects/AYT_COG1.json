@@ -97,7 +97,8 @@
     "sinav_adi": "AYT",
     "sekilli": true,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Aşağıdaki haritada bazı alanlar numaralandırılarak koyu renkle gösterilmiştir.\n\nBu alanların hangilerinde <span class=\"vocab-word concept-word\" data-tr=\"Volkanizma yer altı mağmasıyla oluşur; Karstik şekiller kalkerin erimesiyle; Falez dik kıyı uçurumu; Tombolo saplı adadır.\n💡 İpucu: Kalker/kireçtaşı erimesi ve mağara/obruk = **Karstik** (Akdeniz). Dalga aşındırmasıyla uçurum = **Falez** (Karadeniz/Akdeniz). Adayı karaya bağlayan dalga kumu = **Tombolo** (Sinop, Kapıdağ).\" data-note=\"Yer Şekilleri (Volkanizma, Falez, Karstik, Tombolo)\" onclick=\"showVocabBubble(this, event)\">kuraklık</span>, ekstrem bir doğa olayı olarak değerlendirilemez?"
   },
   {
     "id": 52069,
@@ -137,7 +138,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"**Tsunami** deniz tabanındaki şiddetli tektonik deprem/volkanizmayla oluşur (Büyük Okyanus ve Akdeniz kıyıları riskli); **selde** dere yatakları imara açılmamalı, doğal drenaj korunmalı; **deprem sonrası** elektrik, gaz ve su vanaları kapatılmalıdır.\n💡 İpucu: **Tsunami = deniz tabanı depremi**, **Sel = dere yatağı imarı**, **Deprem sonrası = vanaları kapat**. Üç önlemi karıştırma!\" data-note=\"Doğal Afetler (Tsunami, Sel, Deprem Önlemleri)\" onclick=\"showVocabBubble(this, event)\">Tsunami</span> oluşturabilmeleri"
+    }
   },
   {
     "id": 52071,
@@ -157,7 +161,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "B": "Mega <span class=\"vocab-word concept-word\" data-tr=\"**Tsunami** deniz tabanındaki şiddetli tektonik deprem/volkanizmayla oluşur (Büyük Okyanus ve Akdeniz kıyıları riskli); **selde** dere yatakları imara açılmamalı, doğal drenaj korunmalı; **deprem sonrası** elektrik, gaz ve su vanaları kapatılmalıdır.\n💡 İpucu: **Tsunami = deniz tabanı depremi**, **Sel = dere yatağı imarı**, **Deprem sonrası = vanaları kapat**. Üç önlemi karıştırma!\" data-note=\"Doğal Afetler (Tsunami, Sel, Deprem Önlemleri)\" onclick=\"showVocabBubble(this, event)\">tsunami</span> oluşumu"
+    }
   },
   {
     "id": 52072,

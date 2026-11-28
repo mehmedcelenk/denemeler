@@ -1,0 +1,150 @@
+import type { OpenRoom } from '../../data/classroom.ts';
+import { isAuthenticated, showAuthModal } from './auth-modal.ts';
+import {
+  ensureOnlineRoomModal,
+  getOnlineRoomInputValue,
+  renderOnlineRoomModal,
+  setOnlineRoomModalOpen,
+  type OnlineRoomRenderState,
+} from './online-room-view.ts';
+
+export interface OnlineRoomActions {
+  readonly listOpenRooms: () => Promise<OpenRoom[]>;
+  readonly onCreateRoom: (name: string) => Promise<void>;
+  readonly onJoinRoom: (target: { roomId?: string; name?: string }) => Promise<void>;
+}
+
+let controllerActions: OnlineRoomActions | null = null;
+let lastTrigger: HTMLElement | null = null;
+let listGeneration = 0;
+
+const modalState: OnlineRoomRenderState & {
+  loading: boolean;
+  listError: string;
+  actionError: string;
+  rooms: OpenRoom[];
+  pendingAction: 'create' | 'join' | null;
+} = {
+  loading: false,
+  listError: '',
+  actionError: '',
+  rooms: [],
+  pendingAction: null,
+};
+
+function render(): void {
+  renderOnlineRoomModal(modalState);
+}
+
+export function initOnlineRoomController(actions: OnlineRoomActions): void {
+  controllerActions = actions;
+  const modal = ensureOnlineRoomModal();
+  if (!modal) return;
+  const input = document.getElementById('onlineRoomNameInput');
+  input?.addEventListener('input', () => {
+    if (modalState.actionError) {
+      modalState.actionError = '';
+      render();
+    }
+  });
+  input?.addEventListener('keydown', event => {
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      void submitJoinByName();
+    }
+  });
+  modal.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      closeOnlineRoomModal();
+    }
+  });
+}
+
+export async function refreshOpenRooms(): Promise<void> {
+  if (!controllerActions) return;
+  const gen = ++listGeneration;
+  modalState.loading = true;
+  modalState.listError = '';
+  render();
+  try {
+    const rooms = await controllerActions.listOpenRooms();
+    if (gen !== listGeneration) return;
+    modalState.rooms = rooms;
+  } catch (error) {
+    if (gen !== listGeneration) return;
+    modalState.listError = error instanceof Error ? error.message : 'Odalar yüklenemedi.';
+  } finally {
+    if (gen === listGeneration) {
+      modalState.loading = false;
+      render();
+    }
+  }
+}
+
+export function openOnlineRoomModal(trigger?: HTMLElement | null): void {
+  if (!isAuthenticated()) {
+    showAuthModal('signin', 'Çevrim içi odaları görmek ve katılmak için giriş yap.');
+    return;
+  }
+  lastTrigger = trigger ?? (typeof document !== 'undefined' ? document.activeElement as HTMLElement | null : null);
+  modalState.actionError = '';
+  modalState.pendingAction = null;
+  setOnlineRoomModalOpen(true);
+  render();
+  void refreshOpenRooms();
+}
+
+export function closeOnlineRoomModal(): void {
+  listGeneration++;
+  modalState.pendingAction = null;
+  modalState.actionError = '';
+  setOnlineRoomModalOpen(false);
+  lastTrigger?.focus?.();
+  lastTrigger = null;
+}
+
+async function runRoomSubmit(mode: 'create' | 'join', task: () => Promise<void>): Promise<void> {
+  if (!controllerActions || modalState.pendingAction) return;
+  modalState.pendingAction = mode;
+  modalState.actionError = '';
+  render();
+  try {
+    await task();
+    setOnlineRoomModalOpen(false);
+    lastTrigger = null;
+  } catch (error) {
+    modalState.actionError = error instanceof Error ? error.message : 'İşlem tamamlanamadı.';
+    void refreshOpenRooms();
+  } finally {
+    modalState.pendingAction = null;
+    render();
+  }
+}
+
+export async function submitCreateRoom(): Promise<void> {
+  const name = getOnlineRoomInputValue();
+  if (!name) {
+    modalState.actionError = 'Kurmak istediğin oda adını yaz.';
+    render();
+    document.getElementById('onlineRoomNameInput')?.focus?.();
+    return;
+  }
+  await runRoomSubmit('create', () => controllerActions!.onCreateRoom(name));
+}
+
+export async function submitJoinByName(): Promise<void> {
+  const name = getOnlineRoomInputValue();
+  if (!name) {
+    modalState.actionError = 'Katılmak istediğin oda adını yaz veya listeden bir oda seç.';
+    render();
+    document.getElementById('onlineRoomNameInput')?.focus?.();
+    return;
+  }
+  await runRoomSubmit('join', () => controllerActions!.onJoinRoom({ name }));
+}
+
+export async function submitJoinListedRoom(roomId: string): Promise<void> {
+  if (!roomId) return;
+  await runRoomSubmit('join', () => controllerActions!.onJoinRoom({ roomId }));
+}

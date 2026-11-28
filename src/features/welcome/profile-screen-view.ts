@@ -1,11 +1,10 @@
-import { getCourseCatalogBySubject, resolveSelectedCourseEntries, type CourseCatalogEntry } from '../../data/course-catalog.ts';
+import { resolveSelectedCourseEntries } from '../../data/course-catalog.ts';
 import { escapeHtml } from '../../shared/escape.ts';
 import { formatStars, getSkyRank, renderSkyIconSvg, renderWhiteStarSvg } from '../../shared/sky-rank.ts';
 import { state } from '../../app/state.ts';
 import { MASCOT_OPTIONS, type MascotId } from '../../shared/mascot-types.ts';
 import { MASCOT_ENABLED } from '../../shared/mascot-config.ts';
 import { renderMascotOptionSvg } from '../../shared/mascot-svgs.ts';
-import { extractCourseTerm } from '../../shared/study-metrics.ts';
 import type { AppState } from '../../app/state-types.ts';
 import { getActiveSession, isGuest } from './study-session.ts';
 
@@ -40,23 +39,6 @@ export interface ProfileViewRenderInput {
 
 function getProgramLabel(mode: ProgramMode): string {
   return PROGRAM_OPTIONS.find(o => o.id === mode)?.label ?? mode;
-}
-
-function renderCourseButton(entry: CourseCatalogEntry, isSingle: boolean, selectedSet: ReadonlySet<string>): string {
-  const selected = selectedSet.has(entry.ders);
-  const term = extractCourseTerm(entry.ders, entry.subjectId);
-  const label = isSingle ? entry.shortName : term ? String(term.order) : entry.shortName;
-  const title = `${entry.ders} (${entry.kredi} kredi • ${entry.questionCount} soru)`;
-  return `
-    <button
-      type="button"
-      class="rp-chip ${isSingle ? 'is-wide' : ''} ${selected ? 'is-selected' : ''}"
-      data-action="toggle-responsible-course"
-      data-ders="${escapeHtml(entry.ders)}"
-      aria-pressed="${selected}"
-      title="${escapeHtml(title)}"
-    >${escapeHtml(label)}</button>
-  `;
 }
 
 function renderIdentitySection(isEditMode: boolean): string {
@@ -178,78 +160,6 @@ export function renderProfileReadOnlyHtml(input: ProfileViewRenderInput): string
         </div>
         ${coursesContent}
       </div>
-    </div>
-  `;
-}
-
-export function renderProfileEditHtml(input: ProfileViewRenderInput): string {
-  const { mode, mascotId, subjects, selectedSet, countByProgram, selectedCount, selectedCredits } = input;
-  const showCredits = mode === 'AOIHL' || mode === 'AOO' || mode === 'AOF';
-  const summaryText = showCredits ? `${selectedCount} ders · ${selectedCredits} kredi` : `${selectedCount} ders seçili`;
-
-  const programBarHtml = PROGRAM_OPTIONS.map(opt => {
-    const active = opt.id === mode;
-    const progCount = countByProgram[opt.id] ?? 0;
-    const countDot = progCount > 0 ? `<span class="rp-program-count">${progCount}</span>` : '';
-    return `
-      <button
-        type="button"
-        class="rp-program-btn ${active ? 'active is-active' : ''}"
-        data-action="select-profile-program"
-        data-program="${opt.id}"
-        aria-pressed="${active}"
-      ><span>${escapeHtml(opt.label)}</span>${countDot}</button>
-    `;
-  }).join('');
-
-  const groupsHtml = subjects.map(subj => {
-    const entries = getCourseCatalogBySubject(subj.id);
-    if (entries.length === 0) return '';
-    const isSingle = entries.length === 1;
-    const creditNote = showCredits && entries[0] ? `<span class="rp-group-credit">${entries[0].kredi} kr</span>` : '';
-    return `
-      <div class="rp-group ${isSingle ? 'is-single' : ''}">
-        <div class="rp-group-head">
-          <span class="rp-group-name">${escapeHtml(subj.name)}</span>
-          ${creditNote}
-        </div>
-        <div class="rp-chip-row">${entries.map(e => renderCourseButton(e, isSingle, selectedSet)).join('')}</div>
-      </div>
-    `;
-  }).join('');
-
-  return `
-    <div class="ps-container">
-      <header class="ps-topbar">
-        <button type="button" class="ps-back-btn" id="btnCancelProfileEdit" data-action="cancel-profile-edit-mode">Vazgeç</button>
-        <h1 class="ps-title">Profili Düzenle</h1>
-      </header>
-
-      ${renderIdentitySection(true)}
-      ${renderMascotSection(mascotId)}
-
-      <div class="ps-section">
-        <span class="ps-section-label">SINAV PROGRAMI</span>
-        <div class="rp-program-bar" id="profileProgramSelector" role="group" aria-label="Sınav programları">
-          ${programBarHtml}
-        </div>
-      </div>
-
-      <div class="ps-section ps-courses-section">
-        <div class="ps-courses-head">
-          <span class="ps-section-label">SORUMLU OLDUĞUN DERSLER</span>
-          <span class="rp-summary" id="rpSelectionSummary">${escapeHtml(summaryText)}</span>
-        </div>
-        <p class="ps-lead">Bu dönem sınava gireceğin dersleri işaretle; ana sayfadaki başarı analizin yalnızca bu dersler üzerinden hesaplanır.</p>
-        <div class="rp-list">${groupsHtml}</div>
-      </div>
-
-      <footer class="ps-footer">
-        ${selectedCount === 0
-          ? '<button type="button" class="rp-clear-btn" data-action="close-profile-screen">Sonra</button>'
-          : '<button type="button" class="rp-clear-btn" data-action="clear-responsible-courses">Temizle</button>'}
-        <button type="button" class="rp-save-btn" id="btnSaveResponsibleCourses" data-action="save-responsible-courses">Kaydet</button>
-      </footer>
     </div>
   `;
 }

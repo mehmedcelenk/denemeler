@@ -18,23 +18,33 @@ GRANT SELECT, INSERT ON classroom_test_context TO authenticated;
 
 SET LOCAL ROLE authenticated;
 DO $$
-DECLARE s jsonb; r uuid; event_count int; answer_count int;
+DECLARE s jsonb; rooms jsonb; r uuid; event_count int;
   h constant uuid := '20000000-0000-0000-0000-000000000001';
   c constant uuid := '20000000-0000-0000-0000-000000000002';
 BEGIN
   PERFORM set_config('request.jwt.claim.sub','10000000-0000-0000-0000-000000000001',true);
-  s := public.join_or_create_room('  Sınıf   İ  ',h,true,NULL);
+  BEGIN
+    PERFORM public.join_room(NULL,'Sınıf İ',h,true);
+    RAISE EXCEPTION 'Joining missing room succeeded';
+  EXCEPTION WHEN raise_exception THEN IF SQLERRM <> 'ROOM_NOT_FOUND' THEN RAISE; END IF; END;
+  s := public.create_room('  Sınıf   İ  ',h,true);
   r := (s->>'roomId')::uuid;
   INSERT INTO classroom_test_context VALUES(r);
-  IF s->>'hostId' <> auth.uid()::text OR s->>'participantCount' <> '1' THEN RAISE EXCEPTION 'First caller must be host'; END IF;
+  IF s->>'hostId' <> auth.uid()::text OR s->>'participantCount' <> '1' THEN RAISE EXCEPTION 'Creator must be host'; END IF;
   BEGIN
-    PERFORM public.join_or_create_room('sınıf i',gen_random_uuid(),true,NULL);
+    PERFORM public.create_room('sınıf i',gen_random_uuid(),true);
     RAISE EXCEPTION 'Second connection accepted';
-  EXCEPTION WHEN raise_exception THEN
-    IF SQLERRM <> 'CONNECTION_ACTIVE' THEN RAISE; END IF;
-  END;
+  EXCEPTION WHEN raise_exception THEN IF SQLERRM <> 'CONNECTION_ACTIVE' THEN RAISE; END IF; END;
+  rooms := public.list_open_rooms();
+  IF NOT EXISTS (SELECT 1 FROM jsonb_array_elements(rooms) rm WHERE rm->>'roomId' = r::text) THEN
+    RAISE EXCEPTION 'Created room missing from list_open_rooms';
+  END IF;
   PERFORM set_config('request.jwt.claim.sub','10000000-0000-0000-0000-000000000002',true);
-  s := public.join_or_create_room('sınıf i',c,true,NULL);
+  BEGIN
+    PERFORM public.create_room('sınıf i',c,true);
+    RAISE EXCEPTION 'Duplicate open room created';
+  EXCEPTION WHEN raise_exception THEN IF SQLERRM <> 'ROOM_EXISTS' THEN RAISE; END IF; END;
+  s := public.join_room(NULL,'sınıf i',c,true);
   IF s->>'roomId' <> r::text OR s->>'hostId' = auth.uid()::text OR s->>'participantCount' <> '2'
      OR jsonb_array_length(s->'members')<>1 OR jsonb_array_length(s->'events')<>0 THEN
     RAISE EXCEPTION 'Join normalization / student privacy failed';
@@ -68,14 +78,13 @@ BEGIN
     RAISE EXCEPTION 'Heartbeat falsely reported return';
   END IF;
   PERFORM public.publish_room_announcement(r,h,'Ders başladı');
-  s := public.join_or_create_room('Sınıf İ',h,true,r);
+  s := public.resume_room(r,h,true);
   IF s->>'hostId'<>auth.uid()::text OR s->'announcement'->>'text'<>'Ders başladı' THEN
     RAISE EXCEPTION 'Host resume/announcement failed';
   END IF;
 END $$;
 
 RESET ROLE;
--- Expire only student and prove network status never changes visibility.
 UPDATE public.classroom_members SET last_seen_at=clock_timestamp()-interval '20 seconds'
 WHERE room_id=(SELECT room_id FROM classroom_test_context) AND user_id='10000000-0000-0000-0000-000000000002';
 SET LOCAL ROLE authenticated;
@@ -91,12 +100,12 @@ BEGIN
     RAISE EXCEPTION 'Offline event missing';
   END IF;
   PERFORM set_config('request.jwt.claim.sub','10000000-0000-0000-0000-000000000002',true);
-  s := public.join_or_create_room('Sınıf İ',replacement,false,r);
+  s := public.resume_room(r,replacement,false);
   BEGIN
     PERFORM public.update_room_member(r,c,true,'{}',3);
     RAISE EXCEPTION 'Replaced connection can write';
   EXCEPTION WHEN raise_exception THEN IF SQLERRM<>'CONNECTION_REPLACED' THEN RAISE; END IF; END;
-  PERFORM public.leave_room(r,c); -- stale leave must not disconnect replacement
+  PERFORM public.leave_room(r,c);
   s := public.update_room_member(r,replacement,true,'{}',1);
   IF s->'members'->0->>'online'<>'true' THEN RAISE EXCEPTION 'Stale leave disconnected replacement'; END IF;
   PERFORM set_config('request.jwt.claim.sub','10000000-0000-0000-0000-000000000001',true);
@@ -104,18 +113,21 @@ BEGIN
   s := public.get_room_snapshot(r,h);
   IF s->>'closed'<>'true' THEN RAISE EXCEPTION 'Close failed'; END IF;
   BEGIN
-    PERFORM public.join_or_create_room('Sınıf İ',h,true,r);
+    PERFORM public.resume_room(r,h,true);
     RAISE EXCEPTION 'Closed resume reopened room';
   EXCEPTION WHEN raise_exception THEN IF SQLERRM<>'ROOM_CLOSED' THEN RAISE; END IF; END;
-  s := public.join_or_create_room('Sınıf İ',h,true,NULL);
+  s := public.create_room('Sınıf İ',h,true);
   next_room := (s->>'roomId')::uuid;
   IF next_room=r OR jsonb_array_length(s->'members')<>1 THEN RAISE EXCEPTION 'New session reused old room'; END IF;
 END $$;
 RESET ROLE;
 
 DO $$ BEGIN
-  IF has_function_privilege('anon','public.join_or_create_room(text,uuid,boolean,uuid)','EXECUTE') THEN
+  IF has_function_privilege('anon','public.create_room(text,uuid,boolean)','EXECUTE') THEN
     RAISE EXCEPTION 'Anonymous RPC access allowed';
+  END IF;
+  IF has_function_privilege('anon','public.list_open_rooms()','EXECUTE') THEN
+    RAISE EXCEPTION 'Anonymous list_open_rooms access allowed';
   END IF;
   IF has_function_privilege('authenticated','classroom_private.snapshot(uuid,uuid,bigint)','EXECUTE') THEN
     RAISE EXCEPTION 'Private snapshot publicly executable';

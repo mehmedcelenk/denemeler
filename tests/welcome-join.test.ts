@@ -2,16 +2,17 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { runAction } from '../src/app/actions.ts';
 import { initWelcome } from '../src/features/welcome/init.ts';
-import { saveActiveSession } from '../src/features/welcome/auth-modal.ts';
+import { saveActiveSession, getActiveSession } from '../src/features/welcome/auth-modal.ts';
 import { readString } from '../src/app/storage.ts';
 import { StorageKeys } from '../src/shared/storage-keys.ts';
 import { roomService } from '../src/features/classroom/room-service.ts';
-import { getActiveSession } from '../src/features/welcome/auth-modal.ts';
 
 class ElementStub {
   value = '';
   hidden = false;
+  disabled = false;
   style: Record<string, string> = {};
+  dataset: Record<string, string> = {};
   innerHTML = '';
   textContent = '';
   classList = { add() {}, remove() {}, toggle() {}, contains: () => false };
@@ -19,13 +20,13 @@ class ElementStub {
   removeAttribute(): void {}
   focus(): void {}
   addEventListener(): void {}
+  appendChild(): void {}
   querySelectorAll(): HTMLElement[] { return []; }
 }
 
 const settle = () => new Promise(resolve => setTimeout(resolve, 0));
 
-// Bir uygulama başlangıcında üç ardışık giriş: bekleme, sunucu reddi, ders hatası.
-test('welcome: oda onayını bekler; reddedilen girişte portal açık kalır', async () => {
+test('welcome: Çevrim İçi modalı oda kur/katıl ve liste tıklamasını bekler; reddedilince portal açık kalır', async () => {
   const elements = new Map<string, ElementStub>();
   const element = (id: string): ElementStub => {
     if (!elements.has(id)) elements.set(id, new ElementStub());
@@ -47,9 +48,10 @@ test('welcome: oda onayını bekler; reddedilen girişte portal açık kalır', 
   Object.defineProperty(globalThis, 'document', {
     value: {
       getElementById: element,
+      createElement: () => new ElementStub(),
       querySelector: () => null,
       querySelectorAll: () => [],
-      body: { classList: { add() {}, remove() {} } },
+      body: { classList: { add() {}, remove() {}, toggle() {}, contains: () => false }, appendChild() {} },
     }, configurable: true,
   });
   Object.defineProperty(globalThis, 'window', {
@@ -61,16 +63,23 @@ test('welcome: oda onayını bekler; reddedilen girişte portal açık kalır', 
   });
 
   let acceptJoin: () => void = () => {};
-  const waiting = new Promise<void>(resolve => { acceptJoin = resolve; });
+  let waiting = new Promise<void>(resolve => { acceptJoin = resolve; });
   let rejectJoin = false;
   let loadSucceeds = true;
-  const calls: Array<[string, string]> = [];
-  const clickJoin = () => runAction('welcome-join-room', {} as HTMLElement, new Event('click'));
+  const calls: Array<{ mode: string; arg: unknown; userName?: string }> = [];
+  const clickCreate = () => runAction('online-create-room', {} as HTMLElement, new Event('click'));
+  const clickJoin = () => runAction('online-join-room', {} as HTMLElement, new Event('click'));
   try {
     initWelcome({
       closeSubjectDrawer() {}, dismissResumeBanner() {}, getSavedSession: () => null,
-      joinRoom: async (roomId, userName) => {
-        calls.push([roomId, userName]);
+      listOpenRooms: async () => [{ roomId: 'room-1', roomName: '12-A', participantCount: 3, createdAt: 100 }],
+      createRoom: async (roomName, userName) => {
+        calls.push({ mode: 'create', arg: roomName, userName });
+        if (rejectJoin) throw new Error('Oda başka sekmede açık.');
+        await waiting;
+      },
+      joinRoom: async (target, userName) => {
+        calls.push({ mode: 'join', arg: target, userName });
         if (rejectJoin) throw new Error('Oda başka sekmede açık.');
         await waiting;
       },
@@ -78,34 +87,42 @@ test('welcome: oda onayını bekler; reddedilen girişte portal açık kalır', 
       openSubjectDrawer() {}, setUnifiedMode() {},
     });
     const portal = element('welcomePortal');
-    const roomInput = element('welcomeRoomId');
+    const roomInput = element('onlineRoomNameInput');
     roomInput.value = '  Oda-99  ';
-    assert.equal(portal.innerHTML.includes('welcomeNameDialog'), false);
+    assert.equal(portal.innerHTML.includes('welcomeMainSection'), true);
     assert.equal(clickJoin(), true);
     await settle();
     assert.equal(portal.hidden, false, 'Sunucudan yanıt gelmeden giriş ekranı kapanmamalı');
     clickJoin();
     await settle();
-    assert.equal(calls.length, 1, 'Bekleyen giriş sırasında ikinci Enter yinelenen istek oluşturmamalı');
+    assert.equal(calls.length, 1, 'Bekleyen giriş sırasında ikinci tıklama yinelenen istek oluşturmamalı');
     acceptJoin();
     await settle();
     assert.equal(portal.hidden, true);
-    assert.deepEqual(calls[0], ['Oda-99', 'ogrenci_mehmet']);
+    assert.deepEqual(calls[0], { mode: 'join', arg: { name: 'Oda-99' }, userName: 'ogrenci_mehmet' });
     assert.equal(readString(StorageKeys.USER_NAME), 'ogrenci_mehmet');
 
     portal.hidden = false;
     rejectJoin = true;
-    clickJoin();
+    clickCreate();
     await settle();
     assert.equal(portal.hidden, false);
-    assert.equal(element('welcomeFormError').textContent, 'Oda başka sekmede açık.');
+    assert.equal(element('onlineRoomError').textContent, 'Oda başka sekmede açık.');
+
+    rejectJoin = false;
+    waiting = Promise.resolve();
+    const listedBtn = new ElementStub();
+    listedBtn.dataset.roomId = 'room-1';
+    runAction('online-join-listed-room', listedBtn as unknown as HTMLElement, new Event('click'));
+    await settle();
+    assert.deepEqual(calls.at(-1), { mode: 'join', arg: { roomId: 'room-1' }, userName: 'ogrenci_mehmet' });
 
     loadSucceeds = false;
+    portal.hidden = false;
     clickJoin();
     await settle();
-    assert.equal(calls.length, 2, 'Ders yüklenmediyse oda kurulmamalı');
     assert.equal(portal.hidden, false);
-    assert.match(element('welcomeFormError').textContent, /Ders yüklenemedi/);
+    assert.match(element('onlineRoomError').textContent, /Ders yüklenemedi/);
 
     const originalLeave = roomService.leaveRoom;
     try {

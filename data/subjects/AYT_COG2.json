@@ -97,7 +97,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Bir ekosistemde canlıların yaşamı için gerekli döngülerden biri de karbon döngüsüdür. Atmosfer, su ve yer kabuğu gibi farklı ortamlardaki karbon çeşitli olaylar sonucu bir ortamdan diğerine geçebilmektedir.\n\nBu döngü sırasında karbonun açığa çıkması;\n\nI. <span class=\"vocab-word concept-word\" data-tr=\"**Tortul kayaçlar tabakalıdır ve fosil barındırır** (kalker, jips, kömür, kumtaşı); **başkalaşım kayaçları ise yüksek sıcaklık-basınçla** başkalaşır (Kalker→Mermer, Granit→Gnays, Kiltaşı→Şist, Kömür→Elmas). Tıpkı bir belgenin fotokopiyle katman katman çoğalması (tortul) ve yüksek baskı altında elmasa dönüşmesi (başkalaşım) gibi.\n💡 İpucu: **Fosil + Tabaka = Tortul** (sadece tortulda fosil var!). **Kalker→Mermer, Kömür→Elmas** dönüşümleri en çok sorulan başkalaşım eşleştirmeleridir.\" data-note=\"Tortul ve Başkalaşım (Metamorfik) Kayaçlar\" onclick=\"showVocabBubble(this, event)\">fosil</span> yakıtların yanması,\n\nII. kireç taşının ayrışması,\n\nIII. bitkilerin fotosentez yapması\n\nolaylarından hangileri sonucu gerçekleşir?"
   },
   {
     "id": 52222,
@@ -157,7 +158,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "B": "Kurutulan alanlarda <span class=\"vocab-word concept-word\" data-tr=\"Bitki örtüsü yok edilince toprağın üst katmanı **su ve rüzgârla süpürülür**; barajlar alüvyonla dolar, tarım verimi düşer, **çölleşme** başlar. Ama dikkat: erozyon **bulaşıcı hastalık yapmaz**.\n💡 İpucu: **Erozyon = toprak kaybı + çölleşme + baraj dolması**; &#x27;bulaşıcı hastalık&#x27; şıkkı **yanlış** — bu tuzağa düşme.\" data-note=\"Erozyon ve Çölleşme\" onclick=\"showVocabBubble(this, event)\">erozyon</span> riskinin artması"
+    }
   },
   {
     "id": 52225,
@@ -257,7 +261,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Bir ekosistemde canlıların yaşamı için gerekli döngülerden biri de karbon döngüsüdür. Atmosfer, su ve yer kabuğu gibi farklı ortamlardaki karbon çeşitli olaylar sonucu bir ortamdan diğerine geçebilmektedir.\n\nBu döngü sırasında karbonun açığa çıkması;\n\nI. <span class=\"vocab-word concept-word\" data-tr=\"**Tortul kayaçlar tabakalıdır ve fosil barındırır** (kalker, jips, kömür, kumtaşı); **başkalaşım kayaçları ise yüksek sıcaklık-basınçla** başkalaşır (Kalker→Mermer, Granit→Gnays, Kiltaşı→Şist, Kömür→Elmas). Tıpkı bir belgenin fotokopiyle katman katman çoğalması (tortul) ve yüksek baskı altında elmasa dönüşmesi (başkalaşım) gibi.\n💡 İpucu: **Fosil + Tabaka = Tortul** (sadece tortulda fosil var!). **Kalker→Mermer, Kömür→Elmas** dönüşümleri en çok sorulan başkalaşım eşleştirmeleridir.\" data-note=\"Tortul ve Başkalaşım (Metamorfik) Kayaçlar\" onclick=\"showVocabBubble(this, event)\">fosil</span> yakıtların yanması,\n\nII. kireç taşının ayrışması,\n\nIII. bitkilerin fotosentez yapması\n\nolaylarından hangileri sonucu gerçekleşir?"
   },
   {
     "id": 52230,
@@ -317,7 +322,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "Enerji üretiminde <span class=\"vocab-word concept-word\" data-tr=\"**Tortul kayaçlar tabakalıdır ve fosil barındırır** (kalker, jips, kömür, kumtaşı); **başkalaşım kayaçları ise yüksek sıcaklık-basınçla** başkalaşır (Kalker→Mermer, Granit→Gnays, Kiltaşı→Şist, Kömür→Elmas). Tıpkı bir belgenin fotokopiyle katman katman çoğalması (tortul) ve yüksek baskı altında elmasa dönüşmesi (başkalaşım) gibi.\n💡 İpucu: **Fosil + Tabaka = Tortul** (sadece tortulda fosil var!). **Kalker→Mermer, Kömür→Elmas** dönüşümleri en çok sorulan başkalaşım eşleştirmeleridir.\" data-note=\"Tortul ve Başkalaşım (Metamorfik) Kayaçlar\" onclick=\"showVocabBubble(this, event)\">fosil</span> kaynakların kullanımının teşvik edilmesi"
+    }
   },
   {
     "id": 52233,
@@ -437,7 +445,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Türkiye'de; doğum, ölüm ve göçler sonucu değişen nüfus özelliklerine bağlı olarak belirli dönemlerde farklı nitelikte <span class=\"vocab-word concept-word\" data-tr=\"Ülkeler nüfusuna **üç farklı reçete** yazar: **artırmak** (gelişmiş, yaşlı ülkeler — teşvik/çocuk parası), **azaltmak** (aşırı kalabalık gelişmekte olanlar — Çin&#x27;in tek çocuk politikası gibi), **niteliği iyileştirmek** (eğitim-sağlık yatırımı).\n💡 İpucu: **Gelişmiş=artır, kalabalık gelişmekte=azalt, her ikisi de nitelik**; &#x27;tek çocuk politikası&#x27; = azaltmaya yönelik.\" data-note=\"Nüfus Politikaları\" onclick=\"showVocabBubble(this, event)\">nüfus politikaları</span> uygulanmıştır. Bunlardan biri de 1923 ile 1963 arası dönem olup bu dönemde nüfusun artırılmasına yönelik politikalar izlenmiştir.\n\nAşağıdakilerden hangisi bu dönemde uygulanan nüfus politikalarının gerekçelerinden biridir?",
+    "secenekler_xray": {
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Akdeniz iklimi yazın sıcak-kurak, kışın ılık-yağışlıdır (Maki); Muson yazın aşırı yağışlıdır; Karasal iklimde sıcaklık farkı yüksektir.\n💡 İpucu: &#x27;Yazı sıcak-kurak, kışı ılık-yağışlı, bitki örtüsü zeytin/maki&#x27; = **Akdeniz İklimi**. &#x27;Yaz yağmuruyla pirinç yetiştirilen Asya&#x27; = **Muson İklimi**.\" data-note=\"İklim Tipleri ve Biyocoğrafya\" onclick=\"showVocabBubble(this, event)\">Makineleşme</span> sonucu tarım alanında iş gücüne duyulan ihtiyacın azalması"
+    }
   },
   {
     "id": 52239,
@@ -457,7 +469,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Cumhuriyet Dönemi'nde; Türkiye'de, farklı dönemlerde çeşitli <span class=\"vocab-word concept-word\" data-tr=\"Ülkeler nüfusuna **üç farklı reçete** yazar: **artırmak** (gelişmiş, yaşlı ülkeler — teşvik/çocuk parası), **azaltmak** (aşırı kalabalık gelişmekte olanlar — Çin&#x27;in tek çocuk politikası gibi), **niteliği iyileştirmek** (eğitim-sağlık yatırımı).\n💡 İpucu: **Gelişmiş=artır, kalabalık gelişmekte=azalt, her ikisi de nitelik**; &#x27;tek çocuk politikası&#x27; = azaltmaya yönelik.\" data-note=\"Nüfus Politikaları\" onclick=\"showVocabBubble(this, event)\">nüfus politikaları</span> uygulanmıştır. Cumhuriyet'in ilk yıllarında nüfus artışına yönelik politikalar, 1960'lı yıllardan sonra artış hızını azaltacak politikalar, 2014 yılından sonra ise artış hızını yükseltme yönünde <span class=\"vocab-word concept-word\" data-tr=\"Ülkeler nüfusuna **üç farklı reçete** yazar: **artırmak** (gelişmiş, yaşlı ülkeler — teşvik/çocuk parası), **azaltmak** (aşırı kalabalık gelişmekte olanlar — Çin&#x27;in tek çocuk politikası gibi), **niteliği iyileştirmek** (eğitim-sağlık yatırımı).\n💡 İpucu: **Gelişmiş=artır, kalabalık gelişmekte=azalt, her ikisi de nitelik**; &#x27;tek çocuk politikası&#x27; = azaltmaya yönelik.\" data-note=\"Nüfus Politikaları\" onclick=\"showVocabBubble(this, event)\">nüfus politikaları</span> uygulanmıştır.\n\n2014 yılı sonrasında uygulanan bu politikanın temel amacı aşağıdakilerden hangisidir?"
   },
   {
     "id": 52240,
@@ -597,7 +610,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Bir ekosistemde canlıların yaşamı için gerekli döngülerden biri de karbon döngüsüdür. Atmosfer, su ve yer kabuğu gibi farklı ortamlardaki karbon çeşitli olaylar sonucu bir ortamdan diğerine geçebilmektedir.\n\nBu döngü sırasında karbonun açığa çıkması;\n\nI. <span class=\"vocab-word concept-word\" data-tr=\"**Tortul kayaçlar tabakalıdır ve fosil barındırır** (kalker, jips, kömür, kumtaşı); **başkalaşım kayaçları ise yüksek sıcaklık-basınçla** başkalaşır (Kalker→Mermer, Granit→Gnays, Kiltaşı→Şist, Kömür→Elmas). Tıpkı bir belgenin fotokopiyle katman katman çoğalması (tortul) ve yüksek baskı altında elmasa dönüşmesi (başkalaşım) gibi.\n💡 İpucu: **Fosil + Tabaka = Tortul** (sadece tortulda fosil var!). **Kalker→Mermer, Kömür→Elmas** dönüşümleri en çok sorulan başkalaşım eşleştirmeleridir.\" data-note=\"Tortul ve Başkalaşım (Metamorfik) Kayaçlar\" onclick=\"showVocabBubble(this, event)\">fosil</span> yakıtların yanması,\n\nII. kireç taşının ayrışması,\n\nIII. bitkilerin fotosentez yapması\n\nolaylarından hangileri sonucu gerçekleşir?"
   },
   {
     "id": 52247,
@@ -917,7 +931,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Bir ekosistemde canlıların yaşamı için gerekli döngülerden biri de karbon döngüsüdür. Atmosfer, su ve yer kabuğu gibi farklı ortamlardaki karbon çeşitli olaylar sonucu bir ortamdan diğerine geçebilmektedir.\n\nBu döngü sırasında karbonun açığa çıkması;\n\nI. <span class=\"vocab-word concept-word\" data-tr=\"**Tortul kayaçlar tabakalıdır ve fosil barındırır** (kalker, jips, kömür, kumtaşı); **başkalaşım kayaçları ise yüksek sıcaklık-basınçla** başkalaşır (Kalker→Mermer, Granit→Gnays, Kiltaşı→Şist, Kömür→Elmas). Tıpkı bir belgenin fotokopiyle katman katman çoğalması (tortul) ve yüksek baskı altında elmasa dönüşmesi (başkalaşım) gibi.\n💡 İpucu: **Fosil + Tabaka = Tortul** (sadece tortulda fosil var!). **Kalker→Mermer, Kömür→Elmas** dönüşümleri en çok sorulan başkalaşım eşleştirmeleridir.\" data-note=\"Tortul ve Başkalaşım (Metamorfik) Kayaçlar\" onclick=\"showVocabBubble(this, event)\">fosil</span> yakıtların yanması,\n\nII. kireç taşının ayrışması,\n\nIII. bitkilerin fotosentez yapması\n\nolaylarından hangileri sonucu gerçekleşir?"
   },
   {
     "id": 52263,
@@ -977,7 +992,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"**Doğadan/topraktan ham madde çıkarma** işidir: tarım, hayvancılık, ormancılık, madencilik, balıkçılık. Az gelişmiş ülkelerde çalışan nüfusun büyük kısmı buradadır — tıpkı Anadolu&#x27;nun &#x27;toprak ana&#x27; kültürü gibi.\n💡 İpucu: Anahtar kelime **&#x27;ham madde / doğadan elde etme&#x27;**; fabrika yok, işleme yok, sadece **toprak ve doğa**.\" data-note=\"Birincil Ekonomik Faaliyetler (Tarım, Maden, Hayvancılık)\" onclick=\"showVocabBubble(this, event)\">Birincil sektördeki</span> istihdam oranının artması"
+    }
   },
   {
     "id": 52266,
@@ -997,7 +1015,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Bir ekosistemde canlıların yaşamı için gerekli döngülerden biri de karbon döngüsüdür. Atmosfer, su ve yer kabuğu gibi farklı ortamlardaki karbon çeşitli olaylar sonucu bir ortamdan diğerine geçebilmektedir.\n\nBu döngü sırasında karbonun açığa çıkması;\n\nI. <span class=\"vocab-word concept-word\" data-tr=\"**Tortul kayaçlar tabakalıdır ve fosil barındırır** (kalker, jips, kömür, kumtaşı); **başkalaşım kayaçları ise yüksek sıcaklık-basınçla** başkalaşır (Kalker→Mermer, Granit→Gnays, Kiltaşı→Şist, Kömür→Elmas). Tıpkı bir belgenin fotokopiyle katman katman çoğalması (tortul) ve yüksek baskı altında elmasa dönüşmesi (başkalaşım) gibi.\n💡 İpucu: **Fosil + Tabaka = Tortul** (sadece tortulda fosil var!). **Kalker→Mermer, Kömür→Elmas** dönüşümleri en çok sorulan başkalaşım eşleştirmeleridir.\" data-note=\"Tortul ve Başkalaşım (Metamorfik) Kayaçlar\" onclick=\"showVocabBubble(this, event)\">fosil</span> yakıtların yanması,\n\nII. kireç taşının ayrışması,\n\nIII. bitkilerin fotosentez yapması\n\nolaylarından hangileri sonucu gerçekleşir?"
   },
   {
     "id": 52267,
@@ -1097,7 +1116,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Bir ekosistemde canlıların yaşamı için gerekli döngülerden biri de karbon döngüsüdür. Atmosfer, su ve yer kabuğu gibi farklı ortamlardaki karbon çeşitli olaylar sonucu bir ortamdan diğerine geçebilmektedir.\n\nBu döngü sırasında karbonun açığa çıkması;\n\nI. <span class=\"vocab-word concept-word\" data-tr=\"**Tortul kayaçlar tabakalıdır ve fosil barındırır** (kalker, jips, kömür, kumtaşı); **başkalaşım kayaçları ise yüksek sıcaklık-basınçla** başkalaşır (Kalker→Mermer, Granit→Gnays, Kiltaşı→Şist, Kömür→Elmas). Tıpkı bir belgenin fotokopiyle katman katman çoğalması (tortul) ve yüksek baskı altında elmasa dönüşmesi (başkalaşım) gibi.\n💡 İpucu: **Fosil + Tabaka = Tortul** (sadece tortulda fosil var!). **Kalker→Mermer, Kömür→Elmas** dönüşümleri en çok sorulan başkalaşım eşleştirmeleridir.\" data-note=\"Tortul ve Başkalaşım (Metamorfik) Kayaçlar\" onclick=\"showVocabBubble(this, event)\">fosil</span> yakıtların yanması,\n\nII. kireç taşının ayrışması,\n\nIII. bitkilerin fotosentez yapması\n\nolaylarından hangileri sonucu gerçekleşir?"
   },
   {
     "id": 52272,
@@ -1157,7 +1177,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Bir ekosistemde canlıların yaşamı için gerekli döngülerden biri de karbon döngüsüdür. Atmosfer, su ve yer kabuğu gibi farklı ortamlardaki karbon çeşitli olaylar sonucu bir ortamdan diğerine geçebilmektedir.\n\nBu döngü sırasında karbonun açığa çıkması;\n\nI. <span class=\"vocab-word concept-word\" data-tr=\"**Tortul kayaçlar tabakalıdır ve fosil barındırır** (kalker, jips, kömür, kumtaşı); **başkalaşım kayaçları ise yüksek sıcaklık-basınçla** başkalaşır (Kalker→Mermer, Granit→Gnays, Kiltaşı→Şist, Kömür→Elmas). Tıpkı bir belgenin fotokopiyle katman katman çoğalması (tortul) ve yüksek baskı altında elmasa dönüşmesi (başkalaşım) gibi.\n💡 İpucu: **Fosil + Tabaka = Tortul** (sadece tortulda fosil var!). **Kalker→Mermer, Kömür→Elmas** dönüşümleri en çok sorulan başkalaşım eşleştirmeleridir.\" data-note=\"Tortul ve Başkalaşım (Metamorfik) Kayaçlar\" onclick=\"showVocabBubble(this, event)\">fosil</span> yakıtların yanması,\n\nII. kireç taşının ayrışması,\n\nIII. bitkilerin fotosentez yapması\n\nolaylarından hangileri sonucu gerçekleşir?"
   },
   {
     "id": 52275,
@@ -1237,7 +1258,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "E": "Konya - <span class=\"vocab-word concept-word\" data-tr=\"İlk insan **suyun, verimli toprağın ve ılıman iklimin** peşinden gitti: Nil (Mısır), Dicle-Fırat (Mezopotamya), İndus-Ganj (Hint), Sarıırmak-Gökırmak (Çin). Anadolu&#x27;nun tapusu ise **Çatalhöyük ve Karain**&#x27;dir.\n💡 İpucu: **Nehir = uygarlık beşiği**; Anadolu&#x27;da ilk yerleşme sorusunda **Çatalhöyük (Konya) ve Karain (Antalya)** kodla.\" data-note=\"İlk Çağ Yerleşim Alanları ve Uygarlıklar\" onclick=\"showVocabBubble(this, event)\">Çatalhöyük</span> <span class=\"vocab-word concept-word\" data-tr=\"İnsanlık nüfusu üç büyük sıçrama yaşadı: **Paleolitik&#x27;te alet** (yırtıcıya karşı hayatta kalma), **Neolitik&#x27;te tarım** (yerleşik hayat ve besin deposu) ve **Sanayi Devrimi&#x27;nde tıp/hijyen** (ölümlerin azalması). Tıpkı bir oyunun seviye atlaması gibi: önce savunma, sonra üretim, en son sağlık kilidi açıldı.\n💡 İpucu: Sıçramaların sırası **Alet → Tarım → Sanayi**; üçüncüsünün anahtarı **ölüm oranının düşmesi**dir (doğum değil!).\" data-note=\"Dünya Nüfusunda Sıçrama Dönemleri\" onclick=\"showVocabBubble(this, event)\">Neolitik</span> Alanı"
+    }
   },
   {
     "id": 52279,
@@ -1257,7 +1281,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "Tarımda <span class=\"vocab-word concept-word\" data-tr=\"Akdeniz iklimi yazın sıcak-kurak, kışın ılık-yağışlıdır (Maki); Muson yazın aşırı yağışlıdır; Karasal iklimde sıcaklık farkı yüksektir.\n💡 İpucu: &#x27;Yazı sıcak-kurak, kışı ılık-yağışlı, bitki örtüsü zeytin/maki&#x27; = **Akdeniz İklimi**. &#x27;Yaz yağmuruyla pirinç yetiştirilen Asya&#x27; = **Muson İklimi**.\" data-note=\"İklim Tipleri ve Biyocoğrafya\" onclick=\"showVocabBubble(this, event)\">makineleşme</span>"
+    }
   },
   {
     "id": 52280,
@@ -1397,7 +1424,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "Sürecin başında özellikle İngiltere'den ve diğer ülkelerden ithal edilen <span class=\"vocab-word concept-word\" data-tr=\"Akdeniz iklimi yazın sıcak-kurak, kışın ılık-yağışlıdır (Maki); Muson yazın aşırı yağışlıdır; Karasal iklimde sıcaklık farkı yüksektir.\n💡 İpucu: &#x27;Yazı sıcak-kurak, kışı ılık-yağışlı, bitki örtüsü zeytin/maki&#x27; = **Akdeniz İklimi**. &#x27;Yaz yağmuruyla pirinç yetiştirilen Asya&#x27; = **Muson İklimi**.\" data-note=\"İklim Tipleri ve Biyocoğrafya\" onclick=\"showVocabBubble(this, event)\">makineler</span> taklit edilmiştir.",
+      "C": "Kömür madenleri kullanılarak demir-çelik üretimine önem verilmiş ve <span class=\"vocab-word concept-word\" data-tr=\"**Deniz yolu** en çok yükü en ucuza taşır; **hava yolu** en son gelişen ama en hızlı büyüyen sistemdir; **demir yolu** karada kitle taşımacılığında ekonomiktir. Yani: deniz &#x27;kamyon&#x27;, hava &#x27;jet&#x27;, demir &#x27;toplu taşıma&#x27; gibi.\n💡 İpucu: **En ucuz/en çok yük = deniz**, **en hızlı gelişen = hava**, **karada kitle = demir yolu**. &#x27;Maliyet&#x27; görürsen deniz, &#x27;hız&#x27; görürsen hava!\" data-note=\"Ulaşım Sistemleri (Deniz, Hava, Demir, Kara)\" onclick=\"showVocabBubble(this, event)\">demir yolları</span> geliştirilmiştir."
+    }
   },
   {
     "id": 52287,
@@ -1537,7 +1568,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Bir ekosistemde canlıların yaşamı için gerekli döngülerden biri de karbon döngüsüdür. Atmosfer, su ve yer kabuğu gibi farklı ortamlardaki karbon çeşitli olaylar sonucu bir ortamdan diğerine geçebilmektedir.\n\nBu döngü sırasında karbonun açığa çıkması;\n\nI. <span class=\"vocab-word concept-word\" data-tr=\"**Tortul kayaçlar tabakalıdır ve fosil barındırır** (kalker, jips, kömür, kumtaşı); **başkalaşım kayaçları ise yüksek sıcaklık-basınçla** başkalaşır (Kalker→Mermer, Granit→Gnays, Kiltaşı→Şist, Kömür→Elmas). Tıpkı bir belgenin fotokopiyle katman katman çoğalması (tortul) ve yüksek baskı altında elmasa dönüşmesi (başkalaşım) gibi.\n💡 İpucu: **Fosil + Tabaka = Tortul** (sadece tortulda fosil var!). **Kalker→Mermer, Kömür→Elmas** dönüşümleri en çok sorulan başkalaşım eşleştirmeleridir.\" data-note=\"Tortul ve Başkalaşım (Metamorfik) Kayaçlar\" onclick=\"showVocabBubble(this, event)\">fosil</span> yakıtların yanması,\n\nII. kireç taşının ayrışması,\n\nIII. bitkilerin fotosentez yapması\n\nolaylarından hangileri sonucu gerçekleşir?"
   },
   {
     "id": 52294,
@@ -1597,7 +1629,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Gemilerin geçişi için insanlar tarafından oluşturulan su yolları, yeni ulaşım güzergâhlarının ortaya çıkmasını sağlamıştır. Bu durum, bazı eski ulaşım güzergâhlarının öneminin azalmasına neden olmuştur.\n\nBuna göre <span class=\"vocab-word concept-word\" data-tr=\"Küresel ticaretin &#x27;kilit kapıları&#x27;: **Cebelitarık** (Akdeniz-Atlas), **Babülmendep** (Kızıldeniz-Hint), **Hürmüz** (Basra petrolü), **Malakka** (Güneydoğu Asya-Pasifik), **Süveyş** (Akdeniz-Kızıldeniz), **Panama** (Atlas-Pasifik), **Dover** (İngiltere-Fransa). Her biri bir kıtanın &#x27;anahtar deliği&#x27; gibidir.\n💡 İpucu: **Hürmüz = petrol**, **Süveyş = Mısır**, **Panama = Atlas-Pasifik**, **Malakka = Uzak Doğu**. Boğazı ülkeyle eşleştir!\" data-note=\"Küresel Boğazlar ve Kanallar\" onclick=\"showVocabBubble(this, event)\">Panama Kanalı</span> açıldıktan sonra aşağıdaki su yollarından hangisinin önemi azalmıştır?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Küresel ticaretin &#x27;kilit kapıları&#x27;: **Cebelitarık** (Akdeniz-Atlas), **Babülmendep** (Kızıldeniz-Hint), **Hürmüz** (Basra petrolü), **Malakka** (Güneydoğu Asya-Pasifik), **Süveyş** (Akdeniz-Kızıldeniz), **Panama** (Atlas-Pasifik), **Dover** (İngiltere-Fransa). Her biri bir kıtanın &#x27;anahtar deliği&#x27; gibidir.\n💡 İpucu: **Hürmüz = petrol**, **Süveyş = Mısır**, **Panama = Atlas-Pasifik**, **Malakka = Uzak Doğu**. Boğazı ülkeyle eşleştir!\" data-note=\"Küresel Boğazlar ve Kanallar\" onclick=\"showVocabBubble(this, event)\">Malakka Boğazı</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Küresel ticaretin &#x27;kilit kapıları&#x27;: **Cebelitarık** (Akdeniz-Atlas), **Babülmendep** (Kızıldeniz-Hint), **Hürmüz** (Basra petrolü), **Malakka** (Güneydoğu Asya-Pasifik), **Süveyş** (Akdeniz-Kızıldeniz), **Panama** (Atlas-Pasifik), **Dover** (İngiltere-Fransa). Her biri bir kıtanın &#x27;anahtar deliği&#x27; gibidir.\n💡 İpucu: **Hürmüz = petrol**, **Süveyş = Mısır**, **Panama = Atlas-Pasifik**, **Malakka = Uzak Doğu**. Boğazı ülkeyle eşleştir!\" data-note=\"Küresel Boğazlar ve Kanallar\" onclick=\"showVocabBubble(this, event)\">Cebelitarık Boğazı</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Küresel ticaretin &#x27;kilit kapıları&#x27;: **Cebelitarık** (Akdeniz-Atlas), **Babülmendep** (Kızıldeniz-Hint), **Hürmüz** (Basra petrolü), **Malakka** (Güneydoğu Asya-Pasifik), **Süveyş** (Akdeniz-Kızıldeniz), **Panama** (Atlas-Pasifik), **Dover** (İngiltere-Fransa). Her biri bir kıtanın &#x27;anahtar deliği&#x27; gibidir.\n💡 İpucu: **Hürmüz = petrol**, **Süveyş = Mısır**, **Panama = Atlas-Pasifik**, **Malakka = Uzak Doğu**. Boğazı ülkeyle eşleştir!\" data-note=\"Küresel Boğazlar ve Kanallar\" onclick=\"showVocabBubble(this, event)\">Hürmüz Boğazı</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Küresel ticaretin &#x27;kilit kapıları&#x27;: **Cebelitarık** (Akdeniz-Atlas), **Babülmendep** (Kızıldeniz-Hint), **Hürmüz** (Basra petrolü), **Malakka** (Güneydoğu Asya-Pasifik), **Süveyş** (Akdeniz-Kızıldeniz), **Panama** (Atlas-Pasifik), **Dover** (İngiltere-Fransa). Her biri bir kıtanın &#x27;anahtar deliği&#x27; gibidir.\n💡 İpucu: **Hürmüz = petrol**, **Süveyş = Mısır**, **Panama = Atlas-Pasifik**, **Malakka = Uzak Doğu**. Boğazı ülkeyle eşleştir!\" data-note=\"Küresel Boğazlar ve Kanallar\" onclick=\"showVocabBubble(this, event)\">Dover Boğazı</span>"
+    }
   },
   {
     "id": 52297,
@@ -1777,7 +1816,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"**Tortul kayaçlar tabakalıdır ve fosil barındırır** (kalker, jips, kömür, kumtaşı); **başkalaşım kayaçları ise yüksek sıcaklık-basınçla** başkalaşır (Kalker→Mermer, Granit→Gnays, Kiltaşı→Şist, Kömür→Elmas). Tıpkı bir belgenin fotokopiyle katman katman çoğalması (tortul) ve yüksek baskı altında elmasa dönüşmesi (başkalaşım) gibi.\n💡 İpucu: **Fosil + Tabaka = Tortul** (sadece tortulda fosil var!). **Kalker→Mermer, Kömür→Elmas** dönüşümleri en çok sorulan başkalaşım eşleştirmeleridir.\" data-note=\"Tortul ve Başkalaşım (Metamorfik) Kayaçlar\" onclick=\"showVocabBubble(this, event)\">Fosil</span> yakıtların tüketimi"
+    }
   },
   {
     "id": 52306,
@@ -1797,7 +1839,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "C": "Enerji ihtiyacını karşılamak için <span class=\"vocab-word concept-word\" data-tr=\"**Tortul kayaçlar tabakalıdır ve fosil barındırır** (kalker, jips, kömür, kumtaşı); **başkalaşım kayaçları ise yüksek sıcaklık-basınçla** başkalaşır (Kalker→Mermer, Granit→Gnays, Kiltaşı→Şist, Kömür→Elmas). Tıpkı bir belgenin fotokopiyle katman katman çoğalması (tortul) ve yüksek baskı altında elmasa dönüşmesi (başkalaşım) gibi.\n💡 İpucu: **Fosil + Tabaka = Tortul** (sadece tortulda fosil var!). **Kalker→Mermer, Kömür→Elmas** dönüşümleri en çok sorulan başkalaşım eşleştirmeleridir.\" data-note=\"Tortul ve Başkalaşım (Metamorfik) Kayaçlar\" onclick=\"showVocabBubble(this, event)\">fosil</span> enerji kaynaklarının kullanımının yaygınlaştırılması"
+    }
   },
   {
     "id": 52307,
@@ -1817,7 +1862,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"**Tortul kayaçlar tabakalıdır ve fosil barındırır** (kalker, jips, kömür, kumtaşı); **başkalaşım kayaçları ise yüksek sıcaklık-basınçla** başkalaşır (Kalker→Mermer, Granit→Gnays, Kiltaşı→Şist, Kömür→Elmas). Tıpkı bir belgenin fotokopiyle katman katman çoğalması (tortul) ve yüksek baskı altında elmasa dönüşmesi (başkalaşım) gibi.\n💡 İpucu: **Fosil + Tabaka = Tortul** (sadece tortulda fosil var!). **Kalker→Mermer, Kömür→Elmas** dönüşümleri en çok sorulan başkalaşım eşleştirmeleridir.\" data-note=\"Tortul ve Başkalaşım (Metamorfik) Kayaçlar\" onclick=\"showVocabBubble(this, event)\">Fosil</span> yakıt tüketimini artıran politikaların benimsenmesi"
+    }
   },
   {
     "id": 52308,
@@ -1837,7 +1885,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"**Tsunami** deniz tabanındaki şiddetli tektonik deprem/volkanizmayla oluşur (Büyük Okyanus ve Akdeniz kıyıları riskli); **selde** dere yatakları imara açılmamalı, doğal drenaj korunmalı; **deprem sonrası** elektrik, gaz ve su vanaları kapatılmalıdır.\n💡 İpucu: **Tsunami = deniz tabanı depremi**, **Sel = dere yatağı imarı**, **Deprem sonrası = vanaları kapat**. Üç önlemi karıştırma!\" data-note=\"Doğal Afetler (Tsunami, Sel, Deprem Önlemleri)\" onclick=\"showVocabBubble(this, event)\">Sel ve taşkın</span> olaylarında artma"
+    }
   },
   {
     "id": 52309,
@@ -1937,7 +1988,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Sanayi Devrimi&#x27;yle **kömür-petrol-linyit** gibi fosil yakıtlar bacadan tütmeye başladı; atmosfere dolan **sera gazları** battaniye gibi dünyayı ısıttı ve **küresel iklim değişikliğini** tetikledi.\n💡 İpucu: **Fosil yakıt + sera gazı = iklim değişikliği**; &#x27;Sanayi Devrimi&#x27; kelimesi geçen soruda sebep **fosil yakıt kullanımı**.\" data-note=\"Sanayi Devrimi ve Küresel İklim Değişimi\" onclick=\"showVocabBubble(this, event)\">Küresel iklim değişikliği</span> ile mücadelede bireysel faaliyetlerin rolü yadsınamayacak kadar önemlidir. İnsan etkinlikleri sonucu ortaya çıkan sera gazı miktarı karbon ayak izi olarak ifade edilir. Bireylerin karbon ayak izi ne kadar küçülürse küresel iklim değişimine etkisi o oranda azalmaktadır.\n\nAşağıdakilerden hangisi bu izin azaltılmasına yönelik faaliyetlere örnek gösterilemez?"
   },
   {
     "id": 52314,

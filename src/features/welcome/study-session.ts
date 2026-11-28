@@ -27,6 +27,7 @@ function hydrateProgress(): void {
   store.setRematchQuestionIds(readJson(StorageKeys.REMATCH_QUESTIONS, ids, []), false);
   store.setWaterStreak(Number(readString(StorageKeys.WATER_STREAK)) || 0, false);
   store.setResponsibleCourses(readJson(StorageKeys.RESPONSIBLE_COURSES, isResponsibleCoursesMap, {}), false);
+  store.setAccountRole(state.progressOwner.startsWith('account:') && readString(StorageKeys.ACCOUNT_ROLE) === 'teacher' ? 'teacher' : 'student', false);
   store.setMascotId(normalizeMascotId(readString(StorageKeys.MASCOT_ID)), false);
   store.setProgramMode(loadSessionSnapshot()?.programMode ?? 'AOIHL');
 }

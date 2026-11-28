@@ -8,9 +8,10 @@ import { withClassroom } from './fixtures/classroom.ts';
 test('oda rolü yalnız sunucu yanıtından gelir; cevap tekrarları ve silme idempotenttir', () => withClassroom(async f => {
   const service = new RoomService(false);
   try {
-    await service.joinOrCreateRoom('12-A');
+    await service.joinRoom({ name: '12-A' });
     assert.equal(service.isHost(), false);
     assert.equal(service.getPeerId(), f.auth.user.id);
+    assert.equal(f.requests[0].name, 'join_room');
     assert.equal(f.requests[0].args.isHost, undefined);
     service.logStudentAnswer(101, false);
     service.logStudentAnswer(101, false);
@@ -23,10 +24,23 @@ test('oda rolü yalnız sunucu yanıtından gelir; cevap tekrarları ve silme id
   } finally { service.disconnect(); }
 }));
 
+test('oda kurma create_room RPC kullanır ve açık odalar listelenebilir', () => withClassroom(async f => {
+  const service = new RoomService(false);
+  f.snapshot.hostId = f.auth.user.id;
+  try {
+    const openRooms = await service.listOpenRooms();
+    assert.equal(openRooms.length, 1);
+    assert.equal(openRooms[0].roomName, '12-A');
+    await service.createRoom('12-A');
+    assert.equal(f.requests.at(-1)?.name, 'create_room');
+    assert.equal(service.isHost(), true);
+  } finally { service.disconnect(); }
+}));
+
 test('offline cevaplar oda ve hesaba bağlı saklanır, yeniden bağlanınca gönderilir', () => withClassroom(async f => {
   const service = new RoomService(false);
   try {
-    await service.joinOrCreateRoom('12-A');
+    await service.joinRoom({ name: '12-A' });
     f.offline = true;
     service.logStudentAnswer(9, true);
     await service.refresh();
@@ -44,7 +58,7 @@ test('offline cevaplar oda ve hesaba bağlı saklanır, yeniden bağlanınca gö
 test('HTTP isteği sırasında gelen yeni cevap değişikliği eski onayla silinmez', () => withClassroom(async f => {
   const service = new RoomService(false);
   try {
-    await service.joinOrCreateRoom('12-A');
+    await service.joinRoom({ name: '12-A' });
     service.logStudentAnswer(9, true);
     let release!: () => void;
     f.holdUpdate = new Promise<void>(resolve => { release = resolve; });
@@ -59,16 +73,16 @@ test('HTTP isteği sırasında gelen yeni cevap değişikliği eski onayla silin
   } finally { service.disconnect(); }
 }));
 
-test('yenileme sunucudan aynı oda/bağlantıyı doğrular, eski kayda host yetkisi vermez', () => withClassroom(async f => {
+test('yenileme resume_room ile sunucudan aynı oda/bağlantıyı doğrular, eski kayda host yetkisi vermez', () => withClassroom(async f => {
   const service = new RoomService(false);
   const restored = new RoomService(false);
   try {
-    await service.joinOrCreateRoom('12-A');
+    await service.joinRoom({ name: '12-A' });
     const saved = loadRoomSession(f.auth.user.id)!;
     assert.equal(await restored.restoreSessionIfActive(), true);
-    const join = f.requests.filter(r => r.name === 'join_or_create_room').at(-1)!;
-    assert.equal(join.args.p_room_id, f.snapshot.roomId);
-    assert.equal(join.args.p_connection_id, saved.connectionId);
+    const resume = f.requests.filter(r => r.name === 'resume_room').at(-1)!;
+    assert.equal(resume.args.p_room_id, f.snapshot.roomId);
+    assert.equal(resume.args.p_connection_id, saved.connectionId);
     assert.equal(restored.isHost(), false);
     assert.equal(loadRoomSession('other'), null);
   } finally { service.disconnect(); restored.disconnect(); }
@@ -77,7 +91,7 @@ test('yenileme sunucudan aynı oda/bağlantıyı doğrular, eski kayda host yetk
 test('arka plandaki heartbeat görünürlüğü true yapmaz; istekler üst üste binmez', () => withClassroom(async f => {
   const service = new RoomService(false);
   try {
-    await service.joinOrCreateRoom('12-A');
+    await service.joinRoom({ name: '12-A' });
     service.setVisibility(false);
     await service.refresh();
     await Promise.all([service.refresh(), service.refresh(), service.refresh()]);
@@ -92,7 +106,7 @@ test('yüzden fazla yeni olayda öğretmen sayfaları sırayla alır ve son 100 
   const service = new RoomService(false);
   f.snapshot.hostId = f.auth.user.id;
   try {
-    await service.joinOrCreateRoom('12-A');
+    await service.createRoom('12-A');
     f.snapshot.events = Array.from({ length: 120 }, (_, i) => ({ id: String(i + 1),
       type: 'AWAY' as const, userId: `student-${i}`, name: 'Öğrenci', at: i + 1 }));
     await service.refresh();
@@ -111,7 +125,7 @@ test('yüzden fazla yeni olayda öğretmen sayfaları sırayla alır ve son 100 
 
 test('çıkıştan sonra gelen eski yanıt odayı geri açmaz', () => withClassroom(async f => {
   const service = new RoomService(false);
-  await service.joinOrCreateRoom('12-A');
+  await service.joinRoom({ name: '12-A' });
   let release!: () => void;
   f.holdUpdate = new Promise<void>(resolve => { release = resolve; });
   const updating = service.refresh();
@@ -126,7 +140,7 @@ test('giriş sırasında hesap değişirse gecikmiş sunucu yanıtı başarılı
   const service = new RoomService(false);
   let release!: () => void;
   f.holdJoin = new Promise<void>(resolve => { release = resolve; });
-  const joining = service.joinOrCreateRoom('12-A');
+  const joining = service.joinRoom({ name: '12-A' });
   await new Promise(resolve => setImmediate(resolve));
   service.disconnect();
   release();
@@ -137,7 +151,7 @@ test('giriş sırasında hesap değişirse gecikmiş sunucu yanıtı başarılı
 test('hesap değişince eski hesaba ait oda otomatik yüklenmez', () => withClassroom(async f => {
   const service = new RoomService(false);
   try {
-    await service.joinOrCreateRoom('12-A');
+    await service.joinRoom({ name: '12-A' });
     saveActiveSession({ ...f.auth, user: { id: 'other' } });
     const other = new RoomService(false);
     assert.equal(await other.restoreSessionIfActive(), false);
@@ -148,7 +162,7 @@ test('hesap değişince eski hesaba ait oda otomatik yüklenmez', () => withClas
 test('cihaz depolaması başarısız ve bağlantı yoksa gönderilmemiş cevaplarla çıkış reddedilir', () => withClassroom(async f => {
   const service = new RoomService(false);
   try {
-    await service.joinOrCreateRoom('12-A');
+    await service.joinRoom({ name: '12-A' });
     const original = globalThis.localStorage;
     Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: {
       getItem: original.getItem.bind(original), removeItem: original.removeItem.bind(original),

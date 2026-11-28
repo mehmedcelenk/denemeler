@@ -1,6 +1,8 @@
+import { isAuthenticated } from './study-session.ts';
+import { saveSessionSnapshot } from '../booklet/resume.ts';
 import { registerActions } from '../../app/actions.ts';
 import { notifyStateChange, onStateChange, state, store } from '../../app/state.ts';
-import { getCourseCatalogBySubject } from '../../data/course-catalog.ts';
+import { getCourseCatalogBySubject, getCourseEntry } from '../../data/course-catalog.ts';
 import {
   AOIHL_SUBJECTS,
   AOO_SUBJECTS,
@@ -13,10 +15,10 @@ import {
 } from '../../data/subjects.js';
 import {
   PROGRAM_OPTIONS,
-  renderProfileEditHtml,
   renderProfileReadOnlyHtml,
   type ProgramMode,
 } from './profile-screen-view.ts';
+import { hasValidCourses, renderProfileSetup, termsValid, SETUP_STEPS, type SetupContext } from './profile-setup.ts';
 
 function isProgramMode(value: string): value is ProgramMode {
   return PROGRAM_OPTIONS.some(opt => opt.id === value);
@@ -37,6 +39,10 @@ let screenInitialized = false;
 let isEditMode = false;
 let draftProgram: ProgramMode = 'AOIHL';
 let draftByProgram: Record<string, Set<string>> = {};
+let setupStep = 'program';
+let selectedSubjects = new Set<string>();
+let required = false;
+let pendingAction: (() => void) | null = null;
 let onSavedCallback: (() => void) | null = null;
 
 function getDraftSet(mode: ProgramMode): Set<string> {
@@ -50,6 +56,27 @@ function resetDraftFromState(): void {
   for (const [prog, list] of Object.entries(state.responsibleCourses)) {
     draftByProgram[prog] = new Set(list);
   }
+}
+
+function context(): SetupContext {
+  return { mode: draftProgram, subjects: getSubjectsForProgram(draftProgram), selectedSubjects, selectedCourses: getDraftSet(draftProgram) };
+}
+
+function resetSubjects(): void {
+  selectedSubjects = new Set(getSubjectsForProgram(draftProgram).filter(subject =>
+    getCourseCatalogBySubject(subject.id).some(entry => getDraftSet(draftProgram).has(entry.ders))).map(subject => subject.id));
+}
+
+export function hasActiveResponsibleCourses(): boolean {
+  return hasValidCourses(getSubjectsForProgram(state.programMode), state.responsibleCourses[state.programMode] ?? []);
+}
+
+export function requireResponsibleCourses(action?: () => void): boolean {
+  if (!isAuthenticated() || state.accountRole === 'teacher' || hasActiveResponsibleCourses()) return false;
+  pendingAction = action ?? null;
+  required = true;
+  openProfileScreen(true);
+  return true;
 }
 
 function getScreenEl(): HTMLElement | null {
@@ -104,7 +131,7 @@ function renderProfileScreen(): void {
     selectedCount: count,
     selectedCredits: credits,
   };
-  screen.innerHTML = isEditMode ? renderProfileEditHtml(input) : renderProfileReadOnlyHtml(input);
+  screen.innerHTML = isEditMode ? renderProfileSetup(context(), setupStep, required) : renderProfileReadOnlyHtml(input);
 }
 
 export function openProfileScreen(edit = false): void {
@@ -113,20 +140,36 @@ export function openProfileScreen(edit = false): void {
   document.getElementById('consoleMenuPopup')?.classList.remove('open');
   document.getElementById('btnMasterConsole')?.setAttribute('aria-expanded', 'false');
   isEditMode = edit;
+  if (edit) required = isAuthenticated() && state.accountRole !== 'teacher' && (required || !hasActiveResponsibleCourses());
+  else required = false;
+  setupStep = 'program';
   resetDraftFromState();
+  resetSubjects();
   renderProfileScreen();
   screen.hidden = false;
   document.body.classList.add('profile-active');
+  document.body.classList.toggle('setup-required-active', required);
   window.scrollTo({ top: 0, behavior: 'auto' });
 }
 
 export function closeProfileScreen(): void {
+  if (required && !hasActiveResponsibleCourses()) return;
+  required = false;
+  pendingAction = null;
   isEditMode = false;
   const screen = document.getElementById('profileScreen');
   if (screen) screen.hidden = true;
   if (typeof document !== 'undefined') {
-    document.body.classList.remove('profile-active');
+    document.body.classList.remove('profile-active', 'setup-required-active');
   }
+}
+
+export function reconcileRequiredSetup(): void {
+  if (!required || (isAuthenticated() && state.accountRole !== 'teacher' && !hasActiveResponsibleCourses())) return;
+  const action = pendingAction;
+  required = false;
+  closeProfileScreen();
+  if (isAuthenticated()) action?.();
 }
 
 export function initProfileScreen(onSaved: () => void): void {
@@ -139,6 +182,7 @@ export function initProfileScreen(onSaved: () => void): void {
       if (event.key !== 'Escape') return;
       if (document.body.classList.contains('profile-active')) {
         event.preventDefault();
+        if (required) return;
         if (isEditMode) {
           isEditMode = false;
           resetDraftFromState();
@@ -151,6 +195,7 @@ export function initProfileScreen(onSaved: () => void): void {
   }
 
   onStateChange('study:changed', () => {
+    reconcileRequiredSetup();
     if (typeof document !== 'undefined' && document.body.classList.contains('profile-active')) {
       resetDraftFromState();
       renderProfileScreen();
@@ -168,10 +213,14 @@ export function initProfileScreen(onSaved: () => void): void {
     'close-profile-screen': () => closeProfileScreen(),
     'enter-profile-edit-mode': () => {
       isEditMode = true;
+      required = isAuthenticated() && state.accountRole !== 'teacher' && !hasActiveResponsibleCourses();
+      setupStep = 'program';
       resetDraftFromState();
+      resetSubjects();
       renderProfileScreen();
     },
     'cancel-profile-edit-mode': () => {
+      if (required) return;
       isEditMode = false;
       resetDraftFromState();
       renderProfileScreen();
@@ -180,13 +229,40 @@ export function initProfileScreen(onSaved: () => void): void {
       const prog = el?.dataset.program;
       if (!prog || !isProgramMode(prog)) return;
       draftProgram = prog;
-      store.setProgramMode(prog);
+      resetSubjects();
       renderProfileScreen();
-      onSavedCallback?.();
+    },
+    'setup-next-step': () => {
+      const ctx = context();
+      const steps = SETUP_STEPS.filter(step => step.isApplicable(ctx));
+      const index = steps.findIndex(step => step.id === setupStep);
+      if (index >= 0 && steps[index]?.canProceed(ctx) && steps[index + 1]) setupStep = steps[index + 1].id;
+      renderProfileScreen();
+    },
+    'setup-prev-step': () => {
+      const steps = SETUP_STEPS.filter(step => step.isApplicable(context()));
+      const index = steps.findIndex(step => step.id === setupStep);
+      if (index > 0 && steps[index - 1]) setupStep = steps[index - 1].id;
+      renderProfileScreen();
+    },
+    'toggle-setup-subject': (el) => {
+      const id = el?.dataset.subject;
+      const subject = getSubjectsForProgram(draftProgram).find(item => item.id === id);
+      if (!subject) return;
+      const entries = getCourseCatalogBySubject(subject.id);
+      const courses = getDraftSet(draftProgram);
+      if (selectedSubjects.has(subject.id)) {
+        selectedSubjects.delete(subject.id);
+        entries.forEach(entry => courses.delete(entry.ders));
+      } else {
+        selectedSubjects.add(subject.id);
+        if (entries.length === 1 && entries[0]) courses.add(entries[0].ders);
+      }
+      renderProfileScreen();
     },
     'toggle-responsible-course': (el) => {
       const ders = el?.dataset.ders;
-      if (!ders) return;
+      if (!ders || !context().subjects.some(subject => selectedSubjects.has(subject.id) && getCourseCatalogBySubject(subject.id).some(entry => entry.ders === ders))) return;
       const set = getDraftSet(draftProgram);
       if (set.has(ders)) set.delete(ders);
       else set.add(ders);
@@ -197,15 +273,27 @@ export function initProfileScreen(onSaved: () => void): void {
       renderProfileScreen();
     },
     'save-responsible-courses': () => {
+      const ctx = context();
+      const steps = SETUP_STEPS.filter(step => step.isApplicable(ctx));
+      if (steps[steps.length - 1]?.id !== setupStep || !termsValid(ctx)) return;
       const nextMap: Record<string, string[]> = {};
       for (const [prog, set] of Object.entries(draftByProgram)) {
         nextMap[prog] = Array.from(set);
       }
       store.setProgramMode(draftProgram);
       store.setResponsibleCourses(nextMap, true);
+      const selectedCourse = nextMap[draftProgram]?.find(course => {
+        const entry = getCourseEntry(course);
+        return entry && ctx.subjects.some(subject => subject.id === entry.subjectId);
+      });
+      const selectedEntry = selectedCourse ? getCourseEntry(selectedCourse) : undefined;
+      if (selectedEntry) saveSessionSnapshot(selectedEntry.subjectId);
       notifyStateChange('progress:changed', { delayMs: 250 });
+      const action = pendingAction;
+      required = false;
       closeProfileScreen();
       onSavedCallback?.();
+      action?.();
     },
   });
 }

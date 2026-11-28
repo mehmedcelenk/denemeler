@@ -17,7 +17,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarih bilimi</span>; ferman, berat, vakfiye ve benzeri belgelerin yazılarının okunabilmesi için aşağıdaki bilgi alanlarının hangisinden yararlanır?",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Nümizmatik, tarihte basılmış **para ve sikkeleri** inceleyerek devletin ekonomik gücünü, hükümdar adlarını ve sınırlarını okur; bir paranın üzerindeki yazı ve maden, o dönemin kimlik kartıdır.\n💡 İpucu: &#x27;Sikke, para, meskukat, madalyon&#x27; → NÜMİZMATİK. Ekonomik güç ve hükümdar tespiti sorularında bu şık.\" data-note=\"Nümizmatik (Meskukat / Para Bilimi)\" onclick=\"showVocabBubble(this, event)\">Nümismatik</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Epigrafi, taş, mermer ve metal **kitabeler** üzerindeki yazıları okuyan bilimdir; Orhun Kitabeleri&#x27;ni çözen dedektif gibi, dikili taşlardaki mesajı gün yüzüne çıkarır.\n💡 İpucu: &#x27;Kitabe, yazıt, taş, anıt, mezar taşı&#x27; → EPİGRAFİ. (Kâğıt belge değil, taşa kazınmış yazı!)\" data-note=\"Epigrafi (Yazıt Bilimi)\" onclick=\"showVocabBubble(this, event)\">Epigrafi</span>",
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Eski yazıları ve el yazmalarını okuyup inceleyen bilim dalıdır.\n💡 İpucu: &#x27;Paleo&#x27; eski, &#x27;grafi&#x27; yazı demektir; eski yazıları çözer.\" data-note=\"Paleografi\" onclick=\"showVocabBubble(this, event)\">Paleografi</span>"
+    }
   },
   {
     "id": 52119,
@@ -57,7 +63,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Anadolu'daki <span class=\"vocab-word concept-word\" data-tr=\"Yeni Taş Çağı olarak da bilinir; insanların tarım yapmaya başlayıp köyler kurarak yerleşik hayata geçtiği dönemdir.\n💡 İpucu: Yerleşik hayat, tarım ve hayvan evcilleştirme görürsen aklına Neolitik Çağ gelsin.\" data-note=\"Neolitik Çağ\" onclick=\"showVocabBubble(this, event)\">Neolitik</span> Dönem köy yerleşkelerinden olan Diyarbakır <span class=\"vocab-word concept-word\" data-tr=\"Diyarbakır Ergani&#x27;de, **tahıl üretimi ve hayvan evcilleştirmesiyle** Türkiye&#x27;nin ilk köy yerleşmesi sayılan, ayrıca **bakırın ilk işlendiği** alan — yani tarım devriminin Anadolu&#x27;daki mutfağı.\n💡 İpucu: &#x27;İlk köy + ilk bakır işçiliği + Diyarbakır&#x27; → Çayönü. Çatalhöyük &#x27;ilk şehir&#x27;, Çayönü &#x27;ilk köy&#x27; — bu ayrım altın kural.\" data-note=\"Çayönü\" onclick=\"showVocabBubble(this, event)\">Çayönü</span> ile ilgili araştırma yapan bir bilim insanı, aşağıdaki tarihe yardımcı bilim dallarının hangisinden yararlanabilir?",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Nümizmatik, tarihte basılmış **para ve sikkeleri** inceleyerek devletin ekonomik gücünü, hükümdar adlarını ve sınırlarını okur; bir paranın üzerindeki yazı ve maden, o dönemin kimlik kartıdır.\n💡 İpucu: &#x27;Sikke, para, meskukat, madalyon&#x27; → NÜMİZMATİK. Ekonomik güç ve hükümdar tespiti sorularında bu şık.\" data-note=\"Nümizmatik (Meskukat / Para Bilimi)\" onclick=\"showVocabBubble(this, event)\">Nümismatik</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Paleografya, eski **alfabeleri ve el yazılarını** çözen bilimdir; bugünkü harflerle okuyamadığın Göktürk veya Osmanlı metnini şifre çözer gibi açığa çıkarır.\n💡 İpucu: &#x27;Eski yazı, alfabe, el yazması belge&#x27; → PALEOGRAFYA. DİKKAT: Yazı olmayan (yazısız) dönemlerde kullanılamaz — bu tuzağı kaçırma.\" data-note=\"Paleografya (Yazı Bilimi)\" onclick=\"showVocabBubble(this, event)\">Paleografya</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Epigrafi, taş, mermer ve metal **kitabeler** üzerindeki yazıları okuyan bilimdir; Orhun Kitabeleri&#x27;ni çözen dedektif gibi, dikili taşlardaki mesajı gün yüzüne çıkarır.\n💡 İpucu: &#x27;Kitabe, yazıt, taş, anıt, mezar taşı&#x27; → EPİGRAFİ. (Kâğıt belge değil, taşa kazınmış yazı!)\" data-note=\"Epigrafi (Yazıt Bilimi)\" onclick=\"showVocabBubble(this, event)\">Epigrafi</span>"
+    }
   },
   {
     "id": 52121,
@@ -77,7 +89,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"**Nil Nehri** çevresinde kurulan Mısır Medeniyeti; **Nom** adlı şehir devletleri, **Firavun** tanrı-kralları, **hieroglif** yazısı, **papirüs**, **mumyalama** sayesinde gelişen tıp/anatomi ve **güneş takvimi** ile özgün bir uygarlıktır. Nil&#x27;in düzenli taşması onlara hem tarım hem takvim hem de &#x27;ölümden sonra yaşam&#x27; inancını (mumya) getirdi.\n💡 İpucu: &#x27;Nil + Nom + Firavun + hieroglif + papirüs + mumya + güneş takvimi&#x27; yedi haneli Mısır şifresidir; &#x27;Nom&#x27; kelimesi Mısır&#x27;ı diğerlerinden ayırır.\" data-note=\"Mısır Medeniyeti\" onclick=\"showVocabBubble(this, event)\">Mısır</span>'da bulunan ve Rosetta Taşı adı verilen bir kitabede aynı metin; Grek alfabesi, demotik yazı ve <span class=\"vocab-word concept-word\" data-tr=\"Eski Mısırlıların kullandığı, resim ve sembollerden oluşan yazı sistemidir.\n💡 İpucu: &#x27;Hiyero&#x27; kutsal, &#x27;glif&#x27; oyma demektir; yani &#x27;kutsal oyma yazı&#x27;.\" data-note=\"Hiyeroglif\" onclick=\"showVocabBubble(this, event)\">hiyeroglif</span> olarak yazılmıştır. Taşın üç farklı yazı tipi ile yazılması o güne kadar okunamayan hiyerogliflerin sırrının çözülmesini sağlamıştır. Buna göre hiyerogliflerin çözümlenmesinde kullanılan tarihe yardımcı bilim dalı aşağıdakilerden hangisidir?",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Nümizmatik, tarihte basılmış **para ve sikkeleri** inceleyerek devletin ekonomik gücünü, hükümdar adlarını ve sınırlarını okur; bir paranın üzerindeki yazı ve maden, o dönemin kimlik kartıdır.\n💡 İpucu: &#x27;Sikke, para, meskukat, madalyon&#x27; → NÜMİZMATİK. Ekonomik güç ve hükümdar tespiti sorularında bu şık.\" data-note=\"Nümizmatik (Meskukat / Para Bilimi)\" onclick=\"showVocabBubble(this, event)\">Nümismatik</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Kronoloji, olayları **zamana göre sıraya** dizer; GPS&#x27;in rotayı adım adım göstermesi gibi, tarihin zaman çizelgesini kurar ve neden-sonuç bağını görünür kılar.\n💡 İpucu: &#x27;Zaman, sıralama, tarih çizelgesi, takvim&#x27; → KRONOLOJİ. &#x27;Hangi olay önce/sonra&#x27; tipi soruların anahtarı.\" data-note=\"Kronoloji (Zaman Bilimi)\" onclick=\"showVocabBubble(this, event)\">Kronoloji</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Paleografya, eski **alfabeleri ve el yazılarını** çözen bilimdir; bugünkü harflerle okuyamadığın Göktürk veya Osmanlı metnini şifre çözer gibi açığa çıkarır.\n💡 İpucu: &#x27;Eski yazı, alfabe, el yazması belge&#x27; → PALEOGRAFYA. DİKKAT: Yazı olmayan (yazısız) dönemlerde kullanılamaz — bu tuzağı kaçırma.\" data-note=\"Paleografya (Yazı Bilimi)\" onclick=\"showVocabBubble(this, event)\">Paleografya</span>",
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Arma bilimi; ailelerin, devletlerin ve kurumların armalarını (mühür, nişan, sembol) inceleyen tarih yardımcı bilim dalıdır.\n💡 İpucu: Arma ve mühür sorularında &#x27;Heraldik&#x27; seçeneğini görürsen, aklına arma bilimi gelsin.\" data-note=\"Heraldik\" onclick=\"showVocabBubble(this, event)\">Heraldik</span>"
+    }
   },
   {
     "id": 52122,
@@ -97,7 +116,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">Tarih araştırmalarında</span> kullanılan kaynaklardan, olayın geçtiği döneme ait belge ve buluntular \"birinci el kaynak\"; o döneme yakın ya da o dönemin kaynaklarından faydalanılarak meydana getirilen eserler ise \"ikinci el kaynak\" olarak nitelendirilir. Buna göre aşağıdakilerden hangisi birinci el kaynak olarak nitelendirilemez?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Hititler ile Mısırlıların **Kuzey Suriye** egemenliği için yaptığı savaşın ardından MÖ 1280&#x27;de imzalanan, tarihte bilinen **ilk yazılı barış antlaşmasıdır**. Bugün iki ülkenin savaşı bitirip &#x27;ortak bildiri&#x27; imzalaması gibi düşün; ama bu, tarihte ilk kez kâğıda dökülen barıştır.\n💡 İpucu: &#x27;İlk yazılı barış&#x27; + &#x27;Hitit-Mısır&#x27; + &#x27;Kuzey Suriye&#x27; üçlüsü Kadeş&#x27;i kodlar; &#x27;ilk yazılı antlaşma&#x27; ifadesi asla başka kavrama gitmez.\" data-note=\"Kadeş Antlaşması (MÖ 1280)\" onclick=\"showVocabBubble(this, event)\">Kadeş Antlaşması</span> metninin yer aldığı tablet"
+    }
   },
   {
     "id": 52123,
@@ -117,7 +140,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Darüşşifalar konusunu işleyecek olan Öykü Öğretmen, öğrencilerine \"<span class=\"vocab-word concept-word\" data-tr=\"Selçuklu ve Osmanlı&#x27;da hastaların tedavi edildiği sağlık kurumudur.\n💡 İpucu: Vakıf müessesesi olarak dinî ve sosyal hayatı destekledi.\" data-note=\"darüşşifa\" onclick=\"showVocabBubble(this, event)\">Darüşşifa</span> deyince aklınıza neler geliyor?\" sorusunu yöneltmiştir. Öğrencilerden bazıları aşağıdaki cevapları vermiştir.\n\nI. Hükümdarlar için hazırlanmış anıt mezarlardır.\n\nII. Tıp eğitimi veren kurumlardır.\n\nIII. Hastaların müzik ve suyla tedavi edildiği yerlerdir.\n\nIV. Bir caminin etrafında yer alan <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;da din ve bilim derslerinin verildiği yüksek eğitim kurumudur.\n💡 İpucu: &#x27;Ders&#x27; köküyle bağlantılıdır; klasik dönemin üniversitesi gibi düşünülebilir.\" data-note=\"medrese\" onclick=\"showVocabBubble(this, event)\">medrese</span>, kütüphane, hastane, hamam, türbe gibi yapılar topluluğudur.\n\nÖğrencilerin verdiği bu cevaplardan hangileri doğrudur?"
   },
   {
     "id": 52124,
@@ -137,7 +161,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Selçuklu veziri <span class=\"vocab-word concept-word\" data-tr=\"Büyük Selçuklu Veziri **Nizamülmülk**&#x27;ün Bağdat&#x27;ta kurduğu, dönemin en büyük üniversitesi sayılan ve **İmam Gazali** gibi âlimlerin ders verdiği; Şii Fatımi ve Batıni propagandasına karşı **Sünni inancı** savunan eğitim kurumudur — adeta Selçuklu&#x27;nun &#x27;fikri savunma kalkanı&#x27;.\n💡 İpucu: **Nizamülmülk kurdu + İmam Gazali ders verdi + Sünni inanç + Fatımi/Batıni&#x27;ye karşı**. &#x27;Medrese&#x27; kelimesini görünce bu üçlüyü hatırla.\" data-note=\"Nizamiye Medreseleri ve Nizamülmülk\" onclick=\"showVocabBubble(this, event)\">Nizamülmülk</span>, ikta dağıtımı yaparken askerlere ülkenin farklı yerlerinden vergi gelirleri tahsis ederdi. Örneğin bir ikta sahibine gelirinin yarısını Rum bölgesinden diğer yarısını ise Horasan bölgesinden aktarırdı.\n\n<span class=\"vocab-word concept-word\" data-tr=\"Büyük Selçuklu Veziri **Nizamülmülk**&#x27;ün Bağdat&#x27;ta kurduğu, dönemin en büyük üniversitesi sayılan ve **İmam Gazali** gibi âlimlerin ders verdiği; Şii Fatımi ve Batıni propagandasına karşı **Sünni inancı** savunan eğitim kurumudur — adeta Selçuklu&#x27;nun &#x27;fikri savunma kalkanı&#x27;.\n💡 İpucu: **Nizamülmülk kurdu + İmam Gazali ders verdi + Sünni inanç + Fatımi/Batıni&#x27;ye karşı**. &#x27;Medrese&#x27; kelimesini görünce bu üçlüyü hatırla.\" data-note=\"Nizamiye Medreseleri ve Nizamülmülk\" onclick=\"showVocabBubble(this, event)\">Nizamülmülk</span>'ün iktaları hisseler hâlinde dağıtmasının amacı aşağıdakilerden hangisidir?"
   },
   {
     "id": 52125,
@@ -177,7 +202,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Maveraünnehir ve Horasan bölgelerinde kurulan Türk-İslam devletleriyle ilgili\n\nI. <span class=\"vocab-word concept-word\" data-tr=\"Çin&#x27;den Akdeniz&#x27;e uzanan **İpek Yolu**&#x27;nda kervan ticaretini ve tüccar kolonilerini yöneten en etkili İran kökenli topluluk **Soğdlular**dır; adeta Orta Çağ&#x27;ın &#x27;küresel lojistik ağı&#x27; işletmecileriydi.\n💡 İpucu: &#x27;İpek Yolu tüccarı&#x27; sorusunda **Soğd** cevabı; &#x27;İran kökenli, tüccar kolonileri kuran&#x27; ifadesi Soğdluları diğer kavimlerden ayıran kod.\" data-note=\"İpek Yolu ve Soğdlular\" onclick=\"showVocabBubble(this, event)\">İpek Yolu</span> olarak bilinen ticaret yolu, gelişimlerinde önemli rol oynamıştır.\n\nII. Kurtuba ve Gırnata şehirleri önemli kültür merkezleridir.\n\nIII. Farabi, Yusuf Has <span class=\"vocab-word concept-word\" data-tr=\"Hükümdar ile halk ve divan üyeleri arasındaki **iletişimi** sağlayan, **saray protokolü ve güvenliğini** düzenleyen en yetkili saray görevlisidir — adeta &#x27;sarayın genel sekreteri + güvenlik şefi&#x27;.\n💡 İpucu: **Hâcibü&#x27;l-Hüccâb = Baş Hacip = Protokol + Saray Güvenliği + Hükümdarla İletişim**. &#x27;En yetkili saray görevlisi&#x27; ifadesi bu unvanı verir.\" data-note=\"Hâcibü&#x27;l-Hüccâb (Baş Hacip)\" onclick=\"showVocabBubble(this, event)\">Hacip</span> ve İbn Sina gibi ilim adamlarını yetiştirmişlerdir.\n\nbilgilerinden hangileri doğrudur?"
   },
   {
     "id": 52127,
@@ -197,7 +223,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"**1071&#x27;de** Sultan **Alparslan** ile Bizans İmparatoru **Romen Diyojen** arasında yapılan, Türklerin zaferiyle **Anadolu&#x27;nun kapılarını açan** ve **Türkiye tarihini başlatan** savaş. Bir binanın ana kapısını açan anahtar gibi: Anadolu&#x27;nun kilidi Malazgirt&#x27;te kırıldı.\n💡 İpucu: **1071 + Alparslan + Romen Diyojen = Malazgirt**. &#x27;Anadolu&#x27;nun kapıları / Türkiye tarihinin başlangıcı&#x27; ifadesi direkt bu savaşı işaret eder.\" data-note=\"Malazgirt Meydan Muharebesi (1071)\" onclick=\"showVocabBubble(this, event)\">Malazgirt Savaşı</span>'ndan sonra Anadolu'ya yapılan Türk akınları sonucunda Selçuklu sultanlarının hizmetindeki Türk komutanlar tarafından kurulan ve özellikle Anadolu'nun doğu ve güneydoğusunun Türkleşmesinde etkili olan ilk dönem <span class=\"vocab-word concept-word\" data-tr=\"Malazgirt Savaşı&#x27;ndan sonra Anadolu&#x27;da kurulan Danişment, Saltuk, Mengücek ve Artuklu gibi beyliklerdir.\n💡 İpucu: Malazgirt sonrası Anadolu&#x27;da kurulan ilk beylikler.\" data-note=\"Anadolu&#x27;da ilk Türk beylikleri\" onclick=\"showVocabBubble(this, event)\">Türk beylikleri</span> arasında aşağıdakilerden hangisi yer almaz?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"1071 Malazgirt sonrası Alparslan&#x27;ın &#x27;**Toprak fethedenin malıdır**&#x27; sözüyle Anadolu&#x27;ya yerleşen ilk Türk beylikleri: Saltuklular, Danişmentliler, Mengücekliler, Artuklular ve Çaka Beyliği.\n💡 İpucu: &#x27;İlk&#x27; = Malazgirt sonrası; kodlama **S-D-M-A-Ç** (Saltuk-Danişment-Mengücek-Artuk-Çaka).\" data-note=\"Malazgirt Sonrası I. Dönem Anadolu Beylikleri\" onclick=\"showVocabBubble(this, event)\">Artuklular</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"1071 Malazgirt sonrası Alparslan&#x27;ın &#x27;**Toprak fethedenin malıdır**&#x27; sözüyle Anadolu&#x27;ya yerleşen ilk Türk beylikleri: Saltuklular, Danişmentliler, Mengücekliler, Artuklular ve Çaka Beyliği.\n💡 İpucu: &#x27;İlk&#x27; = Malazgirt sonrası; kodlama **S-D-M-A-Ç** (Saltuk-Danişment-Mengücek-Artuk-Çaka).\" data-note=\"Malazgirt Sonrası I. Dönem Anadolu Beylikleri\" onclick=\"showVocabBubble(this, event)\">Danişmentliler</span>"
+    }
   },
   {
     "id": 52128,
@@ -217,7 +248,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"İslam dinini yaymak amacıyla yapılan savaş.\n💡 İpucu: Bu amaçla savaşanlara &#x27;gazi&#x27; denir.\" data-note=\"gaza\" onclick=\"showVocabBubble(this, event)\">Gaza</span> hareketlerine katılan alp erenlerin kahramanlık hikâyeleridir."
+    }
   },
   {
     "id": 52129,
@@ -237,7 +271,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Yavuz&#x27;un **Dulkadiroğulları Beyliği&#x27;ne son verdiği** savaş; böylece Anadolu Türk siyasi birliği **kesin ve tam olarak** tamamlandı, tıpkı bir yapbozun son parçasının yerine oturması gibi.\n💡 İpucu: **&#x27;Turnadağ = son beylik = Anadolu birliği TAMAM&#x27;**; &#x27;kesin&#x27; kelimesi görürsen Turnadağ.\" data-note=\"Turnadağ Savaşı (1515)\" onclick=\"showVocabBubble(this, event)\">Dulkadiroğulları</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Anadolu&#x27;da kurulan, Osmanlı&#x27;ya en uzun direnen beyliklerden biridir.\n💡 İpucu: Anadolu birliğinin tamamlanmasında son engeldi.\" data-note=\"Karamanoğulları\" onclick=\"showVocabBubble(this, event)\">Karamanoğulları</span>"
+    }
   },
   {
     "id": 52130,
@@ -277,7 +315,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Timur, \"<span class=\"vocab-word concept-word\" data-tr=\"**Ribat**, ilk olarak **Karahanlılar**da sınır boylarında askerî güvenlik için kurulan kale; zamanla ticaret yollarında kervanların güvenliğini ve konaklamasını sağlayan kervansaraya dönüşen yapı.\n💡 İpucu: Kurucu = **Karahanlılar**, ilk amaç = **askerî güvenlik (sınır)**, sonraki işlev = **ticaret + konaklama**. &#x27;Ribat&#x27; denince Karahanlı + sınır kalesi; &#x27;kervansaray&#x27; denince konaklama aklına gelsin.\" data-note=\"Ribat ve Kervansaray\" onclick=\"showVocabBubble(this, event)\">han</span>\" soyundan gelmediği için \"<span class=\"vocab-word concept-word\" data-tr=\"**Ribat**, ilk olarak **Karahanlılar**da sınır boylarında askerî güvenlik için kurulan kale; zamanla ticaret yollarında kervanların güvenliğini ve konaklamasını sağlayan kervansaraya dönüşen yapı.\n💡 İpucu: Kurucu = **Karahanlılar**, ilk amaç = **askerî güvenlik (sınır)**, sonraki işlev = **ticaret + konaklama**. &#x27;Ribat&#x27; denince Karahanlı + sınır kalesi; &#x27;kervansaray&#x27; denince konaklama aklına gelsin.\" data-note=\"Ribat ve Kervansaray\" onclick=\"showVocabBubble(this, event)\">han</span>, hakan, sultan\" yerine \"emir\" ünvanını kullanmıştır.\n\nBu durumun ortaya çıkmasında;\n\nI. <span class=\"vocab-word concept-word\" data-tr=\"Gök Tengri&#x27;nin kağana ve millete bağışladığı **iktisadi kısmet ve bereketin adil paylaşımı** ilkesidir; devlet gelirleri ve topraklar hanedan üyeleri ile boylar arasında bölüştürülür. Tıpkı bir **şirketin kâr paylaşımı (temettü)** gibi, devlet zenginliği herkese pay edilirdi.\n💡 İpucu: **&#x27;Gök Tengri bağışı&#x27;** + **&#x27;adil paylaşım&#x27;** + **&#x27;hanedan ve boylara dağıtım&#x27;** ifadeleri Ülüş&#x27;ü işaret eder; sakın &#x27;veraset&#x27; (tahta geçme) ile karıştırma.\" data-note=\"Ülüş Sistemi\" onclick=\"showVocabBubble(this, event)\">ülüş</span>,\n\nII. <span class=\"vocab-word concept-word\" data-tr=\"İlk Türk devletlerinde hükümdarlık yetkisinin **Gök Tengri** tarafından verildiğine inanılan **kut**; kan bağıyla tüm hanedan erkeklerine geçtiği için taht kavgalarının ve devletin bölünmesinin ana sebebi oldu.\n💡 İpucu: **Kut = Gök Tengri vergisi + hanedanın tüm erkeklerine geçer** → sonuç: **taht kavgası ve bölünme**. &#x27;Yönetme yetkisi ilahi kaynaklı&#x27; ifadesi kutun, &#x27;her hanedan üyesinin hakkı&#x27; ifadesi kavganın şifresi.\" data-note=\"Kut Anlayışı\" onclick=\"showVocabBubble(this, event)\">kut</span>,\n\nIII. <span class=\"vocab-word concept-word\" data-tr=\"İlk Türk toplumlarında sosyal hayatı, adaleti ve idareyi düzenleyen **yazısız geleneksel hukuk** bütünü olan töre; **Hakan dahil herkes** uymak zorundaydı, bu yüzden &#x27;hukuk devleti&#x27; fikrinin bozkır versiyonudur.\n💡 İpucu: **Yazısız + geleneksel + Hakan bile uyar**. &#x27;Hükümdarın üstünde kural&#x27; vurgusu töreyi diğer şıklardan ayırır; &#x27;yazılı kanun&#x27; (Yasa, Kanunname) ile karıştırma.\" data-note=\"Töre\" onclick=\"showVocabBubble(this, event)\">töre</span>\n\nkavramlarından hangilerinin etkili olduğu savunulabilir?"
   },
   {
     "id": 52132,
@@ -297,7 +336,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"1396&#x27;da Yıldırım Bayezid&#x27;in Haçlı ordusunu yenilgiye uğrattığı savaştır.\n💡 İpucu: Bu zafer Osmanlı&#x27;nın Balkanlar&#x27;daki üstünlüğünü pekiştirmiştir.\" data-note=\"Niğbolu Muharebesi\" onclick=\"showVocabBubble(this, event)\">Niğbolu</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"1526&#x27;da Osmanlı&#x27;nın Macaristan&#x27;a karşı kazandığı, Habsburglarla uzun süreli mücadelenin başladığı savaştır.\n💡 İpucu: Mohaç, Osmanlı-Habsburg rekabetinin başlangıcı olarak hatırlanır.\" data-note=\"Mohaç Meydan Muharebesi\" onclick=\"showVocabBubble(this, event)\">Mohaç</span>"
+    }
   },
   {
     "id": 52133,
@@ -317,7 +360,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Bir tarihçi \"<span class=\"vocab-word concept-word\" data-tr=\"1396&#x27;da Yıldırım Bayezid&#x27;in Haçlı ordusunu yenilgiye uğrattığı savaştır.\n💡 İpucu: Bu zafer Osmanlı&#x27;nın Balkanlar&#x27;daki üstünlüğünü pekiştirmiştir.\" data-note=\"Niğbolu Muharebesi\" onclick=\"showVocabBubble(this, event)\">Niğbolu</span> zaferinden sonra Osmanlılar tarafından iyice sıkıştırılmış olan <span class=\"vocab-word concept-word\" data-tr=\"Doğu Roma İmparatorluğu olarak da bilinen, başkenti İstanbul olan devlettir.\n💡 İpucu: Osmanlı&#x27;nın batı sınırındaki başlıca rakiptir.\" data-note=\"Bizans\" onclick=\"showVocabBubble(this, event)\">Bizans</span>, her an düşmeye mahkumdu. Ancak zaferden kısa bir zaman sonra yaşanan bir gelişme <span class=\"vocab-word concept-word\" data-tr=\"Doğu Roma İmparatorluğu olarak da bilinen, başkenti İstanbul olan devlettir.\n💡 İpucu: Osmanlı&#x27;nın batı sınırındaki başlıca rakiptir.\" data-note=\"Bizans\" onclick=\"showVocabBubble(this, event)\">Bizans</span>'a hiç beklemediği yarım asırlık bir yaşama süresi daha veriyordu.\" ifadelerini kullanmıştır.\n\nYapılan bu tespitte Osmanlı Devleti'nde yaşanan aşağıdaki gelişmelerden hangisi kastedilmektedir?",
+    "secenekler_xray": {
+      "C": "I. <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı ordusunun Avusturya&#x27;nın başkentini kuşattığı sefer; 1683&#x27;te ağır bozgunla sonuçlanmıştır.\n💡 İpucu: Merzifonlu Kara Mustafa Paşa komutasındadır.\" data-note=\"Viyana Kuşatması\" onclick=\"showVocabBubble(this, event)\">Viyana Kuşatması</span>'nda ordunun başarısız olması",
+      "D": "I. Murat'ın savaş meydanında <span class=\"vocab-word concept-word\" data-tr=\"Savaşta veya kutsal sayılan bir uğurda ölen kişiye denir.\n💡 İpucu: Askerî bağlamda &#x27;savaşta ölen&#x27; anlamına gelir.\" data-note=\"şehit\" onclick=\"showVocabBubble(this, event)\">şehit</span> edilmesi",
+      "E": "Anadolu'da <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı Devleti&#x27;nde 16. ve 17. yüzyıllarda Anadolu&#x27;da çıkan büyük halk ayaklanmalarıdır. Uzun savaşlar, ağır vergiler ve yerel yöneticilerin baskısı gibi nedenlerle ortaya çıkmıştır.\n💡 İpucu: &quot;Celâl&quot; adlı bir isyancıdan geldiği söylenir; adı duyunca aklına Anadolu&#x27;daki düzen bozulmaları gelsin.\" data-note=\"Celâli İsyanları\" onclick=\"showVocabBubble(this, event)\">Celâli İsyanları</span>'nın çıkmasıyla karışıklık yaşanması",
+      "B": "Cem Sultan'ın <span class=\"vocab-word concept-word\" data-tr=\"Ege Denizi&#x27;nde, Anadolu&#x27;nun güneybatısında bulunan büyük bir adadır. Uşi Antlaşması&#x27;yla İtalya&#x27;ya bırakılan adalar arasındadır.\n💡 İpucu: Rodos, On İki Ada&#x27;nın en büyüğüdür; 1522&#x27;de Kanuni tarafından fethedilmişti.\" data-note=\"Rodos\" onclick=\"showVocabBubble(this, event)\">Rodos</span> Şövalyeleri'ne sığınması"
+    }
   },
   {
     "id": 52134,
@@ -337,7 +387,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"**1453&#x27;te İstanbul&#x27;u fethederek Orta Çağ&#x27;ı kapatıp Yeni Çağ&#x27;ı açan** ve Karadeniz&#x27;i adeta bir **Türk gölüne** çeviren dahi padişah; tıpkı bir satranç ustası gibi hem karada hem denizde hamle üstüne hamle yapmıştır.\n💡 İpucu: Sınıf Şifresi: **&#x27;Fatih&#x27; = fetih + çağ kapatan**; Trabzon, Sinop, Kırım, Bosna, Mora → **Karadeniz Türk gölü**.\" data-note=\"Fatih Sultan Mehmed (II. Mehmed)\" onclick=\"showVocabBubble(this, event)\">Fatih</span> Sultan Mehmet, ikinci kez tahta çıktıktan sonra kuruluş yıllarından beri güçlü olan ailelerin etkisini kırmak üzere kul sistemine dayalı bir düzen oluşturmuş, yeniçerileri kontrol altına almış ve <span class=\"vocab-word concept-word\" data-tr=\"**I. Murad** döneminde **Pençik ve Devşirme** sistemiyle Hristiyan çocukların eğitilip dönüştürüldüğü, padişaha bağlı, **üç ayda bir &#x27;Ulufe&#x27;** alan merkezî daimi ordudur; tıpkı devletin kendi bünyesinde yetiştirdiği **profesyonel özel kuvvetler** gibi.\n💡 İpucu: **&quot;I. Murad + Devşirme + Ulufe (3 ayda bir)&quot;** üçlüsü; Tımar/Cebelü ile ayırt et — Kapıkulu **maaşlı ve merkezî**, Tımar **toprak gelirli ve taşralı**dır.\" data-note=\"Kapıkulu Ocakları ve Yeniçeriler\" onclick=\"showVocabBubble(this, event)\">yeniçeri</span> ağasını doğrudan kendisine bağlamıştır.\n\n<span class=\"vocab-word concept-word\" data-tr=\"**1453&#x27;te İstanbul&#x27;u fethederek Orta Çağ&#x27;ı kapatıp Yeni Çağ&#x27;ı açan** ve Karadeniz&#x27;i adeta bir **Türk gölüne** çeviren dahi padişah; tıpkı bir satranç ustası gibi hem karada hem denizde hamle üstüne hamle yapmıştır.\n💡 İpucu: Sınıf Şifresi: **&#x27;Fatih&#x27; = fetih + çağ kapatan**; Trabzon, Sinop, Kırım, Bosna, Mora → **Karadeniz Türk gölü**.\" data-note=\"Fatih Sultan Mehmed (II. Mehmed)\" onclick=\"showVocabBubble(this, event)\">Fatih</span> Sultan Mehmet bu uygulamalarıyla aşağıdakilerden hangisini hedeflemiştir?",
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Tımar ile hazineden para harcanmadan atlı ordu beslendi; Devşirme ile Yeniçeriler yetiştirildi; Divan-ı Hümayun en yüksek karar organıydı.\n💡 İpucu: Para harcamadan atlı sipahi yetiştirme = **Tımar**. Hristiyan çocukları yetiştirip asker/sadrazam yapma = **Devşirme**. Bakanlar kurulu = **Divan-ı Hümayun**.\" data-note=\"Osmanlı Kurumları (Tımar, Devşirme, Divan-ı Hümayun)\" onclick=\"showVocabBubble(this, event)\">Devşirme</span> sistemini etkisiz kılmak"
+    }
   },
   {
     "id": 52135,
@@ -357,7 +411,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "\"Biz ki Sultan Murat <span class=\"vocab-word concept-word\" data-tr=\"**Ribat**, ilk olarak **Karahanlılar**da sınır boylarında askerî güvenlik için kurulan kale; zamanla ticaret yollarında kervanların güvenliğini ve konaklamasını sağlayan kervansaraya dönüşen yapı.\n💡 İpucu: Kurucu = **Karahanlılar**, ilk amaç = **askerî güvenlik (sınır)**, sonraki işlev = **ticaret + konaklama**. &#x27;Ribat&#x27; denince Karahanlı + sınır kalesi; &#x27;kervansaray&#x27; denince konaklama aklına gelsin.\" data-note=\"Ribat ve Kervansaray\" onclick=\"showVocabBubble(this, event)\">Han</span> oğlu padişah Sultan Mehmet <span class=\"vocab-word concept-word\" data-tr=\"**Ribat**, ilk olarak **Karahanlılar**da sınır boylarında askerî güvenlik için kurulan kale; zamanla ticaret yollarında kervanların güvenliğini ve konaklamasını sağlayan kervansaraya dönüşen yapı.\n💡 İpucu: Kurucu = **Karahanlılar**, ilk amaç = **askerî güvenlik (sınır)**, sonraki işlev = **ticaret + konaklama**. &#x27;Ribat&#x27; denince Karahanlı + sınır kalesi; &#x27;kervansaray&#x27; denince konaklama aklına gelsin.\" data-note=\"Ribat ve Kervansaray\" onclick=\"showVocabBubble(this, event)\">Han</span>'ız; Galata halkının, bize bağlı olan diğer halklar gibi, âdet ve ibadetlerini serbestçe yapmalarına izin veriyoruz. Halkın barınakları, dükkân, bağ, değirmen, ticarethane ve diğer mallarına dokunulmayacaktır. Bu bölge halkı kiliselerinde diledikleri gibi ayin düzenleyebileceklerdir. Burada yazılı olduğu gibi vergisini verenler, kanunlara uyanlar serbesttir.\"\n\nBu metin aşağıda verilen Osmanlı yönetim uygulamasıyla ilgili terimlerden hangisinin karşılığıdır?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Devletin, bir görevlinin malına el koyması uygulaması.\n💡 İpucu: Çandarlı Halil Paşa&#x27;nın mallarına el konulmasıyla başladı.\" data-note=\"Müsadere\" onclick=\"showVocabBubble(this, event)\">Müsadere</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Geliri doğrudan devlet hazinesine aktarılan topraklardır.\n💡 İpucu: &#x27;Mukataa&#x27; kesin gelir demektir; gelir doğrudan hazineye gider.\" data-note=\"Mukataa\" onclick=\"showVocabBubble(this, event)\">Mukataa</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;da devlete ait vergi veya toprak gelirlerinin, belirli bir bedel karşılığında kişilere devredilmesi usulüdür.\n💡 İpucu: &#x27;İltizam&#x27; bir işi üstlenmek demek; vergi toplama işini üstlenme gibi düşün.\" data-note=\"iltizam sistemi\" onclick=\"showVocabBubble(this, event)\">İltizam</span>"
+    }
   },
   {
     "id": 52136,
@@ -377,7 +437,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Aşağıdakilerin hangisi Yavuz Sultan Selim'in <span class=\"vocab-word concept-word\" data-tr=\"**Nil Nehri** çevresinde kurulan Mısır Medeniyeti; **Nom** adlı şehir devletleri, **Firavun** tanrı-kralları, **hieroglif** yazısı, **papirüs**, **mumyalama** sayesinde gelişen tıp/anatomi ve **güneş takvimi** ile özgün bir uygarlıktır. Nil&#x27;in düzenli taşması onlara hem tarım hem takvim hem de &#x27;ölümden sonra yaşam&#x27; inancını (mumya) getirdi.\n💡 İpucu: &#x27;Nil + Nom + Firavun + hieroglif + papirüs + mumya + güneş takvimi&#x27; yedi haneli Mısır şifresidir; &#x27;Nom&#x27; kelimesi Mısır&#x27;ı diğerlerinden ayırır.\" data-note=\"Mısır Medeniyeti\" onclick=\"showVocabBubble(this, event)\">Mısır</span> Seferi'nin sonuçlarından biridir?",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"İran merkezli, Osmanlı ile uzun süre savaşan Şii devlettir.\n💡 İpucu: Osmanlı&#x27;nın iç sorunlarından yararlanarak toprak kazandılar.\" data-note=\"Safeviler\" onclick=\"showVocabBubble(this, event)\">Safeviler</span> ile Osmanlı Devleti arasında Amasya Antlaşması'nın imzalanması",
+      "A": "Erbil, <span class=\"vocab-word concept-word\" data-tr=\"Irak&#x27;ın kuzeyinde, petrol bakımından zengin şehir.\n💡 İpucu: Mondros sonrası ilk işgal edilen yerlerdendir.\" data-note=\"Musul\" onclick=\"showVocabBubble(this, event)\">Musul</span> ve Kerkük'ün Osmanlı Devleti'nin egemenliğine girmesi"
+    }
   },
   {
     "id": 52137,
@@ -397,7 +462,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "II. Bayezit Dönemi'nde <span class=\"vocab-word concept-word\" data-tr=\"Anadolu&#x27;da kurulan, Osmanlı&#x27;ya en uzun direnen beyliklerden biridir.\n💡 İpucu: Anadolu birliğinin tamamlanmasında son engeldi.\" data-note=\"Karamanoğulları\" onclick=\"showVocabBubble(this, event)\">Karamanoğulları</span>, <span class=\"vocab-word concept-word\" data-tr=\"Mısır&#x27;da kurulan, **&#x27;başarılı her komutan sultan olabilir&#x27;** ilkesiyle hanedan kuralını yıkan devlet; **1260 Ayn Calut&#x27;ta Baybars** komutasında **Moğolları ilk kez** yendi. Şirkette liyakat esaslı terfi sistemi gibi: koltuk babadan oğula değil, başarıya gider.\n💡 İpucu: **Ayn Calut = Moğolları ilk yenen + Baybars + Memlûkler**. &#x27;Liyakat/komutan sultan olur&#x27; ifadesi Memlûk imzasıdır.\" data-note=\"Memlûkler ve Ayn Calut Savaşı (1260)\" onclick=\"showVocabBubble(this, event)\">Memlûkler</span> ve <span class=\"vocab-word concept-word\" data-tr=\"Ege Denizi&#x27;nde, Anadolu&#x27;nun güneybatısında bulunan büyük bir adadır. Uşi Antlaşması&#x27;yla İtalya&#x27;ya bırakılan adalar arasındadır.\n💡 İpucu: Rodos, On İki Ada&#x27;nın en büyüğüdür; 1522&#x27;de Kanuni tarafından fethedilmişti.\" data-note=\"Rodos\" onclick=\"showVocabBubble(this, event)\">Rodos</span> Şövalyelerinin de desteklemesi sonucu Osmanlı Devleti'nin iç ve dış politikasını etkileyen gelişme aşağıdakilerden hangisidir?",
+    "secenekler_xray": {
+      "C": "Haçlı donanmasının <span class=\"vocab-word concept-word\" data-tr=\"Kıbrıs&#x27;ın fethine misilleme olarak Haçlıların **Osmanlı donanmasını İnebahtı Körfezi&#x27;nde yaktığı** ağır mağlubiyet (1571); yalnızca **Kılıç Ali Paşa** filosunu kurtarmayı başarmıştır.\n💡 İpucu: **&#x27;İnebahtı = MAĞLUBİYET + Kılıç Ali Paşa kurtardı&#x27;**; &#x27;donanma yakıldı&#x27; ifadesi görürsen İnebahtı.\" data-note=\"İnebahtı Deniz Muharebesi (1571)\" onclick=\"showVocabBubble(this, event)\">İnebahtı</span>'da Osmanlı donanmasını bozguna uğratması",
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı döneminde dinî ve sosyal içerikli bir isyanın lideri olan mutasavvıftır.\n💡 İpucu: İsyanı 15. yüzyılda bastırılmıştır.\" data-note=\"Şeyh Bedreddin\" onclick=\"showVocabBubble(this, event)\">Şeyh Bedreddin</span>'in Anadolu'da fikirlerini yayarak kargaşa çıkarması",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;da Safevi yönünden kışkırtılan ve Anadolu&#x27;da çıkan isyandır.\n💡 İpucu: İsyanın arkasında Safevi Devleti vardır.\" data-note=\"Şahkulu İsyanı\" onclick=\"showVocabBubble(this, event)\">Şahkulu İsyanı</span>'nın Anadolu'nun çeşitli yerlerinde asayişi bozması"
+    }
   },
   {
     "id": 52138,
@@ -417,7 +488,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Klasik Dönem'de Osmanlı padişahının ferman ve berat gibi emirnameleri üzerine <span class=\"vocab-word concept-word\" data-tr=\"Devletin **noter + tapu kadastro müdürü** gibi çalışır: ferman ve beratlara padişahın **tuğrasını** çeker, fethedilen toprakların **tahririni** yapıp tımar defterlerini tutar.\n💡 İpucu: **&quot;Tuğra çekmek&quot;** ve **&quot;tahrir/tımar defteri&quot;** anahtar kelimeleri → Nişancı. Defterdar maliye, Nişancı yazı-tuğra-kayıt işi.\" data-note=\"Nişancı\" onclick=\"showVocabBubble(this, event)\">tuğra çeken</span> Divan görevlisi aşağıdakilerden hangisidir?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Divan&#x27;da **adalet ve eğitim işlerine bakan**, taşradaki **kadı ve müderrislerin atama-görevden alma** işlemlerini yürüten **ilmiye sınıfı reisi**; bugünün &#x27;adalet + eğitim bakanı&#x27; karışımı gibidir.\n💡 İpucu: **&#x27;Kazasker = kadı + müderris atama + ilmiye reisi&#x27;**; &#x27;adalet ve eğitim&#x27; kelimeleri bir aradaysa Kazasker.\" data-note=\"Kazasker (Kadıasker)\" onclick=\"showVocabBubble(this, event)\">Kazasker</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Devletin **noter + tapu kadastro müdürü** gibi çalışır: ferman ve beratlara padişahın **tuğrasını** çeker, fethedilen toprakların **tahririni** yapıp tımar defterlerini tutar.\n💡 İpucu: **&quot;Tuğra çekmek&quot;** ve **&quot;tahrir/tımar defteri&quot;** anahtar kelimeleri → Nişancı. Defterdar maliye, Nişancı yazı-tuğra-kayıt işi.\" data-note=\"Nişancı\" onclick=\"showVocabBubble(this, event)\">Nişancı</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;nın **maliye bakanı** gibi düşün: bütçeyi hazırlayan, gelir-gideri kaydeden ve hazineyi yöneten en üst düzey maliye bürokratıdır (bugünün Hazine ve Maliye Bakanı + Merkez Bankası başkanı karışımı).\n💡 İpucu: **&quot;Bütçe + hazine + gelir-gider kaydı&quot;** üçlüsünü görüyorsan cevap Defterdar; Nişancı ile karıştırma, o tuğra çeker.\" data-note=\"Defterdar\" onclick=\"showVocabBubble(this, event)\">Defterdar</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı Devleti&#x27;nde donanmanın başındaki en yetkili devlet görevlisidir.\n💡 İpucu: &#x27;Kaptan&#x27; + &#x27;derya&#x27; (deniz) = denizlerin kaptanı, yani donanma komutanı.\" data-note=\"Kaptanıderya\" onclick=\"showVocabBubble(this, event)\">Kaptanıderya</span>"
+    }
   },
   {
     "id": 52139,
@@ -437,7 +515,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Tımar ile hazineden para harcanmadan atlı ordu beslendi; Devşirme ile Yeniçeriler yetiştirildi; Divan-ı Hümayun en yüksek karar organıydı.\n💡 İpucu: Para harcamadan atlı sipahi yetiştirme = **Tımar**. Hristiyan çocukları yetiştirip asker/sadrazam yapma = **Devşirme**. Bakanlar kurulu = **Divan-ı Hümayun**.\" data-note=\"Osmanlı Kurumları (Tımar, Devşirme, Divan-ı Hümayun)\" onclick=\"showVocabBubble(this, event)\">Timar</span> sisteminin esasını teşkil etmektedir."
+    }
   },
   {
     "id": 52140,
@@ -457,7 +538,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "XIX. yüzyılda Osmanlı Devleti'nde uygulanan \"<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı toplumu **ırk veya dil** esasına göre değil, **din ve mezhep** aidiyetine göre cemaatlere (Müslümanlar, Ortodoks, Ermeni, Yahudi) ayrılarak yönetilirdi; bu hoşgörü sistemi her cemaate kendi dini ve hukuki işlerinde özerklik tanırdı.\n💡 İpucu: **&quot;Din/mezhep esası&quot;** → Millet Sistemi. &quot;Irk/dil esası&quot; şıkkı tuzaktır, Osmanlı&#x27;da millet = din demektir.\" data-note=\"Osmanlı Millet Sistemi\" onclick=\"showVocabBubble(this, event)\">millet</span> sistemi\" aşağıdaki unsurlardan hangisine dayanır?"
   },
   {
     "id": 52141,
@@ -477,7 +559,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Osmanlı Devleti'nin <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı Devleti&#x27;ne karşı Avrupa devletlerinin (Avusturya, Venedik, Lehistan, Rusya, Malta) kurduğu ittifaktır; savaşları 1699 Karlofça Antlaşması ile sona ermiştir.\n💡 İpucu: &#x27;Kutsal İttifak&#x27; deyince aklına 1699 Karlofça Antlaşması ve Osmanlı&#x27;nın ilk büyük toprak kaybı gelsin.\" data-note=\"Kutsal İttifak\" onclick=\"showVocabBubble(this, event)\">Kutsal İttifak</span>'a karşı on altı yıl süren savaşını sona erdiren <span class=\"vocab-word concept-word\" data-tr=\"II. Viyana Kuşatması sonrası Kutsal İttifak&#x27;la 1699&#x27;da imzalanan antlaşma; **Macaristan ve Erdel kaybedildi**, Osmanlı Batı&#x27;da **ilk kez büyük çapta toprak kaybetti** ve **Gerileme Dönemi** başladı. Tıpkı bir dağcının zirveden ilk büyük düşüşü gibi, inişin başlangıç noktasıdır.\n💡 İpucu: &#x27;İlk büyük toprak kaybı&#x27; + &#x27;Gerileme&#x27;nin başlangıcı&#x27; + &#x27;Macaristan-Erdel gitti&#x27; → Karlofça (1699).\" data-note=\"Karlofça Antlaşması (1699)\" onclick=\"showVocabBubble(this, event)\">Karlofça Antlaşması</span>'ndan sonra XVIII. yüzyılın başında Ruslarla imzaladığı ve Rus Çarlığı'nın Azak'ı ele geçirerek Karadeniz'e ulaşmasını sağlayan antlaşma aşağıdakilerden hangisidir?",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"1711&#x27;de Baltacı Mehmed Paşa&#x27;nın **Prut Nehri kıyısında Rus Çarı I. Petro&#x27;yu kuşatması** sonucu imzalanan antlaşma; **Azak Kalesi geri alındı** ve Karlofça kayıplarını telafi umudu doğdu. Yani Osmanlı &#x27;kaybettiğim yerleri geri alabilirim&#x27; umudunu ilk kez burada tattı.\n💡 İpucu: &#x27;Prut&#x27;ta Petro kuşatıldı&#x27; + &#x27;Azak geri alındı&#x27; → Prut (1711). Karlofça&#x27;nın ilk telafi sinyali.\" data-note=\"Prut Antlaşması (1711)\" onclick=\"showVocabBubble(this, event)\">Prut</span> Antlaşması",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"1718&#x27;de Avusturya ve Venedik&#x27;le imzalanan antlaşma; **Belgrad kaybedildi**, Osmanlı Batı&#x27;nın **askerî-teknik üstünlüğünü kabul edip savunmaya çekildi** ve **Lale Devri** başladı. Yani Osmanlı &#x27;artık onlar daha güçlü, ben savunmada kalayım&#x27; diyerek kabullendi.\n💡 İpucu: &#x27;Belgrad gitti&#x27; + &#x27;Lale Devri başladı&#x27; + &#x27;savunmaya çekilme&#x27; → Pasarofça (1718).\" data-note=\"Pasarofça Antlaşması (1718)\" onclick=\"showVocabBubble(this, event)\">Pasarofça</span> Antlaşması",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"1774&#x27;te Rusya ile imzalanan ağır antlaşma; **Kırım bağımsız oldu** (ilk kez halkı Müslüman bir toprak kaybedildi), **ilk kez savaş tazminatı ödendi** ve Rusya&#x27;ya **Karadeniz&#x27;de serbest ticaret** ile **Ortodoksları koruma hakkı** verildi. Yani Rusya, Osmanlı&#x27;nın iç işlerine karışma kapısını ilk kez araladı.\n💡 İpucu: &#x27;Kırım bağımsız&#x27; + &#x27;ilk tazminat&#x27; + &#x27;Ortodoks himayesi&#x27; üçlüsü → Küçük Kaynarca (1774). En ağır antlaşma.\" data-note=\"Küçük Kaynarca Antlaşması (1774)\" onclick=\"showVocabBubble(this, event)\">Küçük Kaynarca Antlaşması</span>",
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı ile Rusya arasında imzalanan ve Prut Antlaşması&#x27;yla bazı hükümleri düzeltilen antlaşma.\n💡 İpucu: Prut öncesinde Rusya&#x27;ya bazı kazanımlar sağlayan Osmanlı-Rus antlaşmasıdır.\" data-note=\"İstanbul Antlaşması\" onclick=\"showVocabBubble(this, event)\">İstanbul Antlaşması</span>"
+    }
   },
   {
     "id": 52142,
@@ -497,7 +586,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Aşağıdakilerden hangisi, XVI. yüzyılda <span class=\"vocab-word concept-word\" data-tr=\"Almanya&#x27;da Wittenberg Kilisesi kapısına astığı **95 maddelik bildiriyle** Katolik Kilisesi&#x27;nin **endüljans (cennetten arsa satma)** uygulamasına karşı çıkan ve **Protestanlık** mezhebini başlatan din adamı. Yani &#x27;kilisenin kapısına ilan asarak&#x27; reformun fitilini yaktı.\n💡 İpucu: &#x27;95 maddelik bildiri&#x27; + &#x27;endüljans karşıtlığı&#x27; + &#x27;Protestanlık&#x27; üçlüsü → Martin Luther. Wittenberg Kilisesi kapısı = Reform&#x27;un başlangıç sahnesi.\" data-note=\"Martin Luther ve Reform\" onclick=\"showVocabBubble(this, event)\">Martin Luther</span>'in görüşlerinin Avrupa'da hızla yayılmasının nedenlerinden biri değildir?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Fransız İhtilali (1789) milliyetçilik ve hürriyet akımını yaydı; Sanayi İnkılabı ise buhar gücü, hammadde ve sömürgecilik yarışını doğurdu.\n💡 İpucu: Çok uluslu imparatorlukları (Osmanlı) parçalayan isyanlar = **Fransız İhtilali (Milliyetçilik)**. El tezgahlarını batıran seri üretim = **Sanayi İnkılabı**.\" data-note=\"Fransız İhtilali ve Sanayi İnkılabı\" onclick=\"showVocabBubble(this, event)\">Sanayi Devrimi</span>'nin yaşanması",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"İnsanı merkeze alan, insan aklını ve değerini öne çıkaran düşünce akımıdır.\n💡 İpucu: Rönesans&#x27;ın temel düşünce akımıdır.\" data-note=\"Hümanizm\" onclick=\"showVocabBubble(this, event)\">Hümanizm</span>'in etkisi"
+    }
   },
   {
     "id": 52143,
@@ -517,7 +611,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Sınırları belirli bir toprakta, ortak dil ve kültür etrafında birleşmiş bir halk üzerine kurulu devlet biçimidir.\n💡 İpucu: Millî birlik ve ortak kimlik duygusunu öne çıkardığını unutma.\" data-note=\"Ulus devlet\" onclick=\"showVocabBubble(this, event)\">Ulus devlet</span> düşüncesinin temellerinin atılması"
+    }
   },
   {
     "id": 52144,
@@ -537,7 +634,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Orta Çağ sonlarında Avrupa'da bilimin, kilisenin baskı ve denetiminden kurtulmaya başlamasında;\n\nI. <span class=\"vocab-word concept-word\" data-tr=\"Toprağın ve siyasi gücün derebeyler arasında paylaşıldığı Orta Çağ toplum düzeni.\n💡 İpucu: Serflik ve toprak bağımlılığına dayanan, merkezî otoritenin zayıf olduğu düzendir.\" data-note=\"feodal düzen\" onclick=\"showVocabBubble(this, event)\">Feodal düzen</span>,\nII. <span class=\"vocab-word concept-word\" data-tr=\"XI-XIII. yüzyıllarda Avrupalıların kutsal toprakları ele geçirmek için düzenlediği seferlerdir.\n💡 İpucu: Doğu ile Batı arasında bilgi, kültür ve ticaret alışverişini hızlandırmıştır.\" data-note=\"Haçlı Seferleri\" onclick=\"showVocabBubble(this, event)\">Haçlı Seferleri</span>,\nIII. <span class=\"vocab-word concept-word\" data-tr=\"15-16. yüzyıllarda yeni kıtaların ve ticaret yollarının bulunduğu keşifler dönemi.\n💡 İpucu: Akdeniz ticaretinin önemini azaltmıştır.\" data-note=\"Coğrafi Keşifler\" onclick=\"showVocabBubble(this, event)\">Coğrafi Keşifler</span>\n\nunsurlarından hangilerinin etkili olduğu söylenebilir?"
   },
   {
     "id": 52145,
@@ -557,7 +655,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Osmanlı Devleti XVIII-XIX. yüzyıllarda Avrupa'nın büyük devletleri ile ilişkilerini bir <span class=\"vocab-word concept-word\" data-tr=\"19. yüzyılda gücü zayıflayan Osmanlı&#x27;nın, büyük devletlerin (İngiltere, Fransa, Rusya, Almanya) birbirleriyle çatışan çıkarlarını kullanarak ayakta kalma stratejisi; tıpkı iki kavgacı arkadaşın arasında kalıp ikisini de idare eden bir öğrenci gibi.\n💡 İpucu: **&#x27;Büyük devletleri birbirine düşürüp hayatta kalma&#x27;**. Anahtar kelime: **çıkar çatışmasından yararlanma** — savaş değil, diplomasi.\" data-note=\"Denge Politikası\" onclick=\"showVocabBubble(this, event)\">denge politikası</span> çerçevesinde yürütmüştür.\n\nOsmanlı Devleti bu politika ile aşağıdakilerden hangisini amaçlamıştır?",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı toplumu **ırk veya dil** esasına göre değil, **din ve mezhep** aidiyetine göre cemaatlere (Müslümanlar, Ortodoks, Ermeni, Yahudi) ayrılarak yönetilirdi; bu hoşgörü sistemi her cemaate kendi dini ve hukuki işlerinde özerklik tanırdı.\n💡 İpucu: **&quot;Din/mezhep esası&quot;** → Millet Sistemi. &quot;Irk/dil esası&quot; şıkkı tuzaktır, Osmanlı&#x27;da millet = din demektir.\" data-note=\"Osmanlı Millet Sistemi\" onclick=\"showVocabBubble(this, event)\">Millet</span> sistemini değiştirerek <span class=\"vocab-word concept-word\" data-tr=\"Sınırları belirli bir toprakta, ortak dil ve kültür etrafında birleşmiş bir halk üzerine kurulu devlet biçimidir.\n💡 İpucu: Millî birlik ve ortak kimlik duygusunu öne çıkardığını unutma.\" data-note=\"Ulus devlet\" onclick=\"showVocabBubble(this, event)\">ulus devlet</span> yapısına geçmeyi",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Napolyon sonrası Avrupa&#x27;nın sınırlarını ve dengesini yeniden düzenlemek için 1815&#x27;te toplanan uluslararası kongredir. Meternik sistemi burada kurulmuştur.\n💡 İpucu: &quot;Viyana&quot; = Avusturya başkenti; Napolyon sonrası düzenin kurulduğu yer.\" data-note=\"Viyana Kongresi\" onclick=\"showVocabBubble(this, event)\">Viyana Kongresi</span>'yle oluşan siyasi dengeyi değiştirmeyi",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Bir devletin başka bir ülkenin topraklarını ve kaynaklarını ele geçirip orayı kendi çıkarları için yönetmesidir.\n💡 İpucu: Resmî bağımsızlık sürse bile ekonomik ve maddi kaynakların yabancıların eline geçmesi sömürgeciliğe işarettir.\" data-note=\"Sömürgecilik\" onclick=\"showVocabBubble(this, event)\">Sömürgecilik</span> yapan devletler arasına katılmayı"
+    }
   },
   {
     "id": 52146,
@@ -577,7 +681,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Osmanlı Devleti, XVI. yüzyılın ilk çeyreğinde <span class=\"vocab-word concept-word\" data-tr=\"**Nil Nehri** çevresinde kurulan Mısır Medeniyeti; **Nom** adlı şehir devletleri, **Firavun** tanrı-kralları, **hieroglif** yazısı, **papirüs**, **mumyalama** sayesinde gelişen tıp/anatomi ve **güneş takvimi** ile özgün bir uygarlıktır. Nil&#x27;in düzenli taşması onlara hem tarım hem takvim hem de &#x27;ölümden sonra yaşam&#x27; inancını (mumya) getirdi.\n💡 İpucu: &#x27;Nil + Nom + Firavun + hieroglif + papirüs + mumya + güneş takvimi&#x27; yedi haneli Mısır şifresidir; &#x27;Nom&#x27; kelimesi Mısır&#x27;ı diğerlerinden ayırır.\" data-note=\"Mısır Medeniyeti\" onclick=\"showVocabBubble(this, event)\">Mısır</span>'ı fethinden XX. yüzyılın başlarına kadar geçen süreçte Afrika'nın çeşitli bölgelerinde; topraklarını korumak, ticaret yollarının güvenliğini sağlamak ve stratejik noktaları ele geçirmek amacıyla Avrupalı devletlerle mücadele etmiştir.\n\nBu süreçte Osmanlı Devleti, Afrika kıtasında aşağıdaki devletlerden hangisiyle mücadeleye girişmemiştir?"
   },
   {
     "id": 52147,
@@ -597,7 +702,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Fransız İhtilali (1789) milliyetçilik ve hürriyet akımını yaydı; Sanayi İnkılabı ise buhar gücü, hammadde ve sömürgecilik yarışını doğurdu.\n💡 İpucu: Çok uluslu imparatorlukları (Osmanlı) parçalayan isyanlar = **Fransız İhtilali (Milliyetçilik)**. El tezgahlarını batıran seri üretim = **Sanayi İnkılabı**.\" data-note=\"Fransız İhtilali ve Sanayi İnkılabı\" onclick=\"showVocabBubble(this, event)\">Fransız İhtilali</span> sonucunda yayılan fikirler",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;nın Mısır valisi olup Mora İsyanı&#x27;nda yardımına başvurulan ve sonradan merkeze başkaldıran güçlü devlet adamıdır. Mısır&#x27;da modern bir ordu ve yönetim kurmuştur.\n💡 İpucu: Mısır valisi + Mora yardımı + isyan = Kavalalı.\" data-note=\"Kavalalı Mehmet Ali Paşa\" onclick=\"showVocabBubble(this, event)\">Kavalalı Mehmet Ali Paşa</span> İsyanı"
+    },
+    "soru_xray": "Aşağıdakilerden hangisi Osmanlı Devleti'nde <span class=\"vocab-word concept-word\" data-tr=\"1821&#x27;de Yunanistan&#x27;da başlayan ve Yunan bağımsızlığıyla sonuçlanan isyan.\n💡 İpucu: Tepedelenli Ali Paşa isyanı nedeniyle yeterince bastırılamamıştır.\" data-note=\"Mora İsyanı\" onclick=\"showVocabBubble(this, event)\">Mora İsyanı</span>'nın çıkmasında ve bağımsız Yunan devletinin kurulmasında etkili olmamıştır?"
   },
   {
     "id": 52148,
@@ -617,7 +727,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"1912&#x27;de I. Balkan Savaşı kargaşasından yararlanıp Osmanlı&#x27;dan ayrılan **son Balkan devleti**; bu kopuşla birlikte &#x27;herkes Osmanlı vatandaşı olur&#x27; hayali olan **Osmanlıcılık akımı tamamen çöktü**.\n💡 İpucu: **Arnavutluk = 1912 = son ayrılan Balkan devleti = Osmanlıcılığın çöküşü**. Kodlama: **&#x27;Arnavut → Osmanlıcılığı bitirdi&#x27;**.\" data-note=\"Arnavutluk&#x27;un Bağımsızlığı (1912)\" onclick=\"showVocabBubble(this, event)\">Arnavutluk</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"1992-1995 yılları arasında Yugoslavya&#x27;nın dağılması sürecinde yaşanan savaştır.\n💡 İpucu: Srebrenica Katliamı bu savaşta yaşanmıştır.\" data-note=\"Bosna-Hersek Savaşı\" onclick=\"showVocabBubble(this, event)\">Bosna-Hersek</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Ege Denizi&#x27;ndeki, Türkiye ile Yunanistan arasında egemenlik tartışmalarına konu olan adalar.\n💡 İpucu: Silahlandırılmaları iki ülke arasında sorun oluşturur.\" data-note=\"Ege adaları\" onclick=\"showVocabBubble(this, event)\">Ege Adaları</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Yunanistan sınırları içinde kalan, yoğun Türk nüfusu barındıran bölge.\n💡 İpucu: Türk azınlığın hakları iki ülke arasında sorun oluşturur.\" data-note=\"Batı Trakya\" onclick=\"showVocabBubble(this, event)\">Batı Trakya</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Balkanlar&#x27;da farklı millet ve dinlerin bir arada yaşadığı, Osmanlı&#x27;nın son döneminde önemli bir bölgedir.\n💡 İpucu: Mustafa Kemal&#x27;in doğup büyüdüğü bölge olarak bilinir.\" data-note=\"Makedonya\" onclick=\"showVocabBubble(this, event)\">Makedonya</span>"
+    }
   },
   {
     "id": 52149,
@@ -637,7 +754,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "1914-1918 yılları arasında İttifak Devletleri tarafında <span class=\"vocab-word concept-word\" data-tr=\"1914-1918 arasında yaşanan büyük küresel savaş.\n💡 İpucu: Osmanlı Devleti&#x27;nin sonunu hazırlayan süreçtir.\" data-note=\"Birinci Dünya Savaşı\" onclick=\"showVocabBubble(this, event)\">Birinci Dünya Savaşı</span>'na katılan Osmanlı Devleti ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "secenekler_xray": {
+      "E": "Osmanlı Devleti <span class=\"vocab-word concept-word\" data-tr=\"Bir devletin yabancı devletlere ticari ve hukuki ayrıcalıklar tanıdığı antlaşmalar.\n💡 İpucu: Osmanlı ekonomisini zamanla zayıflatmıştır.\" data-note=\"Kapitülasyon\" onclick=\"showVocabBubble(this, event)\">kapitülasyonları</span> tek taraflı olarak kaldırmıştır."
+    }
   },
   {
     "id": 52150,
@@ -677,7 +798,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Kadir, takvim yapraklarını incelerken 2025 yılında Ramazan ayının 1 Mart'ta başladığını görmüş ancak bir önceki yılda Ramazan'ın başlangıcının 11 Mart'a denk geldiğini hatırlamış ve bu farkın nedenini merak edip öğretmenine sormuştur.\n\nÖğretmenin <span class=\"vocab-word concept-word\" data-tr=\"Hicri Takvim **Ay yılı** (354 gün) esaslıdır ve başlangıcı **Hz. Muhammed&#x27;in hicreti (622)** kabul edilir; **Hz. Ömer** Dönemi&#x27;nde oluşturulmuştur.\n💡 İpucu: &#x27;Ay yılı + 622 + Hz. Ömer&#x27; üçlüsü → HİCRİ. Türklerin kullandığı **tek ay yılı esaslı** takvimdir — bu ayrıntı sıkça sorulur.\" data-note=\"Hicri Takvim\" onclick=\"showVocabBubble(this, event)\">hicri</span> takvim hakkında verdiği\n\nI. bir yılın 354 gün 8 saat olması,\n\nII. bir yılda 12 ay bulunması,\n\nIII. başlangıç olarak 622 yılının kabul edilmesi\n\nbilgilerinden hangileri bu farkı açıklar?"
   },
   {
     "id": 52152,
@@ -697,7 +819,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "1968 yılında Firavun Tutankamon'un mumyasının röntgen filmi çekilmiş ve kafasına aldığı sert bir darbeyle öldüğü tezi öne sürülmüştür. 2005'te ise Tutankamon'un mumyası bilgisayarlı tomografi cihazıyla üç boyutlu olarak tekrar incelenmiştir. Bu inceleme sonunda firavunun daha önce iddia edildiği gibi darbeyle öldürülmediği, kırılan bacağının kangrene dönüşmesi sonucu öldüğü tespit edilmiştir.\n\nBuna göre <span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">tarih bilimiyle</span> ilgili\n\nI. Teknolojik gelişmeler tarihî bilginin oluşturulmasında rol oynar.\n\nII. Tarihî bilgiler yeni yöntemler ve yorumlar ışığında değişebilir.\n\nIII. Tarihin yararlandığı bilimler, sosyal bilimler ile sınırlıdır.\n\nyargılarından hangilerine ulaşılabilir?"
   },
   {
     "id": 52153,
@@ -717,7 +840,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Şanlıurfa&#x27;da, günümüzden **12 bin yıl önce** dikilmiş &#x27;T&#x27; biçimli taşlarıyla dünyanın bilinen **en eski anıtsal tapınak merkezi**; yani insanlığın &#x27;önce yerleşti sonra tapındı&#x27; tezini tersine çeviren yer.\n💡 İpucu: &#x27;En eski tapınak + T biçimli dikilitaş + Şanlıurfa&#x27; → Göbeklitepe. Yerleşme değil, **tapınak** vurgusu ayırt ettirir.\" data-note=\"Göbeklitepe\" onclick=\"showVocabBubble(this, event)\">Göbeklitepe</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Konya Çumra&#x27;da, Neolitik Çağ&#x27;a ait **damdan girişli bitişik evleriyle** insanlığın ilk şehir yerleşmesi sayılan merkez; sokak yok, evler sırt sırta — adeta petek gibi.\n💡 İpucu: &#x27;Damdan girilen ev + ilk şehir + Konya&#x27; → Çatalhöyük. Göbeklitepe (tapınak) ve Çayönü (ilk köy) ile karıştırma.\" data-note=\"Çatalhöyük\" onclick=\"showVocabBubble(this, event)\">Çatalhöyük</span>"
+    },
+    "soru_xray": "• Konya'nın Çumra ilçesinin 10 km güneydoğusunda yer alır.\n\n• MÖ 7000'li yıllardan kalma bir yerleşim yeridir.\n\n• <span class=\"vocab-word concept-word\" data-tr=\"Yeni Taş Çağı olarak da bilinir; insanların tarım yapmaya başlayıp köyler kurarak yerleşik hayata geçtiği dönemdir.\n💡 İpucu: Yerleşik hayat, tarım ve hayvan evcilleştirme görürsen aklına Neolitik Çağ gelsin.\" data-note=\"Neolitik Çağ\" onclick=\"showVocabBubble(this, event)\">Neolitik Çağ</span>'a ait buluntulara rastlanmıştır.\n\n• Penceresiz ve girişleri çatıdan olan kerpiç evler bulunmaktadır.\n\nTarih öncesi döneme ait bu yerleşim yeri, aşağıdakilerden hangisidir?"
   },
   {
     "id": 52154,
@@ -737,7 +865,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Eski Türklerde mezar üzerine yığılan toprak ve taş yığınından oluşan tümülüs biçimindeki mezardır.\n💡 İpucu: Kurganların çevresine balbal taşları dikilirdi.\" data-note=\"kurgan\" onclick=\"showVocabBubble(this, event)\">Kurgan</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Eski Türklerde, ölen kişinin hayattayken öldürdüğü düşman sayısını göstermek için mezarın başına dikilen taşlardır.\n💡 İpucu: Balballar kurgan denilen mezar tümülüslerinin çevresine dikilirdi.\" data-note=\"balbal\" onclick=\"showVocabBubble(this, event)\">Balbal</span>"
+    }
   },
   {
     "id": 52155,
@@ -757,7 +889,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"**Hammurabi Kanunları** ile tanınan Mezopotamya uygarlığıdır; &quot;**kısasa kısas**&quot; (göze göz, dişe diş) esasına dayanan bu sert kanunlar tarihin ilk anayasa niteliğindeki belgeleri sayılır, ayrıca **Babil Kulesi** ve **Asma Bahçeleri** ile ünlüdürler.\n💡 İpucu: &quot;Kısasa kısas&quot; + &quot;Hammurabi&quot; + &quot;Babil Kulesi/Asma Bahçeleri&quot; = Babiller; kanunun **sertliği** onları Sümerlerin yumuşak Urgakina kanunlarından ayırt ettirir.\" data-note=\"Babiller\" onclick=\"showVocabBubble(this, event)\">Babil</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"**Nil Nehri** çevresinde kurulan Mısır Medeniyeti; **Nom** adlı şehir devletleri, **Firavun** tanrı-kralları, **hieroglif** yazısı, **papirüs**, **mumyalama** sayesinde gelişen tıp/anatomi ve **güneş takvimi** ile özgün bir uygarlıktır. Nil&#x27;in düzenli taşması onlara hem tarım hem takvim hem de &#x27;ölümden sonra yaşam&#x27; inancını (mumya) getirdi.\n💡 İpucu: &#x27;Nil + Nom + Firavun + hieroglif + papirüs + mumya + güneş takvimi&#x27; yedi haneli Mısır şifresidir; &#x27;Nom&#x27; kelimesi Mısır&#x27;ı diğerlerinden ayırır.\" data-note=\"Mısır Medeniyeti\" onclick=\"showVocabBubble(this, event)\">Mısır</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Anadolu&#x27;nun ilk büyük devleti olan Hititler, **Hattuşaş (Çorum)** başkentli, kralın yanında **Pankuş meclisi** ve **Tavananna** adlı kraliçenin söz sahibi olduğu, tanrılara hesap vermek için **tarafsız &#x27;Anal&#x27; (yıllık)** yazan ve Mısır&#x27;la **Kadeş** barışını imzalayan uygarlıktır. Tıpkı bir şirketin yönetim kurulu (Pankuş) ve denetçi raporları (Anal) gibi düşün: kral tek başına değil, meclis ve kayıtla yönetirdi.\n💡 İpucu: &#x27;Pankuş + Tavananna + Anal + Kadeş&#x27; dörtlüsünü görürsen şık Hititler&#x27;dir; Anal&#x27;ın &#x27;tarafsız&#x27; olması diğerlerinden ayırt edici anahtardır.\" data-note=\"Hititler\" onclick=\"showVocabBubble(this, event)\">Hitit</span>"
+    }
   },
   {
     "id": 52156,
@@ -777,7 +914,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti onlu sistemi kurdu; Göktürkler ilk Türk alfabesini kullandı; Uygurlar Maniheizm ile yerleşik hayata geçti.\n💡 İpucu: &#x27;Göçebe + Onlu sistem&#x27; = **Hun**. &#x27;Türk adı + İlk alfabe/yazıt&#x27; = **Göktürk**. &#x27;Maniheizm + Yerleşik hayat + Matbaa + Minyatür&#x27; = **Uygur**.\" data-note=\"İlk Türk Devletleri (Hun, Göktürk, Uygur)\" onclick=\"showVocabBubble(this, event)\">Uygur</span>",
+      "B": "İkinci <span class=\"vocab-word concept-word\" data-tr=\"VI. yüzyılda Orta Asya&#x27;da kurulan ve Orhun Kitabeleri&#x27;ni diken ilk Türk devletidir. Bumin Kağan tarafından kurulmuştur.\n💡 İpucu: Orhun Kitabeleri bu devletin en önemli yazılı kaynağıdır.\" data-note=\"Kök Türkler\" onclick=\"showVocabBubble(this, event)\">Kök Türk</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"7-10. yüzyıllarda Hazar Denizi çevresinde hüküm süren, ticaret ve hoşgörüyle tanınan Türk devleti. Farklı dinlere mensup halkları bir arada yaşatmıştır.\n💡 İpucu: Ticaret yolları üzerinde kurulmuş, adalet ve güvenliğiyle ünlüdür.\" data-note=\"Hazar\" onclick=\"showVocabBubble(this, event)\">Hazar</span>"
+    },
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"VI. yüzyılda Orta Asya&#x27;da kurulan ve Orhun Kitabeleri&#x27;ni diken ilk Türk devletidir. Bumin Kağan tarafından kurulmuştur.\n💡 İpucu: Orhun Kitabeleri bu devletin en önemli yazılı kaynağıdır.\" data-note=\"Kök Türkler\" onclick=\"showVocabBubble(this, event)\">Kök Türk</span> Devleti'nin yıkılmasının ardından Karadeniz'in kuzeyi ve Kafkaslar Bölgesi'nde kurulan ve yönetici zümresi Musevi olan Türk devleti, aşağıdakilerden hangisidir?"
   },
   {
     "id": 52157,
@@ -797,7 +940,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti onlu sistemi kurdu; Göktürkler ilk Türk alfabesini kullandı; Uygurlar Maniheizm ile yerleşik hayata geçti.\n💡 İpucu: &#x27;Göçebe + Onlu sistem&#x27; = **Hun**. &#x27;Türk adı + İlk alfabe/yazıt&#x27; = **Göktürk**. &#x27;Maniheizm + Yerleşik hayat + Matbaa + Minyatür&#x27; = **Uygur**.\" data-note=\"İlk Türk Devletleri (Hun, Göktürk, Uygur)\" onclick=\"showVocabBubble(this, event)\">Göktürklere</span> karşı sık sık ayaklanan, <span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti onlu sistemi kurdu; Göktürkler ilk Türk alfabesini kullandı; Uygurlar Maniheizm ile yerleşik hayata geçti.\n💡 İpucu: &#x27;Göçebe + Onlu sistem&#x27; = **Hun**. &#x27;Türk adı + İlk alfabe/yazıt&#x27; = **Göktürk**. &#x27;Maniheizm + Yerleşik hayat + Matbaa + Minyatür&#x27; = **Uygur**.\" data-note=\"İlk Türk Devletleri (Hun, Göktürk, Uygur)\" onclick=\"showVocabBubble(this, event)\">Uygurlar</span> Dönemi'nde uğradıkları baskılar üzerine batıya göç eden ve <span class=\"vocab-word concept-word\" data-tr=\"Orta Asya&#x27;da kurulan **ilk Müslüman Türk devleti** (Satuk Buğra Han İslam&#x27;ı kabul etti); **resmî dili Türkçe**, ribat-kervansaraylar, ilk posta ve hastane teşkilatı; **Kutadgu Bilig** ve **Divanü Lugati&#x27;t-Türk** bu dönemde yazıldı. Türkçeyi resmî dil yapmak, devletin &#x27;resmî dil&#x27; ayarını Türkçeye çekmesidir.\n💡 İpucu: **İlk Müslüman Türk devleti + Türkçe resmî dil + Kutadgu Bilig = Karahanlılar**. &#x27;İlk&#x27; kelimesi bu kavramın anahtarıdır.\" data-note=\"Karahanlılar (Afrasiyapoğulları)\" onclick=\"showVocabBubble(this, event)\">Karahanlı</span> Devleti'nin kuruluşunda rol oynayan Türk topluluğu aşağıdakilerden hangisidir?"
   },
   {
     "id": 52158,
@@ -817,7 +961,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Bögü Kağan'dan (759-779) sonra başa geçen <span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti onlu sistemi kurdu; Göktürkler ilk Türk alfabesini kullandı; Uygurlar Maniheizm ile yerleşik hayata geçti.\n💡 İpucu: &#x27;Göçebe + Onlu sistem&#x27; = **Hun**. &#x27;Türk adı + İlk alfabe/yazıt&#x27; = **Göktürk**. &#x27;Maniheizm + Yerleşik hayat + Matbaa + Minyatür&#x27; = **Uygur**.\" data-note=\"İlk Türk Devletleri (Hun, Göktürk, Uygur)\" onclick=\"showVocabBubble(this, event)\">Uygur</span> kağanlarının çoğu, <span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti onlu sistemi kurdu; Göktürkler ilk Türk alfabesini kullandı; Uygurlar Maniheizm ile yerleşik hayata geçti.\n💡 İpucu: &#x27;Göçebe + Onlu sistem&#x27; = **Hun**. &#x27;Türk adı + İlk alfabe/yazıt&#x27; = **Göktürk**. &#x27;Maniheizm + Yerleşik hayat + Matbaa + Minyatür&#x27; = **Uygur**.\" data-note=\"İlk Türk Devletleri (Hun, Göktürk, Uygur)\" onclick=\"showVocabBubble(this, event)\">Göktürk</span> hükümdarlarının unvanlarında yer alan \"Gök Tengride <span class=\"vocab-word concept-word\" data-tr=\"İlk Türk devletlerinde hükümdarlık yetkisinin **Gök Tengri** tarafından verildiğine inanılan **kut**; kan bağıyla tüm hanedan erkeklerine geçtiği için taht kavgalarının ve devletin bölünmesinin ana sebebi oldu.\n💡 İpucu: **Kut = Gök Tengri vergisi + hanedanın tüm erkeklerine geçer** → sonuç: **taht kavgası ve bölünme**. &#x27;Yönetme yetkisi ilahi kaynaklı&#x27; ifadesi kutun, &#x27;her hanedan üyesinin hakkı&#x27; ifadesi kavganın şifresi.\" data-note=\"Kut Anlayışı\" onclick=\"showVocabBubble(this, event)\">kut</span> bulmuş\" ibaresi yerine, \"Ay Tengride <span class=\"vocab-word concept-word\" data-tr=\"İlk Türk devletlerinde hükümdarlık yetkisinin **Gök Tengri** tarafından verildiğine inanılan **kut**; kan bağıyla tüm hanedan erkeklerine geçtiği için taht kavgalarının ve devletin bölünmesinin ana sebebi oldu.\n💡 İpucu: **Kut = Gök Tengri vergisi + hanedanın tüm erkeklerine geçer** → sonuç: **taht kavgası ve bölünme**. &#x27;Yönetme yetkisi ilahi kaynaklı&#x27; ifadesi kutun, &#x27;her hanedan üyesinin hakkı&#x27; ifadesi kavganın şifresi.\" data-note=\"Kut Anlayışı\" onclick=\"showVocabBubble(this, event)\">kut</span> bulmuş\" ibaresini kullanmışlardır.\n\n<span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti onlu sistemi kurdu; Göktürkler ilk Türk alfabesini kullandı; Uygurlar Maniheizm ile yerleşik hayata geçti.\n💡 İpucu: &#x27;Göçebe + Onlu sistem&#x27; = **Hun**. &#x27;Türk adı + İlk alfabe/yazıt&#x27; = **Göktürk**. &#x27;Maniheizm + Yerleşik hayat + Matbaa + Minyatür&#x27; = **Uygur**.\" data-note=\"İlk Türk Devletleri (Hun, Göktürk, Uygur)\" onclick=\"showVocabBubble(this, event)\">Uygur</span> kağanlarının unvanlarında \"Ay Tengride <span class=\"vocab-word concept-word\" data-tr=\"İlk Türk devletlerinde hükümdarlık yetkisinin **Gök Tengri** tarafından verildiğine inanılan **kut**; kan bağıyla tüm hanedan erkeklerine geçtiği için taht kavgalarının ve devletin bölünmesinin ana sebebi oldu.\n💡 İpucu: **Kut = Gök Tengri vergisi + hanedanın tüm erkeklerine geçer** → sonuç: **taht kavgası ve bölünme**. &#x27;Yönetme yetkisi ilahi kaynaklı&#x27; ifadesi kutun, &#x27;her hanedan üyesinin hakkı&#x27; ifadesi kavganın şifresi.\" data-note=\"Kut Anlayışı\" onclick=\"showVocabBubble(this, event)\">kut</span> bulmuş\" ibaresinin kullanılmasının nedeni aşağıdaki inançlardan hangisiyle ilgilidir?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"İyilik ve kötülüğün evrensel bir savaş halinde olduğunu savunan, et yemeyi ve şarap içmeyi yasaklayan dinidir.\n💡 İpucu: Uygur Devleti&#x27;nde resmi din olarak kabul edilmiştir.\" data-note=\"Maniheizm\" onclick=\"showVocabBubble(this, event)\">Maniheizm</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Hz. İsa&#x27;nın öğretilerine dayanan din; Roma&#x27;da resmî din kabul edilmiştir.\n💡 İpucu: Roma&#x27;da resmî din oluşu, imparatorluğun Hristiyanlaşmasının dönüm noktasıdır.\" data-note=\"Hristiyanlık\" onclick=\"showVocabBubble(this, event)\">Hristiyanlık</span>"
+    }
   },
   {
     "id": 52159,
@@ -837,7 +986,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"552&#x27;de Avar egemenliğine son vererek **Ötüken merkezli I. Kök Türk Devleti&#x27;ni** kuran ve **&#x27;Türk&#x27; adını ilk kez devlet adı olarak** kullanan kurucu hakandır. Tıpkı bir **startup&#x27;ı kuran CEO** gibi, markayı (Türk adını) tescil ettirmiştir.\n💡 İpucu: **&#x27;552&#x27;** + **&#x27;Avar egemenliğine son&#x27;** + **&#x27;Türk adını ilk kez devlet adı yapan&#x27;** üçlüsü Bumin Kağan&#x27;ın imzasıdır.\" data-note=\"Bumin Kağan (İl Kağan)\" onclick=\"showVocabBubble(this, event)\">Bumin</span>",
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Avrupa Hun Kağanlığı&#x27;nın en güçlü hükümdarıdır; Batı Roma üzerinde büyük baskı kurmuştur.\n💡 İpucu: &#x27;Tanrı&#x27;nın kırbacı&#x27; lakabıyla anılır.\" data-note=\"Attila\" onclick=\"showVocabBubble(this, event)\">Attila</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti&#x27;ni güçlendirip bütün Türk boylarını ilk kez tek hâkimiyet altında toplayan hükümdardır.\n💡 İpucu: &quot;Tüm Türk boylarını ilk kez birleştiren&quot; ifadesi doğrudan Mete&#x27;yi işaret eder.\" data-note=\"Mete\" onclick=\"showVocabBubble(this, event)\">Mete</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti&#x27;nin bilinen ilk hükümdarıdır; Çin kaynaklarında Tuman olarak da geçer.\n💡 İpucu: Mete&#x27;nin babası ve Hunların ilk kağanı olarak hatırla.\" data-note=\"Teoman\" onclick=\"showVocabBubble(this, event)\">Teoman</span>"
+    },
+    "soru_xray": "Tarihçi Jordanes; \"Muncuk'un oğlu, bütün kahraman kavimlerin hâkimi, sen tek başına daha önce hiç kimsenin yapamadığı tarzda Hunların ve Cermenlerin ülkesinde hüküm sürdün. İmparatorluğu korku içinde bıraktın, onların şehirlerini zapt ettin. Onların hepsi senin <span class=\"vocab-word concept-word\" data-tr=\"Bir insanın başka birinin malı sayılıp özgürlüğünden yoksun bırakılmasıdır.\n💡 İpucu: Antik Roma hukukunda kölenin cezası özgürden ağırdı.\" data-note=\"Kölelik\" onclick=\"showVocabBubble(this, event)\">kölen</span> olmadan önce onların yalvarışlarına acıdın ve onlardan yıllık vergi aldın.\" demiştir.\n\nBu ifadelerde söz edilen hükümdar aşağıdakilerden hangisidir?"
   },
   {
     "id": 52160,
@@ -857,7 +1013,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"İlk Türk devletlerinde siyasi, askerî, ekonomik ve töreye dair kararların görüşüldüğü; **boy beyleri, hanedan üyeleri ve Hatun**un katıldığı danışma ve yönetim meclisi (Toy/Kengeş).\n💡 İpucu: Katılımcı üçlüsü: **Boy beyleri + Hanedan + Hatun**. &#x27;Hatun&#x27;un katılımı&#x27; kurultayı diğer meclislerden ayıran altın anahtar; &#x27;danışma + karar&#x27; işlevi de toy/kengeş eş anlamlısı.\" data-note=\"Kurultay (Toy / Kengeş)\" onclick=\"showVocabBubble(this, event)\">Kurultay</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"İlk Türk devletlerinde hükümdarlık yetkisinin **Gök Tengri** tarafından verildiğine inanılan **kut**; kan bağıyla tüm hanedan erkeklerine geçtiği için taht kavgalarının ve devletin bölünmesinin ana sebebi oldu.\n💡 İpucu: **Kut = Gök Tengri vergisi + hanedanın tüm erkeklerine geçer** → sonuç: **taht kavgası ve bölünme**. &#x27;Yönetme yetkisi ilahi kaynaklı&#x27; ifadesi kutun, &#x27;her hanedan üyesinin hakkı&#x27; ifadesi kavganın şifresi.\" data-note=\"Kut Anlayışı\" onclick=\"showVocabBubble(this, event)\">Kut</span>",
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Eski Türklerde mezar üzerine yığılan toprak ve taş yığınından oluşan tümülüs biçimindeki mezardır.\n💡 İpucu: Kurganların çevresine balbal taşları dikilirdi.\" data-note=\"kurgan\" onclick=\"showVocabBubble(this, event)\">Kurgan</span>"
+    }
   },
   {
     "id": 52161,
@@ -877,7 +1038,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Emevilerle mücadele ederek onların Orta Asya'da hâkimiyet kurmasını engelleyen Türk topluluğu bulunmakla birlikte, <span class=\"vocab-word concept-word\" data-tr=\"**Bağdat merkezli**, Emevilerin Arap ırkçılığına son verip **ümmetçi-hoşgörülü** politika izleyen devlet; Türkler için **Avasım** sınır şehirleri ve **Samarra** askerî kenti kuruldu, **Beytü&#x27;l-Hikme** bilim merkezi açıldı. Beytü&#x27;l-Hikme, dönemin &#x27;üniversite + kütüphane + araştırma merkezi&#x27; kompleksidir.\n💡 İpucu: **Beytü&#x27;l-Hikme + Samarra + Avasım = Abbasiler**. &#x27;Hoşgörü/ümmetçi politika&#x27; ayırt edici anahtardır.\" data-note=\"Abbasiler ve Beytü&#x27;l-Hikme\" onclick=\"showVocabBubble(this, event)\">Abbasiler</span> Dönemi'nde Çinliler ile Araplar arasında yapılan <span class=\"vocab-word concept-word\" data-tr=\"**751&#x27;de** Abbasiler ile Çinliler arasında yapılan, **Karluk Türklerinin Abbasileri desteklemesiyle** Çin&#x27;in yenildiği savaş; Türklerin **kitleler hâlinde İslam&#x27;a girişini** sağladı ve **kağıt üretimi Çin dışına** taşındı. Kağıdın yayılması, bilginin internet gibi sınırları aşmasıdır.\n💡 İpucu: **Talas = Karluk desteği + kitlevi İslam + kağıdın yayılması**. &#x27;Kağıt&#x27; kelimesini görürsen Talas&#x27;ı işaretle.\" data-note=\"Talas Savaşı (751)\" onclick=\"showVocabBubble(this, event)\">Talas Savaşı</span>'nda İslam ordusuna destek veren Türk topluluğu da vardır.\n\nBu parçada sözü edilen Türk toplulukları sırasıyla aşağıdakilerin hangisinde verilmiştir?",
+    "secenekler_xray": {
+      "C": "Kırgızlar - <span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti onlu sistemi kurdu; Göktürkler ilk Türk alfabesini kullandı; Uygurlar Maniheizm ile yerleşik hayata geçti.\n💡 İpucu: &#x27;Göçebe + Onlu sistem&#x27; = **Hun**. &#x27;Türk adı + İlk alfabe/yazıt&#x27; = **Göktürk**. &#x27;Maniheizm + Yerleşik hayat + Matbaa + Minyatür&#x27; = **Uygur**.\" data-note=\"İlk Türk Devletleri (Hun, Göktürk, Uygur)\" onclick=\"showVocabBubble(this, event)\">Uygurlar</span>",
+      "D": "Başkırtlar - <span class=\"vocab-word concept-word\" data-tr=\"7-10. yüzyıllarda Hazar Denizi çevresinde hüküm süren, ticaret ve hoşgörüyle tanınan Türk devleti. Farklı dinlere mensup halkları bir arada yaşatmıştır.\n💡 İpucu: Ticaret yolları üzerinde kurulmuş, adalet ve güvenliğiyle ünlüdür.\" data-note=\"Hazar\" onclick=\"showVocabBubble(this, event)\">Hazarlar</span>"
+    }
   },
   {
     "id": 52162,
@@ -897,7 +1063,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "İlk Türk devletleriyle ilgili konu anlatan bir öğretmenin, öğrencilerine yönelttiği aşağıdaki sorulardan hangisinin cevabı \"<span class=\"vocab-word concept-word\" data-tr=\"Asya Hun Devleti onlu sistemi kurdu; Göktürkler ilk Türk alfabesini kullandı; Uygurlar Maniheizm ile yerleşik hayata geçti.\n💡 İpucu: &#x27;Göçebe + Onlu sistem&#x27; = **Hun**. &#x27;Türk adı + İlk alfabe/yazıt&#x27; = **Göktürk**. &#x27;Maniheizm + Yerleşik hayat + Matbaa + Minyatür&#x27; = **Uygur**.\" data-note=\"İlk Türk Devletleri (Hun, Göktürk, Uygur)\" onclick=\"showVocabBubble(this, event)\">Uygurlar</span>\"dır?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"II. Kök Türk (Kutluk) Devleti&#x27;nin kurucularından, bağımsızlık mücadelesini organize eden bilge vezirdir; **&#x27;Türklerin Bismarck&#x27;ı&#x27;** olarak anılır ve **adına ilk yazıt dikilen** devlet adamıdır. Tıpkı bir **baş stratejist** gibi, devletin arkasındaki akıl olmuştur.\n💡 İpucu: **&#x27;Türklerin Bismarck&#x27;ı&#x27;** + **&#x27;Aparam&#x27;** + **&#x27;kendi adına yazıt diktiren ilk kişi&#x27;** ifadeleri Tonyukuk&#x27;u kesin ayırt eder.\" data-note=\"Vezir Tonyukuk (Aparam)\" onclick=\"showVocabBubble(this, event)\">Tonyukuk</span>'un vezirlik görevinde bulunduğu Türk devleti hangisidir?"
+    }
   },
   {
     "id": 52163,
@@ -937,7 +1107,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Orta Asya&#x27;da kurulan **ilk Müslüman Türk devleti** (Satuk Buğra Han İslam&#x27;ı kabul etti); **resmî dili Türkçe**, ribat-kervansaraylar, ilk posta ve hastane teşkilatı; **Kutadgu Bilig** ve **Divanü Lugati&#x27;t-Türk** bu dönemde yazıldı. Türkçeyi resmî dil yapmak, devletin &#x27;resmî dil&#x27; ayarını Türkçeye çekmesidir.\n💡 İpucu: **İlk Müslüman Türk devleti + Türkçe resmî dil + Kutadgu Bilig = Karahanlılar**. &#x27;İlk&#x27; kelimesi bu kavramın anahtarıdır.\" data-note=\"Karahanlılar (Afrasiyapoğulları)\" onclick=\"showVocabBubble(this, event)\">Karahanlılar</span> düzenli bir posta teşkilatı kurmuş, <span class=\"vocab-word concept-word\" data-tr=\"Ticaret yollarında yolcuların ve kervanların konakladığı yapılardır.\n💡 İpucu: İnşası ticarete verilen önemi gösterir.\" data-note=\"kervansaray\" onclick=\"showVocabBubble(this, event)\">kervansaraylar</span> ve hastaneler inşa etmişlerdir. Bunların yanında Türk-İslam kültürüne ait yazılı eserler de ortaya koymuşlardır.\n\nBu bilgiye dayanarak <span class=\"vocab-word concept-word\" data-tr=\"Orta Asya&#x27;da kurulan **ilk Müslüman Türk devleti** (Satuk Buğra Han İslam&#x27;ı kabul etti); **resmî dili Türkçe**, ribat-kervansaraylar, ilk posta ve hastane teşkilatı; **Kutadgu Bilig** ve **Divanü Lugati&#x27;t-Türk** bu dönemde yazıldı. Türkçeyi resmî dil yapmak, devletin &#x27;resmî dil&#x27; ayarını Türkçeye çekmesidir.\n💡 İpucu: **İlk Müslüman Türk devleti + Türkçe resmî dil + Kutadgu Bilig = Karahanlılar**. &#x27;İlk&#x27; kelimesi bu kavramın anahtarıdır.\" data-note=\"Karahanlılar (Afrasiyapoğulları)\" onclick=\"showVocabBubble(this, event)\">Karahanlılar</span> ile ilgili aşağıdakilerden hangisine ulaşılamaz?"
   },
   {
     "id": 52165,
@@ -957,7 +1128,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Devletin nakit ihtiyacını karşılamak için **iç borçlanma** yoluyla çıkardığı faizli hazine tahvilleri; yani devletin kendi vatandaşından &#x27;ileride gelirden pay vereceğim&#x27; diyerek borç alması — bugünkü **devlet tahvili**nin Osmanlı versiyonu.\n💡 İpucu: **Esham-ı Cedide = İÇ borçlanma** (dış değil!). Kodlama: **&#x27;Esham = hisse senedi gibi, halka satılan faizli kâğıt&#x27;** — Düyun-u Umumiye&#x27;ye giden yolun başı.\" data-note=\"Esham-ı Cedide (İç Borçlanma)\" onclick=\"showVocabBubble(this, event)\">Esham</span> Usulü",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Devletin, bir görevlinin malına el koyması uygulaması.\n💡 İpucu: Çandarlı Halil Paşa&#x27;nın mallarına el konulmasıyla başladı.\" data-note=\"Müsadere\" onclick=\"showVocabBubble(this, event)\">Müsadere</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Geliri doğrudan devlet hazinesine aktarılan topraklardır.\n💡 İpucu: &#x27;Mukataa&#x27; kesin gelir demektir; gelir doğrudan hazineye gider.\" data-note=\"Mukataa\" onclick=\"showVocabBubble(this, event)\">Mukataa</span>"
+    }
   },
   {
     "id": 52166,
@@ -977,7 +1153,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Tımar ile hazineden para harcanmadan atlı ordu beslendi; Devşirme ile Yeniçeriler yetiştirildi; Divan-ı Hümayun en yüksek karar organıydı.\n💡 İpucu: Para harcamadan atlı sipahi yetiştirme = **Tımar**. Hristiyan çocukları yetiştirip asker/sadrazam yapma = **Devşirme**. Bakanlar kurulu = **Divan-ı Hümayun**.\" data-note=\"Osmanlı Kurumları (Tımar, Devşirme, Divan-ı Hümayun)\" onclick=\"showVocabBubble(this, event)\">Timar</span> sisteminin;\n\nI. tarım üretiminde istikrarın gözetilmesi,\n\nII. <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;da geliri devlet görevlilerine hizmet karşılığı bırakılan toprak türüdür.\n💡 İpucu: &#x27;Dirlik&#x27; kelimesi &#x27;geçim sağlayan&#x27; anlamındadır; görevliye gelir kaynağı olurdu.\" data-note=\"dirlik\" onclick=\"showVocabBubble(this, event)\">dirlik</span> alanlarında güvenliğin sağlanması,\n\nIII. taşrada nüfuzlu ailelerin desteklenmesi\n\nhedeflerinden hangilerine yönelik olduğu savunulabilir?"
   },
   {
     "id": 52167,
@@ -997,7 +1174,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Bir malın hayır işlerine sonsuza kadar bağışlanmasıyla oluşan kurum.\n💡 İpucu: Hayır kurumudur, sayım defteri değildir.\" data-note=\"Vakıf\" onclick=\"showVocabBubble(this, event)\">Vakıf</span> topraklarının mirî araziye çevrilmesinin",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;da padişaha bağlı, maaşlı merkez ordusudur.\n💡 İpucu: Yeniçeriler bu ordunun en bilinen koludur.\" data-note=\"Kapıkulu\" onclick=\"showVocabBubble(this, event)\">Kapıkulu</span> askerlerinin sayısının çoğalmasının"
+    }
   },
   {
     "id": 52168,
@@ -1017,7 +1198,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Kadir, takvim yapraklarını incelerken 2025 yılında Ramazan ayının 1 Mart'ta başladığını görmüş ancak bir önceki yılda Ramazan'ın başlangıcının 11 Mart'a denk geldiğini hatırlamış ve bu farkın nedenini merak edip öğretmenine sormuştur.\n\nÖğretmenin <span class=\"vocab-word concept-word\" data-tr=\"Hicri Takvim **Ay yılı** (354 gün) esaslıdır ve başlangıcı **Hz. Muhammed&#x27;in hicreti (622)** kabul edilir; **Hz. Ömer** Dönemi&#x27;nde oluşturulmuştur.\n💡 İpucu: &#x27;Ay yılı + 622 + Hz. Ömer&#x27; üçlüsü → HİCRİ. Türklerin kullandığı **tek ay yılı esaslı** takvimdir — bu ayrıntı sıkça sorulur.\" data-note=\"Hicri Takvim\" onclick=\"showVocabBubble(this, event)\">hicri</span> takvim hakkında verdiği\n\nI. bir yılın 354 gün 8 saat olması,\n\nII. bir yılda 12 ay bulunması,\n\nIII. başlangıç olarak 622 yılının kabul edilmesi\n\nbilgilerinden hangileri bu farkı açıklar?"
   },
   {
     "id": 52169,
@@ -1037,7 +1219,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı Devleti&#x27;nin onuncu padişahı; kanun ve adaletin simgesi sayılan dönemiyle tanınır.\n💡 İpucu: Layiha yazarları onun dönemini devlet düzeninin zirvesi olarak anlatır.\" data-note=\"Kanuni Sultan Süleyman\" onclick=\"showVocabBubble(this, event)\">Kanuni Sultan Süleyman</span> Dönemi'nde Osmanlı Devleti'nin, Avrupalılar karşısında üstünlük sağlamasında etkili olan gelişmelerden biri değildir?",
+    "secenekler_xray": {
+      "B": "Osmanlı Devleti'nin Fransa'ya <span class=\"vocab-word concept-word\" data-tr=\"Bir devletin yabancı devletlere ticari ve hukuki ayrıcalıklar tanıdığı antlaşmalar.\n💡 İpucu: Osmanlı ekonomisini zamanla zayıflatmıştır.\" data-note=\"Kapitülasyon\" onclick=\"showVocabBubble(this, event)\">kapitülasyonlar</span> vermesi",
+      "D": "Avrupa'da <span class=\"vocab-word concept-word\" data-tr=\"16. yüzyılda Katolik Kilisesi&#x27;ne karşı başlayan dinî yenilenme hareketi.\n💡 İpucu: Avrupa&#x27;da mezhep ayrılıklarına ve kilise otoritesinin sarsılmasına yol açan harekettir.\" data-note=\"Reform\" onclick=\"showVocabBubble(this, event)\">Reform</span> hareketlerinin etkili olması"
+    }
   },
   {
     "id": 52170,
@@ -1057,7 +1244,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Papayı ruhani lider kabul eden, Roma merkezli Hristiyan mezhebi ve kurumu.\n💡 İpucu: Orta Çağ Avrupası&#x27;nda geniş siyasi ve ekonomik güce sahip dinî kurumdur.\" data-note=\"Katolik Kilisesi\" onclick=\"showVocabBubble(this, event)\">Katolik kilisesinin</span> gücünü giderek artırdığına"
+    }
   },
   {
     "id": 52171,
@@ -1077,7 +1267,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Osmanlı Devleti'nde IV. Murat döneminde yaşamış olan; siyasi, sosyal ve ekonomik sorunlarla ilgili yazdığı eserinde devlet kurumlarında bozulmaların bulunduğunu ve <span class=\"vocab-word concept-word\" data-tr=\"Tımar ile hazineden para harcanmadan atlı ordu beslendi; Devşirme ile Yeniçeriler yetiştirildi; Divan-ı Hümayun en yüksek karar organıydı.\n💡 İpucu: Para harcamadan atlı sipahi yetiştirme = **Tımar**. Hristiyan çocukları yetiştirip asker/sadrazam yapma = **Devşirme**. Bakanlar kurulu = **Divan-ı Hümayun**.\" data-note=\"Osmanlı Kurumları (Tımar, Devşirme, Divan-ı Hümayun)\" onclick=\"showVocabBubble(this, event)\">timar</span> sistemine geçmişteki karakterinin kazandırılması gerektiğini ileri süren devlet adamı aşağıdakilerden hangisidir?",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"17. yüzyılda **IV. Murad ve Sultan İbrahim&#x27;e sunulan**, rüşvet-iltimas-tımar ve yeniçeri ocaklarındaki bozulmaları tespit eden **ilk kapsamlı ıslahat raporu**. Yani devletin &#x27;check-up raporu&#x27; gibi, hastalıkları tek tek yazdı.\n💡 İpucu: &#x27;İlk kapsamlı ıslahat raporu&#x27; + &#x27;IV. Murad&#x27;a sunuldu&#x27; → Koçi Bey Risalesi. Rüşvet-iltimas-tımar bozulması üçlüsü.\" data-note=\"Koçi Bey Risalesi\" onclick=\"showVocabBubble(this, event)\">Koçi Bey</span>",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;ya geçerek humbaracı ocağını düzenleyen ve Hendesehane&#x27;nin açılmasında etkili olan Fransız asıllı devlet adamıdır.\n💡 İpucu: Humbaracı ocağını düzenleyen paşa; aslen Fransız&#x27;dır.\" data-note=\"Hendesehâne (1734)\" onclick=\"showVocabBubble(this, event)\">Humbaracı Ahmet Paşa</span>",
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Köprülü Mehmet Paşa&#x27;nın oğlu olan ve babasının ardından sadrazamlığa gelen Osmanlı devlet adamıdır; Uyvar Kalesi&#x27;ni fethetmiştir.\n💡 İpucu: Köprülü ailesi sorularında &#x27;Köprülü&#x27; soyadı, devlet adamı sadrazamlar zincirini hatırlatır.\" data-note=\"Köprülü Fazıl Ahmet Paşa\" onclick=\"showVocabBubble(this, event)\">Köprülü Fazıl Ahmet Paşa</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı donanmasını iyileştirmek üzere görevlendirilen Fransız mühendis.\n💡 İpucu: III. Mustafa döneminde donanma ıslahatlarında görev almıştır.\" data-note=\"Baron de Tott\" onclick=\"showVocabBubble(this, event)\">Baron de Tott</span>"
+    }
   },
   {
     "id": 52172,
@@ -1097,7 +1294,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Kadir, takvim yapraklarını incelerken 2025 yılında Ramazan ayının 1 Mart'ta başladığını görmüş ancak bir önceki yılda Ramazan'ın başlangıcının 11 Mart'a denk geldiğini hatırlamış ve bu farkın nedenini merak edip öğretmenine sormuştur.\n\nÖğretmenin <span class=\"vocab-word concept-word\" data-tr=\"Hicri Takvim **Ay yılı** (354 gün) esaslıdır ve başlangıcı **Hz. Muhammed&#x27;in hicreti (622)** kabul edilir; **Hz. Ömer** Dönemi&#x27;nde oluşturulmuştur.\n💡 İpucu: &#x27;Ay yılı + 622 + Hz. Ömer&#x27; üçlüsü → HİCRİ. Türklerin kullandığı **tek ay yılı esaslı** takvimdir — bu ayrıntı sıkça sorulur.\" data-note=\"Hicri Takvim\" onclick=\"showVocabBubble(this, event)\">hicri</span> takvim hakkında verdiği\n\nI. bir yılın 354 gün 8 saat olması,\n\nII. bir yılda 12 ay bulunması,\n\nIII. başlangıç olarak 622 yılının kabul edilmesi\n\nbilgilerinden hangileri bu farkı açıklar?"
   },
   {
     "id": 52173,
@@ -1117,7 +1315,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "XVIII. yüzyılda İngiltere'de başlayan ve daha sonra diğer Avrupa ülkelerine yayılan <span class=\"vocab-word concept-word\" data-tr=\"Fransız İhtilali (1789) milliyetçilik ve hürriyet akımını yaydı; Sanayi İnkılabı ise buhar gücü, hammadde ve sömürgecilik yarışını doğurdu.\n💡 İpucu: Çok uluslu imparatorlukları (Osmanlı) parçalayan isyanlar = **Fransız İhtilali (Milliyetçilik)**. El tezgahlarını batıran seri üretim = **Sanayi İnkılabı**.\" data-note=\"Fransız İhtilali ve Sanayi İnkılabı\" onclick=\"showVocabBubble(this, event)\">Sanayi Devrimi</span>'nin sonuçları arasında aşağıdakilerden hangisi gösterilemez?"
   },
   {
     "id": 52174,
@@ -1137,7 +1336,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Filistin'i işgal eden Napolyon'u Akkâ'da mağlup ederek önemli bir başarı elde eden <span class=\"vocab-word concept-word\" data-tr=\"III. Selim&#x27;in Osmanlı&#x27;yı her alanda **Batı standartlarına** taşımak için başlattığı yenilik hareketleri ve bu dönemde kurulan **Avrupaî modern ordu**; Akka&#x27;da Napolyon&#x27;u durdurarak gücünü kanıtlamıştır.\n💡 İpucu: **III. Selim + Batılılaşma + Yeni Düzen + Akka&#x27;da Napolyon&#x27;u yenen ordu** — &#x27;Nizam-ı Cedit&#x27; = &#x27;Yeni Düzen&#x27;; II. Mahmud&#x27;un &#x27;Nizam-ı Cedid&#x27;i kaldırıp Sekban-ı Cedid kurduğunu karıştırma.\" data-note=\"Nizam-ı Cedit Dönemi\" onclick=\"showVocabBubble(this, event)\">Nizam-ı Cedit</span> ordusu aşağıdaki Osmanlı padişahlarından hangisi tarafından kurulmuştur?",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Hotin seferi sonrası Kapıkulu Ocağı&#x27;nı kaldırmayı düşünen Osmanlı padişahıdır.\n💡 İpucu: &#x27;Genç Osman&#x27; olarak da bilinir.\" data-note=\"II. Osman\" onclick=\"showVocabBubble(this, event)\">II. Osman</span>"
+    }
   },
   {
     "id": 52175,
@@ -1157,7 +1360,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"**Nil Nehri** çevresinde kurulan Mısır Medeniyeti; **Nom** adlı şehir devletleri, **Firavun** tanrı-kralları, **hieroglif** yazısı, **papirüs**, **mumyalama** sayesinde gelişen tıp/anatomi ve **güneş takvimi** ile özgün bir uygarlıktır. Nil&#x27;in düzenli taşması onlara hem tarım hem takvim hem de &#x27;ölümden sonra yaşam&#x27; inancını (mumya) getirdi.\n💡 İpucu: &#x27;Nil + Nom + Firavun + hieroglif + papirüs + mumya + güneş takvimi&#x27; yedi haneli Mısır şifresidir; &#x27;Nom&#x27; kelimesi Mısır&#x27;ı diğerlerinden ayırır.\" data-note=\"Mısır Medeniyeti\" onclick=\"showVocabBubble(this, event)\">Mısır</span> Sorunu",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Avrupalıların Osmanlı&#x27;yı parçalama, topraklarını paylaşma ve Türkleri Avrupa&#x27;dan atma planlarına verilen isim; ilk kez **1815 Viyana Kongresi&#x27;nde Rus Çarı I. Aleksandr** tarafından diplomatik terim olarak kullanıldı.\n💡 İpucu: **Şark Meselesi = 1815 Viyana Kongresi + Rus Çarı I. Aleksandr**. Anahtar: **&#x27;Osmanlı&#x27;yı parçalama projesi&#x27;** — Doğu Sorunu.\" data-note=\"Şark Meselesi (Doğu Sorunu)\" onclick=\"showVocabBubble(this, event)\">Doğu Sorunu</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Kudüs ve çevresindeki kutsal mekânların hangi Hristiyan mezhebinin denetiminde olacağı konusunda çıkan anlaşmazlıktır.\n💡 İpucu: Kırım Savaşı&#x27;nın görünürdeki sebebi olarak bilinir.\" data-note=\"Kutsal Yerler Sorunu\" onclick=\"showVocabBubble(this, event)\">Kutsal Yerler Sorunu</span>"
+    }
   },
   {
     "id": 52176,
@@ -1177,7 +1385,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Aşağıdakilerden hangisi Avrupalı devletlerin isteğiyle 1841 yılında, <span class=\"vocab-word concept-word\" data-tr=\"1841&#x27;de Avrupa devletlerinin katılımıyla imzalanan, Boğazlar&#x27;a uluslararası statü kazandıran antlaşma.\n💡 İpucu: Hünkar İskelesi Antlaşması&#x27;nın etkisini kırmıştır.\" data-note=\"Londra Boğazlar Antlaşması\" onclick=\"showVocabBubble(this, event)\">Londra Boğazlar Antlaşması</span>'nın imzalanma nedenlerinden biri olarak gösterilemez?"
   },
   {
     "id": 52177,
@@ -1197,7 +1406,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Osmanlı Devleti'nde, II. <span class=\"vocab-word concept-word\" data-tr=\"1876&#x27;da II. Abdülhamid&#x27;in ilan ettiği **ilk yazılı anayasa**; halk ilk kez sandıkla yönetime katıldı, Meclis-i Mebusan (seçilen) + Meclis-i Ayan (atanan) iki kanatlı bir parlamento kuruldu.\n💡 İpucu: **1876 = Kanun-ı Esasî = I. Meşrutiyet = II. Abdülhamid**. Kodlama: **&#x27;İlk anayasa + ilk meclis&#x27;** — Mebusan seçilir, Ayan atanır.\" data-note=\"Kanun-ı Esasî ve I. Meşrutiyet (1876)\" onclick=\"showVocabBubble(this, event)\">Meşrutiyet</span>'in ilanından saltanatın kaldırılmasına kadar (1908-1922) geçen on dört yıl içinde İstanbul'da yirmi dört hükümet kurulmuştur.\n\nBu bilgiden hareketle, Osmanlı Devleti'nin sözü edilen dönemiyle ilgili olarak aşağıdakilerden hangisi söylenebilir?"
   },
   {
     "id": 52178,
@@ -1217,7 +1427,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Osmanlı Devleti'nin <span class=\"vocab-word concept-word\" data-tr=\"Sultan Abdülmecid&#x27;in 1839&#x27;da Mustafa Reşit Paşa&#x27;ya okuttuğu bu ferman, padişahın **kendi gücünün üstünde kanun** olduğunu ilk kez kabul ettiği &#x27;demokrasiye ilk adım&#x27; belgesidir; tıpkı bir kralın &#x27;artık ben de kurallara uyacağım&#x27; demesi gibi.\n💡 İpucu: **Gülhane Hatt-ı Hümayunu = 1839 = Abdülmecid + Mustafa Reşit Paşa**. Ayrıt edici: **Meclis YOK** (sadece ferman), &#x27;kanun üstünlüğü ilk kez&#x27;.\" data-note=\"Tanzimat Fermanı (Gülhane Hatt-ı Hümayunu - 1839)\" onclick=\"showVocabBubble(this, event)\">Tanzimat Fermanı</span>'nı ilan ederek aşağıdakilerden hangisini amaçladığı söylenemez?",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"**Nil Nehri** çevresinde kurulan Mısır Medeniyeti; **Nom** adlı şehir devletleri, **Firavun** tanrı-kralları, **hieroglif** yazısı, **papirüs**, **mumyalama** sayesinde gelişen tıp/anatomi ve **güneş takvimi** ile özgün bir uygarlıktır. Nil&#x27;in düzenli taşması onlara hem tarım hem takvim hem de &#x27;ölümden sonra yaşam&#x27; inancını (mumya) getirdi.\n💡 İpucu: &#x27;Nil + Nom + Firavun + hieroglif + papirüs + mumya + güneş takvimi&#x27; yedi haneli Mısır şifresidir; &#x27;Nom&#x27; kelimesi Mısır&#x27;ı diğerlerinden ayırır.\" data-note=\"Mısır Medeniyeti\" onclick=\"showVocabBubble(this, event)\">Mısır</span> Meselesi'nde büyük devletlerin desteğini almayı"
+    }
   },
   {
     "id": 52179,
@@ -1237,7 +1451,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "I. Ben size taarruz emretmiyorum, ölmeyi emrediyorum.\n\nII. <span class=\"vocab-word concept-word\" data-tr=\"**22 gün 22 gece** süren, **1683 Viyana Kuşatması&#x27;ndan beri süren geri çekilişi** sona erdiren büyük savunma zaferi; **&#x27;Hattı müdafaa yoktur, sathı müdafaa vardır&#x27;** sözü buradan çıktı, Mustafa Kemal&#x27;e **Mareşal** rütbesi ve **Gazi** unvanı verildi.\n💡 İpucu: **&#x27;22 gün 22 gece&#x27; + &#x27;sathı müdafaa&#x27; + &#x27;Mareşal-Gazi&#x27; = Sakarya**; 1683 Viyana dönüm noktası bu zaferle kapanır.\" data-note=\"Sakarya Meydan Muharebesi (1921)\" onclick=\"showVocabBubble(this, event)\">Hattı müdafaa yoktur</span>, sathı müdafaa vardır. O satıh bütün vatandır.\n\nIII. Ordular ilk hedefiniz Akdeniz'dir. İleri!\n\nIV. Geldikleri gibi giderler.\n\nMustafa Kemal Atatürk'ün birtakım olaylar ve gelişmeler karşısında söylemiş olduğu bu sözlerin kronolojik sıralaması aşağıdakilerin hangisinde doğru olarak verilmiştir?"
   },
   {
     "id": 52180,
@@ -1257,7 +1472,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Mustafa Kemal'in \"Minnet borcum var, bana yeni bir ufuk açtı.\" diyerek tarih öğretmeni Kolağası Mehmet Tevfik Efendi'nin etkisinden söz ettiği ve Namık Kemal ile Tevfik Fikret'in eserlerini okuyarak <span class=\"vocab-word concept-word\" data-tr=\"Mustafa Kemal&#x27;in 1906&#x27;da Şam&#x27;da kurduğu gizli cemiyettir; amaç vatanın kurtarılması ve hürriyetin sağlanmasıdır.\n💡 İpucu: Şam&#x27;da kuruldu, sonradan İttihat ve Terakki&#x27;ye katıldı.\" data-note=\"Vatan ve Hürriyet Cemiyeti\" onclick=\"showVocabBubble(this, event)\">vatan ve hürriyet</span> fikirlerini geliştirdiği okul aşağıdakilerden hangisidir?"
   },
   {
     "id": 52181,
@@ -1277,7 +1493,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "C": "Sevk ve <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı&#x27;nın fethettiği Balkan topraklarına Anadolu&#x27;dan **konargöçer Türkmen aileleri** yerleştirerek bölgeyi hem Türkleştirme hem de güvenli hale getirme projesidir; tıpkı bir oyun şirketinin yeni sunucuya **yerleşimci oyuncular** gönderip haritayı sahiplenmesi gibi.\n💡 İpucu: **&quot;Konargöçer Türkmen aileleri&quot;** + **&quot;Balkanlar&quot;** + **&quot;Türkleşme ve güvenlik&quot;** üçlüsü; şıklarda &#x27;sürgün&#x27; veya &#x27;devşirme&#x27; ile karıştırma — iskân **gönüllü/teşvikli yerleştirme**dir.\" data-note=\"İskân Politikası\" onclick=\"showVocabBubble(this, event)\">İskan</span> Kanunu'nu çıkarıp uygulamıştır.",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"II. Meşrutiyet&#x27;i ilan ettiren ve Osmanlı siyasetinde etkili olan cemiyettir; Vatan ve Hürriyet Cemiyeti de buraya katılmıştır.\n💡 İpucu: Meşrutiyet&#x27;in ilanında başrol oynadı.\" data-note=\"İttihat ve Terakki Cemiyeti\" onclick=\"showVocabBubble(this, event)\">İttihat ve Terakki</span> Cemiyetini kurmuştur.",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Birinci Dünya Savaşı&#x27;nda Almanya ve müttefiklerine karşı birlikte savaşan devletler grubudur; başlıca İngiltere, Fransa ve Rusya&#x27;dan oluşur.\n💡 İpucu: &#x27;İtilaf&#x27; kelimesi &#x27;anlaşma&#x27; anlamına gelir; bu grup savaşta anlaşarak bir araya gelmiştir.\" data-note=\"İtilaf Devletleri\" onclick=\"showVocabBubble(this, event)\">İtilaf Devletleri</span> ile <span class=\"vocab-word concept-word\" data-tr=\"1918&#x27;de Osmanlı Devleti ile İtilaf Devletleri arasında imzalanan ateşkes antlaşması.\n💡 İpucu: İşgallerin hukuki dayanağı olan 7. maddeyi içerir.\" data-note=\"Mondros Ateşkes Antlaşması\" onclick=\"showVocabBubble(this, event)\">Mondros</span> Mütarekesi'ni imzalamıştır."
+    },
+    "soru_xray": "Bulgaristan'ın <span class=\"vocab-word concept-word\" data-tr=\"1914-1918 arasında yaşanan büyük küresel savaş.\n💡 İpucu: Osmanlı Devleti&#x27;nin sonunu hazırlayan süreçtir.\" data-note=\"Birinci Dünya Savaşı\" onclick=\"showVocabBubble(this, event)\">Birinci Dünya Savaşı</span>'ndan çekilmesi üzerine \"Tamamen yok olmaktansa İstanbul ve Anadolu'da küçük fakat yine de bir devlet olarak kalmak daha iyidir.\" düşüncesiyle hareket eden Osmanlı Hükûmeti, elinde kalan toprakları korumak amacıyla aşağıdakilerden hangisini gerçekleştirmiştir?"
   },
   {
     "id": 52182,
@@ -1317,7 +1539,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"1914-1918 arasında yaşanan büyük küresel savaş.\n💡 İpucu: Osmanlı Devleti&#x27;nin sonunu hazırlayan süreçtir.\" data-note=\"Birinci Dünya Savaşı\" onclick=\"showVocabBubble(this, event)\">Birinci Dünya Savaşı</span> sırasında İngiltere tarafından desteklenen Şerif Hüseyin'in isyanı üzerine Medine'ye gönderilen Fahreddin Paşa, kısıtlı imkânlara rağmen şehri müdafaa etmiş, <span class=\"vocab-word concept-word\" data-tr=\"1918&#x27;de Osmanlı Devleti ile İtilaf Devletleri arasında imzalanan ateşkes antlaşması.\n💡 İpucu: İşgallerin hukuki dayanağı olan 7. maddeyi içerir.\" data-note=\"Mondros Ateşkes Antlaşması\" onclick=\"showVocabBubble(this, event)\">Mondros</span> Ateşkes Antlaşması'nın imzalanmasından sonra mütareke hükümlerine uymayarak şehri savunmaya devam etmiştir.\n\nHakkında bilgiler verilen bu cephe aşağıdakilerden hangisidir?",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Arap Yarımadası&#x27;nın Mekke ve Medine&#x27;nin bulunduğu batı bölgesidir.\n💡 İpucu: İslam&#x27;ın doğduğu kutsal bölge olarak hatırla.\" data-note=\"Hicaz\" onclick=\"showVocabBubble(this, event)\">Hicaz</span> Cephesi"
+    }
   },
   {
     "id": 52184,
@@ -1337,7 +1563,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Amasya Genelgesi ile amaç ve yöntem belirlendi; Erzurum&#x27;da manda ilk kez reddedildi; Sivas&#x27;ta tüm cemiyetler birleştirildi.\n💡 İpucu: Kurtuluş Savaşı&#x27;nın amacı, gerekçesi ve yöntemi = **Amasya Genelgesi**. Toplanış bölgesel, kararlar ulusal = **Erzurum Kongresi**. Manda kesin reddedildi ve tüm cemiyetler tek çatı oldu = **Sivas Kongresi**.\" data-note=\"Millî Mücadele Genelge ve Kongreleri\" onclick=\"showVocabBubble(this, event)\">Sivas Kongresi</span>'ne katılan delegelerin <span class=\"vocab-word concept-word\" data-tr=\"II. Meşrutiyet&#x27;i ilan ettiren ve Osmanlı siyasetinde etkili olan cemiyettir; Vatan ve Hürriyet Cemiyeti de buraya katılmıştır.\n💡 İpucu: Meşrutiyet&#x27;in ilanında başrol oynadı.\" data-note=\"İttihat ve Terakki Cemiyeti\" onclick=\"showVocabBubble(this, event)\">İttihat ve Terakki</span> Fırkasının yeniden canlandırılmasına çalışılmayacağı ve var olan siyasi partilerden hiçbirinin siyasi emellerine hizmet edilmeyeceği konusunda yemin etmelerinin amacı aşağıdakilerden hangisidir?",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"II. Meşrutiyet döneminde İttihat ve Terakki&#x27;ye karşı kurulan siyasi partidir.\n💡 İpucu: Millî Mücadele&#x27;ye karşı tutumuyla anılır.\" data-note=\"Hürriyet ve İtilaf Fırkası\" onclick=\"showVocabBubble(this, event)\">Hürriyet ve İtilaf</span> Fırkasının desteğini almak"
+    }
   },
   {
     "id": 52185,
@@ -1357,7 +1587,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı sonrası işgal edilen Anadolu topraklarının kurtarılması için yürütülen siyasi ve askeri süreçtir.\n💡 İpucu: Halkın birlik ve beraberlik içinde hareket etmesi başarının anahtarıdır.\" data-note=\"Millî Mücadele\" onclick=\"showVocabBubble(this, event)\">Millî Mücadele</span> Dönemi'nde, <span class=\"vocab-word concept-word\" data-tr=\"Doğu Roma İmparatorluğu olarak da bilinen, başkenti İstanbul olan devlettir.\n💡 İpucu: Osmanlı&#x27;nın batı sınırındaki başlıca rakiptir.\" data-note=\"Bizans\" onclick=\"showVocabBubble(this, event)\">Bizans</span> İmparatorluğu'nu yeniden kurmak amacıyla faaliyet gösteren cemiyet aşağıdakilerden hangisidir?",
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"İstanbul&#x27;da Rumlar tarafından kurulan, Megali İdea&#x27;yı gerçekleştirmeyi amaçlayan cemiyettir.\n💡 İpucu: Azınlıkların kurduğu zararlı cemiyetlerdendir.\" data-note=\"Mavri Mira\" onclick=\"showVocabBubble(this, event)\">Mavri Mira</span>"
+    }
   },
   {
     "id": 52186,
@@ -1377,7 +1611,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"ABD&#x27;li Amiral Bristol&#x27;un Batı Anadolu&#x27;daki gözlemlerine dayanan, Türklerin haklılığını belgeleyen rapordur.\n💡 İpucu: İzmir ve Batı Anadolu gözlemlerine dayanır.\" data-note=\"Amiral Bristol Raporu\" onclick=\"showVocabBubble(this, event)\">Amiral Bristol Raporu</span>'nun hazırlanması"
+    }
   },
   {
     "id": 52187,
@@ -1397,7 +1634,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Mustafa Kemal Paşa, 19 Kasım 1918 tarihinde Vakit gazetesine verdiği demeçte; \"<span class=\"vocab-word concept-word\" data-tr=\"Osmanlı toplumu **ırk veya dil** esasına göre değil, **din ve mezhep** aidiyetine göre cemaatlere (Müslümanlar, Ortodoks, Ermeni, Yahudi) ayrılarak yönetilirdi; bu hoşgörü sistemi her cemaate kendi dini ve hukuki işlerinde özerklik tanırdı.\n💡 İpucu: **&quot;Din/mezhep esası&quot;** → Millet Sistemi. &quot;Irk/dil esası&quot; şıkkı tuzaktır, Osmanlı&#x27;da millet = din demektir.\" data-note=\"Osmanlı Millet Sistemi\" onclick=\"showVocabBubble(this, event)\">Millet</span> ve memleketimizin pek muhtaç olduğu sulhü kararlaştıracak hükümetin, Meclisi Mebusanımıza dayanması kati bir zorunluluktur.\" demiştir.\n\nMustafa Kemal Paşa'nın bu demeciyle aşağıdakilerden hangisini amaçladığı söylenebilir?",
+    "secenekler_xray": {
+      "D": "Antlaşmanın <span class=\"vocab-word concept-word\" data-tr=\"ABD Başkanı Wilson&#x27;un 1918&#x27;de açıkladığı, uluslararası barışı ve self-determinasyonu öngören on iki maddelik ilkelerdir.\n💡 İpucu: ABD Başkanı Wilson&#x27;un adını taşır; savaş sonrası barışın temel ilkelerini belirleyen maddelerdir.\" data-note=\"Wilson İlkeleri\" onclick=\"showVocabBubble(this, event)\">Wilson İlkeleri</span>'ne göre düzenlenmesini"
+    }
   },
   {
     "id": 52188,
@@ -1417,7 +1658,13 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "Bugün kutlu bir gün, Büyük <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı toplumu **ırk veya dil** esasına göre değil, **din ve mezhep** aidiyetine göre cemaatlere (Müslümanlar, Ortodoks, Ermeni, Yahudi) ayrılarak yönetilirdi; bu hoşgörü sistemi her cemaate kendi dini ve hukuki işlerinde özerklik tanırdı.\n💡 İpucu: **&quot;Din/mezhep esası&quot;** → Millet Sistemi. &quot;Irk/dil esası&quot; şıkkı tuzaktır, Osmanlı&#x27;da millet = din demektir.\" data-note=\"Osmanlı Millet Sistemi\" onclick=\"showVocabBubble(this, event)\">Millet</span> Meclisi açıldı!",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı sonunda Osmanlı Devleti&#x27;ne imzalatılmak istenen, ağır şartlar içeren ve Türk milleti tarafından kabul edilmeyen antlaşmadır. Osmanlı Mebusan Meclisi&#x27;nde onaylanmadığı için hukuken geçersizdir.\n💡 İpucu: &#x27;Hukuken geçersiz antlaşma&#x27; sorusu geldiğinde Sevr&#x27;i düşün.\" data-note=\"Sevr Antlaşması\" onclick=\"showVocabBubble(this, event)\">Sevr Antlaşması</span>, Büyük <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı toplumu **ırk veya dil** esasına göre değil, **din ve mezhep** aidiyetine göre cemaatlere (Müslümanlar, Ortodoks, Ermeni, Yahudi) ayrılarak yönetilirdi; bu hoşgörü sistemi her cemaate kendi dini ve hukuki işlerinde özerklik tanırdı.\n💡 İpucu: **&quot;Din/mezhep esası&quot;** → Millet Sistemi. &quot;Irk/dil esası&quot; şıkkı tuzaktır, Osmanlı&#x27;da millet = din demektir.\" data-note=\"Osmanlı Millet Sistemi\" onclick=\"showVocabBubble(this, event)\">Millet</span> Meclisinde reddedildi.",
+      "B": "Rauf Bey dün <span class=\"vocab-word concept-word\" data-tr=\"1918&#x27;de Osmanlı Devleti ile İtilaf Devletleri arasında imzalanan ateşkes antlaşması.\n💡 İpucu: İşgallerin hukuki dayanağı olan 7. maddeyi içerir.\" data-note=\"Mondros Ateşkes Antlaşması\" onclick=\"showVocabBubble(this, event)\">Mondros</span> Mütarekesi'ni imzaladı.",
+      "C": "Yüreğimiz yanıyor, İstanbul <span class=\"vocab-word concept-word\" data-tr=\"Birinci Dünya Savaşı&#x27;nda Almanya ve müttefiklerine karşı birlikte savaşan devletler grubudur; başlıca İngiltere, Fransa ve Rusya&#x27;dan oluşur.\n💡 İpucu: &#x27;İtilaf&#x27; kelimesi &#x27;anlaşma&#x27; anlamına gelir; bu grup savaşta anlaşarak bir araya gelmiştir.\" data-note=\"İtilaf Devletleri\" onclick=\"showVocabBubble(this, event)\">İtilaf Devletleri</span> tarafından işgal edildi!"
+    }
   },
   {
     "id": 52189,
@@ -1457,7 +1704,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"**Toplanış bakımından bölgesel, kararları bakımından ulusal** kongre; **manda ve himaye ilk kez reddedildi**, ilk kez **Misak-ı Millî sınırlarından** bahsedildi, **Temsil Heyeti** kuruldu ve Mebusan Meclisi&#x27;nin derhâl toplanması istendi.\n💡 İpucu: **&#x27;İlk kez manda-himaye reddi&#x27; + &#x27;ilk kez Misak-ı Millî&#x27; = Erzurum**; &#x27;bölgesel toplanış, ulusal karar&#x27; ikilemi Erzurum&#x27;un parmak izidir.\" data-note=\"Erzurum Kongresi (23 Temmuz - 7 Ağustos 1919)\" onclick=\"showVocabBubble(this, event)\">Erzurum Kongresi</span>'nde oluşturulmuştur.",
+      "C": "Başkanlığını <span class=\"vocab-word concept-word\" data-tr=\"Millî Mücadele&#x27;nin önde gelen komutanlarındandır; Erzurum&#x27;da 15. Kolordu&#x27;yu komuta ederek Mustafa Kemal&#x27;e her konuda destek vermiştir. Daha sonra Doğu Cephesi komutanı olarak Ermeni meselesini çözemede etkili olmuştur.\n💡 İpucu: 15. Kolordu ve Doğu Cephesi denince Kazım Karabekir akla gelmelidir.\" data-note=\"Kazım Karabekir\" onclick=\"showVocabBubble(this, event)\">Kazım Karabekir</span> Paşa yapmıştır."
+    },
+    "soru_xray": "Aşağıdakilerden hangisi <span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı sonrası işgal edilen Anadolu topraklarının kurtarılması için yürütülen siyasi ve askeri süreçtir.\n💡 İpucu: Halkın birlik ve beraberlik içinde hareket etmesi başarının anahtarıdır.\" data-note=\"Millî Mücadele\" onclick=\"showVocabBubble(this, event)\">Millî Mücadele</span> Dönemi'nde faaliyet gösteren <span class=\"vocab-word concept-word\" data-tr=\"Millî Mücadele&#x27;yi yönetmek üzere Sivas Kongresi&#x27;nde oluşturulan ve Mustafa Kemal&#x27;in başkanlık ettiği kuruldur.\n💡 İpucu: &#x27;Temsil&#x27; sözcüğü &#x27;temsil etmek&#x27; fiilinden gelir; bu heyet ulusu temsil eden bir yürütme organıdır.\" data-note=\"Temsil Heyeti\" onclick=\"showVocabBubble(this, event)\">Temsil Heyeti</span>'nin özelliklerinden biridir?"
   },
   {
     "id": 52191,
@@ -1497,7 +1749,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Mustafa Kemal Paşa Başkomutan sıfatıyla \"<span class=\"vocab-word concept-word\" data-tr=\"**22 gün 22 gece** süren, **1683 Viyana Kuşatması&#x27;ndan beri süren geri çekilişi** sona erdiren büyük savunma zaferi; **&#x27;Hattı müdafaa yoktur, sathı müdafaa vardır&#x27;** sözü buradan çıktı, Mustafa Kemal&#x27;e **Mareşal** rütbesi ve **Gazi** unvanı verildi.\n💡 İpucu: **&#x27;22 gün 22 gece&#x27; + &#x27;sathı müdafaa&#x27; + &#x27;Mareşal-Gazi&#x27; = Sakarya**; 1683 Viyana dönüm noktası bu zaferle kapanır.\" data-note=\"Sakarya Meydan Muharebesi (1921)\" onclick=\"showVocabBubble(this, event)\">Hattı müdafaa yoktur</span>, satı müdafaa vardır. O satıh bütün vatandır. Vatanın her karış toprağı vatandaşın kanıyla sulanmadıkça terk olunamaz.\" şeklindeki ifadeyi aşağıdaki savaşlardan hangisinde kullanmıştır?",
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"**Afyon Dumlupınar&#x27;da** Yunan ordusunun kesin hezimete uğratıldığı, Batı Anadolu&#x27;nun işgalden kurtarıldığı ve **Mudanya Ateşkesi → Lozan** yolunu açan taarruz zaferi; Mustafa Kemal&#x27;in **&#x27;Ordular, ilk hedefiniz Akdeniz&#x27;dir, ileri!&#x27;** emri bu harekâtın simgesidir.\n💡 İpucu: **&#x27;Dumlupınar&#x27; + &#x27;Başkomutanlık&#x27; + &#x27;Akdeniz&#x27;e ileri emri&#x27; = Büyük Taarruz (1922)**; Mudanya ve Lozan&#x27;ın kapısını açan zaferdir.\" data-note=\"Büyük Taarruz ve Başkomutanlık Meydan Muharebesi (1922)\" onclick=\"showVocabBubble(this, event)\">Büyük Taarruz</span>",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Batı Cephesi&#x27;ndeki **tek yenilgi**; Türk ordusu **Sakarya Nehri&#x27;nin doğusuna** çekildi, ardından Mustafa Kemal&#x27;e **Başkomutanlık yetkisi** verildi ve **Tekâlif-i Milliye Emirleri** yayımlandı.\n💡 İpucu: **&#x27;Tek yenilgi&#x27; + &#x27;Sakarya&#x27;nın doğusuna çekilme&#x27; + &#x27;Tekâlif-i Milliye&#x27; = Kütahya-Eskişehir**; Başkomutanlık yetkisinin verilmesi bu yenilginin doğrudan sonucudur.\" data-note=\"Kütahya-Eskişehir Muharebeleri (1921)\" onclick=\"showVocabBubble(this, event)\">Kütahya-Eskişehir</span>"
+    }
   },
   {
     "id": 52193,
@@ -1517,7 +1774,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Amasya Genelgesi ile amaç ve yöntem belirlendi; Erzurum&#x27;da manda ilk kez reddedildi; Sivas&#x27;ta tüm cemiyetler birleştirildi.\n💡 İpucu: Kurtuluş Savaşı&#x27;nın amacı, gerekçesi ve yöntemi = **Amasya Genelgesi**. Toplanış bölgesel, kararlar ulusal = **Erzurum Kongresi**. Manda kesin reddedildi ve tüm cemiyetler tek çatı oldu = **Sivas Kongresi**.\" data-note=\"Millî Mücadele Genelge ve Kongreleri\" onclick=\"showVocabBubble(this, event)\">Amasya Genelgesi</span>'nde yer alan \"Bütün illerin her sancağından, halkın güvenini kazanmış üç temsilcinin hemen yola çıkarılması gerekmektedir. Her olasılığa karşı bu durum millî bir sır gibi tutulmalı ve temsilciler gerekli görülen yerlerde kimliklerini gizleyerek gelmelidir.\" ifadeleri aşağıdakilerden hangisi için kullanılmıştır?"
   },
   {
     "id": 52194,
@@ -1537,7 +1795,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı sonrası işgal edilen Anadolu topraklarının kurtarılması için yürütülen siyasi ve askeri süreçtir.\n💡 İpucu: Halkın birlik ve beraberlik içinde hareket etmesi başarının anahtarıdır.\" data-note=\"Millî Mücadele\" onclick=\"showVocabBubble(this, event)\">Millî Mücadele</span> yıllarında Birinci ve İkinci İnönü Muharebelerinde kazanılan zaferlerle ortaya çıkan iyimser hava, <span class=\"vocab-word concept-word\" data-tr=\"Batı Cephesi&#x27;ndeki **tek yenilgi**; Türk ordusu **Sakarya Nehri&#x27;nin doğusuna** çekildi, ardından Mustafa Kemal&#x27;e **Başkomutanlık yetkisi** verildi ve **Tekâlif-i Milliye Emirleri** yayımlandı.\n💡 İpucu: **&#x27;Tek yenilgi&#x27; + &#x27;Sakarya&#x27;nın doğusuna çekilme&#x27; + &#x27;Tekâlif-i Milliye&#x27; = Kütahya-Eskişehir**; Başkomutanlık yetkisinin verilmesi bu yenilginin doğrudan sonucudur.\" data-note=\"Kütahya-Eskişehir Muharebeleri (1921)\" onclick=\"showVocabBubble(this, event)\">Kütahya-Eskişehir</span> Muharebesi sonucu yerini kısmî bir karamsarlığa bırakmıştır. Türk ordusunun Sakarya Nehri'nin doğusuna çekildiği bu dönemde Yunan ordusu yeni bir saldırı hazırlığına girişmiştir.\n\nYunan saldırısına karşı Türk tarafının hazırlıklar yaptığı bu sırada, aşağıdakilerden hangisi gündeme gelmiştir?",
+    "secenekler_xray": {
+      "C": "Türkiye Büyük <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı toplumu **ırk veya dil** esasına göre değil, **din ve mezhep** aidiyetine göre cemaatlere (Müslümanlar, Ortodoks, Ermeni, Yahudi) ayrılarak yönetilirdi; bu hoşgörü sistemi her cemaate kendi dini ve hukuki işlerinde özerklik tanırdı.\n💡 İpucu: **&quot;Din/mezhep esası&quot;** → Millet Sistemi. &quot;Irk/dil esası&quot; şıkkı tuzaktır, Osmanlı&#x27;da millet = din demektir.\" data-note=\"Osmanlı Millet Sistemi\" onclick=\"showVocabBubble(this, event)\">Millet</span> Meclisinin Ankara'dan Kayseri'ye taşınması",
+      "B": "Ankara Müftüsü Rıfat (Börekçi) Efendi'den mücadele için <span class=\"vocab-word concept-word\" data-tr=\"Bir din âliminin, bir işin dine uygun olup olmadığına dair verdiği yazılı görüş.\n💡 İpucu: Şeyhülislam verir; siyasi iktidarı doğrudan bağlamaz.\" data-note=\"Fetva\" onclick=\"showVocabBubble(this, event)\">fetva</span> alınması"
+    }
   },
   {
     "id": 52195,
@@ -1557,7 +1820,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"1914-1918 arasında yaşanan büyük küresel savaş.\n💡 İpucu: Osmanlı Devleti&#x27;nin sonunu hazırlayan süreçtir.\" data-note=\"Birinci Dünya Savaşı\" onclick=\"showVocabBubble(this, event)\">Birinci Dünya Savaşı</span> sırasında önemli görevler üstlenmesi"
+    }
   },
   {
     "id": 52196,
@@ -1577,7 +1843,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Osmanlı Hükûmeti'nin <span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı sonrası işgal edilen Anadolu topraklarının kurtarılması için yürütülen siyasi ve askeri süreçtir.\n💡 İpucu: Halkın birlik ve beraberlik içinde hareket etmesi başarının anahtarıdır.\" data-note=\"Millî Mücadele\" onclick=\"showVocabBubble(this, event)\">Millî Mücadele</span> aleyhindeki faaliyetlerini önlemek isteyen <span class=\"vocab-word concept-word\" data-tr=\"Millî Mücadele döneminde Erzurum ve Sivas Kongrelerinde seçilen, milletin temsilcisi olarak hareket eden geçici yürütme organıdır.\n💡 İpucu: Sivas Kongresi&#x27;nde yetkisi tüm yurdu kapsayacak şekilde genişletilmiştir.\" data-note=\"Heyet-i Temsiliye\" onclick=\"showVocabBubble(this, event)\">Heyet-i Temsiliye</span>, <span class=\"vocab-word concept-word\" data-tr=\"Amasya Genelgesi ile amaç ve yöntem belirlendi; Erzurum&#x27;da manda ilk kez reddedildi; Sivas&#x27;ta tüm cemiyetler birleştirildi.\n💡 İpucu: Kurtuluş Savaşı&#x27;nın amacı, gerekçesi ve yöntemi = **Amasya Genelgesi**. Toplanış bölgesel, kararlar ulusal = **Erzurum Kongresi**. Manda kesin reddedildi ve tüm cemiyetler tek çatı oldu = **Sivas Kongresi**.\" data-note=\"Millî Mücadele Genelge ve Kongreleri\" onclick=\"showVocabBubble(this, event)\">Sivas Kongresi</span> sonrasında aşağıdakilerden hangisinin gerçekleşmesi için çaba sarf etmiştir?",
+    "secenekler_xray": {
+      "C": "Osmanlı Sadrazamı <span class=\"vocab-word concept-word\" data-tr=\"Millî Mücadele karşıtı tutumuyla bilinen, Sivas Kongresi sonrası istifa eden Osmanlı sadrazamıdır.\n💡 İpucu: İşgalcilerle iş birliği yapan sadrazam olarak anılır.\" data-note=\"Damat Ferit Paşa\" onclick=\"showVocabBubble(this, event)\">Damat Ferit Paşa</span>'nın istifa etmesi"
+    }
   },
   {
     "id": 52197,
@@ -1597,7 +1867,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Millî Mücadele döneminde Erzurum ve Sivas Kongrelerinde seçilen, milletin temsilcisi olarak hareket eden geçici yürütme organıdır.\n💡 İpucu: Sivas Kongresi&#x27;nde yetkisi tüm yurdu kapsayacak şekilde genişletilmiştir.\" data-note=\"Heyet-i Temsiliye\" onclick=\"showVocabBubble(this, event)\">Heyet-i Temsiliye</span> Başkanlığına"
+    }
   },
   {
     "id": 52198,
@@ -1617,7 +1890,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı sonrası işgal edilen Anadolu topraklarının kurtarılması için yürütülen siyasi ve askeri süreçtir.\n💡 İpucu: Halkın birlik ve beraberlik içinde hareket etmesi başarının anahtarıdır.\" data-note=\"Millî Mücadele\" onclick=\"showVocabBubble(this, event)\">Millî Mücadele</span> yıllarında Osmanlı Hükûmetinin, Heyet-i Temsiliyeye karşı politikasını değiştirmesi ve Amasya Görüşmesi'ne temsilci göndermesi aşağıdaki gelişmelerden hangisinin bir sonucu olarak gerçekleşmiştir?"
   },
   {
     "id": 52199,
@@ -1637,7 +1911,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Kadir, takvim yapraklarını incelerken 2025 yılında Ramazan ayının 1 Mart'ta başladığını görmüş ancak bir önceki yılda Ramazan'ın başlangıcının 11 Mart'a denk geldiğini hatırlamış ve bu farkın nedenini merak edip öğretmenine sormuştur.\n\nÖğretmenin <span class=\"vocab-word concept-word\" data-tr=\"Hicri Takvim **Ay yılı** (354 gün) esaslıdır ve başlangıcı **Hz. Muhammed&#x27;in hicreti (622)** kabul edilir; **Hz. Ömer** Dönemi&#x27;nde oluşturulmuştur.\n💡 İpucu: &#x27;Ay yılı + 622 + Hz. Ömer&#x27; üçlüsü → HİCRİ. Türklerin kullandığı **tek ay yılı esaslı** takvimdir — bu ayrıntı sıkça sorulur.\" data-note=\"Hicri Takvim\" onclick=\"showVocabBubble(this, event)\">hicri</span> takvim hakkında verdiği\n\nI. bir yılın 354 gün 8 saat olması,\n\nII. bir yılda 12 ay bulunması,\n\nIII. başlangıç olarak 622 yılının kabul edilmesi\n\nbilgilerinden hangileri bu farkı açıklar?"
   },
   {
     "id": 52200,
@@ -1657,7 +1932,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "<span class=\"vocab-word concept-word\" data-tr=\"Amasya Genelgesi ile amaç ve yöntem belirlendi; Erzurum&#x27;da manda ilk kez reddedildi; Sivas&#x27;ta tüm cemiyetler birleştirildi.\n💡 İpucu: Kurtuluş Savaşı&#x27;nın amacı, gerekçesi ve yöntemi = **Amasya Genelgesi**. Toplanış bölgesel, kararlar ulusal = **Erzurum Kongresi**. Manda kesin reddedildi ve tüm cemiyetler tek çatı oldu = **Sivas Kongresi**.\" data-note=\"Millî Mücadele Genelge ve Kongreleri\" onclick=\"showVocabBubble(this, event)\">Sivas Kongresi</span>'nden sonra <span class=\"vocab-word concept-word\" data-tr=\"Millî Mücadele&#x27;yi yönetmek üzere Sivas Kongresi&#x27;nde oluşturulan ve Mustafa Kemal&#x27;in başkanlık ettiği kuruldur.\n💡 İpucu: &#x27;Temsil&#x27; sözcüğü &#x27;temsil etmek&#x27; fiilinden gelir; bu heyet ulusu temsil eden bir yürütme organıdır.\" data-note=\"Temsil Heyeti\" onclick=\"showVocabBubble(this, event)\">Temsil Heyeti</span>, öncelikli olarak <span class=\"vocab-word concept-word\" data-tr=\"Millî Mücadele karşıtı tutumuyla bilinen, Sivas Kongresi sonrası istifa eden Osmanlı sadrazamıdır.\n💡 İpucu: İşgalcilerle iş birliği yapan sadrazam olarak anılır.\" data-note=\"Damat Ferit Paşa\" onclick=\"showVocabBubble(this, event)\">Damat Ferit Paşa</span>'nın istifasının sağlanması, İstanbul Hükûmeti'ne kongre kararlarının kabul ettirilmesi ve Mebusan Meclisinin bir an evvel toplanması için çalışmalara başlamıştır. Bu amaçla <span class=\"vocab-word concept-word\" data-tr=\"Millî Mücadele karşıtı tutumuyla bilinen, Sivas Kongresi sonrası istifa eden Osmanlı sadrazamıdır.\n💡 İpucu: İşgalcilerle iş birliği yapan sadrazam olarak anılır.\" data-note=\"Damat Ferit Paşa\" onclick=\"showVocabBubble(this, event)\">Damat Ferit Paşa</span>'nın istifası için İstanbul üzerinde baskı kurulmuş hatta meşru bir hükümet iş başına gelinceye kadar İstanbul ile Anadolu arasında her türlü haberleşmenin kesilmesine karar verilmiştir. Baskılara dayanamayan <span class=\"vocab-word concept-word\" data-tr=\"Millî Mücadele karşıtı tutumuyla bilinen, Sivas Kongresi sonrası istifa eden Osmanlı sadrazamıdır.\n💡 İpucu: İşgalcilerle iş birliği yapan sadrazam olarak anılır.\" data-note=\"Damat Ferit Paşa\" onclick=\"showVocabBubble(this, event)\">Damat Ferit Paşa</span> görevinden istifa etmek zorunda kalmıştır.\n\n<span class=\"vocab-word concept-word\" data-tr=\"Millî Mücadele&#x27;yi yönetmek üzere Sivas Kongresi&#x27;nde oluşturulan ve Mustafa Kemal&#x27;in başkanlık ettiği kuruldur.\n💡 İpucu: &#x27;Temsil&#x27; sözcüğü &#x27;temsil etmek&#x27; fiilinden gelir; bu heyet ulusu temsil eden bir yürütme organıdır.\" data-note=\"Temsil Heyeti\" onclick=\"showVocabBubble(this, event)\">Temsil Heyeti</span>'nin bu çabalarıyla ilgili olarak aşağıdakilerden hangisi söylenebilir?",
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Millî Mücadele&#x27;yi yönetmek üzere Sivas Kongresi&#x27;nde oluşturulan ve Mustafa Kemal&#x27;in başkanlık ettiği kuruldur.\n💡 İpucu: &#x27;Temsil&#x27; sözcüğü &#x27;temsil etmek&#x27; fiilinden gelir; bu heyet ulusu temsil eden bir yürütme organıdır.\" data-note=\"Temsil Heyeti\" onclick=\"showVocabBubble(this, event)\">Temsil Heyeti</span> üyelerinden birinin <span class=\"vocab-word concept-word\" data-tr=\"Padişahtan sonra **devletin en yetkili kişisi**; padişahın **mutlak vekili ve mührünün taşıyıcısı**, ordu başında sefere çıktığında **&#x27;Serdar-ı Ekrem&#x27;** unvanını alan hükümet başkanı.\n💡 İpucu: **&#x27;Sadrazam = mühür + vekil + Serdar-ı Ekrem&#x27;**; &#x27;padişah mührü&#x27; ifadesi görürsen Sadrazam.\" data-note=\"Sadrazam (Veziriazam)\" onclick=\"showVocabBubble(this, event)\">sadrazam</span> olması için çaba sarf edildiği",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"İslam dünyasının dini ve siyasi liderliğini ifade eden makamdır.\n💡 İpucu: Yavuz Sultan Selim&#x27;in Mısır seferiyle Osmanlı&#x27;ya geçmiştir.\" data-note=\"halifelik\" onclick=\"showVocabBubble(this, event)\">Halifelik</span> makamının kaldırılması için siyasi hazırlıkların yapıldığı"
+    }
   },
   {
     "id": 52201,
@@ -1677,7 +1957,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"I. Dünya Savaşı sonunda Osmanlı Devleti&#x27;ne imzalatılmak istenen, ağır şartlar içeren ve Türk milleti tarafından kabul edilmeyen antlaşmadır. Osmanlı Mebusan Meclisi&#x27;nde onaylanmadığı için hukuken geçersizdir.\n💡 İpucu: &#x27;Hukuken geçersiz antlaşma&#x27; sorusu geldiğinde Sevr&#x27;i düşün.\" data-note=\"Sevr Antlaşması\" onclick=\"showVocabBubble(this, event)\">Sevr Antlaşması</span>"
+    }
   },
   {
     "id": 52202,
@@ -1717,7 +2000,11 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "1930 yılında çıkarılan <span class=\"vocab-word concept-word\" data-tr=\"1930&#x27;da çıkarılan, sağlık hizmetlerini düzenleyen ve bulaşıcı hastalıklarla mücadeleyi amaçlayan kanundur. Sağlık kuruluşlarının denetimi ve halk sağlığı hizmetlerinin yaygınlaştırılması bu kanunla sağlanmıştır.\n💡 İpucu: 1930 tarihli ve halk sağlığı/bulaşıcı hastalıklarla ilgili kanun sorulduğunda cevap budur.\" data-note=\"Umumi Hıfzıssıhha Kanunu\" onclick=\"showVocabBubble(this, event)\">Umumi Hıfzıssıhha Kanunu</span>'yla vatandaşlara; kolera, veba, çiçek, kızamık, kuduz, sıtma gibi hastalıkları yerel yönetimlere bildirme mecburiyeti getirilmiş ve devlet tarafından karşılanmak suretiyle bu gibi hastalıkların tedavisinin parasız yapılması için kararlar alınmıştır. Bu bilgiden hareketle aşağıdakilerden hangisi söylenemez?",
+    "secenekler_xray": {
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Vatandaşlarına sosyal adalet ve refah sağlamayı, temel hizmetleri sunmayı amaçlayan devlet modelidir.\n💡 İpucu: Halkçılık ilkesiyle doğrudan ilişkilidir.\" data-note=\"Sosyal devlet\" onclick=\"showVocabBubble(this, event)\">Sosyal devlet</span> anlayışına uygun hareket edildiği"
+    }
   },
   {
     "id": 52204,
@@ -1737,7 +2024,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Cumhuriyetçilik</span> - <span class=\"vocab-word concept-word\" data-tr=\"1 Kasım 1922&#x27;de TBMM kararıyla Osmanlı saltanatına son verilmesidir. Böylece millî egemenlik yolunda önemli bir adım atılmıştır.\n💡 İpucu: Cumhuriyet&#x27;ten önce gerçekleşti; önce saltanat kaldırıldı, sonra cumhuriyet ilan edildi.\" data-note=\"Saltanatın kaldırılması\" onclick=\"showVocabBubble(this, event)\">Saltanatın kaldırılması</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Halkçılık</span> - Soyadı Kanunu'nun kabul edilmesi",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Milliyetçilik</span> - Takrir-i Sükûn Kanunu'nun çıkarılması",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Laiklik</span> - Tekke, zaviye ve türbelerin kapatılması",
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Devletçilik</span> - <span class=\"vocab-word concept-word\" data-tr=\"1934&#x27;te uygulanmaya başlanan ve Türkiye&#x27;de sanayileşmeyi devlet eliyle hızlandırmayı amaçlayan plandır.\n💡 İpucu: &#x27;Beş yıllık&#x27; ifadesi planın süresini belirtir; sanayi alanında devletçilik ilkesiyle uygulanmıştır.\" data-note=\"Birinci Beş Yıllık Sanayi Planı\" onclick=\"showVocabBubble(this, event)\">Birinci Beş Yıllık Sanayi Planı</span>'nın uygulanması"
+    }
   },
   {
     "id": 52205,
@@ -1757,7 +2051,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Türk kadınının 1930'da belediye, 1933'te muhtarlık ve 1934'te milletvekili seçimlerine katılma hakkı kazanması; I. <span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Cumhuriyetçilik</span>, II. <span class=\"vocab-word concept-word\" data-tr=\"Milli egemenlik Cumhuriyetçilik; bağımsızlık ve birlik Milliyetçilik; eşitlik Halkçılık; ekonomik yatırımlar Devletçilik; akıl ve din ayrımı Laikliktir.\n💡 İpucu: **Seçim / meclis** = Cumhuriyetçilik. **Eşitlik / Aşar vergisinin kalkması** = Halkçılık. **Fabrika / Sümerbank / ekonomi** = Devletçilik. **Akıl / bilim** = Laiklik.\" data-note=\"Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik)\" onclick=\"showVocabBubble(this, event)\">Devletçilik</span>, III. <span class=\"vocab-word concept-word\" data-tr=\"Zamanla **eskiyen ve işlevini yitiren kurumların yerine çağdaş, dinamik ve ileri kurumların** getirilmesini ilke edinen anlayıştır. Tıpkı bir **yazılım güncellemesi** gibi, toplumun da çağın gerisinde kalan kurumlarını yenileyip modernleşmesini savunur.\n💡 İpucu: &#x27;Eskiyeniyle değiştir&#x27; → Köklü yenilik, modernleşme, çağdaş kurum. &#x27;Devrimcilik&#x27; ile eş anlamlı; &#x27;eski kurumların kaldırılması&#x27; ifadesi bu ilkeyi ele verir.\" data-note=\"İnkılapçılık İlkesi\" onclick=\"showVocabBubble(this, event)\">İnkılapçılık</span> ilkelerinden hangileriyle ilişkilidir?"
   },
   {
     "id": 52206,
@@ -1777,7 +2072,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"II. Dünya Savaşı yıllarında ekonomiyi ve halkı korumak için 1940&#x27;ta çıkarılan olağanüstü hâl kanunudur.\n💡 İpucu: &#x27;Korunma&#x27; kelimesi savaş koşullarında halkı ve ekonomiyi korumayı amaçladığını gösterir.\" data-note=\"Millî Korunma Kanunu\" onclick=\"showVocabBubble(this, event)\">Millî Korunma Kanunu</span>"
+    }
   },
   {
     "id": 52207,
@@ -1797,7 +2095,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "1921 Anayasası'nın bazı maddeleri aşağıda verilmiştir:\n\n• Hâkimiyet kayıtsız şartsız milletindir. Yönetim şekli, halkın mukadderatını bizzat ve fiilî olarak yönetmesi ilkesine dayanır.\n\n• Yürütme kudreti ve yasama yetkisi, milletin tek ve gerçek temsilcisi olan Büyük <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı toplumu **ırk veya dil** esasına göre değil, **din ve mezhep** aidiyetine göre cemaatlere (Müslümanlar, Ortodoks, Ermeni, Yahudi) ayrılarak yönetilirdi; bu hoşgörü sistemi her cemaate kendi dini ve hukuki işlerinde özerklik tanırdı.\n💡 İpucu: **&quot;Din/mezhep esası&quot;** → Millet Sistemi. &quot;Irk/dil esası&quot; şıkkı tuzaktır, Osmanlı&#x27;da millet = din demektir.\" data-note=\"Osmanlı Millet Sistemi\" onclick=\"showVocabBubble(this, event)\">Millet</span> Meclisinde belirir ve toplanır.\n\n• Türkiye Devleti, Büyük <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı toplumu **ırk veya dil** esasına göre değil, **din ve mezhep** aidiyetine göre cemaatlere (Müslümanlar, Ortodoks, Ermeni, Yahudi) ayrılarak yönetilirdi; bu hoşgörü sistemi her cemaate kendi dini ve hukuki işlerinde özerklik tanırdı.\n💡 İpucu: **&quot;Din/mezhep esası&quot;** → Millet Sistemi. &quot;Irk/dil esası&quot; şıkkı tuzaktır, Osmanlı&#x27;da millet = din demektir.\" data-note=\"Osmanlı Millet Sistemi\" onclick=\"showVocabBubble(this, event)\">Millet</span> Meclisi tarafından idare olunur ve hükümeti \"Türkiye Büyük <span class=\"vocab-word concept-word\" data-tr=\"Osmanlı toplumu **ırk veya dil** esasına göre değil, **din ve mezhep** aidiyetine göre cemaatlere (Müslümanlar, Ortodoks, Ermeni, Yahudi) ayrılarak yönetilirdi; bu hoşgörü sistemi her cemaate kendi dini ve hukuki işlerinde özerklik tanırdı.\n💡 İpucu: **&quot;Din/mezhep esası&quot;** → Millet Sistemi. &quot;Irk/dil esası&quot; şıkkı tuzaktır, Osmanlı&#x27;da millet = din demektir.\" data-note=\"Osmanlı Millet Sistemi\" onclick=\"showVocabBubble(this, event)\">Millet</span> Meclisi Hükûmeti\" adını taşır.\n\nBu maddelere göre 1921 Anayasası ile ilgili aşağıdakilerden hangisi söylenemez?"
   },
   {
     "id": 52208,
@@ -1837,7 +2136,10 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"3 Mart 1924&#x27;te kabul edilen, tüm eğitim kurumlarını Millî Eğitim Bakanlığı&#x27;na bağlayan kanundur. Eğitimde birliği sağlamıştır.\n💡 İpucu: &#x27;Tevhid&#x27; birleştirme, &#x27;tedrisat&#x27; öğretim demektir; adı amacını açıklar.\" data-note=\"Tevhid-i Tedrisat Kanunu\" onclick=\"showVocabBubble(this, event)\">Tevhid-i Tedrisat</span> Kanunu'nun kabul edilmesi"
+    }
   },
   {
     "id": 52210,
@@ -1857,7 +2159,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Kadir, takvim yapraklarını incelerken 2025 yılında Ramazan ayının 1 Mart'ta başladığını görmüş ancak bir önceki yılda Ramazan'ın başlangıcının 11 Mart'a denk geldiğini hatırlamış ve bu farkın nedenini merak edip öğretmenine sormuştur.\n\nÖğretmenin <span class=\"vocab-word concept-word\" data-tr=\"Hicri Takvim **Ay yılı** (354 gün) esaslıdır ve başlangıcı **Hz. Muhammed&#x27;in hicreti (622)** kabul edilir; **Hz. Ömer** Dönemi&#x27;nde oluşturulmuştur.\n💡 İpucu: &#x27;Ay yılı + 622 + Hz. Ömer&#x27; üçlüsü → HİCRİ. Türklerin kullandığı **tek ay yılı esaslı** takvimdir — bu ayrıntı sıkça sorulur.\" data-note=\"Hicri Takvim\" onclick=\"showVocabBubble(this, event)\">hicri</span> takvim hakkında verdiği\n\nI. bir yılın 354 gün 8 saat olması,\n\nII. bir yılda 12 ay bulunması,\n\nIII. başlangıç olarak 622 yılının kabul edilmesi\n\nbilgilerinden hangileri bu farkı açıklar?"
   },
   {
     "id": 52211,
@@ -1897,7 +2200,14 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "secenekler_xray": {
+      "E": "<span class=\"vocab-word concept-word\" data-tr=\"**Eisenhower** komutasındaki Müttefiklerin 6 Haziran 1944&#x27;te Fransa kıyısına yaptığı **tarihin en büyük amfibi harekâtı**; tıpkı bir filmdeki &#x27;flashback&#x27; sahnesi gibi Batı Cephesi&#x27;ni açarak Almanya&#x27;nın sonunu başlattı.\n💡 İpucu: Tarih **6 Haziran 1944** + Komutan **Eisenhower** + **amfibi** (denizden kara) + **Batı Cephesi&#x27;ni açtı** anahtar kelimeleri.\" data-note=\"Normandiya Çıkarması (6 Haziran 1944)\" onclick=\"showVocabBubble(this, event)\">Normandiya Çıkarması</span>",
+      "A": "<span class=\"vocab-word concept-word\" data-tr=\"1962&#x27;de ABD ile SSCB arasında nükleer füzeler nedeniyle yaşanan gerginliktir.\n💡 İpucu: Dünyayı nükleer savaşın eşiğine getirmiş, Yumuşama Dönemi&#x27;ne zemin hazırlamıştır.\" data-note=\"Küba Krizi\" onclick=\"showVocabBubble(this, event)\">Küba Krizi</span>",
+      "B": "<span class=\"vocab-word concept-word\" data-tr=\"Japonya&#x27;nın 1941&#x27;de ABD&#x27;nin Hawaii&#x27;deki Pearl Harbor üssüne yaptığı ani saldırıdır.\n💡 İpucu: ABD&#x27;nin II. Dünya Savaşı&#x27;na girmesine yol açtı.\" data-note=\"Pearl Harbor Baskını\" onclick=\"showVocabBubble(this, event)\">Pearl Harbor</span> Baskını",
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"Almanya&#x27;nın 1941&#x27;de SSCB&#x27;ye karşı başlattığı büyük işgal harekâtıdır.\n💡 İpucu: Doğu Cephesi&#x27;ni açtı; Almanya&#x27;nın yenilgisinde dönüm noktası oldu.\" data-note=\"Barbarossa Harekâtı\" onclick=\"showVocabBubble(this, event)\">Barbarossa</span> Harekâtı",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"1942-1943&#x27;te Alman ordusunun Stalingrad&#x27;da kuşatılıp teslim olduğu çatışmadır.\n💡 İpucu: II. Dünya Savaşı&#x27;nın dönüm noktalarından biri sayılır.\" data-note=\"Stalingrad Kuşatması\" onclick=\"showVocabBubble(this, event)\">Stalingrad</span> Kuşatması"
+    }
   },
   {
     "id": 52213,
@@ -1917,7 +2227,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "1968 yılında Firavun Tutankamon'un mumyasının röntgen filmi çekilmiş ve kafasına aldığı sert bir darbeyle öldüğü tezi öne sürülmüştür. 2005'te ise Tutankamon'un mumyası bilgisayarlı tomografi cihazıyla üç boyutlu olarak tekrar incelenmiştir. Bu inceleme sonunda firavunun daha önce iddia edildiği gibi darbeyle öldürülmediği, kırılan bacağının kangrene dönüşmesi sonucu öldüğü tespit edilmiştir.\n\nBuna göre <span class=\"vocab-word concept-word\" data-tr=\"Tarih, geçmişteki insan topluluklarının izini **yer ve zaman** damgasıyla, **belgeye** dayanarak ve **neden-sonuç** zinciriyle süren bir dedektifliktir; tıpkı bir cinayet mahallinde delil toplayan polis gibi, geçmişin izlerini nesnel biçimde çözer.\n💡 İpucu: &#x27;Yer + zaman + belge + neden-sonuç + nesnel&#x27; beşlisi varsa Tarih Bilimi; biri eksikse (özellikle &#x27;belge&#x27; veya &#x27;nesnellik&#x27;) tuzak şık.\" data-note=\"Tarih Bilimi\" onclick=\"showVocabBubble(this, event)\">tarih bilimiyle</span> ilgili\n\nI. Teknolojik gelişmeler tarihî bilginin oluşturulmasında rol oynar.\n\nII. Tarihî bilgiler yeni yöntemler ve yorumlar ışığında değişebilir.\n\nIII. Tarihin yararlandığı bilimler, sosyal bilimler ile sınırlıdır.\n\nyargılarından hangilerine ulaşılabilir?"
   },
   {
     "id": 52214,
@@ -1937,7 +2248,12 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "ABD; Orta Doğu'nun <span class=\"vocab-word concept-word\" data-tr=\"1922-1991 arasında var olan Sovyet Sosyalist Cumhuriyetler Birliği.\n💡 İpucu: Soğuk Savaş&#x27;ın Doğu Bloku lideridir.\" data-note=\"SSCB\" onclick=\"showVocabBubble(this, event)\">SSCB</span>'nin kontrolüne girmesini engellemek ve bölge halkını kendi yanına çekmek için Orta Doğu ülkelerine ekonomik ve askerî yardım yapmak, bu ülkelere komünist bloktan bir saldırı gelmesi hâlinde silahlı kuvvetleriyle onları savunmak amacıyla çalışmalar yapmış, böylece Orta Doğu ile ilişkilerini geliştirmiştir.\n\nBu politikaların dayanağı aşağıdakilerden hangisidir?",
+    "secenekler_xray": {
+      "C": "<span class=\"vocab-word concept-word\" data-tr=\"ABD&#x27;nin, II. Dünya Savaşı sonrası Avrupa&#x27;nın ekonomik yeniden inşasını desteklemek ve komünizmin yayılmasını önlemek için başlattığı yardım programıdır.\n💡 İpucu: Türkiye de bu plandan faydalanan ülkeler arasındadır.\" data-note=\"Marshall Planı\" onclick=\"showVocabBubble(this, event)\">Marshall Planı</span>",
+      "D": "<span class=\"vocab-word concept-word\" data-tr=\"ABD&#x27;nin 1947&#x27;de komünizmi çevreleme amacıyla açıkladığı dış politika doktrinidir.\n💡 İpucu: Batı Bloku&#x27;nun kuruluş adımlarından biridir; Doğu Bloku&#x27;na ait değildir.\" data-note=\"Truman Doktrini\" onclick=\"showVocabBubble(this, event)\">Truman</span> Doktrini"
+    }
   },
   {
     "id": 52215,
@@ -1957,7 +2273,8 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Sayın Başbakan,\n\nKıbrıs'a yapılacak olan Türk müdahaleleri Türk-Yunan kuvvetleri arasında askerî bir çatışmaya sebep olabilir. [...] <span class=\"vocab-word concept-word\" data-tr=\"1949&#x27;da kurulan, üyelerine ortak savunma güvencesi sağlayan askerî ittifaktır.\n💡 İpucu: Soğuk Savaş döneminde Batı Bloku&#x27;nun savunma örgütü olarak bilinir.\" data-note=\"NATO\" onclick=\"showVocabBubble(this, event)\">NATO</span>'nun rızası olmadan Türkiye'nin girişeceği bir hareket sonunda doğabilecek bir Sovyet müdahalesine karşı müttefiklerin Türkiye'yi savunma konusunu müzakere etmedikleri kanaatindeyim. Türkiye ile aramızda mevcut bulunan askerî yardımın, maksatlarının dışında kullanılması için hükümetinizin ABD'den onay alması gerekmektedir.\n\nABD Başkanı Johnson'ın Türkiye Cumhuriyeti Başbakanı İsmet İnönü'ye yazdığı bu mektupta yer alan ifadeler de dikkate alındığında aşağıdakilerden hangisine ulaşılamaz?"
   },
   {
     "id": 52216,
@@ -1977,6 +2294,7 @@
     "sinav_adi": "AYT",
     "sekilli": false,
     "puan": 1.0,
-    "kredi": 1
+    "kredi": 1,
+    "soru_xray": "Kadir, takvim yapraklarını incelerken 2025 yılında Ramazan ayının 1 Mart'ta başladığını görmüş ancak bir önceki yılda Ramazan'ın başlangıcının 11 Mart'a denk geldiğini hatırlamış ve bu farkın nedenini merak edip öğretmenine sormuştur.\n\nÖğretmenin <span class=\"vocab-word concept-word\" data-tr=\"Hicri Takvim **Ay yılı** (354 gün) esaslıdır ve başlangıcı **Hz. Muhammed&#x27;in hicreti (622)** kabul edilir; **Hz. Ömer** Dönemi&#x27;nde oluşturulmuştur.\n💡 İpucu: &#x27;Ay yılı + 622 + Hz. Ömer&#x27; üçlüsü → HİCRİ. Türklerin kullandığı **tek ay yılı esaslı** takvimdir — bu ayrıntı sıkça sorulur.\" data-note=\"Hicri Takvim\" onclick=\"showVocabBubble(this, event)\">hicri</span> takvim hakkında verdiği\n\nI. bir yılın 354 gün 8 saat olması,\n\nII. bir yılda 12 ay bulunması,\n\nIII. başlangıç olarak 622 yılının kabul edilmesi\n\nbilgilerinden hangileri bu farkı açıklar?"
   }
 ]

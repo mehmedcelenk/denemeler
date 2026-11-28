@@ -63,10 +63,9 @@ test('iki gerçek derleme arasında oda kapanmaz, normal yenileme güncel sürü
     const classroom = createClassroomServer();
     await classroom.install(context, { id: '00000000-0000-4000-8000-000000000001', name: 'Öğretmen' });
     await page.goto(`http://127.0.0.1:${server.address().port}/`);
-    await page.locator('#btnMasterConsole').click();
-    await page.locator('#btnWelcomeTeamToggle').click();
-    await page.locator('#welcomeRoomId').fill('12-A');
-    await page.locator('[data-action="welcome-join-room"]').click();
+    await page.locator('#topRoomPill').click();
+    await page.locator('#onlineRoomNameInput').fill('12-A');
+    await page.locator('[data-action="online-create-room"]').click();
     await expect(page.locator('#topRoomPill')).toHaveAttribute('data-role', 'host');
     await expect.poll(() => page.evaluate(() => navigator.serviceWorker.controller?.scriptURL)).toContain('/sw.js');
     await page.evaluate(key => { localStorage.setItem(key, JSON.stringify({ 969: 'A' })); window.__documentToken = 'same-document'; }, StorageKeys.USER_CHOICES);

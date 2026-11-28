@@ -145,7 +145,7 @@ test('sunucudan gelen oda kurucu yetkisi yalnızca kart kancalarını yeniler', 
     const unsubHook = onStateChange('booklet:refresh-hooks', () => { hookRefreshCount += 1; });
     const unsubFull = onStateChange('booklet:refresh', () => { fullRefreshCount += 1; }, -100);
     try {
-      await roomService.joinOrCreateRoom('ROOM9');
+      await roomService.createRoom('ROOM9');
       assert.equal(hookRefreshCount, 1, 'Sunucu host rolünü onayladığında kanca yenilenmeli');
       assert.equal(fullRefreshCount, 0, 'Host değişiminde kitapçık yeniden çizilmemeli');
       await roomService.leaveRoom();

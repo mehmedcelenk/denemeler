@@ -1,4 +1,4 @@
-import { readJson, writeJson, readSessionJson, writeSessionJson, removeSession } from '../../app/storage.ts';
+import { readJson, remove, removeSession, writeJson } from '../../app/storage.ts';
 import { StorageKeys, type ClassroomPendingKey } from '../../shared/storage-keys.ts';
 
 export interface RoomSession {
@@ -11,7 +11,7 @@ export interface RoomSession {
 export interface PendingAnswer { value: boolean | null; revision: number }
 export type PendingAnswers = Record<string, PendingAnswer>;
 
-function isRoomSession(value: unknown): value is RoomSession {
+function isRoomSession(value: unknown): value is RoomSession | null {
   if (!value || typeof value !== 'object') return false;
   const v = value as Record<string, unknown>;
   return ['userId', 'roomId', 'roomName', 'connectionId'].every(k => typeof v[k] === 'string' && v[k] !== '')
@@ -19,15 +19,18 @@ function isRoomSession(value: unknown): value is RoomSession {
 }
 
 export function loadRoomSession(userId: string): RoomSession | null {
-  const saved = readSessionJson(StorageKeys.CLASSROOM_TAB, isRoomSession);
+  const saved = readJson<RoomSession | null>(StorageKeys.CLASSROOM_TAB, isRoomSession, null);
   return saved?.userId === userId ? saved : null;
 }
 
 export function saveRoomSession(session: RoomSession): boolean {
-  return writeSessionJson(StorageKeys.CLASSROOM_TAB, session);
+  return writeJson(StorageKeys.CLASSROOM_TAB, session);
 }
 
-export function clearRoomSession(): void { removeSession(StorageKeys.CLASSROOM_TAB); }
+export function clearRoomSession(): void {
+  remove(StorageKeys.CLASSROOM_TAB);
+  removeSession(StorageKeys.CLASSROOM_TAB);
+}
 
 function pendingKey(userId: string, roomId: string): ClassroomPendingKey {
   return `${StorageKeys.CLASSROOM_PENDING_PREFIX}${encodeURIComponent(userId)}:${encodeURIComponent(roomId)}`;

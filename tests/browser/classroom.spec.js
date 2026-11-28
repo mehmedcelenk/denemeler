@@ -4,24 +4,33 @@ import { createClassroomServer, setPageVisibility } from './fixtures/classroom.j
 const teacher = { id: '00000000-0000-4000-8000-000000000001', name: 'Öğretmen' };
 const student = { id: '00000000-0000-4000-8000-000000000002', name: 'Öğrenci' };
 
-async function openTeam(page) {
-  await page.locator('#btnMasterConsole').click();
-  await page.locator('#btnWelcomeTeamToggle').click();
+async function openOnlineModal(page) {
+  await page.locator('#topRoomPill').click();
+  await expect(page.locator('#onlineRoomModal')).toBeVisible();
 }
 
 async function openRoomDrawer(page) {
-  await page.locator('#btnMasterConsole').click();
-  await page.locator('.console-nav-room-panel').click();
+  await page.locator('#topRoomPill').click();
 }
 
-async function join(page, name = '12-A') {
+async function createRoom(page, name = '12-A') {
   await page.goto('/');
-  await openTeam(page);
-  await page.locator('#welcomeRoomId').fill(name);
-  await page.locator('[data-action="welcome-join-room"]').click();
+  await openOnlineModal(page);
+  await page.locator('#onlineRoomNameInput').fill(name);
+  await page.locator('[data-action="online-create-room"]').click();
   await expect(page.locator('#welcomePortal')).toBeHidden();
-  await expect(page.locator('#btnMasterConsole')).toHaveClass(/is-in-room/);
+  await expect(page.locator('#topRoomPill')).toBeVisible();
   await expect(page.locator('#topRoomPill')).toContainText(name);
+}
+
+async function joinRoomFromList(page, name = '12-A') {
+  await page.goto('/');
+  await openOnlineModal(page);
+  const row = page.locator('[data-action="online-join-listed-room"]').filter({ hasText: name }).first();
+  await expect(row).toBeVisible();
+  await row.click();
+  await expect(page.locator('#welcomePortal')).toBeHidden();
+  await expect(page.locator('#topRoomPill')).toBeVisible();
 }
 
 test('kur/katıl sunucu yanıtını bekler; hata halinde giriş ekranı açık kalır', async ({ context, page }) => {
@@ -29,30 +38,30 @@ test('kur/katıl sunucu yanıtını bekler; hata halinde giriş ekranı açık k
   await server.install(context, teacher);
   const release = server.holdJoin();
   await page.goto('/');
-  await openTeam(page);
-  await page.locator('#welcomeRoomId').fill('12-A');
-  await page.locator('[data-action="welcome-join-room"]').click();
-  await expect.poll(() => server.requests.filter(r => r.rpc === 'join_or_create_room').length).toBe(1);
+  await openOnlineModal(page);
+  await page.locator('#onlineRoomNameInput').fill('12-A');
+  await page.locator('[data-action="online-create-room"]').click();
+  await expect.poll(() => server.requests.filter(r => r.rpc === 'create_room').length).toBe(1);
   await expect(page.locator('#welcomePortal')).toBeVisible();
   server.failJoin(true);
   release();
-  await expect(page.locator('#welcomeFormError')).not.toBeEmpty();
+  await expect(page.locator('#onlineRoomError')).not.toBeEmpty();
   await expect(page.locator('#welcomePortal')).toBeVisible();
-  await expect(page.locator('#btnMasterConsole')).not.toHaveClass(/is-in-room/);
+  await expect(page.locator('#topRoomPill')).toContainText('Çevrim İçi');
   server.failJoin(false);
-  await page.locator('[data-action="welcome-join-room"]').click();
+  await page.locator('[data-action="online-create-room"]').click();
   await expect(page.locator('#welcomePortal')).toBeHidden();
 });
 
-test('iki hesap aynı odada farklı rolleri alır; duyuru ve yenileme rolü korur', async ({ browser, context, page }) => {
+test('iki hesap açık oda listesinden ayrılmış rollerle katılır; duyuru ve yenileme rolü korur', async ({ browser, context, page }) => {
   const server = createClassroomServer();
   const studentContext = await browser.newContext();
   await server.install(context, teacher);
   await server.install(studentContext, student);
   const studentPage = await studentContext.newPage();
   try {
-    await join(page);
-    await join(studentPage);
+    await createRoom(page, '12-A');
+    await joinRoomFromList(studentPage, '12-A');
     expect(server.rooms.size).toBe(1);
     expect([...server.rooms.values()][0].hostId).toBe(teacher.id);
     await expect(page.locator('#topRoomPill')).toHaveAttribute('data-role', 'host');
@@ -70,45 +79,40 @@ test('iki hesap aynı odada farklı rolleri alır; duyuru ve yenileme rolü koru
 
     await page.reload();
     await expect(page.locator('#welcomePortal')).toBeHidden();
+    await expect(page.locator('#topRoomPill')).toBeVisible();
     await openRoomDrawer(page);
     await expect(page.locator('#teacherDrawerOverlay')).toBeVisible();
     expect([...server.rooms.values()][0].hostId).toBe(teacher.id);
 
     page.once('dialog', dialog => dialog.accept());
     await page.locator('[data-action="close-room-globally"]').click();
-    await expect(studentPage.locator('#btnMasterConsole')).not.toHaveClass(/is-in-room/, { timeout: 10000 });
+    await expect(studentPage.locator('#topRoomPill')).toContainText('Çevrim İçi', { timeout: 10000 });
     expect([...server.rooms.values()][0].closed).toBe(true);
   } finally {
     await studentContext.close();
   }
 });
 
-test('aynı anda giren iki hesap sunucunun tek host kararını kullanır', async ({ browser, context, page }) => {
+test('kur ve katıl çakışmaları ROOM_EXISTS ve ROOM_NOT_FOUND hatalarını gösterir', async ({ browser, context, page }) => {
   const server = createClassroomServer();
   const secondContext = await browser.newContext();
   await server.install(context, teacher);
   await server.install(secondContext, student);
   const second = await secondContext.newPage();
-  const release = server.holdJoin();
   try {
-    await Promise.all([page.goto('/'), second.goto('/')]);
-    await Promise.all([openTeam(page), openTeam(second)]);
-    await Promise.all([page.locator('#welcomeRoomId').fill('12-A'), second.locator('#welcomeRoomId').fill('12-A')]);
-    await Promise.all([page.locator('[data-action="welcome-join-room"]').click(),
-      second.locator('[data-action="welcome-join-room"]').click()]);
-    await expect.poll(() => server.requests.filter(r => r.rpc === 'join_or_create_room').length).toBe(2);
-    release();
-    await expect(page.locator('#welcomePortal')).toBeHidden();
-    await expect(second.locator('#welcomePortal')).toBeHidden();
-    const roles = await Promise.all([page.locator('#topRoomPill').getAttribute('data-role'),
-      second.locator('#topRoomPill').getAttribute('data-role')]);
-    expect(roles.sort()).toEqual(['host', 'participant']);
-    for (const request of server.requests.filter(r => r.rpc === 'join_or_create_room')) {
-      expect(request.body).not.toHaveProperty('isHost');
-      expect(request.body).not.toHaveProperty('asHost');
-    }
+    await second.goto('/');
+    await openOnlineModal(second);
+    await second.locator('#onlineRoomNameInput').fill('YOK-ODA');
+    await second.locator('[data-action="online-join-room"]').click();
+    await expect(second.locator('#onlineRoomError')).toContainText('bulunamadı');
+
+    await createRoom(page, '12-A');
+    await second.locator('#onlineRoomNameInput').fill('12-A');
+    await second.locator('[data-action="online-create-room"]').click();
+    await expect(second.locator('#onlineRoomError')).toContainText('zaten var');
+    await second.locator('[data-action="online-join-room"]').click();
+    await expect(second.locator('#topRoomPill')).toHaveAttribute('data-role', 'participant');
   } finally {
-    release();
     await secondContext.close();
   }
 });
@@ -116,13 +120,13 @@ test('aynı anda giren iki hesap sunucunun tek host kararını kullanır', async
 test('ikinci sekme mevcut sınıf bağlantısını sessizce devralamaz', async ({ context, page }) => {
   const server = createClassroomServer();
   await server.install(context, teacher);
-  await join(page);
+  await createRoom(page, '12-A');
   const second = await context.newPage();
   await second.goto('/');
-  await openTeam(second);
-  await second.locator('#welcomeRoomId').fill('12-A');
-  await second.locator('[data-action="welcome-join-room"]').click();
-  await expect(second.locator('#welcomeFormError')).toContainText('başka bir sekmede');
+  await openOnlineModal(second);
+  await second.locator('#onlineRoomNameInput').fill('12-A');
+  await second.locator('[data-action="online-join-room"]').click();
+  await expect(second.locator('#onlineRoomError')).toContainText('başka bir sekmede');
   await expect(second.locator('#welcomePortal')).toBeVisible();
   await expect(page.locator('#topRoomPill')).toHaveAttribute('data-role', 'host');
 });
@@ -130,7 +134,7 @@ test('ikinci sekme mevcut sınıf bağlantısını sessizce devralamaz', async (
 test('bağlantı hatası görünür ve bağlantı dönünce otomatik toparlanır', async ({ context, page }) => {
   const server = createClassroomServer();
   await server.install(context, teacher);
-  await join(page);
+  await createRoom(page, '12-A');
   server.offline.add(teacher.id);
   await page.evaluate(() => window.dispatchEvent(new Event('online')));
   await expect(page.locator('#topRoomPill')).toHaveAttribute('data-connection', 'reconnecting');
@@ -148,8 +152,8 @@ test('öğrencinin onaylı cevabı değişmez ve öğretmen özeti bir kez sayar
   await server.install(studentContext, student);
   const studentPage = await studentContext.newPage();
   try {
-    await join(page);
-    await join(studentPage);
+    await createRoom(page, '12-A');
+    await joinRoomFromList(studentPage, '12-A');
     const room = [...server.rooms.values()][0];
     const card = studentPage.locator('#bookletPagesContainer .booklet-question:not(.is-passive-question)').first();
     const qid = await card.getAttribute('data-qid');
@@ -186,8 +190,8 @@ test('arka plandaki heartbeat dönüş sayılmaz; görünürlük yalnız bir ge�
   await server.install(studentContext, student);
   const studentPage = await studentContext.newPage();
   try {
-    await join(page);
-    await join(studentPage);
+    await createRoom(page, '12-A');
+    await joinRoomFromList(studentPage, '12-A');
     const room = [...server.rooms.values()][0];
     await setPageVisibility(studentPage, false);
     await expect.poll(() => room.members.get(student.id).visible).toBe(false);
@@ -210,7 +214,7 @@ test('arka plandaki heartbeat dönüş sayılmaz; görünürlük yalnız bir ge�
 test('öğretmen yüzden fazla yeni olayı otomatik sayfalayıp son yüzünü listeler', async ({ context, page }) => {
   const server = createClassroomServer();
   await server.install(context, teacher);
-  await join(page);
+  await createRoom(page, '12-A');
   const room = [...server.rooms.values()][0];
   for (let i = 2; i <= 121; i++) {
     room.events.push({ id: String(i), type: 'AWAY', userId: `student-${i}`, name: `Öğrenci ${i}`, at: Date.now() });

@@ -1,0 +1,44 @@
+/* ========================================================= */
+/* Kelime Meali (Interlinear Word-by-Word Gloss)             */
+/* ========================================================= */
+ruby.interlinear-word {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+  display: inline-ruby;
+  text-indent: 0;
+  vertical-align: baseline;
+}
+
+ruby.interlinear-word rt.interlinear-gloss {
+  display: ruby-text;
+  font-family: inherit;
+  font-size: 0.58em;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--paper-text-muted, #71717a);
+  opacity: 0.65;
+  user-select: none;
+  letter-spacing: -0.2px;
+}
+
+.has-interlinear .q-stem-text,
+.has-interlinear .choice-text-content,
+.print-interlinear .q-stem-text,
+.print-interlinear .choice-text-content {
+  line-height: 1.82 !important;
+}
+
+@media print {
+  ruby.interlinear-word rt.interlinear-gloss,
+  .interlinear-gloss {
+    color: #a8a8a8 !important;
+    opacity: 0.55 !important;
+    font-size: 6.2pt !important;
+    font-weight: 400 !important;
+    line-height: 1 !important;
+    letter-spacing: -0.2px !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
+

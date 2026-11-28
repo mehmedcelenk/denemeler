@@ -18,6 +18,23 @@ export function createClassroomServer() {
     });
   }
 
+  function upsertMember(room, user, body) {
+    let member = room.members.get(user.id);
+    if (member && !member.left && member.connectionId !== body.p_connection_id &&
+      Date.now() - member.lastSeenAt < 15000) {
+      return { error: 'CONNECTION_ACTIVE' };
+    }
+    if (!member) {
+      member = { userId: user.id, name: user.name, joinedAt: Date.now(), answers: {}, sequence: 0 };
+      room.members.set(user.id, member);
+      addEvent(room, member, 'JOIN');
+    }
+    if (member.connectionId !== body.p_connection_id) member.sequence = 0;
+    Object.assign(member, { connectionId: body.p_connection_id, visible: body.p_visible,
+      online: true, lastSeenAt: Date.now(), left: false });
+    return { member };
+  }
+
   function snapshot(room, userId, after = null) {
     const own = room.members.get(userId);
     const isHost = room.hostId === userId;
@@ -50,8 +67,8 @@ export function createClassroomServer() {
     });
     await context.route('**/rest/v1/rpc/**', async route => {
       const rpc = new URL(route.request().url()).pathname.split('/').at(-1);
-      const allowed = ['join_or_create_room', 'update_room_member', 'get_room_snapshot',
-        'leave_room', 'publish_room_announcement', 'close_classroom_room'];
+      const allowed = ['create_room', 'join_room', 'resume_room', 'list_open_rooms',
+        'update_room_member', 'get_room_snapshot', 'leave_room', 'publish_room_announcement', 'close_classroom_room'];
       if (!allowed.includes(rpc)) return route.fallback();
       if (offline.has(user.id)) return route.abort('internetdisconnected');
       const body = route.request().postDataJSON();
@@ -59,31 +76,39 @@ export function createClassroomServer() {
       const reply = (status, value) => route.fulfill({
         status, contentType: 'application/json', body: JSON.stringify(value),
       });
-      if (rpc === 'join_or_create_room') {
+      if (rpc === 'list_open_rooms') {
+        const list = [...rooms.values()].filter(r => !r.closed).map(r => ({
+          roomId: r.id, roomName: r.name,
+          participantCount: [...r.members.values()].filter(m => !m.left).length,
+          createdAt: r.createdAt,
+        }));
+        return reply(200, list);
+      }
+      if (rpc === 'create_room' || rpc === 'join_room' || rpc === 'resume_room') {
         await joinGate;
         if (joinError) return reply(503, { message: 'Odaya bağlanılamadı.' });
-        const name = body.p_name.trim().toLocaleUpperCase('tr-TR');
-        let room = body.p_room_id ? rooms.get(body.p_room_id)
-          : [...rooms.values()].find(r => r.name === name && !r.closed);
-        if (body.p_room_id && (!room || room.closed)) return reply(400, { message: 'ROOM_CLOSED' });
-        if (!room) {
+        let room;
+        if (rpc === 'create_room') {
+          const name = body.p_name.trim().toLocaleUpperCase('tr-TR');
+          if ([...rooms.values()].some(r => r.name === name && !r.closed)) {
+            return reply(400, { message: 'ROOM_EXISTS' });
+          }
           const id = `10000000-0000-4000-8000-${String(++nextRoom).padStart(12, '0')}`;
-          room = { id, name, hostId: user.id, closed: false, members: new Map(), events: [], announcement: null };
+          room = { id, name, hostId: user.id, closed: false, createdAt: Date.now(), members: new Map(), events: [], announcement: null };
           rooms.set(id, room);
+        } else if (rpc === 'join_room') {
+          const name = typeof body.p_name === 'string' ? body.p_name.trim().toLocaleUpperCase('tr-TR') : '';
+          room = body.p_room_id ? rooms.get(body.p_room_id) : [...rooms.values()].find(r => r.name === name && !r.closed);
+          if (!room) return reply(400, { message: 'ROOM_NOT_FOUND' });
+          if (room.closed) return reply(400, { message: 'ROOM_CLOSED' });
+        } else {
+          room = rooms.get(body.p_room_id);
+          if (!room) return reply(400, { message: 'ROOM_NOT_FOUND' });
+          if (room.closed) return reply(400, { message: 'ROOM_CLOSED' });
+          if (!room.members.has(user.id)) return reply(403, { message: 'FORBIDDEN' });
         }
-        let member = room.members.get(user.id);
-        if (member && !member.left && member.connectionId !== body.p_connection_id &&
-          Date.now() - member.lastSeenAt < 15000) {
-          return reply(400, { message: 'CONNECTION_ACTIVE' });
-        }
-        if (!member) {
-          member = { userId: user.id, name: user.name, joinedAt: Date.now(), answers: {}, sequence: 0 };
-          room.members.set(user.id, member);
-          addEvent(room, member, 'JOIN');
-        }
-        if (member.connectionId !== body.p_connection_id) member.sequence = 0;
-        Object.assign(member, { connectionId: body.p_connection_id, visible: body.p_visible,
-          online: true, lastSeenAt: Date.now(), left: false });
+        const res = upsertMember(room, user, body);
+        if (res.error) return reply(400, { message: res.error });
         return reply(200, snapshot(room, user.id));
       }
       const room = rooms.get(body.p_room_id);

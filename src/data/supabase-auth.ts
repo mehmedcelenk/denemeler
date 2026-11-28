@@ -2,25 +2,8 @@ import { getSupabaseConfig } from './supabase-client.ts';
 import { parseProgressRow, type UserProgressData } from './progress-validation.ts';
 export type { UserProgressData } from './progress-validation.ts';
 
-export interface AuthUser {
-  id: string;
-  email?: string;
-  username?: string;
-  displayName?: string;
-}
-
-export interface AuthSession {
-  accessToken: string;
-  refreshToken: string;
-  user: AuthUser;
-  expiresAt?: number;
-}
-
-export interface AuthResponse<T> {
-  data: T | null;
-  error: string | null;
-  invalidRefreshToken?: boolean;
-}
+import type { AuthUser, AuthSession, AuthResponse } from './supabase-auth-types.ts';
+export type { AuthUser, AuthSession, AuthResponse } from './supabase-auth-types.ts';
 
 function parseUserFromGoTrue(raw: Record<string, unknown>): AuthUser {
   const meta = (typeof raw.user_metadata === 'object' && raw.user_metadata !== null)
@@ -295,3 +278,5 @@ export async function fetchUserProgressFromSupabase(
     clearTimeout(timer);
   }
 }
+
+export { requestPasswordReset, updatePasswordWithRecoveryToken } from "./supabase-auth-recovery.ts";

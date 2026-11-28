@@ -26,6 +26,8 @@ import { initGamification } from '../features/gamification/init.ts';
 import { loadStreak } from '../features/gamification/streak.ts';
 import { dismissResumeBanner, initResumeBanner, loadSessionSnapshot } from '../features/booklet/resume.ts';
 import { initWelcome } from '../features/welcome/init.ts';
+import { requireResponsibleCourses } from '../features/welcome/profile-screen.ts';
+import { parseRecoveryTokenFromHash } from '../features/welcome/auth-recovery.ts';
 import { setUnifiedMode } from '../features/booklet/filter.ts';
 import { roomService } from '../features/classroom/room-service.ts';
 import { closeSubjectDrawer, openSubjectDrawer } from '../features/subjects/drawer.ts';
@@ -33,6 +35,7 @@ import { setSubject } from '../features/subjects/selection.js';
 
 export async function startApp() {
   initializeStudySession();
+  if (!parseRecoveryTokenFromHash(window.location.hash)) requireResponsibleCourses();
   initAnswers();
   initAppearance();
   initBooklet();
@@ -70,7 +73,9 @@ export async function startApp() {
       closeSubjectDrawer,
       dismissResumeBanner,
       getSavedSession: loadSessionSnapshot,
-      joinRoom: (roomId, userName) => roomService.joinOrCreateRoom(roomId, userName),
+      createRoom: (roomName) => roomService.createRoom(roomName),
+      joinRoom: (target) => roomService.joinRoom(target),
+      listOpenRooms: () => roomService.listOpenRooms(),
       loadSubject: setSubject,
       openSubjectDrawer,
       setUnifiedMode,

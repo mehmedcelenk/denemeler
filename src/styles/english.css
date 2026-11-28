@@ -120,7 +120,9 @@ body.dark-mode .concept-word:hover {
   max-width: min(380px, calc(100vw - 32px));
   width: max-content;
   box-sizing: border-box;
-  pointer-events: none;
+  pointer-events: auto;
+  max-height: calc(100vh - 16px);
+  overflow-y: auto;
   transform: translate(-50%, -100%) translateY(-6px);
   animation: vocabPopIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   display: flex;
@@ -246,47 +248,16 @@ body.dark-mode .vocab-bubble {
   to { opacity: 0; transform: translate(-50%, -115%) scale(0.92); }
 }
 
-/* ========================================================= */
-/* Kelime Meali (Interlinear Word-by-Word Gloss)             */
-/* ========================================================= */
-ruby.interlinear-word {
-  ruby-position: under;
-  -webkit-ruby-position: after;
-  display: inline-ruby;
-  text-indent: 0;
-  vertical-align: baseline;
+.vocab-bubble-more-wrap { margin-top: 4px; }
+.vocab-bubble-more {
+  padding: 2px 6px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--vocab-bubble-accent, var(--brand-accent));
+  font: inherit;
+  font-size: 0.85em;
+  cursor: pointer;
 }
-
-ruby.interlinear-word rt.interlinear-gloss {
-  display: ruby-text;
-  font-family: inherit;
-  font-size: 0.58em;
-  font-weight: 500;
-  line-height: 1;
-  color: var(--paper-text-muted, #71717a);
-  opacity: 0.65;
-  user-select: none;
-  letter-spacing: -0.2px;
-}
-
-.has-interlinear .q-stem-text,
-.has-interlinear .choice-text-content,
-.print-interlinear .q-stem-text,
-.print-interlinear .choice-text-content {
-  line-height: 1.82 !important;
-}
-
-@media print {
-  ruby.interlinear-word rt.interlinear-gloss,
-  .interlinear-gloss {
-    color: #a8a8a8 !important;
-    opacity: 0.55 !important;
-    font-size: 6.2pt !important;
-    font-weight: 400 !important;
-    line-height: 1 !important;
-    letter-spacing: -0.2px !important;
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
-  }
-}
-
+.vocab-bubble-more:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.vocab-bubble.bubble-below { animation: none; }

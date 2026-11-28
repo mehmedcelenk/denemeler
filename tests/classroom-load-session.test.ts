@@ -20,7 +20,7 @@ test('yük denemesi giriş sınırını sayar, yalnız başarısız girişleri y
 });
 
 test('başarılı eşzamanlı girişte oda sahibi sunucu yanıtından belirlenir', async () => {
-  const clients: LoadParticipant[] = ['student', 'host'].map(userId => ({ userId, connectionId: userId,
+  const clients: LoadParticipant[] = ['host', 'student'].map(userId => ({ userId, connectionId: userId,
     join: async () => snapshot, rpc: async () => null }));
   const result = await joinPilotRoom(clients, 'pilot');
   assert.equal(result.host.userId, 'host');
@@ -42,8 +42,6 @@ test('başarısız girişte geç kalan istekleri bekler ve oluşturulan odayı k
     { userId: 'student', connectionId: 's', join: async () => { throw new Error('network'); }, rpc: async () => null },
   ];
   const joining = joinPilotRoom(clients, 'pilot');
-  await new Promise(resolve => setImmediate(resolve));
-  assert.deepEqual(operations, []);
   release();
   await assert.rejects(joining, /joins failed/);
   assert.deepEqual(operations, ['joined', 'resume', 'close_classroom_room:r']);

@@ -1,14 +1,17 @@
 import { onStateChange } from '../../app/state.ts';
-import { classroomRpc, fetchRoomSnapshot, ClassroomError, type RoomSnapshot, type ClassroomRpc } from '../../data/classroom.ts';
+import {
+  classroomRpc, fetchOpenRooms, fetchRoomSnapshot, ClassroomError,
+  type OpenRoom, type RoomSnapshot, type ClassroomRpc, type SnapshotRpc,
+} from '../../data/classroom.ts';
 import type { AuthSession } from '../../data/supabase-auth.ts';
 import { ensureFreshSession, getActiveSession } from '../welcome/cloud-sync.ts';
 import { clearRoomSession, loadPendingAnswers, loadRoomSession, savePendingAnswers, saveRoomSession,
   type PendingAnswers, type RoomSession } from './session-store.ts';
-import { acknowledgeAnswers, emptyRoomState, snapshotToState, roomEventLabels } from './room-model.ts';
+import { acknowledgeAnswers, emptyRoomState, mergeSnapshotIntoState } from './room-model.ts';
 import { showRoomToast } from './toast.ts';
 import type { RoomState } from './types.ts';
 import { claimClassroomTab } from './tab-lock.ts';
-export type { RoomState } from './types.ts';
+export type { OpenRoom, RoomState };
 
 export class RoomService {
   private state = emptyRoomState();
@@ -39,11 +42,26 @@ export class RoomService {
     return () => { this.listeners.delete(listener); };
   }
 
-  async joinOrCreateRoom(name: string, _userName?: string): Promise<void> {
-    await this.join(name);
+  async listOpenRooms(): Promise<OpenRoom[]> {
+    const auth = await ensureFreshSession();
+    if (!auth) throw new Error('Açık odaları görmek için oturum açın.');
+    return fetchOpenRooms(auth);
   }
 
-  private async join(name: string, saved?: RoomSession): Promise<void> {
+  async createRoom(name: string): Promise<void> {
+    await this.connectWithRpc('create_room', (id, vis) => ({ p_name: name, p_connection_id: id, p_visible: vis }));
+  }
+  async joinRoom(target: { roomId?: string; name?: string }): Promise<void> {
+    await this.connectWithRpc('join_room', (id, vis) => ({
+      p_room_id: target.roomId ?? null, p_name: target.name ?? null, p_connection_id: id, p_visible: vis,
+    }));
+  }
+
+  private async connectWithRpc(
+    rpc: Extract<SnapshotRpc, 'create_room' | 'join_room' | 'resume_room'>,
+    buildArgs: (id: string, vis: boolean) => Readonly<Record<string, unknown>>,
+    saved?: RoomSession,
+  ): Promise<void> {
     while (this.flight) await this.flight;
     if (this.session) await this.leaveRoom();
     const generation = ++this.generation;
@@ -61,17 +79,13 @@ export class RoomService {
       const connectionId = (lock.canResume && saved?.connectionId) || crypto.randomUUID();
       this.visible = typeof document === 'undefined' || !document.hidden;
       this.controller = new AbortController();
-      const snapshot = await fetchRoomSnapshot(auth, 'join_or_create_room', {
-        p_name: name, p_connection_id: connectionId, p_visible: this.visible,
-        p_room_id: saved?.roomId ?? null,
-      }, { signal: this.controller.signal });
+      const snapshot = await fetchRoomSnapshot(auth, rpc, buildArgs(connectionId, this.visible), { signal: this.controller.signal });
       if (generation !== this.generation || getActiveSession()?.user.id !== auth.user.id) {
         void classroomRpc(auth, 'leave_room', { p_room_id: snapshot.roomId, p_connection_id: connectionId }).catch(() => {});
         throw new Error('Oturum değişti; odaya giriş iptal edildi.');
       }
       if (snapshot.closed) throw new ClassroomError('ROOM_CLOSED', 'Bu oda sonlandırılmış.');
-      this.session = { userId: auth.user.id, connectionId, roomId: snapshot.roomId,
-        roomName: snapshot.roomName, sequence: snapshot.sequence };
+      this.session = { userId: auth.user.id, connectionId, roomId: snapshot.roomId, roomName: snapshot.roomName, sequence: snapshot.sequence };
       this.releaseTab = releaseTab;
       this.pending = loadPendingAnswers(auth.user.id, snapshot.roomId);
       this.revision = Math.max(0, ...Object.values(this.pending).map(p => p.revision));
@@ -89,12 +103,13 @@ export class RoomService {
 
   async restoreSessionIfActive(): Promise<boolean> {
     const userId = getActiveSession()?.user.id;
-    if (!userId) return false;
-    const saved = loadRoomSession(userId);
+    const saved = userId ? loadRoomSession(userId) : null;
     if (!saved) return false;
-    try { await this.join(saved.roomName, saved); return Boolean(this.session); }
-    catch (error) {
-      if (error instanceof ClassroomError && ['ROOM_CLOSED', 'CONNECTION_REPLACED', 'FORBIDDEN'].includes(error.code)) {
+    try {
+      await this.connectWithRpc('resume_room', (id, vis) => ({ p_room_id: saved.roomId, p_connection_id: id, p_visible: vis }), saved);
+      return Boolean(this.session);
+    } catch (error) {
+      if (error instanceof ClassroomError && ['ROOM_CLOSED', 'ROOM_NOT_FOUND', 'CONNECTION_REPLACED', 'FORBIDDEN'].includes(error.code)) {
         clearRoomSession();
       }
       return false;
@@ -149,7 +164,7 @@ export class RoomService {
       this.eventBacklog = false;
       this.dirtyVisibility = false;
       const fatal = error instanceof ClassroomError &&
-        ['ROOM_CLOSED', 'CONNECTION_REPLACED', 'FORBIDDEN', 'AUTH_REQUIRED'].includes(error.code);
+        ['ROOM_CLOSED', 'ROOM_NOT_FOUND', 'CONNECTION_REPLACED', 'FORBIDDEN', 'AUTH_REQUIRED'].includes(error.code);
       if (fatal) {
         this.disconnect();
         showRoomToast('Oturum bağlantısı', this.errorText(error));
@@ -229,36 +244,15 @@ export class RoomService {
     this.eventCursor = 0n;
     this.eventBacklog = false;
     this.announcementId = '';
-    this.storageFailed = false;
-    clearRoomSession();
-    this.state = emptyRoomState();
-    this.notify();
+    this.storageFailed = false; clearRoomSession(); this.state = emptyRoomState(); this.notify();
     if (auth && session?.userId === auth.user.id) {
       void classroomRpc(auth, 'leave_room', this.args(session), { keepalive: true }).catch(() => {});
     }
   }
-
   private applySnapshot(snapshot: RoomSnapshot, initial = false): void {
     if (!this.session) return;
-    const previousFeed = this.state.feedItems;
-    this.state = snapshotToState(snapshot, this.session.userId);
-    if (!initial && this.state.isHost) {
-      const combined = new Map([...previousFeed, ...this.state.feedItems].map(item => [item.id, item]));
-      this.state.feedItems = Array.from(combined.values()).slice(-100);
-    }
-    if (this.storageFailed) this.state.error = 'Cihazda kayıt yapılamadı. Bu sayfayı kapatmadan bağlantınızı kontrol edin.';
-    for (const event of snapshot.events) {
-      const id = BigInt(event.id);
-      if (!initial && id > this.eventCursor && this.state.isHost && event.userId !== snapshot.hostId) {
-        showRoomToast(roomEventLabels[event.type], event.name);
-      }
-      if (id > this.eventCursor) this.eventCursor = id;
-    }
-    const announcement = snapshot.announcement;
-    if (!initial && announcement && announcement.id !== this.announcementId && !this.state.isHost) {
-      showRoomToast('Öğretmen duyurusu', announcement.text);
-    }
-    this.announcementId = announcement?.id ?? '';
+    const merged = mergeSnapshotIntoState(this.state, snapshot, this.session.userId, this.eventCursor, this.announcementId, this.storageFailed, initial);
+    this.state = merged.state; this.eventCursor = merged.eventCursor; this.announcementId = merged.announcementId;
     this.notify();
   }
   private args(session: RoomSession): Record<string, unknown> {

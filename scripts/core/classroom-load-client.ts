@@ -94,10 +94,14 @@ export class PilotClient {
     }
   }
 
-  async join(name: string, roomId: string | null = null, connectionId = this.connectionId): Promise<RoomSnapshot> {
-    const snapshot = parseRoomSnapshot(await this.rpc('join_or_create_room', {
-      p_name: name, p_room_id: roomId, p_connection_id: connectionId, p_visible: true,
-    }));
+  async join(name: string, roomId: string | null = null, connectionId = this.connectionId, asCreator = false): Promise<RoomSnapshot> {
+    const rpc = roomId ? 'resume_room' : asCreator ? 'create_room' : 'join_room';
+    const args = roomId
+      ? { p_room_id: roomId, p_connection_id: connectionId, p_visible: true }
+      : asCreator
+        ? { p_name: name, p_connection_id: connectionId, p_visible: true }
+        : { p_room_id: null, p_name: name, p_connection_id: connectionId, p_visible: true };
+    const snapshot = parseRoomSnapshot(await this.rpc(rpc, args));
     this.sequence = snapshot.sequence;
     return snapshot;
   }
