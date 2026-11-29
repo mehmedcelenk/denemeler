@@ -308,40 +308,47 @@ def main():
     print('=' * 60)
 
     syncer = SupabaseSyncer(url=sb_url or 'http://localhost', key=sb_key or 'dummy', batch_size=args.batch_size, dry_run=args.dry_run)
+    table_results: List[Tuple[str, int, int]] = []
 
     if args.table in ('all', 'subjects'):
         subjects_data = prepare_subjects()
         print(f'📦 Ders Kataloğu: {len(subjects_data)} kayıt hazırlandı.')
-        syncer.sync_table('subjects', subjects_data)
+        table_results.append(('subjects',) + syncer.sync_table('subjects', subjects_data))
 
     concepts_data = []
     if args.table in ('all', 'concepts', 'question_concepts'):
         concepts_data = prepare_concepts()
         print(f'📦 Kavramlar: {len(concepts_data)} kayıt hazırlandı.')
         if args.table in ('all', 'concepts'):
-            syncer.sync_table('concepts', concepts_data)
+            table_results.append(('concepts',) + syncer.sync_table('concepts', concepts_data))
 
     questions_data = []
     if args.table in ('all', 'questions', 'question_concepts'):
         questions_data = prepare_questions(subjects=subjects)
         print(f'📦 Sorular: {len(questions_data)} kayıt hazırlandı.')
         if args.table in ('all', 'questions'):
-            syncer.sync_table('questions', questions_data)
+            table_results.append(('questions',) + syncer.sync_table('questions', questions_data))
 
     if args.table in ('all', 'question_concepts'):
         if not questions_data: questions_data = prepare_questions(subjects=subjects)
         if not concepts_data: concepts_data = prepare_concepts()
         links_data = prepare_question_concepts(questions_data, concepts_data)
         print(f'📦 Soru-Kavram İlişkileri: {len(links_data)} eşleşme hazırlandı.')
-        syncer.sync_table('question_concepts', links_data)
+        table_results.append(('question_concepts',) + syncer.sync_table('question_concepts', links_data))
 
     if args.table in ('all', 'question_lessons'):
         lessons_data = prepare_question_lessons(subjects=subjects)
         if lessons_data:
             print(f'📦 Hoca Anlatımları: {len(lessons_data)} kayıt hazırlandı.')
-            syncer.sync_table('question_lessons', lessons_data)
+            table_results.append(('question_lessons',) + syncer.sync_table('question_lessons', lessons_data))
         elif args.table == 'question_lessons':
             print('📦 Hoca Anlatımları: 0 kayıt bulundu (data/lessons/*.json).')
+
+    failed_tables = [name for name, _ok, failed in table_results if failed > 0]
+    if failed_tables:
+        print(f'\n❌ Senkronizasyon tamamlanamadı. Başarısız tablolar: {", ".join(failed_tables)}')
+        print('Eksik tablolar için migrasyon uygulanmamış olabilir; canlı şemayı doğrulayın.')
+        sys.exit(1)
 
     print('\n✅ Senkronizasyon işlemi başarıyla tamamlandı!')
 
