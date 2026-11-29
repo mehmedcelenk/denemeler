@@ -1,0 +1,39 @@
+.bottom-nav-setup-signout {
+  display: none;
+}
+
+body.setup-required-active .bottom-navigation > :not(.bottom-nav-setup-signout),
+body.setup-required-active #consoleMenuPopup,
+body.setup-required-active #unifiedDropdownMenu,
+body.setup-required-active .guest-study-status {
+  display: none !important;
+}
+
+body.setup-required-active .bottom-navigation {
+  top: auto !important;
+  right: auto !important;
+  bottom: calc(10px + var(--safe-bottom)) !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  width: auto !important;
+  min-height: 0;
+  padding: 6px !important;
+}
+
+body.setup-required-active .bottom-navigation > .bottom-nav-setup-signout {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: auto !important;
+  min-height: 44px !important;
+  padding: 0 18px !important;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
+  color: var(--danger-accent);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+

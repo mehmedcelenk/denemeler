@@ -478,5 +478,566 @@
     "sinav_ipucu": "Belirli isim = Mâ‘rife (el- takılı, zamir, özel isim); belirsiz isim = Nekra (tenvinli).",
     "pattern": "\\bmâ‘rife\\b|\\bmarife\\b|\\bnekra\\b|\\belif-lâm takısı\\b|\\btenvin\\b",
     "aliases": []
+  },
+  {
+    "id": "aof_arapca_1b557767101f19c6",
+    "base_id": "aof_arapca_1b557767101f19c6",
+    "term": "Uyruk Bildiren İfade",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kişinin hangi ülkenin vatandaşı olduğunu bildiren ifadedir; Arapçada genellikle ülke adına ة/ي eki getirilerek yapılır (ör. عِرَاقِيّ = Iraklı).\n💡 İpucu: Meslek bildiren ifadeler (ör. طَبِيبَة = doktor) uyruk değil, meslek anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\b(uyruk|bir ülke vatandaşlığı)\\b",
+    "aliases": [
+      "uyruk bildirme",
+      "vatandaşlık bildiren nisbe"
+    ]
+  },
+  {
+    "id": "aof_arapca_8ea506915a8bca5c",
+    "base_id": "aof_arapca_8ea506915a8bca5c",
+    "term": "İkinci Çoğul Şahıs Eril Mazi Çekimi",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Geçmiş zamanda 'siz (erkekler)' anlamına gelen fiil çekimidir; örneğin كَتَبْتُمْ (katebtum = siz yazdınız).\n💡 İpucu: Sonu -تُمْ ile biten çekimler ikinci çoğul erildir; -تُمَا ikili, -تُنَّ ise dişil çoğuldur.",
+    "baglam_farki": null,
+    "pattern": "\\b(ikinci çoğul şahıs eril[^.]{0,20}mazi)\\b",
+    "aliases": [
+      "ikinci çoğul eril geçmiş zaman",
+      "katebtum çekimi"
+    ]
+  },
+  {
+    "id": "aof_arapca_ca7d8134e1b644d6",
+    "base_id": "aof_arapca_ca7d8134e1b644d6",
+    "term": "Muzari Fiil",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada şimdiki ve gelecek zamanı bildiren fiil biçimidir; genellikle başına يَ (yezhebu gibi) harfi gelir.\n💡 İpucu: Başı يَ-، تَ-، أَ- ile başlayan fiiller muzaridir; كَتَبَ gibi üç harfli sade geçmiş fiiller ise mazidir.",
+    "baglam_farki": null,
+    "pattern": "\\b(muzari|muzâri)\\b",
+    "aliases": [
+      "geniş zaman fiili",
+      "şimdiki-gelecek zaman"
+    ]
+  },
+  {
+    "id": "aof_arapca_12a046dd63a5b6ab",
+    "base_id": "aof_arapca_12a046dd63a5b6ab",
+    "term": "Mazi Fiil",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada geçmişte olmuş bir işi bildiren fiildir; örneğin كَتَبَ (yazdı) gibi sade üç harfli biçimdedir.\n💡 İpucu: Soruda 'mazi' denince geçmiş zaman çekimleri (ketebe, ketebtü...) anlaşılır; başında يَ olanlar muzaridir.",
+    "baglam_farki": null,
+    "pattern": "\\b(mazi fiil|mâzî fiil)\\b",
+    "aliases": [
+      "geçmiş zaman fiili"
+    ]
+  },
+  {
+    "id": "aof_arapca_c3a658fc7d722033",
+    "base_id": "aof_arapca_c3a658fc7d722033",
+    "term": "i'râb",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada bir kelimenin cümle içindeki konumuna göre son harfinin durum değişimidir. Kelime merfû, mansûb veya mecrûr olabilir.\n💡 İpucu: İ'râb tekil kelimelerde hareke (damme, fetha, kesra) ile gösterilir.",
+    "baglam_farki": null,
+    "pattern": "\\bi[''’]?r[âa]b[ıi]?\\b",
+    "aliases": [
+      "irab",
+      "i'rab"
+    ]
+  },
+  {
+    "id": "aof_arapca_caf08ed09ce29767",
+    "base_id": "aof_arapca_caf08ed09ce29767",
+    "term": "hareke",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada sesli harfleri gösteren üstün (fetha), ötre (damme), esre (kesra) gibi işaretlerdir. Kelimenin okunuşunu ve i'râbını belirler.\n💡 İpucu: Merfû=damme, mansûb=fetha, mecrûr=kesra eşleşmesini hatırla.",
+    "baglam_farki": null,
+    "pattern": "\\bharekeler?\\b|\\bhareke\\b",
+    "aliases": [
+      "harekeler"
+    ]
+  },
+  {
+    "id": "aof_arapca_6ff03b21996d1d67",
+    "base_id": "aof_arapca_6ff03b21996d1d67",
+    "term": "damme",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada kelime üstündeki 'u' sesini veren harekedir (ُ). Tekil isimlerde merfû (ref) durumunun alâmetidir.\n💡 İpucu: Damme görünce kelime merfûdur diye düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bdamme\\b",
+    "aliases": [
+      "ötre"
+    ]
+  },
+  {
+    "id": "aof_arapca_aaeb0764d3fc63af",
+    "base_id": "aof_arapca_aaeb0764d3fc63af",
+    "term": "fetha",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada kelime üstündeki 'e/a' sesini veren harekedir (َ). Tekil isimlerde mansûb (nasb) durumunun alâmetidir.\n💡 İpucu: Fetha görünce kelime mansûbdur diye düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bfetha\\b",
+    "aliases": [
+      "üstün"
+    ]
+  },
+  {
+    "id": "aof_arapca_dcafe144da502b2f",
+    "base_id": "aof_arapca_dcafe144da502b2f",
+    "term": "kesra",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada kelime altındaki 'i' sesini veren harekedir (ِ). Tekil isimlerde mecrûr (cer) durumunun alâmetidir.\n💡 İpucu: Kesra görünce kelime mecrûrdur diye düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bkesra\\b",
+    "aliases": [
+      "esre"
+    ]
+  },
+  {
+    "id": "aof_arapca_ebb10d2ddf45ee49",
+    "base_id": "aof_arapca_ebb10d2ddf45ee49",
+    "term": "âni",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İkil (tesniye) yapımında kelimenin sonuna eklenen harftir. Örneğin 'öğrenci' kelimesi ikil olunca 'iki öğrenci' anlamına gelir.\n💡 İpucu: Âni ve eyni ekleri kelimeyi ikile çevirir.",
+    "baglam_farki": null,
+    "pattern": "\\b[âa]ni\\b",
+    "aliases": [
+      "ani"
+    ]
+  },
+  {
+    "id": "aof_arapca_785f03765df70fd1",
+    "base_id": "aof_arapca_785f03765df70fd1",
+    "term": "eyni",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İkil (tesniye) yapımında kelimenin sonuna eklenen harftir. Âni ile birlikte kullanılarak kelime iki tane anlamı kazanır.\n💡 İpucu: İkil ekleri âni ve eyni şeklindedir.",
+    "baglam_farki": null,
+    "pattern": "\\beyni\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_arapca_a9541de2fdf6c45d",
+    "base_id": "aof_arapca_a9541de2fdf6c45d",
+    "term": "düzenli eril çoğul",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Eril bir kelimenin sonuna ûne veya îne ekleri getirilerek yapılan çoğuldur. Örneğin 'öğretmenler' gibi.\n💡 İpucu: ûne ve îne ekleri düzenli eril çoğulun işaretidir.",
+    "baglam_farki": null,
+    "pattern": "\\bd[üu]zenli eril [çc]o[ğg]ul\\b",
+    "aliases": [
+      "sağlam eril çoğul",
+      "müzekker salim çoğul"
+    ]
+  },
+  {
+    "id": "aof_arapca_ec6d9d3031e034b7",
+    "base_id": "aof_arapca_ec6d9d3031e034b7",
+    "term": "düzenli dişil çoğul",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dişil bir kelimenin sonuna ât eki getirilerek yapılan çoğuldur. Örneğin 'öğretmenler (kadın)' gibi.\n💡 İpucu: Ât eki düzenli dişil çoğulun işaretidir.",
+    "baglam_farki": null,
+    "pattern": "\\bd[üu]zenli di[şs]il [çc]o[ğg]ul\\b",
+    "aliases": [
+      "sağlam dişil çoğul",
+      "müennes salim çoğul"
+    ]
+  },
+  {
+    "id": "aof_arapca_54fd458dc75a10f1",
+    "base_id": "aof_arapca_54fd458dc75a10f1",
+    "term": "te's",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada kelime sonundaki dişilik gösteren kapalı te (ة) harfidir. İkil yapılırken bu harf açılır.\n💡 İpucu: Te's ile biten kelime ikil olurken te açılır.",
+    "baglam_farki": null,
+    "pattern": "\\bte[''’]?si\\b",
+    "aliases": [
+      "dişil te'si",
+      "kapalı te"
+    ]
+  },
+  {
+    "id": "aof_arapca_c0e261494f0e4435",
+    "base_id": "aof_arapca_c0e261494f0e4435",
+    "term": "gâib",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada konuşulan üçüncü kişi eril zamirdir; 'o' anlamına gelir. Konuşmanın dışında kalan kişiyi gösterir.\n💡 İpucu: Gâib üçüncü tekil şahıs eril zamirdir.",
+    "baglam_farki": null,
+    "pattern": "\\bg[âa]ib\\b",
+    "aliases": [
+      "gaib"
+    ]
+  },
+  {
+    "id": "aof_arapca_92c827dde3249a87",
+    "base_id": "aof_arapca_92c827dde3249a87",
+    "term": "gâibe",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada konuşulan üçüncü kişi dişil zamirdir; 'o (kadın)' anlamına gelir. Konuşmanın dışında kalan dişil kişiyi gösterir.\n💡 İpucu: Gâibe üçüncü tekil şahıs dişil zamirdir.",
+    "baglam_farki": null,
+    "pattern": "\\bg[âa]ibe\\b",
+    "aliases": [
+      "gaibe"
+    ]
+  },
+  {
+    "id": "aof_arapca_78b23273ce69dcae",
+    "base_id": "aof_arapca_78b23273ce69dcae",
+    "term": "muhâtab",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada hitap edilen ikinci kişi eril zamirdir; 'sen' anlamına gelir. Konuşmayla muhatap olan kişiyi gösterir.\n💡 İpucu: Muhâtab ikinci tekil şahıs eril zamirdir.",
+    "baglam_farki": null,
+    "pattern": "\\bmuh[âa]tab\\b",
+    "aliases": [
+      "muhatab"
+    ]
+  },
+  {
+    "id": "aof_arapca_561e0ad87144e235",
+    "base_id": "aof_arapca_561e0ad87144e235",
+    "term": "muhataba",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada hitap edilen ikinci kişi dişil zamirdir; 'sen (kadın)' anlamına gelir. Konuşmayla muhatap olan dişil kişiyi gösterir.\n💡 İpucu: Muhataba ikinci tekil şahıs dişil zamirdir.",
+    "baglam_farki": null,
+    "pattern": "\\bmuhataba\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_arapca_c554684e2e813eb2",
+    "base_id": "aof_arapca_c554684e2e813eb2",
+    "term": "mutekelim",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada birinci tekil şahıs zamiridir; 'ben' anlamına gelir. Konuşan kişinin kendisini gösterir.\n💡 İpucu: Mutekelim 'ben' demektir, konuşan kişidir.",
+    "baglam_farki": null,
+    "pattern": "\\bmutekelim\\b",
+    "aliases": [
+      "mütekellim"
+    ]
+  },
+  {
+    "id": "aof_arapca_34259c89bfdff38a",
+    "base_id": "aof_arapca_34259c89bfdff38a",
+    "term": "fâ'il",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada cümlede işi yapan öznedir. Genellikle merfû durumundadır ve fiilden önce veya sonra gelebilir.\n💡 İpucu: Fâ'il Türkçedeki özneye karşılık gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bf[âa][''’]?il\\b",
+    "aliases": [
+      "fail",
+      "fa'il"
+    ]
+  },
+  {
+    "id": "aof_arapca_d952a761fc4e9804",
+    "base_id": "aof_arapca_d952a761fc4e9804",
+    "term": "Muzâri Fiil",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada şu anda yapılan veya gelecekte yapılacak eylemi bildiren fiil çekimi; başına ye (ي) harfi alır. Türkçedeki şimdiki ve geniş zamana karşılık gelir.\n💡 İpucu: ي ile başlayan fiiller genellikle muzâridir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]uz[âa]r[iİ]?\\s*[Ff]iil\\b|\\b[Mm]uz[âa]r[iİ]?\\b",
+    "aliases": [
+      "muzari",
+      "muzari fiil",
+      "şimdiki-gelecek zaman fiili"
+    ]
+  },
+  {
+    "id": "aof_arapca_0ad42a52fd0ca314",
+    "base_id": "aof_arapca_0ad42a52fd0ca314",
+    "term": "Sülâsi Fiil",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kökü üç sessiz harften oluşan Arapça fiildir; fiil çekimlerinin temelini oluşturur.\n💡 İpucu: كَتَبَ gibi üç harfli kökler sülâsidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss][üu]l[âa]s[iİ]?\\s*[Ff]iil\\b|\\b[Ss][üu]l[âa]s[iİ]?\\b",
+    "aliases": [
+      "sülasi fiil",
+      "üç harfli fiil"
+    ]
+  },
+  {
+    "id": "aof_arapca_7630ae770fc064d5",
+    "base_id": "aof_arapca_7630ae770fc064d5",
+    "term": "Muttasıl Zamir",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kelimenin sonuna bitişik olarak yazılan ve 'beni, seni, onu' gibi anlamlar taşıyan Arapça zamirlerdir.\n💡 İpucu: كَتَبَهُ 'onu yazdı' gibi fiil sonuna eklenir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]uttas[ıi]l\\s*[Zz]amir\\b|\\b[Mm]uttas[ıi]l\\b",
+    "aliases": [
+      "bitişik zamir",
+      "bitişik nesne zamiri"
+    ]
+  },
+  {
+    "id": "aof_arapca_1b8ab265ae0778b2",
+    "base_id": "aof_arapca_1b8ab265ae0778b2",
+    "term": "Harf-i Cer",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İsmin önüne gelerek onu cer durumuna (esreli okunuşa) sokan ve 'de, da, ile, için' gibi anlamlar veren kelimelerdir.\n💡 İpucu: مِنْ, إِلَى, فِي, عَلَى en bilinen harf-i cerlerdir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]arf[-\\s]?i\\s*[Cc]er\\b",
+    "aliases": [
+      "cer harfi",
+      "edat"
+    ]
+  },
+  {
+    "id": "aof_arapca_88c57187ce0680cb",
+    "base_id": "aof_arapca_88c57187ce0680cb",
+    "term": "Mansûb",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada isimlerin düz tümleç gibi belirli görevlerde aldığı, genellikle sesli harfinin ötre yerine esre okunduğu gramer durumudur.\n💡 İpucu: Sonda esre (fetha değil) görüyorsanız akla mansûb gelebilir; nesne genellikle mansûbtur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]ansûb\\b|\\b[Mm]ansub\\b",
+    "aliases": [
+      "mansûb",
+      "nasb durumu"
+    ]
+  },
+  {
+    "id": "aof_arapca_ffebc5ec31b90699",
+    "base_id": "aof_arapca_ffebc5ec31b90699",
+    "term": "Merfû",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada isimlerin özne gibi belirli görevlerde aldığı, genellikle sonunun ötre (damme) ile okunduğu gramer durumudur.\n💡 İpucu: Sonda damme görüyorsanız isim büyük olasılıkla merfûdur; özneler merfûdur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]erfû\\b|\\b[Mm]erfu\\b",
+    "aliases": [
+      "merfû",
+      "ref durumu"
+    ]
+  },
+  {
+    "id": "aof_arapca_6eab7f420b49095a",
+    "base_id": "aof_arapca_6eab7f420b49095a",
+    "term": "Nasb Alâmeti",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada bir ismin mansûb (nesne vb.) olduğunu gösteren işarettir; en yaygını sondaki fetha (ötre üstü çizgi) alâmetidir.\n💡 İpucu: Sondaki fetha, o ismin nesne yapıldığının işaretidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]asb alâmeti\\b|\\b[Nn]asb alameti\\b",
+    "aliases": [
+      "nasb alâmeti",
+      "nasb işareti"
+    ]
+  },
+  {
+    "id": "aof_arapca_cdb134f4671ae60e",
+    "base_id": "aof_arapca_cdb134f4671ae60e",
+    "term": "Ref Alâmeti",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada bir ismin merfû (özne vb.) olduğunu gösteren işarettir; en yaygını sondaki damme (ötre) alâmetidir.\n💡 İpucu: Sondaki damme, o ismin özne olduğunun işaretidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Rr]ef alâmeti\\b|\\b[Rr]ef alameti\\b",
+    "aliases": [
+      "ref alâmeti",
+      "ref işareti"
+    ]
+  },
+  {
+    "id": "aof_arapca_aa6756800e5b3659",
+    "base_id": "aof_arapca_aa6756800e5b3659",
+    "term": "Haber",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapça isim cümlesinde mübtedâ denilen özne hakkında verilen bilgi, yani yüklemdir.\n💡 İpucu: 'Ali öğrencidir' cümlesinde 'öğrencidir' kısmı haberdir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]aber\\b",
+    "aliases": [
+      "yüklem"
+    ]
+  },
+  {
+    "id": "aof_arapca_b23ed07aca19bf3c",
+    "base_id": "aof_arapca_b23ed07aca19bf3c",
+    "term": "Şibih Cümle",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada isim cümlesinde yüklem görevinde kullanılan, harf-i cer veya zarf içeren ifadelerdir; örneğin 'Ali evdedir' cümlesindeki 'evde' gibi.\n💡 İpucu: Yüklemde 'de/da' anlamı varsa (zarf veya cer ifadesi) o haber şibih cümledir.",
+    "baglam_farki": null,
+    "pattern": "\\bŞibih cümle\\b|\\bşibih cümle\\b|\\b[Ss]hibih cümle\\b",
+    "aliases": [
+      "şibih cümle",
+      "cümle benzeri",
+      "zarf ve cer ifadeleri"
+    ]
+  },
+  {
+    "id": "aof_arapca_218e0411317727cd",
+    "base_id": "aof_arapca_218e0411317727cd",
+    "term": "Gizli Özne",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada cümlede açıkça yazılmayan ama fiilin çekiminden anlaşılan öznedir; örneğin كَتَبَ 'o yazdı' fiilindeki 'o' gibi.\n💡 İpucu: Fiilin sonundaki şahıs ekleri gizli özneyi ele verir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Gg]izli özne\\b",
+    "aliases": [
+      "gizli zamir",
+      "mastar özne"
+    ]
+  },
+  {
+    "id": "aof_arapca_846864b1dd2eb160",
+    "base_id": "aof_arapca_846864b1dd2eb160",
+    "term": "Bitişik Zamir",
+    "subject": "AOF_ARAPCA",
+    "ders": "AOF_ARAPCA",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada isim veya fiilin sonuna eklenerek 'onun, ona' gibi anlamlar veren zamirlerdir.\n💡 İpucu: Kelime sonundaki küçük ekler genellikle bitişik zamirdir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]itişik zamir\\b",
+    "aliases": [
+      "bağlı zamir",
+      "muttasıl zamir"
+    ]
   }
 ]

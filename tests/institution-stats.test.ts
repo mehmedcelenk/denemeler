@@ -102,6 +102,8 @@ test('filterQuestionsByMode (room): odadaki hatalı soruları sıralar', () => {
 });
 
 import { hasGenuineExplanation } from '../src/features/answers/explanation.ts';
+import { fetchInstitutionQuestionStats } from '../src/data/institution-stats.ts';
+import { setSupabaseConfigOverride } from '../src/data/supabase-client.ts';
 
 test('hasGenuineExplanation: otomatik şablonu ve boş metni reddeder, gerçek açıklamayı kabul eder', () => {
   assert.equal(hasGenuineExplanation(null), false);
@@ -114,4 +116,35 @@ test('hasGenuineExplanation: otomatik şablonu ve boş metni reddeder, gerçek a
     hasGenuineExplanation('Çünkü: Tanzimat döneminde Batılı anlamda ilk edebi ürünler verilmiştir.'),
     true
   );
+});
+
+test('fetchInstitutionQuestionStats: oturum olmadan istek atmaz, oturumla Authorization header gönderir', async () => {
+  setSupabaseConfigOverride({ url: 'https://mock.supabase.co', anonKey: 'anon-key' });
+  const originalFetch = globalThis.fetch;
+  let calls = 0;
+  let seenAuth = '';
+
+  try {
+    globalThis.fetch = async (_input, init) => {
+      calls++;
+      const headers = (init?.headers ?? {}) as Record<string, string>;
+      seenAuth = headers.Authorization ?? '';
+      return Response.json([{ question_id: 101, total_count: 4, choice_counts: { A: 3, B: 1 } }]);
+    };
+
+    assert.equal(await fetchInstitutionQuestionStats(null), null);
+    assert.equal(calls, 0);
+
+    const stats = await fetchInstitutionQuestionStats({
+      accessToken: 'jwt-token',
+      refreshToken: 'refresh-token',
+      user: { id: 'teacher-1' },
+    });
+    assert.equal(calls, 1);
+    assert.equal(seenAuth, 'Bearer jwt-token');
+    assert.deepEqual(stats?.[101], { totalCount: 4, choiceCounts: { A: 3, B: 1 } });
+  } finally {
+    globalThis.fetch = originalFetch;
+    setSupabaseConfigOverride(null);
+  }
 });

@@ -2,12 +2,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { state, store, onStateChange } from '../src/app/state.ts';
 import { handleRematchDontKnow, toggleStarQuestionUI } from '../src/features/library/library-actions.ts';
-import { resumeLastSession } from '../src/features/booklet/resume.ts';
 import { migrateLegacyProgress, readString, remove, writeString } from '../src/app/storage.ts';
 import { StorageKeys, progressStorageKey } from '../src/shared/storage-keys.ts';
 
-test('stale library and resume actions stop when reconciliation changes the study owner', async () => {
-  for (const action of [() => handleRematchDontKnow(721), () => toggleStarQuestionUI(721), resumeLastSession]) {
+test('stale library actions stop when reconciliation changes the study owner', async () => {
+  for (const action of [() => handleRematchDontKnow(721), () => toggleStarQuestionUI(721)]) {
     store.setProgressOwner('legacy');
     store.setRematchQuestionIds([], false);
     store.setStarredQuestionIds([], false);

@@ -4,8 +4,8 @@ import type { Choice, Question, SubjectId } from '../data/question.ts';
 import type { BookletFilterMode } from '../shared/question-filter.ts';
 import type { InstitutionQuestionStat } from '../data/institution-stats.ts';
 export type { Choice, Question, SubjectId, BookletFilterMode, InstitutionQuestionStat };
-import type { AccountRole } from '../shared/account-role.ts';
-export type { AccountRole } from '../shared/account-role.ts';
+import type { OrganizationMembership } from '../shared/entitlements.ts';
+export type { OrganizationMembership } from '../shared/entitlements.ts';
 export type LibraryTab = 'starred' | 'rematch';
 export type ContentViewMode = 'questions' | 'notes';
 
@@ -33,7 +33,7 @@ export interface AppState {
   readonly currentSubject: SubjectId | null;
   readonly programMode: 'AOIHL' | 'AOO' | 'AOF' | 'TYT' | 'AYT' | 'YDT' | 'ILMIHAL' | 'GIRISIMCILIK';
   readonly mascotId: MascotId;
-  readonly accountRole: AccountRole;
+  readonly organization: OrganizationMembership | null;
   readonly responsibleCourses: Readonly<Record<string, readonly string[]>>;
   readonly selectedCourses: ReadonlySet<string>;
   readonly courseFilterMode: 'AND' | 'OR';
@@ -76,7 +76,7 @@ export interface MutableAppState {
   currentSubject: SubjectId | null;
   programMode: 'AOIHL' | 'AOO' | 'AOF' | 'TYT' | 'AYT' | 'YDT' | 'ILMIHAL' | 'GIRISIMCILIK';
   mascotId: MascotId;
-  accountRole: AccountRole;
+  organization: OrganizationMembership | null;
   responsibleCourses: Record<string, string[]>;
   selectedCourses: Set<string>;
   courseFilterMode: 'AND' | 'OR';

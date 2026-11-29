@@ -13,7 +13,11 @@ test('zorunlu kurulum seçimi kaydedip bekleyen soru geçişini sürdürür', as
   await page.locator('[data-action="welcome-submit-auth"]').click();
   await expect(page.locator('#authUserNameDisplay')).toHaveText('setup');
   await expect(page.locator('#profileProgramSelector')).toBeVisible();
-  await expect(page.locator('.bottom-navigation')).toBeHidden();
+  await expect(page.locator('.bottom-navigation')).toBeVisible();
+  await expect(page.locator('#btnSetupSignout')).toBeVisible();
+  for (const id of ['btnBottomQuestions', 'btnUnifiedTrigger', 'topRoomPill', 'btnMasterConsole']) {
+    await expect(page.locator(`#${id}`)).toBeHidden();
+  }
   await expect(page.locator('#welcomePortal')).toBeHidden();
   await expect(page.locator('[data-action="toggle-setup-subject"]')).toHaveCount(0);
   await page.keyboard.press('Escape');
@@ -29,6 +33,10 @@ test('zorunlu kurulum seçimi kaydedip bekleyen soru geçişini sürdürür', as
   await page.locator('#btnSaveResponsibleCourses').click();
   await expect(page.locator('#profileScreen')).toBeHidden();
   await expect(page.locator('.bottom-navigation')).toBeVisible();
+  await expect(page.locator('#btnSetupSignout')).toBeHidden();
+  await expect(page.locator('#btnUnifiedTrigger')).toBeVisible();
+  await page.locator('#btnUnifiedTrigger').click();
+  await expect(page.locator('#unifiedDropdownMenu #btnBottomQuestions')).toBeVisible();
 });
 
 test('yeni kayıt doğrudan yalıtılmış kurulum ekranına açılır', async ({ page }) => {
@@ -39,15 +47,21 @@ test('yeni kayıt doğrudan yalıtılmış kurulum ekranına açılır', async (
     user: { id: 'new-user', email: 'new@example.test', user_metadata: { username: 'newuser' } },
   } }));
   await page.goto('/');
-  await page.locator('[data-action="welcome-set-auth-signup"]').click();
+  await page.locator('#btnAuthModeSwitch').click();
   await page.locator('#authUsernameInput').fill('newuser');
   await page.locator('#authEmailInput').fill('new@example.test');
   await page.locator('#authPasswordInput').fill('password123');
   await page.locator('#authPasswordConfirmInput').fill('password123');
   await page.locator('[data-action="welcome-submit-auth"]').click();
   await expect(page.locator('#profileProgramSelector')).toBeVisible();
-  await expect(page.locator('.bottom-navigation')).toBeHidden();
+  await expect(page.locator('#btnSetupSignout')).toBeVisible();
+  for (const id of ['btnBottomQuestions', 'btnUnifiedTrigger', 'topRoomPill', 'btnMasterConsole']) {
+    await expect(page.locator(`#${id}`)).toBeHidden();
+  }
   await expect(page.locator('#welcomePortal')).toBeHidden();
+  await page.locator('#btnSetupSignout').click();
+  await expect(page.locator('#profileScreen')).toBeHidden();
+  await expect(page.locator('#welcomeAuthSection')).toBeVisible();
 });
 
 test('tek dönemli programda dönem adımı atlanır ve profil düzenlemesi iptal edilir', async ({ page }) => {
@@ -62,6 +76,7 @@ test('tek dönemli programda dönem adımı atlanır ve profil düzenlemesi ipta
   await page.locator('[data-action="toggle-setup-subject"]').first().click();
   await expect(page.locator('#btnSaveResponsibleCourses')).toBeEnabled();
   await page.locator('#btnSaveResponsibleCourses').click();
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question').first()).toBeVisible();
   await page.locator('#btnMasterConsole').click();

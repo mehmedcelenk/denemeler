@@ -18,6 +18,7 @@ async function createRoom(page, name = '12-A') {
   await openOnlineModal(page);
   await page.locator('#onlineRoomNameInput').fill(name);
   await page.locator('[data-action="online-create-room"]').click();
+  await expect(page.locator('#onlineRoomModal')).toBeHidden();
   await expect(page.locator('#welcomePortal')).toBeHidden();
   await expect(page.locator('#topRoomPill')).toBeVisible();
   await expect(page.locator('#topRoomPill')).toContainText(name);
@@ -29,8 +30,10 @@ async function joinRoomFromList(page, name = '12-A') {
   const row = page.locator('[data-action="online-join-listed-room"]').filter({ hasText: name }).first();
   await expect(row).toBeVisible();
   await row.click();
+  await expect(page.locator('#onlineRoomModal')).toBeHidden();
   await expect(page.locator('#welcomePortal')).toBeHidden();
   await expect(page.locator('#topRoomPill')).toBeVisible();
+  await expect(page.locator('#topRoomPill')).toContainText(name);
 }
 
 test('kur/katıl sunucu yanıtını bekler; hata halinde giriş ekranı açık kalır', async ({ context, page }) => {
@@ -42,14 +45,15 @@ test('kur/katıl sunucu yanıtını bekler; hata halinde giriş ekranı açık k
   await page.locator('#onlineRoomNameInput').fill('12-A');
   await page.locator('[data-action="online-create-room"]').click();
   await expect.poll(() => server.requests.filter(r => r.rpc === 'create_room').length).toBe(1);
-  await expect(page.locator('#welcomePortal')).toBeVisible();
+  await expect(page.locator('#onlineRoomModal')).toBeVisible();
   server.failJoin(true);
   release();
   await expect(page.locator('#onlineRoomError')).not.toBeEmpty();
-  await expect(page.locator('#welcomePortal')).toBeVisible();
+  await expect(page.locator('#onlineRoomModal')).toBeVisible();
   await expect(page.locator('#topRoomPill')).toContainText('Çevrim İçi');
   server.failJoin(false);
   await page.locator('[data-action="online-create-room"]').click();
+  await expect(page.locator('#onlineRoomModal')).toBeHidden();
   await expect(page.locator('#welcomePortal')).toBeHidden();
 });
 
@@ -127,7 +131,7 @@ test('ikinci sekme mevcut sınıf bağlantısını sessizce devralamaz', async (
   await second.locator('#onlineRoomNameInput').fill('12-A');
   await second.locator('[data-action="online-join-room"]').click();
   await expect(second.locator('#onlineRoomError')).toContainText('başka bir sekmede');
-  await expect(second.locator('#welcomePortal')).toBeVisible();
+  await expect(second.locator('#onlineRoomModal')).toBeVisible();
   await expect(page.locator('#topRoomPill')).toHaveAttribute('data-role', 'host');
 });
 

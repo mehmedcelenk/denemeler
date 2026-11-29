@@ -50,9 +50,9 @@ test('renderCardStem TDE sorusunda soru_xray varsa öncelikle onu kullanır', as
 
 test('renderCardHeader: ÖZ ve SF kaldırılmıştır, ses olayları Lucide ikonuyla varsayılan açık ve globaldir', async () => {
   const { renderCardHeader, renderQuestionCardHtml } = await import('../src/features/booklet/question-card.ts');
-  const { state, store } = await import('../src/app/state.ts');
-  state.isFeaturesExpanded = false;
-  state.expandedQuestionIds.clear();
+  const { store } = await import('../src/app/state.ts');
+  store.setFeaturesExpanded(false);
+  store.clearExpandedQuestions();
   store.setXraySoundEnabled(true);
 
   const dummyQ = {
@@ -84,8 +84,8 @@ test('renderCardHeader: ÖZ ve SF kaldırılmıştır, ses olayları Lucide ikon
 
 test('features-bar: toggleQuestionFeatures tek tıkla açar, ikinci tıkla kapatır', async () => {
   const { store, state } = await import('../src/app/state.ts');
-  state.isFeaturesExpanded = false;
-  state.expandedQuestionIds.clear();
+  store.setFeaturesExpanded(false);
+  store.clearExpandedQuestions();
 
   const isExpanded1 = store.toggleQuestionExpanded(77777);
   assert.strictEqual(isExpanded1, true, 'İlk tıklamada açık (true) dönmeli');

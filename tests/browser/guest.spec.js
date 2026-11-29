@@ -68,6 +68,7 @@ async function server(context, options) {
 }
 
 async function startStudy(page) {
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.optical-choice-row').first()).toBeVisible();
 }
@@ -76,8 +77,8 @@ async function home(page) {
   await expect(page.locator('#welcomePortal')).toBeVisible();
 }
 async function resume(page) {
-  await page.locator('#btnMasterConsole').click();
-  await page.locator('#btnResumeLastSession').click();
+  await page.locator('#btnUnifiedTrigger').click();
+  await page.locator('#btnBottomQuestions').click();
 }
 async function signIn(page, id) {
   await page.locator('#authEmailInput').fill(`${id}@example.test`);
@@ -168,8 +169,11 @@ test('misafir → hesap → misafir geçişleri cevapları ayırır; öğrenci b
   expect(remote.writes.every(write => write.user_id === 'student' && write.choices[qid] === accountChoice)).toBe(true);
   await home(page);
   await page.locator('#btnMasterConsole').click();
+  await page.locator('#btnOpenProfileScreen').click();
   await page.locator('[data-action="welcome-signout"]').click();
   await expect(page.locator('#welcomeAuthSection')).toBeVisible();
+  await expect(page.locator('#profileScreen')).toBeHidden();
+  await expect(page.locator('body')).not.toHaveClass(/profile-active/);
   await page.locator('[data-action="welcome-enter-guest"]').click();
   await resume(page);
   await expect(row(page, qid, choice)).toHaveClass(/marked-(correct|incorrect)/);
@@ -217,6 +221,7 @@ test('geciken hesap senkronizasyonu misafire dönüşte ilerlemeyi ezmez', async
   await signIn(page, 'student');
   await gate.requested;
   await page.locator('#btnMasterConsole').click();
+  await page.locator('#btnOpenProfileScreen').click();
   await page.locator('[data-action="welcome-signout"]').click();
   await expect(page.locator('#welcomeAuthSection')).toBeVisible();
   await page.locator('[data-action="welcome-enter-guest"]').click();
@@ -271,6 +276,7 @@ test('başka sekmede hesap değişimi bekleyen cevap zamanlayıcısını iptal e
   await option.click();
   await expect.poll(() => saved(page, 'account:student')).toEqual({ [qid]: choice });
   await other.locator('#btnMasterConsole').click();
+  await other.locator('#btnOpenProfileScreen').click();
   await other.locator('[data-action="welcome-signout"]').click();
   await expect(other.locator('#welcomeAuthSection')).toBeVisible();
   await signIn(other, 'other');

@@ -1,4 +1,6 @@
 import { state, store, notifyStateChange } from '../../app/state.ts';
+import { canUseInstitutionalFeature } from '../../shared/entitlements.ts';
+import { showInstitutionalUpgradeNotice } from '../../app/institutional-notice.ts';
 import { computeBoardFocalZoom, renderBoardQuestion, scheduleBoardTransform, updateCanvasTransform } from './board-view.ts';
 
 let panX = 0;
@@ -22,6 +24,10 @@ export function openBoardFocusMode(questionId: number, event?: Event): void {
   if (event) {
     event.stopPropagation();
     event.preventDefault();
+  }
+  if (!canUseInstitutionalFeature(state.organization, 'canvas')) {
+    showInstitutionalUpgradeNotice('canvas');
+    return;
   }
 
   const overlay = document.getElementById('boardSpaceOverlay');

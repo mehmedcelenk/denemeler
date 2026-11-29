@@ -1,0 +1,5391 @@
+[
+  {
+    "id": "aoo_sos_cca2eb86b647f2fa",
+    "base_id": "aoo_sos_cca2eb86b647f2fa",
+    "term": "Ali Şir Nevai",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türk dünyasının yetiştirdiği büyük şair ve devlet adamıdır. Türkçenin zenginliğini anlatan eserleriyle dilin önemini vurgulamıştır.\n💡 İpucu: \"Türkçenin derinliklerine dalınca...\" sözü onun dil sevgisini anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bAli\\s*[Şş]ir\\s*Nevai\\b|\\bAli\\s*[Şş]ir\\s*Nev[âa]i\\b",
+    "aliases": [
+      "Nevai",
+      "Ali Şir Nevâî"
+    ]
+  },
+  {
+    "id": "aoo_sos_7f64322958ff91d0",
+    "base_id": "aoo_sos_7f64322958ff91d0",
+    "term": "İslam Devleti",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Muhammed'in Medine'ye hicretinden sonra kurduğu, Müslümanların birlikte yaşadığı devlettir.\n💡 İpucu: Bu devlet Medine'de kurulmuştur; Mekke değil.",
+    "baglam_farki": null,
+    "pattern": "\\b[İi]slam\\s*Devleti'?nin\\b|\\b[İi]slam\\s*Devleti\\b",
+    "aliases": [
+      "İslam Devleti",
+      "Medine İslam Devleti"
+    ]
+  },
+  {
+    "id": "aoo_sos_afe8313a1e09a010",
+    "base_id": "aoo_sos_afe8313a1e09a010",
+    "term": "Medine",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Muhammed'in hicret ederek İslam Devleti'ni kurduğu şehirdir. İslam tarihinin en önemli merkezlerinden biridir.\n💡 İpucu: Hicret Mekke'den Medine'ye yapılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bMedine\\b",
+    "aliases": [
+      "Yesrib"
+    ]
+  },
+  {
+    "id": "aoo_sos_d23e658ac52d307f",
+    "base_id": "aoo_sos_d23e658ac52d307f",
+    "term": "Meridyen",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Haritalarda yer alan, kutuplardan geçen ve boylamı gösteren dikey çizgilerdir.\n💡 İpucu: Dikey çizgiler meridyen, yatay çizgiler paraleldir.",
+    "baglam_farki": null,
+    "pattern": "\\bMeridyen\\b|\\bmeridyen\\b",
+    "aliases": [
+      "boylam çizgileri",
+      "boy lam"
+    ]
+  },
+  {
+    "id": "aoo_sos_e0712a364d5b3e7c",
+    "base_id": "aoo_sos_e0712a364d5b3e7c",
+    "term": "Paralel",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Haritalarda yer alan, Ekvator'a paralel uzanan ve enlemi gösteren yatay çizgilerdir.\n💡 İpucu: Yatay çizgiler paralel, dikey çizgiler meridyendir.",
+    "baglam_farki": null,
+    "pattern": "\\bParalel\\b|\\bparalel\\b",
+    "aliases": [
+      "enlem çizgileri",
+      "enlem daireleri"
+    ]
+  },
+  {
+    "id": "aoo_sos_ac90437b80e10ce4",
+    "base_id": "aoo_sos_ac90437b80e10ce4",
+    "term": "Fiziki Harita",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yeryüzünün dağ, ova, plato gibi yüzey şekillerini gösteren harita türüdür.\n💡 İpucu: Fiziki haritada maden, nüfus gibi bilgiler bulunmaz; bunlar özel haritalardadır.",
+    "baglam_farki": null,
+    "pattern": "\\bFiziki\\s*[Hh]arita(?:sı|yı)?\\b|\\bfiziki\\s*harita(?:sı|yı)?\\b",
+    "aliases": [
+      "fiziki haritası",
+      "fiziksel harita"
+    ]
+  },
+  {
+    "id": "aoo_sos_90438240b7ba057b",
+    "base_id": "aoo_sos_90438240b7ba057b",
+    "term": "HÜRKUŞ",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türkiye'nin TUSAŞ tarafından geliştirilen, eğitim ve hafif taarruz amaçlı yerli uçağıdır.\n💡 İpucu: HÜRKUŞ projesini TUSAŞ yürütmektedir, TÜBİTAK değil.",
+    "baglam_farki": null,
+    "pattern": "\\bH[Üü]RKU[Şş]\\b",
+    "aliases": [
+      "Hürkuş"
+    ]
+  },
+  {
+    "id": "aoo_sos_53ce1e496a3d9997",
+    "base_id": "aoo_sos_53ce1e496a3d9997",
+    "term": "TUSAŞ",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türk Havacılık ve Uzay Sanayii A.Ş.'nin kısaltmasıdır. HÜRKUŞ gibi yerli uçak projelerini yürüten kurumdur.\n💡 İpucu: TUSAŞ, havacılık ve uzay teknolojilerinde Türkiye'nin en önemli kurumudur.",
+    "baglam_farki": null,
+    "pattern": "\\bTUSA[Şş]\\b",
+    "aliases": [
+      "TUSAŞ",
+      "Türk Havacılık ve Uzay Sanayii"
+    ]
+  },
+  {
+    "id": "aoo_sos_975386fe0820b894",
+    "base_id": "aoo_sos_975386fe0820b894",
+    "term": "TÜBİTAK",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu'dur. Ülkemizde bilimsel araştırmaları destekleyen ve yürüten kurumdur.\n💡 İpucu: TÜBİTAK bilim ve teknoloji alanında çalışır; uçak üretimi TUSAŞ'ın görevidir.",
+    "baglam_farki": null,
+    "pattern": "\\bT[Üü]B[İi]TAK\\b",
+    "aliases": [
+      "TÜBİTAK",
+      "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu"
+    ]
+  },
+  {
+    "id": "aoo_sos_63de0aa0d02e4a14",
+    "base_id": "aoo_sos_63de0aa0d02e4a14",
+    "term": "Bilimsel Araştırma Basamakları",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir konuyu araştırırken izlenen sıralı adımlardır: Konuyu belirleme, kaynak toplama, bilgi toplama, sınıflandırma, rapor yazma ve kaynakça gösterme.\n💡 İpucu: Araştırma konusu kaynaklardan önce belirlenir; kaynaklar konuyu belirlemez.",
+    "baglam_farki": null,
+    "pattern": "\\bBilimsel\\s*[Aa]ra[şs]t[ıi]rma\\s*Basamaklar(?:ı|ına)?\\b|\\bbilimsel\\s*ara[şs]t[ıi]rma\\s*basamaklar(?:ı|ına)?\\b",
+    "aliases": [
+      "araştırma basamakları",
+      "bilimsel araştırma yöntemi"
+    ]
+  },
+  {
+    "id": "aoo_sos_25e30b03aab1f628",
+    "base_id": "aoo_sos_25e30b03aab1f628",
+    "term": "Katılım",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin kendini etkileyecek kararlara dâhil olması, herhangi bir şeyin içinde yer almasıdır.\n💡 İpucu: Okul aile birliğine seçilmek veya seçimde oy kullanmak katılıma örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bKatılım\\b|\\bkatılım\\b",
+    "aliases": [
+      "katılım"
+    ]
+  },
+  {
+    "id": "aoo_sos_79559cdf342fd84c",
+    "base_id": "aoo_sos_79559cdf342fd84c",
+    "term": "Popüler Kültür",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Geniş kitlelere hitap eden, medya araçlarıyla hızla yayılan ve toplumların kültürünü etkileyen anlayıştır.\n💡 İpucu: Popüler kültürün yayılmasında medya araçları en büyük rolü oynar.",
+    "baglam_farki": null,
+    "pattern": "\\bPop[Üü]ler\\s*[Kk]ültür\\b|\\bpopüler\\s*kültür\\b",
+    "aliases": [
+      "popüler kültür",
+      "kitle kültürü"
+    ]
+  },
+  {
+    "id": "aoo_sos_1d20377e172303fb",
+    "base_id": "aoo_sos_1d20377e172303fb",
+    "term": "Medya Araçları",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bilgi, haber ve eğlenceyi geniş kitlelere ulaştıran iletişim araçlarıdır. Televizyon, radyo, internet ve gazete bunlara örnektir.\n💡 İpucu: Popüler kültürün yayılmasında medya araçları etkili olur.",
+    "baglam_farki": null,
+    "pattern": "\\bMedya\\s*[Aa]raçları\\b|\\bmedya\\s*araçları\\b",
+    "aliases": [
+      "medya araçları",
+      "kitle iletişim araçları"
+    ]
+  },
+  {
+    "id": "aoo_sos_d88ac16ca591969b",
+    "base_id": "aoo_sos_d88ac16ca591969b",
+    "term": "II. Abdülhamit",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı padişahıdır. 1876'da I. Meşrutiyet'i ilan etmiş, 31 Mart Vakası'nın ardından 1909'da tahttan indirilmiştir.\n💡 İpucu: II. Abdülhamit, 31 Mart Vakası sonrası tahttan indirilip yerine V. Mehmet Reşat geçmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bII\\.?\\s*Abd[Üü]lhamit\\b|\\bİkinci\\s*Abd[Üü]lhamit\\b",
+    "aliases": [
+      "II. Abdülhamit",
+      "Abdülhamit"
+    ]
+  },
+  {
+    "id": "aoo_sos_2f5e3dfce774f893",
+    "base_id": "aoo_sos_2f5e3dfce774f893",
+    "term": "Çocuk Hakları Sözleşmesi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birleşmiş Milletler tarafından 1989'da kabul edilen, 18 yaş altındaki her çocuğun eğitim, sağlık, korunma ve katılım gibi temel haklarını güvence altına alan uluslararası sözleşmedir. Türkiye bu sözleşmeyi 1995'te onaylamıştır.\n💡 İpucu: Sözleşmede sayılan ilk hak 'yaşama hakkı'dır; çocuk önce yaşamalı ki diğer haklardan yararlansın.",
+    "baglam_farki": null,
+    "pattern": "\\bÇocuk Hakları Sözleşmesi\\b",
+    "aliases": [
+      "Çocuk Hakları Sözleşmesi'nde",
+      "Çocuk Hakları Sözleşmesinde"
+    ]
+  },
+  {
+    "id": "aoo_sos_0ff5828e8e2fd65f",
+    "base_id": "aoo_sos_0ff5828e8e2fd65f",
+    "term": "İç Anadolu Bölgesi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türkiye'nin ortasında yer alan, karasal iklimin etkisinde olduğu için doğal bitki örtüsü bozkır (step) olan bölgedir. Buğday ambarı olarak da bilinir.\n💡 İpucu: Yağışı az olan yerde bitki örtüsü cılızdır; İç Anadolu'da bu duruma 'bozkır' denir.",
+    "baglam_farki": null,
+    "pattern": "\\bİç Anadolu Bölgesi\\b",
+    "aliases": [
+      "İç Anadolu Bölgesi'nin",
+      "İç Anadolu Bölgesinin"
+    ]
+  },
+  {
+    "id": "aoo_sos_7ebbb24169254fc1",
+    "base_id": "aoo_sos_7ebbb24169254fc1",
+    "term": "Kimlik Hırsızlığı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Başkasının kişisel bilgilerini (kimlik, şifre, banka hesabı gibi) izinsiz ele geçirip onun adına işlem yaparak zarar verme suçudur. Şifreleri düzenli değiştirmek bu suça karşı alınan önlemlerdendir.\n💡 İpucu: 'Ben değilim ama benim adıma harcandı' durumu varsa kimlik hırsızlığından söz edilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]imlik hırsızlığı\\w*",
+    "aliases": [
+      "kimlik hırsızlığına",
+      "Kimlik hırsızlığına"
+    ]
+  },
+  {
+    "id": "aoo_sos_60cf44fbf6703956",
+    "base_id": "aoo_sos_60cf44fbf6703956",
+    "term": "Jeodezi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yerkürenin şeklini ve ölçüsünü inceleyen bilim dalıdır. El-Biruni, Dünya'nın çevresini hesaplamasıyla bu bilim dalının kurucusu kabul edilir.\n💡 İpucu: 'Jeodezi = yeryüzünü ölçme' diye düşün; Biruni ile birlikte hatırla.",
+    "baglam_farki": null,
+    "pattern": "\\b[Jj]eodezi\\b",
+    "aliases": [
+      "jeodezi"
+    ]
+  },
+  {
+    "id": "aoo_sos_215365d7c37af7be",
+    "base_id": "aoo_sos_215365d7c37af7be",
+    "term": "Bilimsel Düşünme",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Olaylar arasındaki neden-sonuç ilişkilerini değerlendirmek, sonuçlardan kurallar ve yasalar çıkarmak gibi akılcı ve sistematik düşünme biçimidir.\n💡 İpucu: 'Neden oldu, ne sonuç çıkar?' diye soran zihin bilimsel düşünür.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]ilimsel düşünme\\b",
+    "aliases": [
+      "bilimsel düşünme"
+    ]
+  },
+  {
+    "id": "aoo_sos_b0be0e5658ee4759",
+    "base_id": "aoo_sos_b0be0e5658ee4759",
+    "term": "Ekonomik Çıkarların Korunması Hakkı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tüketicinin mal ve hizmeti en uygun fiyata, karşılaştırma imkânıyla almasını ve satış sonrası teknik destek almasını güvence altına alan temel tüketici hakkıdır.\n💡 İpucu: 'Uygun fiyat + seçenek + servis' üçlüsü geçerse bu hak kastediliyordur.",
+    "baglam_farki": null,
+    "pattern": "\\bEkonomik Çıkarların Korunması Hakkı\\b",
+    "aliases": [
+      "Ekonomik Çıkarların Korunması Hakkı"
+    ]
+  },
+  {
+    "id": "aoo_sos_65ebe79190c10623",
+    "base_id": "aoo_sos_65ebe79190c10623",
+    "term": "Muhtar",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mahallenin veya köyün, halk tarafından seçilen temsilcisi ve en küçük yönetim birimidir. Seçimle iş başına gelen görevlilerdendir.\n💡 İpucu: Vali atanır, muhtar seçilir; köyün ve mahallenin 'seçilmiş yüzü'dür.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]uhtar\\w*",
+    "aliases": [
+      "Muhtar",
+      "muhtar"
+    ]
+  },
+  {
+    "id": "aoo_sos_d9442e64b8ff1ff0",
+    "base_id": "aoo_sos_d9442e64b8ff1ff0",
+    "term": "UNESCO",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Eğitim, bilim ve kültür alanlarında uluslararası iş birliği sağlayan Birleşmiş Milletler kuruluşudur. Tüm insanlığın ortak mirası sayılan değerleri korur ve tanıtır.\n💡 İpucu: 'Tarihi eser, dünya mirası' denince akla UNESCO gelir; UNICEF ise çocuklara yardım eder.",
+    "baglam_farki": null,
+    "pattern": "\\bUNESCO\\b",
+    "aliases": [
+      "UNESCO'nun",
+      "UNESCO"
+    ]
+  },
+  {
+    "id": "aoo_sos_35e99f929e01941f",
+    "base_id": "aoo_sos_35e99f929e01941f",
+    "term": "Jest",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir şeyi anlatmak için el, kol ve başla yapılan harekettir. Sözsüz iletişimin en bilindik araçlarındandır.\n💡 İpucu: Konuşmadan 'gel' diye el sallamak bir jesttir; sözsüz iletişimi güçlendirir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Jj]est\\w*",
+    "aliases": [
+      "Jest",
+      "jest"
+    ]
+  },
+  {
+    "id": "aoo_sos_d33a7d7fd20be307",
+    "base_id": "aoo_sos_d33a7d7fd20be307",
+    "term": "Etkin Dinleme",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Karşımızdaki kişiyi yargılamadan, sözünü kesmeden ve göz teması kurarak tam ve doğru anlamaya çalışmaktır. İyi iletişimin temel kurallarından biridir.\n💡 İpucu: 'Kesmeden dinle, göz teması kur' denirse etkin dinleme tanımı veriliyor demektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]tkin dinleme\\w*",
+    "aliases": [
+      "etkin dinleme"
+    ]
+  },
+  {
+    "id": "aoo_sos_6e81f13cf762285c",
+    "base_id": "aoo_sos_6e81f13cf762285c",
+    "term": "Kapıkulu Piyadeleri",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı Devleti'nde devlet tarafından maaşla tutulan, yaya (piyade) sınıfı askerlerdir. Yeniçeriler bu sınıfın en tanınmış birimidir.\n💡 İpucu: 'Kapıkulu = devletin maaşlı askeri'; piyade olanı Yeniçeri, atlı olanı Sipahi'dir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]apıkulu piyadeleri\\b",
+    "aliases": [
+      "kapıkulu piyadeleri"
+    ]
+  },
+  {
+    "id": "aoo_sos_bdc22080ca063714",
+    "base_id": "aoo_sos_bdc22080ca063714",
+    "term": "Nüfus Artış Hızı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğum oranı ile ölüm oranı arasındaki farkın nüfusa oranını gösteren, nüfusun ne kadar hızlı çoğaldığını belirten kavramdır.\n💡 İpucu: Doğum oranı ölüm oranından fazlaysa nüfus artar, azsa azalır.",
+    "baglam_farki": null,
+    "pattern": "\\bN[üu]fus\\s*Art[ıi]ş\\s*Hız[ıi]\\b",
+    "aliases": [
+      "nüfus artış hızı"
+    ]
+  },
+  {
+    "id": "aoo_sos_9e1ea4486e917e6e",
+    "base_id": "aoo_sos_9e1ea4486e917e6e",
+    "term": "Misakımillî",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Son Osmanlı Mebusan Meclisi'nin 28 Ocak 1920'de kabul ettiği, yeni Türk devletinin bağımsızlık sınırlarını belirleyen karardır.\n💡 İpucu: İstanbul'un işgaline ve Meclis'in kapatılmasına yol açan gelişme budur.",
+    "baglam_farki": null,
+    "pattern": "\\bMisak[ıi]mill[îi]\\b",
+    "aliases": [
+      "Misak-ı Milli",
+      "Misakı Milli"
+    ]
+  },
+  {
+    "id": "aoo_sos_6d76bc78b0acf94c",
+    "base_id": "aoo_sos_6d76bc78b0acf94c",
+    "term": "İmece",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir topluluktaki kişilerin, bir işi birlikte ve karşılıksız olarak yapmasıdır.\n💡 İpucu: Türk kültüründe dayanışmanın en güzel örneklerinden biridir; köylerde su kanalı temizliği buna örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[İi]mece\\b",
+    "aliases": [
+      "imece usulü"
+    ]
+  },
+  {
+    "id": "aoo_sos_7f7b3ea684a70f0a",
+    "base_id": "aoo_sos_7f7b3ea684a70f0a",
+    "term": "Asya Hun Devleti",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tarihte bilinen ilk Türk devleti olup Orta Asya'da kurulmuştur.\n💡 İpucu: Mete Han döneminde en güçlü dönemini yaşamıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bAsya\\s*Hun\\s*(Devleti)?\\b",
+    "aliases": [
+      "Asya Hunları",
+      "Büyük Hun Devleti"
+    ]
+  },
+  {
+    "id": "aoo_sos_e5990ee1639bce2d",
+    "base_id": "aoo_sos_e5990ee1639bce2d",
+    "term": "Amasya Görüşmeleri",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Temsil Heyeti ile İstanbul Hükûmeti arasında 1919'da yapılan görüşmelerdir; Meclis'in toplanması kararlaştırılmıştır.\n💡 İpucu: Amasya Genelgesi'nden farklıdır, iki taraf arasında yapılan bir görüşmedir.",
+    "baglam_farki": null,
+    "pattern": "\\bAmasya\\s+Görüşmeleri\\b",
+    "aliases": [
+      "Amasya Görüşmesi"
+    ]
+  },
+  {
+    "id": "aoo_sos_63a301e45cb822df",
+    "base_id": "aoo_sos_63a301e45cb822df",
+    "term": "Nutuk",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atatürk'ün 1919-1927 arası olayları anlattığı, bizzat yazdığı eserdir.\n💡 İpucu: Samsun'a çıkışla başlayan süreci anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bNutuk\\b",
+    "aliases": [
+      "Nutuk (Söylev)"
+    ]
+  },
+  {
+    "id": "aoo_sos_5de713712a897bd9",
+    "base_id": "aoo_sos_5de713712a897bd9",
+    "term": "Sadabat Paktı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1937'de Türkiye, İran, Irak ve Afganistan arasında imzalanan dostluk paktıdır.\n💡 İpucu: Suriye sınırıyla ilgisi yoktur; doğu komşularıyla yapılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bSadabat\\s+Paktı\\b",
+    "aliases": [
+      "Sadabat Antlaşması"
+    ]
+  },
+  {
+    "id": "aoo_sos_25d14282cdcdd0f0",
+    "base_id": "aoo_sos_25d14282cdcdd0f0",
+    "term": "Balkan Antantı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1934'te Türkiye, Yunanistan, Yugoslavya ve Romanya arasında imzalanan karşılıklı güvenlik antlaşmasıdır.\n💡 İpucu: İtalya'nın Arnavutluk'u işgali bu antantın zeminini hazırlayan gelişmelerdendir.",
+    "baglam_farki": null,
+    "pattern": "\\bBalkan\\s+Antantı\\b",
+    "aliases": [
+      "Balkan Antlaşması"
+    ]
+  },
+  {
+    "id": "aoo_sos_2eefdd5fcf43af2b",
+    "base_id": "aoo_sos_2eefdd5fcf43af2b",
+    "term": "Mihver Devletler",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "II. Dünya Savaşı'nda Almanya, İtalya ve Japonya'nın başını çektiği bloktur.\n💡 İpucu: İtalya bu grupta yer alır; Fransa, İngiltere ve SSCB Müttefikler tarafındadır.",
+    "baglam_farki": null,
+    "pattern": "\\bMihver\\s+Devletler\\b",
+    "aliases": [
+      "Mihver"
+    ]
+  },
+  {
+    "id": "aoo_sos_32fcd2ffdc8eb51a",
+    "base_id": "aoo_sos_32fcd2ffdc8eb51a",
+    "term": "Sorumluluk",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin üzerine düşen görevleri bilerek yerine getirmesidir.\n💡 İpucu: Ders programı düzenlemek öğrencinin değil okul yönetiminin görevidir.",
+    "baglam_farki": null,
+    "pattern": "\\bsorumluluk\\b",
+    "aliases": [
+      "Sorumluluk duygusu"
+    ]
+  },
+  {
+    "id": "aoo_sos_71b04c2d15539fc4",
+    "base_id": "aoo_sos_71b04c2d15539fc4",
+    "term": "Telif Hakkı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kitap, müzik, resim gibi sanat ve düşünce ürünlerinin yasal olarak sahibine ait olduğunu gösteren koruma hakkı.\n💡 İpucu: Eser sahibinin izni olmadan kopyalanması veya kullanılması suçtur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]elif hakk(ı|i)\\b",
+    "aliases": [
+      "telif"
+    ]
+  },
+  {
+    "id": "aoo_sos_4cd6b391db6a118b",
+    "base_id": "aoo_sos_4cd6b391db6a118b",
+    "term": "Patent",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yeni bir buluşun izinsiz üretilmesini ve satılmasını önleyen, buluş sahibine resmî kurumlarca verilen belge ve koruma hakkı.\n💡 İpucu: Patent, buluşları korur; telif hakkı ise sanat ve düşünce eserlerini korur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Pp]atent( hakkı)?\\b",
+    "aliases": [
+      "patent hakkı"
+    ]
+  },
+  {
+    "id": "aoo_sos_a5de2027071e60f2",
+    "base_id": "aoo_sos_a5de2027071e60f2",
+    "term": "Nükleer Enerji Santrali",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atom çekirdeklerinin parçalanmasıyla (çekirdek tepkimesi) açığa çıkan ısı enerjisinin elektriğe dönüştürüldüğü tesis.\n💡 İpucu: Türkiye'nin ilk nükleer enerji santrali Mersin'in Akkuyu mevkiinde inşa edilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]ükleer [Ee]nerji [Ss]antrali\\b",
+    "aliases": [
+      "nükleer santral",
+      "atom santrali"
+    ]
+  },
+  {
+    "id": "aoo_sos_b7a03719b23cd134",
+    "base_id": "aoo_sos_b7a03719b23cd134",
+    "term": "Akkuyu Nükleer Enerji Santrali",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mersin'in Gülnar ilçesindeki Akkuyu mevkiinde kurulmakta olan Türkiye'nin ilk nükleer enerji santrali.\n💡 İpucu: Adındaki 'Akkuyu' kelimesi Mersin'e ait bir yer adıdır; sınavlarda illere bağlanır.",
+    "baglam_farki": null,
+    "pattern": "\\bAkkuyu [Nn]ükleer [Ee]nerji [Ss]antrali\\b",
+    "aliases": [
+      "Akkuyu NGS"
+    ]
+  },
+  {
+    "id": "aoo_sos_b1d2ed49e22d9b9b",
+    "base_id": "aoo_sos_b1d2ed49e22d9b9b",
+    "term": "İlgi Alanı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin hoşlandığı, merak duyduğu ve zaman geçirmekten keyif aldığı konular veya etkinlikler.\n💡 İpucu: Meslek seçiminde 'merak ettim, sevdim' gibi ifadeler ilgi alanına işaret eder; 'yapabilirim' ise yeteneğe.",
+    "baglam_farki": null,
+    "pattern": "\\b[İi]lgi alan(ı|i)\\b",
+    "aliases": [
+      "ilgi"
+    ]
+  },
+  {
+    "id": "aoo_sos_492478495d03922a",
+    "base_id": "aoo_sos_492478495d03922a",
+    "term": "Cumhuriyet",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Devlet başkanının ve yöneticilerin belirli süreler için halkın oyuyla seçildiği yönetim biçimi.\n💡 İpucu: Seçme ve seçilme hakkının yasalarla güvence altına alındığı yönetim cumhuriyettir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Cc]umhuriyet\\b",
+    "aliases": [
+      "republic"
+    ]
+  },
+  {
+    "id": "aoo_sos_e5e2b526e1c2bce8",
+    "base_id": "aoo_sos_e5e2b526e1c2bce8",
+    "term": "Londra Konferansı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1921'de toplanan, Sevr Antlaşması'nın bazı maddelerini görüşmek ve Osmanlı ile Ankara (Büyük Millet Meclisi) hükûmetlerini masaya getiren uluslararası konferans.\n💡 İpucu: Londra Konferansı'nda TBMM'yi Bekir Sami Bey temsil etmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ll]ondra [Kk]onferans(ı|i)\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_sos_a3abec51fd698d77",
+    "base_id": "aoo_sos_a3abec51fd698d77",
+    "term": "Bekir Sami Bey",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kurtuluş Savaşı döneminde TBMM Hükûmeti'nin ilk dışişleri bakanı olup Londra Konferansı'nda Meclis hükûmetini temsil eden devlet adamı.\n💡 İpucu: Londra Konferansı'nda Osmanlı'yı Tevfik Paşa, Ankara Hükûmeti'ni Bekir Sami Bey temsil etmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bBekir Sami [Bb]ey\\b",
+    "aliases": [
+      "Bekir Sami Kunduh"
+    ]
+  },
+  {
+    "id": "aoo_sos_729139e2b1b46483",
+    "base_id": "aoo_sos_729139e2b1b46483",
+    "term": "Demokratik Meclis",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yetkisini doğrudan milletin oyu ve iradesinden alan, halkın seçtiği temsilcilerden oluşan meclis anlayışı.\n💡 İpucu: 'Millet egemenliği' ve 'millet iradesi' ifadeleri meclisin demokratik niteliğini vurgular.",
+    "baglam_farki": null,
+    "pattern": "\\b[Dd]emokratik meclis\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_sos_4e229e7b77c86fa7",
+    "base_id": "aoo_sos_4e229e7b77c86fa7",
+    "term": "Basın-Yayın",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gazete, dergi ve kitap gibi yazılı eserlerin çoğaltılıp halka ulaştırılması faaliyeti.\n💡 İpucu: Çeşitli dillerde gazete ve dergi çıkarılması, bir şehrin basın-yayın hayatının canlılığına örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]asın[- ]yayın\\b",
+    "aliases": [
+      "basın yayın"
+    ]
+  },
+  {
+    "id": "aoo_sos_9f8c46a0e45b313c",
+    "base_id": "aoo_sos_9f8c46a0e45b313c",
+    "term": "Maarif Kongresi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Millî Mücadele sırasında Ankara'da toplanan ve eğitim işlerini görüşen kongredir.\n💡 İpucu: 'Maarif' kelimesi eğitim anlamına gelir; bu kongrede eğitim kararları alınmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bMaarif Kongresi\\b",
+    "aliases": [
+      "Maarif Kongresi"
+    ]
+  },
+  {
+    "id": "aoo_sos_e0c4f4020100d925",
+    "base_id": "aoo_sos_e0c4f4020100d925",
+    "term": "Kılık ve kıyafette düzenleme",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cumhuriyet döneminde giyim tarzının çağdaşlaştırılmasına yönelik yapılan inkılaptır.\n💡 İpucu: Şapka Kanunu bu düzenlemelerin en bilinen örneğidir.",
+    "baglam_farki": null,
+    "pattern": "\\bKılık ve kıyafette düzenleme\\b",
+    "aliases": [
+      "Kılık ve kıyafette düzenleme",
+      "kılık kıyafet düzenlemesi"
+    ]
+  },
+  {
+    "id": "aoo_sos_b9db32f9f40746fb",
+    "base_id": "aoo_sos_b9db32f9f40746fb",
+    "term": "Takvim, saat ve ölçülerin değiştirilmesi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cumhuriyet döneminde uluslararası ticaret ve ilişkileri kolaylaştırmak için yapılan düzenlemedir.\n💡 İpucu: Miladi takvim, uluslararası saat ve metrik ölçü birimleri kabul edilmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bTakvim,? saat ve ölçülerin değiştirilmesi\\b",
+    "aliases": [
+      "Takvim, saat ve ölçülerin değiştirilmesi",
+      "takvim saat ölçü değişikliği"
+    ]
+  },
+  {
+    "id": "aoo_sos_7ff97b4890752374",
+    "base_id": "aoo_sos_7ff97b4890752374",
+    "term": "Serbest Cumhuriyet Fırkası",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1930'da Atatürk'ün isteğiyle Fethi Okyar tarafından kurulan çok partili hayat denemesidir.\n💡 İpucu: Kısa sürede kapatılmış; çok partili hayata geçişin ilk denemelerindendir.",
+    "baglam_farki": null,
+    "pattern": "\\bSerbest Cumhuriyet Fırkası\\b",
+    "aliases": [
+      "Serbest Cumhuriyet Fırkası"
+    ]
+  },
+  {
+    "id": "aoo_sos_dcbc84b3167fc9f2",
+    "base_id": "aoo_sos_dcbc84b3167fc9f2",
+    "term": "Mütekabiliyet",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Devletler arası ilişkilerde karşılıklı eşitlik ve aynı davranışta bulunma ilkesidir.\n💡 İpucu: 'Karşılıklılık' demektir; bir devletin tutumuna diğerinin aynı şekilde karşılık vermesidir.",
+    "baglam_farki": null,
+    "pattern": "\\bMütekabiliyet\\b",
+    "aliases": [
+      "Mütekabiliyet",
+      "karşılıklılık"
+    ]
+  },
+  {
+    "id": "aoo_sos_6f289384ab39deac",
+    "base_id": "aoo_sos_6f289384ab39deac",
+    "term": "Tam bağımsızlık",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir devletin siyasi, ekonomik ve askerî açıdan hiçbir devlete bağımlı olmamasıdır.\n💡 İpucu: Atatürk'ün dış politikada öne çıkardığı temel ilkelerden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bTam bağımsızlık\\b",
+    "aliases": [
+      "Tam bağımsızlık"
+    ]
+  },
+  {
+    "id": "aoo_sos_36532e8656c8e021",
+    "base_id": "aoo_sos_36532e8656c8e021",
+    "term": "Bakırcılık",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bakırın dövülerek işlenmesi ve üzerine motifler çizilmesiyle yapılan geleneksel el sanatıdır.\n💡 İpucu: Gaziantep ve Kahramanmaraş'ta yaygın olan, çekiçle motif işlenen meslektir.",
+    "baglam_farki": null,
+    "pattern": "\\bBakırcılık\\b",
+    "aliases": [
+      "Bakırcılık",
+      "bakır işlemeciliği"
+    ]
+  },
+  {
+    "id": "aoo_sos_b5082e35ced828b4",
+    "base_id": "aoo_sos_b5082e35ced828b4",
+    "term": "Hattatlık",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güzel yazı yazma sanatıyla uğraşan meslektir; genellikle Arap harfleriyle estetik yazı yazılır.\n💡 İpucu: 'Hat' güzel yazı sanatıdır; hattat bu sanatı icra eden kişidir.",
+    "baglam_farki": null,
+    "pattern": "\\bHattatlık\\b",
+    "aliases": [
+      "Hattatlık",
+      "hat sanatı"
+    ]
+  },
+  {
+    "id": "aoo_sos_120c9a7669e5d272",
+    "base_id": "aoo_sos_120c9a7669e5d272",
+    "term": "Saraçlık",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Deriden koşum takımı, çanta ve benzeri eşya yapma el sanatıdır.\n💡 İpucu: Deri işlemeciliğiyle ilgili geleneksel meslektir.",
+    "baglam_farki": null,
+    "pattern": "\\bSaraçlık\\b",
+    "aliases": [
+      "Saraçlık"
+    ]
+  },
+  {
+    "id": "aoo_sos_1de75419dc7715ec",
+    "base_id": "aoo_sos_1de75419dc7715ec",
+    "term": "Çinicilik",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kilin şekillendirilip sırlanarak desenlerle süslenmesiyle yapılan geleneksel seramik sanatıdır.\n💡 İpucu: İznik çinileri bu sanatın en ünlü örnekleridir.",
+    "baglam_farki": null,
+    "pattern": "\\bÇinicilik\\b",
+    "aliases": [
+      "Çinicilik"
+    ]
+  },
+  {
+    "id": "aoo_sos_1916ff17276ac8bd",
+    "base_id": "aoo_sos_1916ff17276ac8bd",
+    "term": "İklim",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yerde uzun yıllar boyunca gözlemlenen ortalama hava olaylarının bütünüdür.\n💡 İpucu: Kısa süreli hava durumundan farklı olarak uzun yılların ortalamasını ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\bİklim\\b",
+    "aliases": [
+      "İklim"
+    ]
+  },
+  {
+    "id": "aoo_sos_168b80f985a501c0",
+    "base_id": "aoo_sos_168b80f985a501c0",
+    "term": "Çay",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türkiye'de yalnızca Karadeniz Bölgesi'nde yetiştirilen, nemli ve ılıman iklim isteyen tarım ürünüdür.\n💡 İpucu: Rize ve çevresinde yetişir; Türkiye'nin en önemli içecek bitkisidir.",
+    "baglam_farki": null,
+    "pattern": "\\bÇay\\b",
+    "aliases": [
+      "Çay"
+    ]
+  },
+  {
+    "id": "aoo_sos_e7470a699ed18084",
+    "base_id": "aoo_sos_e7470a699ed18084",
+    "term": "Empati",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin kendini başkasının yerine koyup onun duygu ve düşüncelerini anlamaya çalışmasıdır.\n💡 İpucu: \"Empati\" kelimesini görünce karşındakinin duygularını anlama olarak düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bEmpati\\b",
+    "aliases": [
+      "empati"
+    ]
+  },
+  {
+    "id": "aoo_sos_c75879297fe83c93",
+    "base_id": "aoo_sos_c75879297fe83c93",
+    "term": "Papirüs",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Eski Mısırlıların bitki liflerinden yaptığı yazı malzemesidir.\n💡 İpucu: Papirüs denince aklına Mısır ve ilk yazı malzemeleri gelsin.",
+    "baglam_farki": null,
+    "pattern": "\\bPapirüs\\b",
+    "aliases": [
+      "papirüs"
+    ]
+  },
+  {
+    "id": "aoo_sos_1a9006dfd183bd56",
+    "base_id": "aoo_sos_1a9006dfd183bd56",
+    "term": "Faks",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Belgelerin telefon hattı üzerinden kopyasını başka bir cihaza gönderen araçtır.\n💡 İpucu: Faks iki kişi arasında belge gönderir; geniş kitleye yayın yapmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bFaks\\b",
+    "aliases": [
+      "faks"
+    ]
+  },
+  {
+    "id": "aoo_sos_253aef67d5f0c4d3",
+    "base_id": "aoo_sos_253aef67d5f0c4d3",
+    "term": "Coğrafi Keşifler",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "15. ve 16. yüzyıllarda yeni kıtaların ve deniz yollarının bulunduğu keşifler dönemidir.\n💡 İpucu: Yeni kıtaların bulunması denince Coğrafi Keşifler aklına gelsin.",
+    "baglam_farki": null,
+    "pattern": "\\bCoğrafi Keşifler\\b",
+    "aliases": [
+      "coğrafi keşifler"
+    ]
+  },
+  {
+    "id": "aoo_sos_8313d796af705091",
+    "base_id": "aoo_sos_8313d796af705091",
+    "term": "Fransız İhtilali",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1789'da Fransa'da başlayan, eşitlik ve özgürlük fikirlerini yayan halk ayaklanmasıdır.\n💡 İpucu: Fransız İhtilali denince 1789 ve milliyetçilik fikirleri gelsin.",
+    "baglam_farki": null,
+    "pattern": "\\bFransız İhtilali\\b",
+    "aliases": [
+      "fransız ihtilali"
+    ]
+  },
+  {
+    "id": "aoo_sos_803f1d7b9b5c599c",
+    "base_id": "aoo_sos_803f1d7b9b5c599c",
+    "term": "İstanbul'un Fethi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1453'te Fatih Sultan Mehmet'in İstanbul'u alarak Bizans'ı yıkmasıdır.\n💡 İpucu: 1453 ve Fatih Sultan Mehmet denince İstanbul'un Fethi aklına gelsin.",
+    "baglam_farki": null,
+    "pattern": "\\bİstanbul['’]un Fethi\\b",
+    "aliases": [
+      "istanbul'un fethi",
+      "istanbul’un fethi"
+    ]
+  },
+  {
+    "id": "aoo_sos_2d4e700df0e5cff8",
+    "base_id": "aoo_sos_2d4e700df0e5cff8",
+    "term": "Malazgirt Savaşı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1071'de Büyük Selçuklular ile Bizans arasında yapılan ve Anadolu'nun kapılarını Türklere açan savaştır.\n💡 İpucu: 1071 ve Anadolu'nun kapılarının açılması denince Malazgirt Savaşı gelsin.",
+    "baglam_farki": null,
+    "pattern": "\\bMalazgirt Savaşı\\b",
+    "aliases": [
+      "malazgirt savaşı"
+    ]
+  },
+  {
+    "id": "aoo_sos_00f7e59161b8e2bc",
+    "base_id": "aoo_sos_00f7e59161b8e2bc",
+    "term": "Konargöçer yaşam",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Belirli bir yerde sürekli kalmayıp hayvanlarıyla birlikte mevsimlere göre yer değiştiren toplulukların yaşam biçimidir.\n💡 İpucu: Sürekli yer değiştiren ve hayvancılıkla uğraşan toplulukları düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bkonargöçer\\b",
+    "aliases": [
+      "konargöçer"
+    ]
+  },
+  {
+    "id": "aoo_sos_cd036ab3bb75cd2b",
+    "base_id": "aoo_sos_cd036ab3bb75cd2b",
+    "term": "Hukukun üstünlüğü",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Devlette herkesin, yöneticiler dahil, yasalara uymak zorunda olması ilkesidir.\n💡 İpucu: 'Yasa herkesi bağlar' diye düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bhukukun\\s+üstünlüğü\\b",
+    "aliases": [
+      "hukuk üstünlüğü"
+    ]
+  },
+  {
+    "id": "aoo_sos_d0293936dff08fc0",
+    "base_id": "aoo_sos_d0293936dff08fc0",
+    "term": "Kilikyalılar",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çukurova bölgesinde Fransız işgaline karşı kurulan millî direniş cemiyetidir.\n💡 İpucu: 'Kilikya' Çukurova'nın eski adıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bKilikyalılar\\b",
+    "aliases": [
+      "Kilikyalılar Cemiyeti"
+    ]
+  },
+  {
+    "id": "aoo_sos_576fe19b375cad93",
+    "base_id": "aoo_sos_576fe19b375cad93",
+    "term": "Kuvayımilliye",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İşgallere karşı halkın gönüllü olarak oluşturduğu düzensiz direniş birlikleridir.\n💡 İpucu: 'Millî kuvvetler' anlamına gelir; düzenli ordu değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bKuvayımilliye\\b",
+    "aliases": [
+      "Kuvâ-yı Milliye",
+      "Kuva-yı Milliye"
+    ]
+  },
+  {
+    "id": "aoo_sos_683606c2c0d1ec03",
+    "base_id": "aoo_sos_683606c2c0d1ec03",
+    "term": "Sütçü İmam",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Maraş'ta Fransız işgaline karşı direnişi başlatan millî mücadele kahramanıdır.\n💡 İpucu: Maraş direnişinin simgesidir.",
+    "baglam_farki": null,
+    "pattern": "\\bSütçü\\s+İmam\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_sos_7bb1f736525665ce",
+    "base_id": "aoo_sos_7bb1f736525665ce",
+    "term": "Tevhid-i Tedrisat",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tüm eğitim kurumlarını Millî Eğitim Bakanlığına bağlayarak eğitimde birliği sağlayan kanundur.\n💡 İpucu: 'Tedrisat' eğitim, 'tevhid' birleştirme demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bTevhid-i\\s+Tedrisat\\b",
+    "aliases": [
+      "Tevhid-i Tedrisat Kanunu"
+    ]
+  },
+  {
+    "id": "aoo_sos_444c333e716c2e36",
+    "base_id": "aoo_sos_444c333e716c2e36",
+    "term": "Kabotaj Kanunu",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türk karasularında deniz taşımacılığı yapma hakkını Türk gemilerine veren kanundur.\n💡 İpucu: Denizcilikle ilgilidir, tarımla değil.",
+    "baglam_farki": null,
+    "pattern": "\\bKabotaj\\s+Kanunu\\b",
+    "aliases": [
+      "Kabotaj"
+    ]
+  },
+  {
+    "id": "aoo_sos_293a8a75b762b9fc",
+    "base_id": "aoo_sos_293a8a75b762b9fc",
+    "term": "Kitâb-ı Bahriyye",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı denizcisi Piri Reis'in Akdeniz ve Ege kıyılarını haritalarla anlattığı ünlü denizcilik kitabıdır.\n💡 İpucu: Adı 'Denizcilik Kitabı' anlamına gelir; yazarı Piri Reis'tir.",
+    "baglam_farki": null,
+    "pattern": "\\bKit[aâ]b-?[ıi]\\s*Bahriyye\\b",
+    "aliases": [
+      "Kitab-ı Bahriyye"
+    ]
+  },
+  {
+    "id": "aoo_sos_57af0f596cae3b83",
+    "base_id": "aoo_sos_57af0f596cae3b83",
+    "term": "Piri Reis",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı denizcisi ve haritacısı; dünya haritası ve Kitâb-ı Bahriyye ile tanınır.\n💡 İpucu: Hem haritacı hem denizci olan bu ismi Kitâb-ı Bahriyye ile eşleştir.",
+    "baglam_farki": null,
+    "pattern": "\\bPiri\\s*Reis\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_sos_4d95a629ba68332b",
+    "base_id": "aoo_sos_4d95a629ba68332b",
+    "term": "Yeşilay",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Alkol, sigara ve uyuşturucu gibi zararlı alışkanlıklarla mücadele eden sivil toplum kuruluşudur.\n💡 İpucu: 'Yeşil' kelimesi sağlıklı yaşamı çağrıştırır; amacı bağımlılıkla savaştır.",
+    "baglam_farki": null,
+    "pattern": "\\bYeşilay\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_sos_5415e730f708d514",
+    "base_id": "aoo_sos_5415e730f708d514",
+    "term": "Birleşmiş Milletler Teşkilatı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1945'te dünya barışını korumak ve ülkeler arası iş birliğini sağlamak amacıyla kurulan uluslararası örgüttür.\n💡 İpucu: İkinci Dünya Savaşı sonrası kurulan, en geniş üyeli küresel örgüttür.",
+    "baglam_farki": null,
+    "pattern": "\\bBirleşmiş\\s+Milletler(\\s+Teşkilat[ıi])?\\b",
+    "aliases": [
+      "BM",
+      "Birleşmiş Milletler"
+    ]
+  },
+  {
+    "id": "aoo_sos_72c95ae7d4c75349",
+    "base_id": "aoo_sos_72c95ae7d4c75349",
+    "term": "Kuzey Atlantik Antlaşması Örgütü",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üyelerine ortak savunma güvencesi sağlayan askerî ittifaktır.\n💡 İpucu: Kısaltması NATO'dur; temel amacı kolektif savunmadır.",
+    "baglam_farki": null,
+    "pattern": "\\bKuzey\\s+Atlantik\\s+Antlaşmas[ıi]\\s+Örgütü\\b",
+    "aliases": [
+      "NATO"
+    ]
+  },
+  {
+    "id": "aoo_sos_e71a22caa4a55cc4",
+    "base_id": "aoo_sos_e71a22caa4a55cc4",
+    "term": "Dünya Sağlık Örgütü",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Uluslararası kamu sağlığı konularında çalışan Birleşmiş Milletler kuruluşudur.\n💡 İpucu: Adında 'sağlık' geçer; salgın ve sağlık politikalarıyla ilgilenir.",
+    "baglam_farki": null,
+    "pattern": "\\bDünya\\s+Sağlık\\s+Örgütü\\b",
+    "aliases": [
+      "WHO"
+    ]
+  },
+  {
+    "id": "aoo_sos_7bbd7b4d1484adc8",
+    "base_id": "aoo_sos_7bbd7b4d1484adc8",
+    "term": "Avrupa Güvenlik ve İş Birliği Teşkilatı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Avrupa'da güvenlik, istikrar ve iş birliğini geliştirmeyi amaçlayan uluslararası örgüttür.\n💡 İpucu: Kısaltması AGİT'tir; adı güvenlik ve iş birliğini içerir.",
+    "baglam_farki": null,
+    "pattern": "\\bAvrupa\\s+Güvenlik\\s+ve\\s+İş\\s+Birliği\\s+Teşkilat[ıi]\\b",
+    "aliases": [
+      "AGİT"
+    ]
+  },
+  {
+    "id": "aoo_sos_9f7cf9d1ec172150",
+    "base_id": "aoo_sos_9f7cf9d1ec172150",
+    "term": "Ebu-l Feth",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "'Fethin babası' anlamına gelen, bir kaleyi fetheden hükümdara verilen unvandır.\n💡 İpucu: Ani Kalesi'ni alan Selçuklu hükümdarına halife bu unvanı vermiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bEbu-?l\\s*Feth\\b",
+    "aliases": [
+      "Ebul Feth"
+    ]
+  },
+  {
+    "id": "aoo_sos_6f670a81c7714e85",
+    "base_id": "aoo_sos_6f670a81c7714e85",
+    "term": "Ani Kalesi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kars'ta bulunan ve Selçuklular döneminde fethedilen tarihî kaledir.\n💡 İpucu: Kars'tadır; fethi 'Ebu-l Feth' unvanıyla anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bAni\\s+Kalesi\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_sos_8fe1168534eef5ad",
+    "base_id": "aoo_sos_8fe1168534eef5ad",
+    "term": "Tuğrul Bey",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Büyük Selçuklu Devleti'nin ilk hükümdarıdır.\n💡 İpucu: Selçukluların kurucusu sayılan hükümdardır.",
+    "baglam_farki": null,
+    "pattern": "\\bTuğrul\\s+Bey\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_sos_2b4044de8abe0cc8",
+    "base_id": "aoo_sos_2b4044de8abe0cc8",
+    "term": "Alparslan",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Malazgirt Savaşı'nı kazanarak Anadolu'nun kapılarını Türklere açan Büyük Selçuklu hükümdarıdır.\n💡 İpucu: 1071 Malazgirt zaferiyle anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bAlparslan\\b",
+    "aliases": [
+      "Alp Arslan"
+    ]
+  },
+  {
+    "id": "aoo_sos_d4a41e0dc3ee9777",
+    "base_id": "aoo_sos_d4a41e0dc3ee9777",
+    "term": "Melikşah",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Büyük Selçuklu Devleti'nin en parlak döneminde hüküm süren sultanıdır.\n💡 İpucu: Nizamülmülk'ün vezirlik yaptığı dönemin sultanıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bMelikşah\\b",
+    "aliases": [
+      "Melik Şah"
+    ]
+  },
+  {
+    "id": "aoo_sos_124ec132224e980b",
+    "base_id": "aoo_sos_124ec132224e980b",
+    "term": "Sencer",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Büyük Selçuklu Devleti'nin son güçlü hükümdarıdır.\n💡 İpucu: Selçukluların son dönem sultanıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bSencer\\b",
+    "aliases": [
+      "Sultan Sencer"
+    ]
+  },
+  {
+    "id": "aoo_sos_037f5bfec9674555",
+    "base_id": "aoo_sos_037f5bfec9674555",
+    "term": "Ötüken",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Köktürklerin başkenti olan, Türk tarihinde kutsal sayılan merkezdir.\n💡 İpucu: I. Köktürk Devleti'nin başkentidir.",
+    "baglam_farki": null,
+    "pattern": "\\bÖtüken\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_sos_f5a52915c8183a5c",
+    "base_id": "aoo_sos_f5a52915c8183a5c",
+    "term": "karasal iklim",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Deniz etkisinden uzak iç bölgelerde görülen, kışları soğuk, yazları sıcak ve kurak geçen iklim tipidir.\n💡 İpucu: Denizden uzaklaştıkça etkisi artar; kıyıda beklenmez.",
+    "baglam_farki": null,
+    "pattern": "\\bkarasal\\s+iklim\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_sos_2f8d2df58955e6bf",
+    "base_id": "aoo_sos_2f8d2df58955e6bf",
+    "term": "peribacaları",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Volkanik tüflerin aşınmasıyla oluşan, özellikle Kapadokya'da görülen koni biçimli doğal yapılardır.\n💡 İpucu: Kapadokya ile özdeşleşen doğa harikası yer şeklidir.",
+    "baglam_farki": null,
+    "pattern": "\\bperibacalar[ıi]\\b",
+    "aliases": [
+      "peribacası"
+    ]
+  },
+  {
+    "id": "aoo_sos_66a02f39bc0e3ea0",
+    "base_id": "aoo_sos_66a02f39bc0e3ea0",
+    "term": "Müttefik Devletler",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "II. Dünya Savaşı'nda Almanya, İtalya ve Japonya'ya karşı savaşan devletler grubudur; İngiltere, Fransa, SSCB ve ABD bu grupta yer alır.\n💡 İpucu: Fransa bu gruptandır, Almanya ve İtalya ise karşıt grup olan Mihver Devletleri'ndedir.",
+    "baglam_farki": null,
+    "pattern": "\\bM[üu]ttefik Devletler\\b",
+    "aliases": [
+      "Müttefikler"
+    ]
+  },
+  {
+    "id": "aoo_sos_9cdb3fac0a71f398",
+    "base_id": "aoo_sos_9cdb3fac0a71f398",
+    "term": "Kral Midas",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Frig uygarlığının en önemli hükümdarıdır; efsaneye göre dokunduğu her şeyi altına çevirdiği söylenir.\n💡 İpucu: Kral Midas denince Frigler ve Polatlı yakınlarındaki başkent Gordion akla gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\bKral Midas\\b",
+    "aliases": [
+      "Midas"
+    ]
+  },
+  {
+    "id": "aoo_sos_79d8c999ba35adf9",
+    "base_id": "aoo_sos_79d8c999ba35adf9",
+    "term": "Zeybek",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ege Bölgesi'ne özgü, yiğitliği ve kahramanlığı simgeleyen halk oyunudur.\n💡 İpucu: Horon Karadeniz'in, Çaydaçıra Elazığ'ın, Atabarı Doğu Anadolu'nun oyunudur; Zeybek Ege'nindir.",
+    "baglam_farki": null,
+    "pattern": "\\bZeybek\\b",
+    "aliases": [
+      "Ege Zeybeği"
+    ]
+  },
+  {
+    "id": "aoo_sos_ef56ef13da6505e6",
+    "base_id": "aoo_sos_ef56ef13da6505e6",
+    "term": "Beşerî Unsur",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanların doğal ortamda sonradan yaptıkları değişikliklerdir; baraj, yol, köprü ve evler gibi.\n💡 İpucu: Ova, dağ ve akarsu doğal unsurdur; baraj ise insan yapımı olduğu için beşerî unsurdur.",
+    "baglam_farki": null,
+    "pattern": "\\bBe[şs]er[îi]\\s*[Uu]nsur(lar)?\\b",
+    "aliases": [
+      "beşeri unsur",
+      "beşerî unsurlar"
+    ]
+  },
+  {
+    "id": "aoo_sos_1ba1754cbc771bf3",
+    "base_id": "aoo_sos_1ba1754cbc771bf3",
+    "term": "İleri Görüşlülük",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gelecekte olabilecek olayları önceden tahmin edebilmektir; Atatürk'ün öne çıkan kişisel özelliklerinden biridir.\n💡 İpucu: 'Dediği gibi de olmuş' ifadesi kişinin öngörüsünün doğru çıktığını gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\b[İI]leri G[öo]r[üu][şs]l[üu]l[üu][ğg][üu]\\b",
+    "aliases": [
+      "ileri görüşlü olmak"
+    ]
+  },
+  {
+    "id": "aoo_sos_f158577aaf59660e",
+    "base_id": "aoo_sos_f158577aaf59660e",
+    "term": "Azim",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir işi sonuna kadar götürme, zorluklar karşısında yılmama özelliğidir.\n💡 İpucu: 'Pes etmeden devam etmek' ve 'çalışmaları yarıda bırakmamak' azim ve kararlılığı anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bAzim(li)?\\b",
+    "aliases": [
+      "azimli",
+      "kararlılık"
+    ]
+  },
+  {
+    "id": "aoo_sos_3f80660dff468e0a",
+    "base_id": "aoo_sos_3f80660dff468e0a",
+    "term": "Tüketici Hakem Heyeti",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Alışverişte hakları zarara uğrayan tüketicilerin başvurup şikâyetlerini çözdükleri kuruldur.\n💡 İpucu: Aldığın ürün bozuk çıktığında önce satıcıya, sonra buraya başvurulur.",
+    "baglam_farki": null,
+    "pattern": "\\bT[üu]ketici Hakem Heyet(i|ine)?\\b",
+    "aliases": [
+      "Tüketici Hakem Heyetine"
+    ]
+  },
+  {
+    "id": "aoo_sos_6371a62044d92445",
+    "base_id": "aoo_sos_6371a62044d92445",
+    "term": "Konut Vergisi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ev sahiplerinin, sahip oldukları konut için belediyeye her yıl ödemekle yükümlü olduğu vergidir.\n💡 İpucu: Vergi ödemek bir vatandaşlık görevidir, hak kullanma örneği sayılmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bKonut Vergisi\\b",
+    "aliases": [
+      "emlak vergisi"
+    ]
+  },
+  {
+    "id": "aoo_sos_307380ec028ba998",
+    "base_id": "aoo_sos_307380ec028ba998",
+    "term": "Ön yargı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kişi veya olayı tanımadan, hakkında önceden edinilmiş olumsuz kanı ile değerlendirmektir.\n💡 İpucu: Önce hüküm verip sonra tanımak ön yargıyı gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bÖn\\s+yargı\\b",
+    "aliases": [
+      "önyargı"
+    ]
+  },
+  {
+    "id": "aoo_sos_99ed83c75b23a610",
+    "base_id": "aoo_sos_99ed83c75b23a610",
+    "term": "Uzlaşma",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Farklı görüşteki kişilerin ortak bir noktada anlaşmasıdır.\n💡 İpucu: Taraflar birbirinden ödün verip anlaşıyorsa uzlaşma vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bUzlaşma\\b",
+    "aliases": [
+      "uzlaşma",
+      "mutabakat"
+    ]
+  },
+  {
+    "id": "aoo_sos_887de3cba5d0fd2d",
+    "base_id": "aoo_sos_887de3cba5d0fd2d",
+    "term": "Kalıp yargı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir grup insan hakkında herkesin aynı olduğunu varsayan, genelleme yapan yargılardır.\n💡 İpucu: \"Bütün ... böyledir\" gibi genellemeler kalıp yargıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bKalıp\\s+yargı\\b",
+    "aliases": [
+      "kalıpyargı",
+      "stereotip"
+    ]
+  },
+  {
+    "id": "aoo_sos_1197a944eb1bc097",
+    "base_id": "aoo_sos_1197a944eb1bc097",
+    "term": "Barbaros Hayrettin Paşa",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kanuni Sultan Süleyman Dönemi'nde Osmanlı donanmasının komutanlığını yapan ünlü Türk denizcisidir.\n💡 İpucu: \"Barbaros\" lakabıyla anılır; Akdeniz'in en güçlü amiralidir.",
+    "baglam_farki": null,
+    "pattern": "\\bBarbaros\\s+Hayrettin\\s+Paşa\\b",
+    "aliases": [
+      "Barbaros Hayreddin Paşa",
+      "Barbaros"
+    ]
+  },
+  {
+    "id": "aoo_sos_256387439c372026",
+    "base_id": "aoo_sos_256387439c372026",
+    "term": "Hüsnühat",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazıyı güzel bir estetik anlayışla yazma sanatıdır.\n💡 İpucu: Güzel yazı yazma sanatı denince hat (hüsnühat) akla gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\bHüsnühat\\b",
+    "aliases": [
+      "hüsnühat",
+      "hat sanatı",
+      "kaligrafi"
+    ]
+  },
+  {
+    "id": "aoo_sos_d32f8afe657a5886",
+    "base_id": "aoo_sos_d32f8afe657a5886",
+    "term": "Ebru",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yoğun su üzerinde boyalarla oluşturulan desenlerin kâğıda aktarılmasıyla yapılan süsleme sanatıdır.\n💡 İpucu: Kâğıt süsleme sanatlarındandır; deseni yapan sanatçıya \"ebrucu\" denir.",
+    "baglam_farki": null,
+    "pattern": "\\bEbru\\b",
+    "aliases": [
+      "ebru sanatı"
+    ]
+  },
+  {
+    "id": "aoo_sos_6dfdeaf96149900c",
+    "base_id": "aoo_sos_6dfdeaf96149900c",
+    "term": "Beyin göçü",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Eğitimli ve nitelikli kişilerin daha iyi koşullar için kendi ülkelerinden başka ülkelere göç etmesidir.\n💡 İpucu: Doktor, mühendis ve bilim insanlarının yurt dışına gitmesi beyin göçüdür.",
+    "baglam_farki": null,
+    "pattern": "\\bBeyin\\s+göçü\\b",
+    "aliases": [
+      "beyin göçü",
+      "nitelikli göç"
+    ]
+  },
+  {
+    "id": "aoo_sos_707c2f1f0186d29c",
+    "base_id": "aoo_sos_707c2f1f0186d29c",
+    "term": "Nüfus mübadelesi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki ülke arasında anlaşmayla toplu ve zorunlu nüfus değişimidir.\n💡 İpucu: 1923 Lozan Antlaşması ile Türkiye-Yunanistan arasındaki değişim buna örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bNüfus\\s+mübadelesi\\b",
+    "aliases": [
+      "mübadele",
+      "zorunlu nüfus değişimi"
+    ]
+  },
+  {
+    "id": "aoo_sos_15d9e3c4061f594b",
+    "base_id": "aoo_sos_15d9e3c4061f594b",
+    "term": "İltica hakkı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Zulüm veya baskı gören kişilerin başka bir ülkeye sığınma talebinde bulunma hakkıdır.\n💡 İpucu: Sığınan kişiye \"mülteci\", sığınma talebine \"iltica\" denir.",
+    "baglam_farki": null,
+    "pattern": "\\bİltica\\s+hakkı\\b",
+    "aliases": [
+      "sığınma hakkı",
+      "iltica"
+    ]
+  },
+  {
+    "id": "aoo_sos_1c3ef69fbe8fc90e",
+    "base_id": "aoo_sos_1c3ef69fbe8fc90e",
+    "term": "Geçici göç",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişilerin kalıcı olmak istemeden, belirli bir süre için başka bir yere gitmesidir.\n💡 İpucu: Mevsimlik işçilik veya eğitim amacıyla yapılan göçler geçicidir.",
+    "baglam_farki": null,
+    "pattern": "\\bGeçici\\s+göç\\b",
+    "aliases": [
+      "geçici göç",
+      "mevsimlik göç"
+    ]
+  },
+  {
+    "id": "aoo_sos_28d31fd033f79bea",
+    "base_id": "aoo_sos_28d31fd033f79bea",
+    "term": "Alfabe",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir dildeki sesleri gösteren harflerin belirli bir sıraya dizilmiş bütünüdür.\n💡 İpucu: İlk alfabe, ticarette yazıyı kolaylaştırmak isteyen Fenikeliler tarafından kullanılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bAlfabe\\b",
+    "aliases": [
+      "alfabe",
+      "abece"
+    ]
+  },
+  {
+    "id": "aoo_sos_1eca9a04d4d664d7",
+    "base_id": "aoo_sos_1eca9a04d4d664d7",
+    "term": "Kâğıt",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çinlilerin icat ettiği, genellikle bitki liflerinden üretilen yazı ve ambalaj malzemesidir.\n💡 İpucu: Çin'de icat edilmiş, İpek Yolu ile dünyaya yayılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bKâğıt\\b",
+    "aliases": [
+      "kağıt",
+      "kâğıt"
+    ]
+  },
+  {
+    "id": "aoo_sos_b32a8209569b0c16",
+    "base_id": "aoo_sos_b32a8209569b0c16",
+    "term": "Mebusan Meclisi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı Devleti'nde halkın seçtiği milletvekillerinden oluşan, I. Meşrutiyet ile açılan meclistir.\n💡 İpucu: \"Mebusan\" kelimesi milletvekilleri anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bMebusan\\s+Meclisi\\b",
+    "aliases": [
+      "Meclis-i Mebusan"
+    ]
+  },
+  {
+    "id": "aoo_sos_0b3dca5e720cb92b",
+    "base_id": "aoo_sos_0b3dca5e720cb92b",
+    "term": "Mutlakiyet",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yönetimin tek bir kişinin elinde, hiçbir güçle sınırlanmadan bulunduğu yönetim biçimidir.\n💡 İpucu: Padişah veya kralın yetkileri sınırsızsa mutlakiyet vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bMutlakiyet\\b",
+    "aliases": [
+      "mutlakiyet",
+      "mutlak monarşi"
+    ]
+  },
+  {
+    "id": "aoo_sos_d668ae1d6091b8d1",
+    "base_id": "aoo_sos_d668ae1d6091b8d1",
+    "term": "Demokrasi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Halkın yönetimi kendi seçtiği temsilciler aracılığıyla, eşit ve özgür biçimde belirlediği yönetim biçimidir.\n💡 İpucu: Sözcük anlamı \"halk yönetimi\" demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bDemokrasi\\b",
+    "aliases": [
+      "demokrasi"
+    ]
+  },
+  {
+    "id": "aoo_sos_4457c4bc50c3dced",
+    "base_id": "aoo_sos_4457c4bc50c3dced",
+    "term": "Gelişen Sekiz Ülke",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gelişmekte olan sekiz Müslüman ülkenin 1997'de kurduğu ekonomik iş birliği örgütüdür.\n💡 İpucu: Türkiye'nin de üye olduğu bu örgütün kısaltması D-8'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bGelişen\\s+Sekiz\\s+Ülke\\b",
+    "aliases": [
+      "D-8",
+      "Gelişen Sekiz Ülke Örgütü"
+    ]
+  },
+  {
+    "id": "aoo_sos_c1fc6cac9173b714",
+    "base_id": "aoo_sos_c1fc6cac9173b714",
+    "term": "Karadeniz Ekonomik İş Birliği Örgütü",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1992'de kurulan, merkezi İstanbul'da olan bölgesel ekonomik iş birliği örgütüdür.\n💡 İpucu: Karadeniz'e kıyısı olan ülkeler arasında ticari ve ekonomik iş birliğini geliştirir.",
+    "baglam_farki": null,
+    "pattern": "\\bKaradeniz\\s+Ekonomik\\s+İş\\s+Birliği\\s+Örgütü\\b",
+    "aliases": [
+      "KEİÖ",
+      "Karadeniz Ekonomik İşbirliği Örgütü",
+      "KEİ"
+    ]
+  },
+  {
+    "id": "aoo_sos_b9588ec57b06daf9",
+    "base_id": "aoo_sos_b9588ec57b06daf9",
+    "term": "Avrupa Konseyi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1949'da kurulan, insan hakları, demokrasi ve hukukun üstünlüğünü korumayı amaçlayan uluslararası kuruluştur.\n💡 İpucu: Türkiye 1950'de bu kuruluşa üye olmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bAvrupa\\s+Konseyi\\b",
+    "aliases": [
+      "Avrupa Konseyi",
+      "Council of Europe"
+    ]
+  },
+  {
+    "id": "aoo_sos_9c3579abc83f5d36",
+    "base_id": "aoo_sos_9c3579abc83f5d36",
+    "term": "Kutadgu Bilig",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yusuf Has Hacip'in 11. yüzyılda yazdığı, Türk-İslam edebiyatının ilk siyasetname örneği sayılan eserdir.\n💡 İpucu: Adı 'mutluluk veren bilgi' anlamına gelir; devlet yönetimi ve ahlak öğütleri içerir.",
+    "baglam_farki": null,
+    "pattern": "\\bKutadgu\\s+Bilig\\b",
+    "aliases": [
+      "Kutadgu Bilig"
+    ]
+  },
+  {
+    "id": "aoo_sos_c74267a16c9fac32",
+    "base_id": "aoo_sos_c74267a16c9fac32",
+    "term": "Siyasetname",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Devlet yöneticilerine yönetim ve adalet konusunda öğütler veren eser türüdür.\n💡 İpucu: Nizamülmülk'ün aynı adlı eseri bu türün en bilinen örneğidir.",
+    "baglam_farki": null,
+    "pattern": "\\bSiyasetname\\b",
+    "aliases": [
+      "Siyasetname",
+      "Siyaset-nâme"
+    ]
+  },
+  {
+    "id": "aoo_sos_d999978d68a69a27",
+    "base_id": "aoo_sos_d999978d68a69a27",
+    "term": "Darüşşifa",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türk-İslam devletlerinde hastaların tedavi edildiği hastane işlevi gören yapılardır.\n💡 İpucu: 'Şifa evi' anlamına gelir; bimarhane de denir.",
+    "baglam_farki": null,
+    "pattern": "\\bDar[üu]şşifa\\b",
+    "aliases": [
+      "Darüşşifa",
+      "Bimarhane"
+    ]
+  },
+  {
+    "id": "aoo_sos_57abc0824cc5420a",
+    "base_id": "aoo_sos_57abc0824cc5420a",
+    "term": "Kümbet",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Genellikle kare veya çokgen taban üzerine oturan, konik ya da piramidal çatılı mezar yapısıdır.\n💡 İpucu: Silindirik gövdeli ve tepesi sivri olanıdır; kubbeden farkı budur.",
+    "baglam_farki": null,
+    "pattern": "\\bK[üu]mbet\\b",
+    "aliases": [
+      "Kümbet"
+    ]
+  },
+  {
+    "id": "aoo_sos_748d136259477c0b",
+    "base_id": "aoo_sos_748d136259477c0b",
+    "term": "Ekvatoral İklim",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ekvator çevresinde görülen, yıl boyunca sıcak ve yağışlı geçen, yıllık ve günlük sıcaklık farkının en az olduğu iklim tipidir.\n💡 İpucu: Sürekli yağmur ormanları bu iklimin bitki örtüsüdür.",
+    "baglam_farki": null,
+    "pattern": "\\bEkvatoral\\b",
+    "aliases": [
+      "Ekvatoral iklim"
+    ]
+  },
+  {
+    "id": "aoo_sos_f0ffdd563922039c",
+    "base_id": "aoo_sos_f0ffdd563922039c",
+    "term": "Kutup İklimi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kutuplar ve çevresinde görülen, yıl boyunca çok soğuk ve kar yağışlı geçen iklim tipidir.\n💡 İpucu: Bu iklimde toprak yıl boyunca donmuş halde kalır (permafrost).",
+    "baglam_farki": null,
+    "pattern": "\\bKutup\\b",
+    "aliases": [
+      "Kutup iklimi"
+    ]
+  },
+  {
+    "id": "aoo_sos_bf5dc6a33bd2b0b0",
+    "base_id": "aoo_sos_bf5dc6a33bd2b0b0",
+    "term": "Dil ve Tarih-Coğrafya Fakültesi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atatürk Dönemi'nde 1935'te Ankara'da sosyal bilimler alanında eğitim vermek üzere açılan fakültedir.\n💡 İpucu: Türk tarih ve dilinin bilimsel yöntemlerle araştırılması amacıyla kurulmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bDil\\s+ve\\s+Tarih-?Co[ğg]rafya\\s+Fak[üu]ltesi\\b",
+    "aliases": [
+      "DTCF",
+      "Dil ve Tarih Coğrafya Fakültesi"
+    ]
+  },
+  {
+    "id": "aoo_sos_1ac0ee3693cd4317",
+    "base_id": "aoo_sos_1ac0ee3693cd4317",
+    "term": "Türk Tarih Kurumu",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1931'de Türk tarihini bilimsel yöntemlerle araştırmak amacıyla kurulan kurumdur.\n💡 İpucu: Atatürk'ün talimatıyla kurulmuş, Türk Dil Kurumu ile aynı dönemde faaliyete geçmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bTürk\\s+Tarih\\s+Kurumu\\b",
+    "aliases": [
+      "TTK",
+      "Türk Tarih Kurumu"
+    ]
+  },
+  {
+    "id": "aoo_sos_873687318b0ed83d",
+    "base_id": "aoo_sos_873687318b0ed83d",
+    "term": "Güzel Sanatlar Akademisi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sanat eğitimi veren, resim, heykel ve mimarlık gibi alanlarda sanatçı yetiştiren yükseköğretim kurumudur.\n💡 İpucu: Osmanlı'dan Cumhuriyet'e devredilen köklü sanat okuludur.",
+    "baglam_farki": null,
+    "pattern": "\\bG[üu]zel\\s+Sanatlar\\s+Akademisi\\b",
+    "aliases": [
+      "Güzel Sanatlar Akademisi"
+    ]
+  },
+  {
+    "id": "aoo_sos_da49988d6499d1a0",
+    "base_id": "aoo_sos_da49988d6499d1a0",
+    "term": "Veri Toplama",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bilimsel araştırmada kaynaklardan, gözlemden veya anketten bilgi toplama basamağıdır.\n💡 İpucu: Kütüphane ve internetten bilgi taramak bu basamağa girer.",
+    "baglam_farki": null,
+    "pattern": "\\b[Vv]erilerin\\s+toplanmas[ıi]\\b",
+    "aliases": [
+      "Veri toplama",
+      "Verilerin toplanması"
+    ]
+  },
+  {
+    "id": "aoo_sos_f834f524791b3a28",
+    "base_id": "aoo_sos_f834f524791b3a28",
+    "term": "Türkiye Büyük Millet Meclisi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türkiye'de kanun yapma (yasama) yetkisini kullanan, millet tarafından seçilen milletvekillerinden oluşan organdır.\n💡 İpucu: Yasama yetkisi Anayasa'ya göre yalnızca Meclis'e aittir.",
+    "baglam_farki": null,
+    "pattern": "\\bT[üu]rkiye\\s+B[üu]y[üu]k\\s+Millet\\s+Meclisi\\b",
+    "aliases": [
+      "TBMM",
+      "Türkiye Büyük Millet Meclisi"
+    ]
+  },
+  {
+    "id": "aoo_sos_4d285e2afa1130f6",
+    "base_id": "aoo_sos_4d285e2afa1130f6",
+    "term": "Hıyanet-i Vataniye Kanunu",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "TBMM'nin 1920'de çıkardığı, vatana ihanet sayılan suçları ve cezalarını belirleyen kanundur.\n💡 İpucu: İsyanları bastırmak için çıkarılan bu kanun, Meclis'in yasama yetkisini kullandığını gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bH[ıi]yanet-?i\\s+Vataniye\\s+Kanunu\\b",
+    "aliases": [
+      "Hıyanet-i Vataniye Kanunu",
+      "Vatana İhanet Kanunu"
+    ]
+  },
+  {
+    "id": "aoo_sos_b3de6037e278df12",
+    "base_id": "aoo_sos_b3de6037e278df12",
+    "term": "Düzenli Ordu",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kurtuluş Savaşı'nda Kuvâ-yı Milliye yerine kurulan, disiplinli ve merkezî komuta altındaki askerî birliklerdir.\n💡 İpucu: I. İnönü zaferi düzenli ordunun ilk büyük başarısıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bd[üu]zenli\\s+ordu\\b",
+    "aliases": [
+      "Düzenli ordu"
+    ]
+  },
+  {
+    "id": "aoo_sos_76c2fa4addd882fd",
+    "base_id": "aoo_sos_76c2fa4addd882fd",
+    "term": "Selanik",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bugün Yunanistan'da bulunan, Atatürk'ün 1881'de doğduğu şehirdir.\n💡 İpucu: O dönem Osmanlı toprağı olan bu şehirde Atatürk'ün doğduğu ev müze olarak korunmaktadır.",
+    "baglam_farki": null,
+    "pattern": "\\bSelanik\\b",
+    "aliases": [
+      "Selanik"
+    ]
+  },
+  {
+    "id": "aoo_sos_0cce113b3708f80e",
+    "base_id": "aoo_sos_0cce113b3708f80e",
+    "term": "Seyit Onbaşı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çanakkale Savaşı'nda top mermisini sırtında taşıyarak düşman gemisini vuran Türk askeridir.\n💡 İpucu: Adı 'Çanakkale' ile birlikte anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bSeyit\\s+Onbaşı\\b",
+    "aliases": [
+      "Seyit Onbaşı"
+    ]
+  },
+  {
+    "id": "aoo_sos_902e091f5fee17b6",
+    "base_id": "aoo_sos_902e091f5fee17b6",
+    "term": "Çanakkale Savaşı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "I. Dünya Savaşı'nda İtilaf Devletleri'nin Boğazları geçmek için saldırdığı, Türklerin büyük zafer kazandığı cephedir.\n💡 İpucu: Deniz ve kara savaşlarıyla anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bÇanakkale\\b",
+    "aliases": [
+      "Çanakkale Savaşı",
+      "Çanakkale Cephesi"
+    ]
+  },
+  {
+    "id": "aoo_sos_8b2ff11b1b1f8b50",
+    "base_id": "aoo_sos_8b2ff11b1b1f8b50",
+    "term": "Doğu Cephesi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Millî Mücadele'de Ermenilere karşı açılan ve Kazım Karabekir'in komuta ettiği cephedir.\n💡 İpucu: Komutanı Kazım Karabekir'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bDoğu\\s+Cephesi\\b",
+    "aliases": [
+      "Doğu Cephesi"
+    ]
+  },
+  {
+    "id": "aoo_sos_b81efeda04a98ea8",
+    "base_id": "aoo_sos_b81efeda04a98ea8",
+    "term": "Moskova Antlaşması",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1921'de TBMM ile Sovyet Rusya arasında imzalanan, doğu sınırını belirleyen dostluk antlaşmasıdır.\n💡 İpucu: Sovyet Rusya ile ilk büyük antlaşmadır.",
+    "baglam_farki": null,
+    "pattern": "\\bMoskova\\b",
+    "aliases": [
+      "Moskova Antlaşması"
+    ]
+  },
+  {
+    "id": "aoo_sos_c3f1ba31adfc631a",
+    "base_id": "aoo_sos_c3f1ba31adfc631a",
+    "term": "Gümrü Antlaşması",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1920'de TBMM ile Ermenistan arasında imzalanan, doğu sınırını belirleyen ilk antlaşmadır.\n💡 İpucu: TBMM'nin imzaladığı ilk antlaşmadır.",
+    "baglam_farki": null,
+    "pattern": "\\bGümrü\\b",
+    "aliases": [
+      "Gümrü Antlaşması"
+    ]
+  },
+  {
+    "id": "aoo_sos_e3f170c93f515956",
+    "base_id": "aoo_sos_e3f170c93f515956",
+    "term": "Misak-ı İktisadî",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İzmir İktisat Kongresi'nde kabul edilen, ekonomik bağımsızlığı hedefleyen kararlar bütünüdür.\n💡 İpucu: Ekonomiyle ilgili millî yemindir.",
+    "baglam_farki": null,
+    "pattern": "\\bMisak-?\\s*[ıi]\\s*İktisad[îi]\\b",
+    "aliases": [
+      "Misak-ı İktisadi",
+      "Misakı İktisadi"
+    ]
+  },
+  {
+    "id": "aoo_sos_116d9068b9c3aee5",
+    "base_id": "aoo_sos_116d9068b9c3aee5",
+    "term": "Terakkiperver Cumhuriyet Fırkası",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1924'te kurulan, Cumhuriyet'in ilk muhalefet partisidir.\n💡 İpucu: Kurucuları arasında Rauf Orbay vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bTerakkiperver\\s+Cumhuriyet\\s+Fırkas[ıi]\\b",
+    "aliases": [
+      "Terakkiperver Cumhuriyet Fırkası"
+    ]
+  },
+  {
+    "id": "aoo_sos_ef6a5270cf05cf4c",
+    "base_id": "aoo_sos_ef6a5270cf05cf4c",
+    "term": "Rauf Orbay",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kurtuluş Savaşı komutanlarından ve Terakkiperver Cumhuriyet Fırkası'nın kurucularından biridir.\n💡 İpucu: İlk muhalefet partisinin kurucusudur.",
+    "baglam_farki": null,
+    "pattern": "\\bRauf\\s+Orbay\\b",
+    "aliases": [
+      "Rauf Orbay"
+    ]
+  },
+  {
+    "id": "aoo_sos_9ec4efc13d745071",
+    "base_id": "aoo_sos_9ec4efc13d745071",
+    "term": "Metaksas",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atatürk'ün inkılaplarının dünyayı etkilediğini söyleyen Yunan başbakanıdır.\n💡 İpucu: Atatürk'ün evrenselliğini vurgulamıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bMetaksas\\b",
+    "aliases": [
+      "Metaksas"
+    ]
+  },
+  {
+    "id": "aoo_sos_e1d72fe680b9a49c",
+    "base_id": "aoo_sos_e1d72fe680b9a49c",
+    "term": "Hoşgörü",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Farklı dil, din ve renkteki insanlara anlayışla yaklaşma değeridir.\n💡 İpucu: Misafirperverlikle birlikte anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bHoşgörü\\b",
+    "aliases": [
+      "Hoşgörü"
+    ]
+  },
+  {
+    "id": "aoo_sos_4dd9c760bca018ed",
+    "base_id": "aoo_sos_4dd9c760bca018ed",
+    "term": "Efes Antik Kenti",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İzmir'de bulunan, insan eliyle oluşturulmuş tarihî bir yerleşim yeridir.\n💡 İpucu: Beşerî varlığa örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bEfes\\s+Antik\\s+Kenti\\b",
+    "aliases": [
+      "Efes Antik Kenti"
+    ]
+  },
+  {
+    "id": "aoo_sos_41e0bcc672b34ef8",
+    "base_id": "aoo_sos_41e0bcc672b34ef8",
+    "term": "Obsidiyen",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Volkanik cam olarak da bilinen, tarih öncesinde alet ve ticaret malzemesi olarak kullanılan doğal taştır.\n💡 İpucu: Çatalhöyük'te ticareti yapılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bobsidiyen\\b",
+    "aliases": [
+      "Obsidiyen"
+    ]
+  },
+  {
+    "id": "aoo_sos_c36dbb01b9f272ed",
+    "base_id": "aoo_sos_c36dbb01b9f272ed",
+    "term": "Ahi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahilik, Selçuklu ve Osmanlı dönemlerinde esnaf ve zanaatkârların bir araya gelerek kurduğu, üretim ve ahlak kurallarını birlikte belirleyen meslek ve dayanışma teşkilatıdır. Zanaatı öğrenme, kaliteyi denetleme ve üyelerini koruma görevi vardı.\n💡 İpucu: Günümüzdeki meslek odalarının atası sayılır; soruda 'ahi ve lonca geleneğinin devamı' denince meslek odaları cevabına götürür.",
+    "baglam_farki": null,
+    "pattern": "\\bAhi\\b",
+    "aliases": [
+      "ahi birliği",
+      "ahi teşkilatı",
+      "ahi düzeni"
+    ]
+  },
+  {
+    "id": "aoo_sos_a7b17b4c6933b707",
+    "base_id": "aoo_sos_a7b17b4c6933b707",
+    "term": "Meslek odası",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Meslek odası, aynı meslekten çalışanların yasal olarak kurduğu ve mesleki çıkarlarını koruyan kuruluştur. Üyelerinin meslek kurallarına uymasını denetler.\n💡 İpucu: Ahilik ve lonca geleneğinin günümüzdeki karşılığıdır; esnaf ve zanaatkârları temsil eder.",
+    "baglam_farki": null,
+    "pattern": "\\bMeslek odaları\\b|\\bmeslek odası\\b",
+    "aliases": [
+      "meslek odaları",
+      "esnaf odası"
+    ]
+  },
+  {
+    "id": "aoo_sos_8b54d975e95ba211",
+    "base_id": "aoo_sos_8b54d975e95ba211",
+    "term": "Anayasal yönetim",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Anayasal yönetim, devletin gücünün bir anayasa ile sınırlandığı ve yönetimin bu anayasaya göre yürütüldüğü düzendir. Yöneticiler keyfi değil, yazılı kurallara göre hareket eder.\n💡 İpucu: Osmanlı'da Kanun-i Esasi ile ilan edilen I. Meşrutiyet, anayasal yönetime geçişin başlangıcıdır.",
+    "baglam_farki": null,
+    "pattern": "\\banayasal yönetime\\b|\\banayasal yönetim\\b",
+    "aliases": [
+      "meşruti yönetim",
+      "anayasal düzen"
+    ]
+  },
+  {
+    "id": "aoo_sos_2c6e4b89ceeb581e",
+    "base_id": "aoo_sos_2c6e4b89ceeb581e",
+    "term": "Sened-i İttifak",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sened-i İttifak, 1808'de Osmanlı padişahı ile ayanlar arasında imzalanan, padişahın yetkilerini ilk kez sınırlayan sözleşmedir. Türk tarihinde anayasal gelişmelere giden yolda ilk adım kabul edilir.\n💡 İpucu: 'Osmanlı'nın Magna Carta'sı' olarak da anılır; Kanun-i Esasi'den çok daha öncedir.",
+    "baglam_farki": null,
+    "pattern": "\\bSened-?i İttifak\\b",
+    "aliases": [
+      "Sened-i İttifak (1808)"
+    ]
+  },
+  {
+    "id": "aoo_sos_686232bd4946f898",
+    "base_id": "aoo_sos_686232bd4946f898",
+    "term": "Yusuf Has Hacip",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yusuf Has Hacip, 11. yüzyılda Karahanlılar döneminde yaşamış ve Türkçenin ilk edebi eserlerinden Kutadgu Bilig'i yazmış devlet adamı ve düşünürdür. Eserinde devlet yönetimi, adalet ve toplum düzeni konularını işlemiştir.\n💡 İpucu: Kutadgu Bilig'de adalet, devlet ve ahlak sembolleri olarak 'künügedi, ay, ok, tırsı' adlı dört karakter kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bYusuf Has Hacip\\b",
+    "aliases": [
+      "Yûsuf Has Hâcib"
+    ]
+  },
+  {
+    "id": "aoo_sos_260731e50b0ae105",
+    "base_id": "aoo_sos_260731e50b0ae105",
+    "term": "Hindistan",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hindistan, Güney Asya'da yer alan, tarihsel olarak kast sisteminin doğduğu ve 1975'te bu sistemin yasaklandığı ülkedir. Nüfusu dünyanın en kalabalıkları arasındadır.\n💡 İpucu: Kast sistemi sorularında Hindistan, Gandhi ve Hinduizm üçlüsü sıkça birlikte geçer.",
+    "baglam_farki": null,
+    "pattern": "\\bHindistan\\b",
+    "aliases": [
+      "Hindistan Cumhuriyeti"
+    ]
+  },
+  {
+    "id": "aoo_sos_82bcfa7dd0f6374b",
+    "base_id": "aoo_sos_82bcfa7dd0f6374b",
+    "term": "Vatan sevgisi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Vatan sevgisi, doğup büyüdüğü toprakları koruma, kollama ve gerektiğinde savunma duygusudur. Millet olma bilincinin temel duygularından biridir.\n💡 İpucu: Bayram ziyaretleri bireyler arası ilişkiyle ilgili olduğundan vatan sevgisi değil, birlik-beraberlik ve hoşgörüyle ilişkilendirilir.",
+    "baglam_farki": null,
+    "pattern": "\\bVatan sevgisi\\b",
+    "aliases": [
+      "yurt sevgisi"
+    ]
+  },
+  {
+    "id": "aoo_sos_088a93bf52873c73",
+    "base_id": "aoo_sos_088a93bf52873c73",
+    "term": "Birlik ve beraberlik",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birlik ve beraberlik, bir topluluğun ortak değerler etrafında kenetlenmesi ve aynı amaç için el ele vermesidir. Toplumsal dayanışmayı güçlendirir.\n💡 İpucu: Bayramlarda akraba-komşu ziyaretleri toplumsal kaynaşmayı artırdığı için birlik ve beraberliğe örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bBirlik ve beraberlik\\b",
+    "aliases": [
+      "birlik-beraberlik",
+      "dayanışma"
+    ]
+  },
+  {
+    "id": "aoo_sos_beb92b4a04623d72",
+    "base_id": "aoo_sos_beb92b4a04623d72",
+    "term": "Ergenekon Destanı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ergenekon Destanı, Türklerin demir dağı eriterek sıkıştıkları yerden çıkıp dünyaya yayılmalarını anlatan efsanedir. Türklerin demiri işleme becerisini ve yeniden doğuşunu sembolize eder.\n💡 İpucu: 'Demir dağı eritme' ifadesi geçtiğinde akla Ergenekon Destanı gelir; Türeyiş ve Göç destanıyla karıştırılmamalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bErgenekon\\b",
+    "aliases": [
+      "Ergenekon Destanı",
+      "Ergenekon'dan Çıkış"
+    ]
+  },
+  {
+    "id": "aoo_sos_9531d8b844eec1d8",
+    "base_id": "aoo_sos_9531d8b844eec1d8",
+    "term": "Islık dili",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanların konuşma yerine ıslık çalarak anlaştığı geleneksel iletişim biçimi; Türkiye'de özellikle Doğu Karadeniz'de yaygındır.\n💡 İpucu: Acil koruma listesine alınması, bu geleneğin kaybolma tehlikesinde olduğunu gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bIslık dili\\b",
+    "aliases": [
+      "ıslık dili"
+    ]
+  },
+  {
+    "id": "aoo_sos_14eb493f9d2378c1",
+    "base_id": "aoo_sos_14eb493f9d2378c1",
+    "term": "Cumhuriyet Bayramı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türkiye'de cumhuriyetin ilan edildiği 29 Ekim 1923'ü kutlayan ulusal bayram.\n💡 İpucu: 29 Ekim tarihi doğrudan cumhuriyetin ilanıyla eşleşir.",
+    "baglam_farki": null,
+    "pattern": "\\bCumhuriyet Bayramı\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_sos_7a19951d77131c81",
+    "base_id": "aoo_sos_7a19951d77131c81",
+    "term": "Zafer Bayramı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "30 Ağustos 1922'deki Başkomutanlık Meydan Muharebesi'nin kazanılmasını kutlayan ulusal bayram.\n💡 İpucu: 'Zafer' kelimesi savaş kazanımını, yani 30 Ağustos'u hatırlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bZafer Bayramı\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_sos_8aa11acad1bcac5d",
+    "base_id": "aoo_sos_8aa11acad1bcac5d",
+    "term": "Ulusal Egemenlik ve Çocuk Bayramı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "TBMM'nin açıldığı 23 Nisan 1920'yi ve çocuklara armağan edilen bu günü kutlayan bayram.\n💡 İpucu: Hem meclisin açılışı hem çocuk teması aynı günde birleşir.",
+    "baglam_farki": null,
+    "pattern": "\\bUlusal Egemenlik ve Çocuk Bayramı\\b",
+    "aliases": [
+      "23 Nisan"
+    ]
+  },
+  {
+    "id": "aoo_sos_da7fdc36620d9838",
+    "base_id": "aoo_sos_da7fdc36620d9838",
+    "term": "Atatürk'ü Anma Gençlik ve Spor Bayramı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mustafa Kemal'in Samsun'a çıktığı 19 Mayıs 1919'u anan ve gençliğe armağan edilen bayram.\n💡 İpucu: 'Gençlik ve Spor' ifadesi 19 Mayıs'ı işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\bAtatürk.?ü Anma Gençlik ve Spor Bayramı\\b",
+    "aliases": [
+      "19 Mayıs"
+    ]
+  },
+  {
+    "id": "aoo_sos_fe9c96117ed4e66f",
+    "base_id": "aoo_sos_fe9c96117ed4e66f",
+    "term": "Kaymakam",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İlçenin en üst mülki amiri; ilçede devletin ve hükümetin temsilcisi olarak görev yapar.\n💡 İpucu: 'İlçe' denince akla kaymakam, 'il' denince vali gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bKaymakam\\b",
+    "aliases": [
+      "kaymakam"
+    ]
+  },
+  {
+    "id": "aoo_sos_6ec069f304223fb7",
+    "base_id": "aoo_sos_6ec069f304223fb7",
+    "term": "Tekzip",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Basın yayın organlarında yayımlanan yanlış bir habere karşı düzeltme talep etme hakkı.\n💡 İpucu: 'Yalan habere cevap' anlamına gelir; yayın yasağıyla karıştırılmamalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bTekzip\\b",
+    "aliases": [
+      "tekzip"
+    ]
+  },
+  {
+    "id": "aoo_sos_dbc1b66785a34a3c",
+    "base_id": "aoo_sos_dbc1b66785a34a3c",
+    "term": "Vankulu Lügatı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Lale Devri'nde İbrahim Müteferrika'nın matbaasında basılan ilk Türkçe-Arapça sözlük.\n💡 İpucu: Matbaada basılan ilk eser olması, kültürel bir gelişme olarak değerlendirilir.",
+    "baglam_farki": null,
+    "pattern": "\\bVankulu Lügat[ıi]\\b",
+    "aliases": [
+      "Vankulu Lugatı"
+    ]
+  },
+  {
+    "id": "aoo_sos_3fa2287624380a42",
+    "base_id": "aoo_sos_3fa2287624380a42",
+    "term": "İstimâlet",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı'nın fethedilen bölgelerde halkın gönlünü kazanmak için uyguladığı hoşgörü ve adalet politikası.\n💡 İpucu: 'Gönül alma, cezbetme' anlamındaki sözcük, fetih sonrası yumuşak yönetimi anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bİstim[aâ]let\\b",
+    "aliases": [
+      "istimalet",
+      "İstimâlet Politikası"
+    ]
+  },
+  {
+    "id": "aoo_sos_4d7a59061bf78add",
+    "base_id": "aoo_sos_4d7a59061bf78add",
+    "term": "Gaza",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam dinini yaymak amacıyla yapılan savaş; Osmanlı'da cihatla birlikte anılan kutsal mücadele.\n💡 İpucu: 'Gaza' savaş anlamı taşır, 'gönül alma' değil.",
+    "baglam_farki": null,
+    "pattern": "\\bGaza\\b",
+    "aliases": [
+      "gaza"
+    ]
+  },
+  {
+    "id": "aoo_sos_1ab7e74331f5b3f0",
+    "base_id": "aoo_sos_1ab7e74331f5b3f0",
+    "term": "Zeamet",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı'da tımar sisteminde yıllık geliri belirli bir sınırın üzerinde olan dirlik türü.\n💡 İpucu: Tımar sistemindeki toprak gelirlerinden biridir; sözlük anlamı 'gönül alma' değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bZeamet\\b",
+    "aliases": [
+      "zeamet"
+    ]
+  },
+  {
+    "id": "aoo_sos_bfd1ed836d8e6853",
+    "base_id": "aoo_sos_bfd1ed836d8e6853",
+    "term": "Islahat",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bozulan bir düzeni iyileştirmek için yapılan düzeltme ve yenilik hareketleri.\n💡 İpucu: 'Islah' kökünden gelir, 'iyileştirme' demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bIslahat\\b",
+    "aliases": [
+      "ıslahat"
+    ]
+  },
+  {
+    "id": "aoo_sos_7507394bb4b3e4fd",
+    "base_id": "aoo_sos_7507394bb4b3e4fd",
+    "term": "Yeryüzü şekilleri",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dağ, ova, plato, vadi gibi yer kabuğunun yüzey biçimleri; yerleşmeyi etkileyen doğal faktörlerden biri.\n💡 İpucu: 'Dağlık' ve 'ovalık' ifadeleri doğrudan yer şekillerini anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bYeryüzü şekilleri\\b",
+    "aliases": [
+      "yer şekilleri"
+    ]
+  },
+  {
+    "id": "aoo_sos_9eb464c58cf36c2f",
+    "base_id": "aoo_sos_9eb464c58cf36c2f",
+    "term": "Çarpık kentleşme",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hızlı ve plansız göçler sonucu kentlerde kaçak yapı ve gecekonduların oluşmasıyla ortaya çıkan düzensiz yapılaşma.\n💡 İpucu: 'Kaçak yapı' ve 'gecekondu' ifadeleri çarpık kentleşmenin göstergesidir.",
+    "baglam_farki": null,
+    "pattern": "\\bÇarpık kentleşme\\b",
+    "aliases": [
+      "çarpık kentleşme"
+    ]
+  },
+  {
+    "id": "aoo_sos_d516494025e4fdec",
+    "base_id": "aoo_sos_d516494025e4fdec",
+    "term": "Sadaka Taşı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı Devleti'nde meydan, cami ve çeşme yanlarına konulan, içine yardımseverlerin para bıraktığı, ihtiyaç sahibinin de kimseye görünmeden ihtiyacı kadarını aldığı taştır. Yardımlaşma kültürünün güzel bir örneğidir.\n💡 İpucu: İhtiyaç sahibinin onurunu koruyan gizli yardım yöntemidir; 'yardımlaşma' kavramıyla ilişkilendir.",
+    "baglam_farki": null,
+    "pattern": "sadaka\\s+taş[ıi]",
+    "aliases": [
+      "sadaka taşı"
+    ]
+  },
+  {
+    "id": "aoo_sos_450b2c647f3d5556",
+    "base_id": "aoo_sos_450b2c647f3d5556",
+    "term": "Doğal Varlık",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsan eliyle yapılmamış, doğada kendiliğinden var olan öğelerdir; dağ, deniz, orman, göl gibi.\n💡 İpucu: İnsan yapımı olanlara 'beşerî varlık' denir; deniz doğal, kale ise beşerî varlıktır.",
+    "baglam_farki": null,
+    "pattern": "doğal\\s+varl[ıi]k",
+    "aliases": [
+      "doğal varlıklar"
+    ]
+  },
+  {
+    "id": "aoo_sos_838e9b44670ec0fb",
+    "base_id": "aoo_sos_838e9b44670ec0fb",
+    "term": "Bitki Örtüsü",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yerde doğal olarak yetişen bitkilerin tümüdür. Toprağı tutarak erozyonu önlemede en önemli etkendir.\n💡 İpucu: Bitki örtüsü yok edilirse toprak su ve rüzgârla kolayca taşınır; yani erozyon şiddetlenir.",
+    "baglam_farki": null,
+    "pattern": "bitki\\s+örtüsü",
+    "aliases": [
+      "vejetasyon"
+    ]
+  },
+  {
+    "id": "aoo_sos_a703e4f15ef597e0",
+    "base_id": "aoo_sos_a703e4f15ef597e0",
+    "term": "Kara Sınırı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir devletin kara üzerinden komşu olduğu devletlerle arasındaki sınırdır. Türkiye'nin kara sınırı olan devletler: Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Nahçıvan (Azerbaycan), İran, Irak ve Suriye'dir.\n💡 İpucu: İran, Türkiye'nin doğu komşusudur; Mısır, Polonya ve Hırvatistan ile kara sınırımız yoktur.",
+    "baglam_farki": null,
+    "pattern": "kara\\s+sınır[ıi]",
+    "aliases": [
+      "kara sınırları"
+    ]
+  },
+  {
+    "id": "aoo_sos_e417c8e1ff3da13d",
+    "base_id": "aoo_sos_e417c8e1ff3da13d",
+    "term": "Çivi Yazısı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sümerlerin icat ettiği, kamış veya stylus ile kil tabletlere çivi biçimli işaretler kazınarak yazılan yazı türüdür. Bilinen en eski yazı sistemidir.\n💡 İpucu: Alfabe Fenikelere, güneş takvimi Mısırlılara, madeni parayı Lidyalılara aittir; çivi yazısı Sümerlerindir.",
+    "baglam_farki": null,
+    "pattern": "çivi\\s+yaz[ıi]s[ıi]",
+    "aliases": [
+      "çivi yazısı"
+    ]
+  },
+  {
+    "id": "aoo_sos_63ba1af369fd1eee",
+    "base_id": "aoo_sos_63ba1af369fd1eee",
+    "term": "Hattuşa",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Anadolu'nun ilk büyük medeniyeti Hititlerin başkentidir. Günümüzde Çorum'un Boğazköy (Boğazkale) ilçesi yakınlarındadır.\n💡 İpucu: UNESCO Dünya Mirası Listesi'ndedir; Hititlerle ilgili sorularda başkent olarak karşınıza çıkar.",
+    "baglam_farki": null,
+    "pattern": "Hattuşa",
+    "aliases": [
+      "Boğazköy",
+      "Hattusa"
+    ]
+  },
+  {
+    "id": "aoo_sos_056bcaacdbacaccf",
+    "base_id": "aoo_sos_056bcaacdbacaccf",
+    "term": "Hâkimiyet Alanı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir devletin siyasi, askerî ve idari yönden egemen olduğu coğrafi bölgedir. Hititler Anadolu'nun büyük kısmına, Mezopotamya'nın kuzeyine ve Suriye'ye kadar egemen olmuştur.\n💡 İpucu: 'Sınırlarını ... kadar genişletmiş' ifadesi hâkimiyet alanının genişliğinden bahsedildiğini gösterir.",
+    "baglam_farki": null,
+    "pattern": "h[âa]kimiyet\\s+alan[ıi]",
+    "aliases": [
+      "egemenlik alanı",
+      "hakimiyet alanı"
+    ]
+  },
+  {
+    "id": "aoo_sos_01ee3eed7bdaabfe",
+    "base_id": "aoo_sos_01ee3eed7bdaabfe",
+    "term": "Karesioğulları",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Balıkesir ve çevresinde hüküm süren Türk beyliğidir. Orhan Gazi Dönemi'nde Osmanlı Devleti topraklarına katılmış, böylece Osmanlı ilk donanmasına kavuşmuştur.\n💡 İpucu: Karesioğulları'nın alınmasıyla Osmanlı Ege Denizi'ne açılmış ve denizcilikte ilk adım atılmıştır.",
+    "baglam_farki": null,
+    "pattern": "Karesio[ğg]ullar[ıi]",
+    "aliases": [
+      "Karesi Beyliği",
+      "Karesioğulları Beyliği"
+    ]
+  },
+  {
+    "id": "aoo_sos_1876381313534d8f",
+    "base_id": "aoo_sos_1876381313534d8f",
+    "term": "Dilekçe Hakkı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişilerin bir istek ya da şikâyetini resmî kuruluşlara yazılı olarak bildirme hakkıdır.\n💡 İpucu: Resmî başvurularda kullanılan yazılı belgeye dilekçe denir.",
+    "baglam_farki": null,
+    "pattern": "\\bdilekçe\\b",
+    "aliases": [
+      "dilekçe hakkı"
+    ]
+  },
+  {
+    "id": "aoo_sos_ba7105eaae9e0e23",
+    "base_id": "aoo_sos_ba7105eaae9e0e23",
+    "term": "İngiliz Muhipler Cemiyeti",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İstanbul'da kurulan, Damat Ferit Paşa Hükûmeti tarafından desteklenen ve millî varlığa düşman cemiyettir.\n💡 İpucu: İngiliz yanlısı tutumuyla bilinen bu cemiyet, Millî Mücadele karşıtıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bİngiliz Muhipler Cemiyeti\\b",
+    "aliases": [
+      "İngiliz Muhipleri Cemiyeti"
+    ]
+  },
+  {
+    "id": "aoo_sos_d383eb2ba371a79d",
+    "base_id": "aoo_sos_d383eb2ba371a79d",
+    "term": "Mudanya Ateşkes Antlaşması",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Millî Mücadele'nin askerî safhasını sona erdirip diplomasi safhasını başlatan 1922 tarihli ateşkes antlaşmasıdır.\n💡 İpucu: Bu antlaşma ile savaş dönemi kapanmış, Lozan görüşmelerinin yolu açılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bMudanya Ateşkes Antlaşması\\b",
+    "aliases": [
+      "Mudanya Ateşkesi",
+      "Mudanya Antlaşması"
+    ]
+  },
+  {
+    "id": "aoo_sos_1946996b1d37f2fb",
+    "base_id": "aoo_sos_1946996b1d37f2fb",
+    "term": "Hatay",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atatürk'ün \"Kırk asırlık Türk yurdu yabancı elinde kalamaz.\" sözüyle Türkiye'ye katılması için çaba gösterdiği yerdir.\n💡 İpucu: 1939'da Türkiye'ye katılan Hatay, Atatürk'ün dış politika hedeflerindendi.",
+    "baglam_farki": null,
+    "pattern": "\\bHatay\\b",
+    "aliases": [
+      "Hatay"
+    ]
+  },
+  {
+    "id": "aoo_sos_aa4a373a9e346a46",
+    "base_id": "aoo_sos_aa4a373a9e346a46",
+    "term": "İsmet İnönü",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İkinci Dünya Savaşı yıllarında Türkiye Cumhuriyeti'nin cumhurbaşkanı olan devlet adamıdır.\n💡 İpucu: 1938-1950 yılları arasında cumhurbaşkanlığı yapmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bİsmet İnönü\\b",
+    "aliases": [
+      "İsmet Paşa"
+    ]
+  },
+  {
+    "id": "aoo_sos_a008b489625e7328",
+    "base_id": "aoo_sos_a008b489625e7328",
+    "term": "Eskimo",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kuzey Kutbu çevresinde, çok soğuk iklim koşullarına uyum sağlayarak kürklü giysiler giyen ve buzdan evlerde yaşayan halktır.\n💡 İpucu: Yaşam biçimleri, bulundukları bölgenin iklim özelliklerini yansıtır.",
+    "baglam_farki": null,
+    "pattern": "\\bEskimo(?:lar)?\\b",
+    "aliases": [
+      "Eskimolar"
+    ]
+  },
+  {
+    "id": "aoo_sos_944be724c33c1a7d",
+    "base_id": "aoo_sos_944be724c33c1a7d",
+    "term": "İklim özellikleri",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yerin uzun yıllar boyunca gözlenen sıcaklık, yağış ve rüzgâr gibi hava koşullarının genel durumudur.\n💡 İpucu: İnsanların giyim, beslenme ve ev yapım biçimlerini doğrudan etkiler.",
+    "baglam_farki": null,
+    "pattern": "\\bİklim özellikleri\\b",
+    "aliases": [
+      "iklim"
+    ]
+  },
+  {
+    "id": "aoo_sos_3e790617dff6dbba",
+    "base_id": "aoo_sos_3e790617dff6dbba",
+    "term": "Arkeoloji",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Geçmiş uygarlıklara ait maddi kalıntıları (eşya, yapı, araç) inceleyen bilim dalıdır.\n💡 İpucu: Tarih öncesi dönemleri aydınlatan en önemli bilgi kaynağı kazılardır.",
+    "baglam_farki": null,
+    "pattern": "\\bArkeoloji\\b",
+    "aliases": [
+      "kazı bilimi"
+    ]
+  },
+  {
+    "id": "aoo_sos_15449e4a99dd52c5",
+    "base_id": "aoo_sos_15449e4a99dd52c5",
+    "term": "Nanoteknoloji",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Maddenin atom ve molekül düzeyinde kontrol edilerek yeni maddeler üretilmesini sağlayan teknolojidir.\n💡 İpucu: Çok küçük ölçekte çalışır; tıp, elektronik ve malzeme alanlarında kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bNanoteknoloji\\b",
+    "aliases": [
+      "nano teknoloji"
+    ]
+  },
+  {
+    "id": "aoo_sos_96929408ffa0f22f",
+    "base_id": "aoo_sos_96929408ffa0f22f",
+    "term": "Yetenek",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir işi öğrenmek ve başarmak için doğuştan getirilen ve geliştirilebilen güçtür.\n💡 İpucu: Meslek seçiminde kişinin yapabileceği işlerle eşleşmesi açısından önemlidir.",
+    "baglam_farki": null,
+    "pattern": "\\bYetenek\\b",
+    "aliases": [
+      "yetenekler"
+    ]
+  },
+  {
+    "id": "aoo_sos_b5b664f441a86e66",
+    "base_id": "aoo_sos_b5b664f441a86e66",
+    "term": "Özel hayatın gizliliği",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin özel yaşamına kimsenin izinsiz karışamaması, özel bilgilerinin ve görüntülerinin izinsiz kullanılamaması hakkıdır.\n💡 İpucu: Fotoğrafın izinsiz kullanılması bu hakkı ihlal eder.",
+    "baglam_farki": null,
+    "pattern": "\\bÖzel hayatın gizliliği\\b",
+    "aliases": [
+      "özel hayat"
+    ]
+  },
+  {
+    "id": "aoo_sos_165d7de461c09be0",
+    "base_id": "aoo_sos_165d7de461c09be0",
+    "term": "Yurtta barış, dünyada barış",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atatürk'ün, ülke içinde ve ülkeler arasında barışın korunmasını öngören dış politika ilkesidir.\n💡 İpucu: Türkiye'nin diğer devletlerin iç işlerine karışmaması bu ilkenin sonucudur.",
+    "baglam_farki": null,
+    "pattern": "\\bYurtta barış,? dünyada barış\\b",
+    "aliases": [
+      "yurtta sulh cihanda sulh"
+    ]
+  },
+  {
+    "id": "aoo_sos_c714f72a9a4a07df",
+    "base_id": "aoo_sos_c714f72a9a4a07df",
+    "term": "İtalya",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Siyasi birliğini geç tamamlayan, sanayisi için sömürge arayışına giren ve I. Dünya Savaşı'nda önce İttifak sonra İtilaf Devletleri tarafında yer alan Avrupa devletidir.\n💡 İpucu: Savaş sırasında taraf değiştiren devlet olarak bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bİtalya\\b",
+    "aliases": [
+      "İtalyanlar"
+    ]
+  },
+  {
+    "id": "aoo_sos_18811a18d9b19749",
+    "base_id": "aoo_sos_18811a18d9b19749",
+    "term": "Seferberlik",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Devletin, savaş veya olağanüstü durumlarda ülkenin tüm gücü ve kaynaklarını askeri amaçla seferber etmesidir.\n💡 İpucu: I. Dünya Savaşı başında Osmanlı Devleti de seferberlik ilan etmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]eferberlik\\b",
+    "aliases": [
+      "seferberlik ilanı"
+    ]
+  },
+  {
+    "id": "aoo_sos_84bf7a1f4a56ac5e",
+    "base_id": "aoo_sos_84bf7a1f4a56ac5e",
+    "term": "Kuvâ-yı Millîye",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Millî Mücadele'nin başında işgalcilere karşı düzenli ordu kurulmadan önce halkın oluşturduğu silahlı direniş birlikleridir.\n💡 İpucu: Düzenli ordunun kurulmasıyla görevlerini tamamlayarak orduya katılmışlardır.",
+    "baglam_farki": null,
+    "pattern": "\\bKuvâ-yı Millîye\\b",
+    "aliases": [
+      "Kuva-yı Milliye",
+      "milli kuvvetler"
+    ]
+  },
+  {
+    "id": "aoo_sos_bbf1a6a4b676da8f",
+    "base_id": "aoo_sos_bbf1a6a4b676da8f",
+    "term": "Direniş cemiyetleri",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Millî Mücadele'de işgallere karşı halkı örgütleyen ve direnişi yöneten cemiyetlerdir.\n💡 İpucu: İzmir'in işgali sonrası kurulan bu cemiyetler millî bilincin uyanmasında etkili olmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Dd]ireniş cemiyetleri\\b",
+    "aliases": [
+      "müdafaa-i hukuk cemiyetleri"
+    ]
+  },
+  {
+    "id": "aoo_sos_6bd836c23188c1c9",
+    "base_id": "aoo_sos_6bd836c23188c1c9",
+    "term": "İtilaf Devletleri",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "I. Dünya Savaşı'nda İngiltere, Fransa ve Rusya'nın öncülüğünü yaptığı devletler grubudur.\n💡 İpucu: Osmanlı Devleti'ni işgal eden ve Sevr Antlaşması'nı dayatan taraf bu devletlerdir.",
+    "baglam_farki": null,
+    "pattern": "\\bİtilaf [Dd]evletleri\\b",
+    "aliases": [
+      "itilaf devletleri"
+    ]
+  },
+  {
+    "id": "aoo_sos_3df2f72b8bdc85bb",
+    "base_id": "aoo_sos_3df2f72b8bdc85bb",
+    "term": "Takvîm-i Vekâyi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı Devleti'nin 1831'de II. Mahmut döneminde çıkarılan ilk resmî gazetesidir.\n💡 İpucu: 'Vekâyi' olaylar demektir; 'Takvîm-i Vekâyi' olayların takvimi anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bTakv[iî]m[- ]i Vek[aâ]yi\\b",
+    "aliases": [
+      "Takvim-i Vekayi"
+    ]
+  },
+  {
+    "id": "aoo_sos_3b9bcaf10ed51f7e",
+    "base_id": "aoo_sos_3b9bcaf10ed51f7e",
+    "term": "çiftbozan vergisi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı'da toprağını üst üste ekmeyen çiftçiden alınan ceza vergisidir.\n💡 İpucu: 'Çift bozan' = çiftini (toprağını) boş bırakan kişiden alınan vergi.",
+    "baglam_farki": null,
+    "pattern": "\\bçiftbozan\\b",
+    "aliases": [
+      "çift bozan vergisi"
+    ]
+  },
+  {
+    "id": "aoo_sos_41b290f2df676725",
+    "base_id": "aoo_sos_41b290f2df676725",
+    "term": "doğuştan sosyal rol",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin seçmeden, aile ve doğumla kazandığı toplumsal roldür (ör. kardeş, evlat).\n💡 İpucu: 'Doğuştan' kelimesi seçim değil, hazır gelme anlamı taşır.",
+    "baglam_farki": null,
+    "pattern": "\\bdoğuştan\\s+(elde ettiği\\s+)?sosyal rol\\w*\\b",
+    "aliases": [
+      "doğuştan gelen rol"
+    ]
+  },
+  {
+    "id": "aoo_sos_4bbcfa778af93154",
+    "base_id": "aoo_sos_4bbcfa778af93154",
+    "term": "matematik konum",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yerin enlem ve boylam dereceleriyle belirlenen konumudur.\n💡 İpucu: 'Matematik' = sayısal; enlem-boylam dereceleri akla gelmeli.",
+    "baglam_farki": null,
+    "pattern": "\\bmatematik\\s+konum\\w*\\b",
+    "aliases": [
+      "matematiksel konum"
+    ]
+  },
+  {
+    "id": "aoo_sos_6e674d9fb96745e1",
+    "base_id": "aoo_sos_6e674d9fb96745e1",
+    "term": "Ya İstiklal Ya Ölüm",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Millî Mücadele'nin başında Mustafa Kemal'in ortaya koyduğu, bağımsızlıktan vazgeçmeme kararlılığını ifade eden paroladır.\n💡 İpucu: Tam bağımsızlık ilkesinin simgesidir.",
+    "baglam_farki": null,
+    "pattern": "\\bYa\\s+istiklal\\s+ya\\s+ölüm\\b",
+    "aliases": [
+      "Ya istiklal ya ölüm parolası"
+    ]
+  },
+  {
+    "id": "aoo_sos_5b10d503e00d79c4",
+    "base_id": "aoo_sos_5b10d503e00d79c4",
+    "term": "Akılcılık",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dış politikada kararların duygulara değil, aklın ve bilimin ışığında verilmesidir.\n💡 İpucu: Atatürk'ün akıl ve bilim vurgusuyla ilişkilidir.",
+    "baglam_farki": null,
+    "pattern": "\\bAkılcılık\\b",
+    "aliases": [
+      "akıl ve bilim"
+    ]
+  },
+  {
+    "id": "aoo_sos_44c362f5fdbd8f0e",
+    "base_id": "aoo_sos_44c362f5fdbd8f0e",
+    "term": "Askerî Seferberlik",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Savaş tehlikesi karşısında ordunun ve ülke kaynaklarının savaşa hazır hâle getirilmesidir.\n💡 İpucu: II. Dünya Savaşı'nda Türkiye de seferberlik ilan etmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]skerî?\\s+[Ss]eferberlik\\b",
+    "aliases": [
+      "seferberlik ilanı"
+    ]
+  },
+  {
+    "id": "aoo_sos_0da4125c2bb5b373",
+    "base_id": "aoo_sos_0da4125c2bb5b373",
+    "term": "Çığ",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dağ yamaçlarında biriken kar kütlelerinin aşağı doğru kaymasıyla oluşan doğal afettir.\n💡 İpucu: Kışın dik yamaçlarda görülür.",
+    "baglam_farki": null,
+    "pattern": "\\bÇığ\\b",
+    "aliases": [
+      "kar kayması"
+    ]
+  },
+  {
+    "id": "aoo_sos_69110cefbfea018d",
+    "base_id": "aoo_sos_69110cefbfea018d",
+    "term": "Sel",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Aşırı yağış veya kar erimeleri nedeniyle suyun yatağından taşarak çevreyi kaplamasıdır.\n💡 İpucu: En çok ilkbaharda kar erimeleriyle görülür.",
+    "baglam_farki": null,
+    "pattern": "\\bSel\\b",
+    "aliases": [
+      "su baskını"
+    ]
+  },
+  {
+    "id": "aoo_sos_0711a5934112390b",
+    "base_id": "aoo_sos_0711a5934112390b",
+    "term": "Heyelan",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Toprak ve kaya kütlelerinin yer çekimi etkisiyle aşağı doğru kaymasıdır.\n💡 İpucu: Yamaçları bol ve yağışı çok yerlerde görülür.",
+    "baglam_farki": null,
+    "pattern": "\\bHeyelan\\b",
+    "aliases": [
+      "toprak kayması"
+    ]
+  },
+  {
+    "id": "aoo_sos_1bbbc4fee3d131c4",
+    "base_id": "aoo_sos_1bbbc4fee3d131c4",
+    "term": "Hortum",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Şiddetli hava olaylarında oluşan, huni biçiminde dönerek yere inen rüzgârdır.\n💡 İpucu: Genellikle ilkbahar aylarında görülür.",
+    "baglam_farki": null,
+    "pattern": "\\bHortum\\b",
+    "aliases": [
+      "tornado"
+    ]
+  },
+  {
+    "id": "aoo_sos_7865f44ab280a523",
+    "base_id": "aoo_sos_7865f44ab280a523",
+    "term": "Avcı ve Toplayıcı Yaşam",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanların tarım bilmeden avlanarak ve doğadan bitki toplayarak geçindiği yaşam biçimidir.\n💡 İpucu: Yerleşik hayatın öncesindeki dönemdir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]vcı\\s+ve\\s+[Tt]oplayıcı\\b",
+    "aliases": [
+      "avcı-toplayıcı"
+    ]
+  },
+  {
+    "id": "aoo_sos_287df6bffdc434d5",
+    "base_id": "aoo_sos_287df6bffdc434d5",
+    "term": "Hammurabi Kanunları",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Babil Kralı Hammurabi'nin hazırlattığı, yazılı ilk kanunlardan biri olan kanunlar bütünüdür.\n💡 İpucu: \"Kanca göz, dişe diş\" özdeyişiyle anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bHammurabi\\s+Kanunları\\b",
+    "aliases": [
+      "Hammurabi Kanunu"
+    ]
+  },
+  {
+    "id": "aoo_sos_66315a79d718b523",
+    "base_id": "aoo_sos_66315a79d718b523",
+    "term": "Asurlular",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mezopotamya'da ticaret ve savaşçılığıyla ünlü, çivi yazılı kanunları olan eski bir uygarlıktır.\n💡 İpucu: Anadolu ile Mezopotamya arasındaki ticaret yollarını kullanmışlardır.",
+    "baglam_farki": null,
+    "pattern": "\\bAsurlular\\b",
+    "aliases": [
+      "Asur"
+    ]
+  },
+  {
+    "id": "aoo_sos_b4e8f717f8b19ad4",
+    "base_id": "aoo_sos_b4e8f717f8b19ad4",
+    "term": "Babilliler",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mezopotamya'da Hammurabi döneminde en güçlü dönemini yaşayan, yazılı kanunlarıyla tanınan eski bir uygarlıktır.\n💡 İpucu: Babil Kulesi ve Asma Bahçeleri ile ünlüdür.",
+    "baglam_farki": null,
+    "pattern": "\\bBabilliler\\b",
+    "aliases": [
+      "Babil"
+    ]
+  },
+  {
+    "id": "aoo_sos_82e0af2429887a47",
+    "base_id": "aoo_sos_82e0af2429887a47",
+    "term": "İyonyalılar",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Batı Anadolu kıyısında yaşamış, denizcilik ve ticarette ilerlemiş, ilk filozofları yetiştirmiş eski bir uygarlıktır.\n💡 İpucu: Efes ve Milet şehirleri onlara aittir.",
+    "baglam_farki": null,
+    "pattern": "\\bİyonyalılar\\b",
+    "aliases": [
+      "İyonya"
+    ]
+  },
+  {
+    "id": "aoo_sos_9fc60f6d378b9654",
+    "base_id": "aoo_sos_9fc60f6d378b9654",
+    "term": "Çoğulculuk",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Demokraside farklı görüş ve düşüncelerin serbestçe ifade edilip temsil edilebilmesidir.\n💡 İpucu: Demokrasinin temel niteliklerinden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bÇoğulculuk\\b",
+    "aliases": [
+      "çoğulcu yapı"
+    ]
+  },
+  {
+    "id": "aoo_sos_c69e28f7e3751847",
+    "base_id": "aoo_sos_c69e28f7e3751847",
+    "term": "Bor",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Isıya dayanıklı cam, deterjan ve roket yakıtı yapımında kullanılan, Türkiye'nin rezervinde dünyada ilk sırada olduğu madendir.\n💡 İpucu: Türkiye'nin en zengin yer altı kaynaklarından biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bBor\\b",
+    "aliases": [
+      "bor elementi",
+      "bor mineralleri"
+    ]
+  },
+  {
+    "id": "aoo_sos_fcfa897d7c757d1d",
+    "base_id": "aoo_sos_fcfa897d7c757d1d",
+    "term": "Maden",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yer altından çıkarılan, sanayide hammadde olarak kullanılan mineral ve metallerdir.\n💡 İpucu: Bor, krom ve demir birer madendir.",
+    "baglam_farki": null,
+    "pattern": "\\bMaden\\b",
+    "aliases": [
+      "madenler",
+      "madencilik"
+    ]
+  },
+  {
+    "id": "aoo_sos_ab132f29d715e6c6",
+    "base_id": "aoo_sos_ab132f29d715e6c6",
+    "term": "İstiklal Yolu",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Millî Mücadele yıllarında cephane ve silahların İnebolu Limanı'ndan Ankara'ya taşındığı yolun adıdır. Bu yol, Türk halkının millî birlik ve beraberliğinin simgesi olarak kabul edilir.\n💡 İpucu: İnebolu–Ankara hattını hatırla; kadın, yaşlı ve çocukların katıldığı bu taşıma, halkın bağımsızlık mücadelesine verdiği desteği gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bİstiklal Yolu\\b",
+    "aliases": [
+      "İstiklâl Yolu"
+    ]
+  },
+  {
+    "id": "aoo_sos_1f3f5bab4f54905f",
+    "base_id": "aoo_sos_1f3f5bab4f54905f",
+    "term": "Beytülhikme",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Abbâsîler Dönemi'nde Bağdat'ta kurulan, dönemin en büyük bilim ve tercüme merkezidir. Yunanca, Farsça ve Sanskritçe eserler burada Arapçaya çevrilmiştir.\n💡 İpucu: Abbâsîler ve Bağdat geçince akla Beytülhikme gelmelidir; bilim ve çeviri faaliyetlerinin merkeziydi.",
+    "baglam_farki": null,
+    "pattern": "\\bBeytülhikme\\b",
+    "aliases": [
+      "Beyt-ül Hikme",
+      "Beytü'l-Hikme",
+      "Darü'l-Hikme"
+    ]
+  },
+  {
+    "id": "aoo_sos_ceb775921e653011",
+    "base_id": "aoo_sos_ceb775921e653011",
+    "term": "Küreselleşme",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ulaşım ve iletişim araçlarının gelişmesiyle dünyanın zaman ve mekân açısından küçülmesi, insanlar ve kültürler arası ilişkilerin dünya ölçeğinde yoğunlaşmasıdır.\n💡 İpucu: 'Dünya köy oldu' ifadesi ve kıtalar arası kolay iletişimden söz edilirse küreselleşme kastedilmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bKüreselleşme\\b",
+    "aliases": [
+      "küreselleşme",
+      "küreselleşme süreci"
+    ]
+  },
+  {
+    "id": "aoo_sos_66c85cd095aaa35a",
+    "base_id": "aoo_sos_66c85cd095aaa35a",
+    "term": "Krom",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Uçak, gemi ve otomobil sanayisinde kullanılan, sertlik ve paslanmazlık özelliğiyle değerli bir madendir. Türkiye'de Elazığ başta olmak üzere birçok ilde çıkarılır.\n💡 İpucu: Maden kaynaklı ekonomik faaliyet sorulduğunda krom gibi yer altı zenginlikleri akla gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\bKrom\\b",
+    "aliases": [
+      "krom madeni"
+    ]
+  },
+  {
+    "id": "aoo_sos_4da2dd8b6ac27793",
+    "base_id": "aoo_sos_4da2dd8b6ac27793",
+    "term": "Çanakkale Cephesi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "I. Dünya Savaşı'nda İngiltere ve Fransa'nın, Boğazlar üzerinden Karadeniz'e ulaşarak müttefiki Rusya'ya yardım etmek amacıyla Osmanlı Devleti'ne karşı açtığı cephe. Osmanlı'nın savaştaki en büyük başarılarını kazandığı cephedir.\n💡 İpucu: Soruda \"Boğazlar, Rusya'ya yardım\" ifadeleri geçiyorsa cevap Çanakkale Cephesi'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bÇanakkale Cephesi\\b|\\bÇanakkale(?!\\s+Şehitliği)\\b",
+    "aliases": [
+      "Çanakkale",
+      "Çanakkale Savaşları",
+      "Gelibolu Cephesi"
+    ]
+  },
+  {
+    "id": "aoo_sos_673cca9c7b3f8e0c",
+    "base_id": "aoo_sos_673cca9c7b3f8e0c",
+    "term": "Boğazlar",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Karadeniz ile Akdeniz'i birbirine bağlayan İstanbul ve Çanakkale Boğazları'nın ortak adı. Stratejik konumları nedeniyle tarih boyunca büyük devletlerin hedefi olmuştur.\n💡 İpucu: Soruda Boğazlar'ın açılması veya kontrol edilmesi isteniyorsa, bu Osmanlı'nın savunmasız bırakılmak istendiğini gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bBoğazlar\\b|\\bBoğaz\\b",
+    "aliases": [
+      "İstanbul ve Çanakkale Boğazları",
+      "Türk Boğazları"
+    ]
+  },
+  {
+    "id": "aoo_sos_9a88e4800b429547",
+    "base_id": "aoo_sos_9a88e4800b429547",
+    "term": "İstanbul'un İşgali",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İtilaf Devletleri'nin, Misakımillî'nin Osmanlı Mebusan Meclisi'nde kabul edilmesi üzerine 16 Mart 1920'de İstanbul'u resmen işgal etmesi. Bu işgal TBMM'nin açılmasını hızlandırmıştır.\n💡 İpucu: İstanbul'un işgaline sebep olarak daima Misakımillî'nin kabulü gösterilir.",
+    "baglam_farki": null,
+    "pattern": "\\bİstanbul['’]?un\\s+işgali\\b|\\b16\\s*Mart\\s*1920\\b",
+    "aliases": [
+      "İstanbul'un resmen işgali",
+      "16 Mart 1920 işgal"
+    ]
+  },
+  {
+    "id": "aoo_sos_5bd97b45bbbe8047",
+    "base_id": "aoo_sos_5bd97b45bbbe8047",
+    "term": "Lozan Barış Antlaşması",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kurtuluş Savaşı sonrasında 24 Temmuz 1923'te Türkiye ile İtilaf Devletleri arasında imzalanan ve yeni Türk devletinin bağımsızlığını dünya devletlerine kabul ettiren antlaşma.\n💡 İpucu: Lozan'da savaş tazminatı olarak Yunanistan, verdiği zarara karşılık Karaağaç kasabasını Türkiye'ye vermiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bLozan\\b|\\bLozan Barış Antlaşması\\b",
+    "aliases": [
+      "Lozan Antlaşması",
+      "Lozan Barış Antlaşması"
+    ]
+  },
+  {
+    "id": "aoo_sos_15c55745acd5a286",
+    "base_id": "aoo_sos_15c55745acd5a286",
+    "term": "Karaağaç",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Edirne yakınlarında, Yunanistan'ın savaş tazminatı olarak Türkiye'ye verdiği kasaba. Lozan Barış Antlaşması ile Türkiye'ye geçmiştir.\n💡 İpucu: Soruda Karaağaç geçiyorsa bu, Lozan'daki savaş tazminatı maddesiyle ilgilidir.",
+    "baglam_farki": null,
+    "pattern": "\\bKaraağaç\\b",
+    "aliases": [
+      "Karaağaç kasabası"
+    ]
+  },
+  {
+    "id": "aoo_sos_0a04e45b68ce30c7",
+    "base_id": "aoo_sos_0a04e45b68ce30c7",
+    "term": "Savaş Tazminatı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir savaşta yenilen devletin, verdiği zararların karşılığını kazanan tarara ödemesi veya toprak vermesi. Lozan'da Yunanistan, Karaağaç'ı vererek tazminat ödemiştir.\n💡 İpucu: Lozan'da Yunanistan'ın Karaağaç'ı vermesi savaş tazminatı kapsamındadır; dış borçlarla karıştırmayın.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]avaş\\s+[Tt]azminatı\\b",
+    "aliases": [
+      "savaş tazminatı",
+      "tazminat"
+    ]
+  },
+  {
+    "id": "aoo_sos_f76f618648525c04",
+    "base_id": "aoo_sos_f76f618648525c04",
+    "term": "Kurtuluş Savaşı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Milli Mücadele döneminde yazılmış ilk roman olan Ateşten Gömlek'in yazarı. Kadın hakları savunucusu olup Millî Mücadele'de aktif rol almıştır.\n💡 İpucu: \"Kurtuluş Savaşı üzerine yazılan ilk roman\" sorulduğunda cevap Halide Edip Adıvar'ın Ateşten Gömlek'idir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]urtuluş\\s+[Ss]avaşı\\b",
+    "aliases": [
+      "Milli Mücadele",
+      "İstiklal Harbi",
+      "Kurtuluş Savaşı"
+    ]
+  },
+  {
+    "id": "aoo_sos_e0ce812dcd3d81d4",
+    "base_id": "aoo_sos_e0ce812dcd3d81d4",
+    "term": "Ateşten Gömlek",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Halide Edip Adıvar'ın yazdığı, Kurtuluş Savaşı üzerine kaleme alınan ilk romandır. Millî Mücadele dönemindeki olayları ve kahramanlıkları anlatır.\n💡 İpucu: Kurtuluş Savaşı'nın anlatıldığı ilk roman sorulduğunda cevap Ateşten Gömlek'tir.",
+    "baglam_farki": null,
+    "pattern": "\\bAteşten\\s+Gömlek\\b",
+    "aliases": [
+      "Ateşten Gömlek romanı"
+    ]
+  },
+  {
+    "id": "aoo_sos_3706d4196f159508",
+    "base_id": "aoo_sos_3706d4196f159508",
+    "term": "Halide Edip Adıvar",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kurtuluş Savaşı'nda halkı konuşmalarıyla ateşleyen, Ateşten Gömlek ve Sinekli Bakkal gibi eserlerin yazarı olan edebiyatçı ve Millî Mücadele kahramanı.\n💡 İpucu: Ateşten Gömlek romanının yazarı sorulduğunda cevap Halide Edip Adıvar'dır.",
+    "baglam_farki": null,
+    "pattern": "\\bHalide Edip\\b|\\bHalide Edip Adıvar\\b",
+    "aliases": [
+      "Halide Edip"
+    ]
+  },
+  {
+    "id": "aoo_sos_9d0acdd98a52cc47",
+    "base_id": "aoo_sos_9d0acdd98a52cc47",
+    "term": "Tarık Buğra",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türk edebiyatının önemli romancılarından biri olup en tanınmış eseri Millî Mücadele'yi anlatan Osmancık romanıdır.\n💡 İpucu: Millî Mücadele konulu roman denince Tarık Buğra'nın Osmancık'ı akla gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\bTarık Buğra\\b",
+    "aliases": [
+      "Tarık Buğra"
+    ]
+  },
+  {
+    "id": "aoo_sos_ef5546516028ca61",
+    "base_id": "aoo_sos_ef5546516028ca61",
+    "term": "Samim Kocagöz",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Millî Mücadele dönemini anlatan İkinci Dünya Savaşı romanıyla tanınan Türk romancı.\n💡 İpucu: Samim Kocagöz'ün İkinci Dünya Savaşı adlı romanı Millî Mücadele'yi konu alır.",
+    "baglam_farki": null,
+    "pattern": "\\bSamim Kocagöz\\b",
+    "aliases": [
+      "Samim Kocagöz"
+    ]
+  },
+  {
+    "id": "aoo_sos_7323ae090483b8a3",
+    "base_id": "aoo_sos_7323ae090483b8a3",
+    "term": "Yahya Kemal Beyatlı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türk şiirinin büyük ustalarından biri olup tarih ve İstanbul sevgisini işlediği şiirleriyle tanınır.\n💡 İpucu: Yahya Kemal şiir değil roman türünde eser vermemiştir; roman sorularında tuzak seçenek olarak karşınıza çıkabilir.",
+    "baglam_farki": null,
+    "pattern": "\\bYahya Kemal\\b|\\bYahya Kemal Beyatlı\\b",
+    "aliases": [
+      "Yahya Kemal"
+    ]
+  },
+  {
+    "id": "aoo_sos_b1e236df4976e84d",
+    "base_id": "aoo_sos_b1e236df4976e84d",
+    "term": "Meclis Hükûmeti Sistemi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kuvvetler birliği ilkesine dayanan, yasama ve yürütme yetkisinin Mecliste toplandığı hükûmet sistemi. 1921 Anayasası döneminde uygulanmıştır.\n💡 İpucu: Meclis Hükûmeti'nden kabine sistemine geçiş 1923 Anayasası ile gerçekleşmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]eclis\\s+[Hh]ükûmeti\\b",
+    "aliases": [
+      "Meclis Hükûmeti Sistemi",
+      "Meclis Hükümeti sistemi"
+    ]
+  },
+  {
+    "id": "aoo_sos_d811509f83d1a557",
+    "base_id": "aoo_sos_d811509f83d1a557",
+    "term": "Erkan-ı Harbiye Vekâleti",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kurtuluş Savaşı yıllarında ordu komutasını üstlenen ve savaş sonrası kaldırılarak yerine Kurmay Başkanlığı kurulan kurum.\n💡 İpucu: Erkan-ı Harbiye Vekâleti'nin kaldırılması, ordunun siyasetten ayrılması yönünde atılan bir adımdır.",
+    "baglam_farki": null,
+    "pattern": "\\bErkan-ı Harbiye\\b|\\bErkan-ı\\s+Harbiye\\b",
+    "aliases": [
+      "Erkan-ı Harbiye Vekâleti",
+      "Genelkurmay Başkanlığı"
+    ]
+  },
+  {
+    "id": "aoo_sos_17b7f2218f42eee6",
+    "base_id": "aoo_sos_17b7f2218f42eee6",
+    "term": "Sertavul Geçidi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mersin'i Orta Anadolu'ya bağlayan, Toros Dağları üzerindeki önemli bir geçittir.\n💡 İpucu: Sertavul Geçidi üzerinden geçen yollar Mersin'i iç bölgelere bağlar.",
+    "baglam_farki": null,
+    "pattern": "\\bSertavul Geçidi\\b|\\bSertavul\\b",
+    "aliases": [
+      "Sertavul Geçidi"
+    ]
+  },
+  {
+    "id": "aoo_sos_fd293b12f85fcf23",
+    "base_id": "aoo_sos_fd293b12f85fcf23",
+    "term": "Mersin",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Akdeniz Bölgesi'nde, Adana'nın batısında ve Antalya'nın doğusunda yer alan, büyük limanı ve seralarıyla tanınan ildir.\n💡 İpucu: Sera tarımı ve liman kenti denince Akdeniz'de Mersin akla gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\bMersin\\b",
+    "aliases": [
+      "İçel"
+    ]
+  },
+  {
+    "id": "aoo_sos_51f1fe8d1e14c3fe",
+    "base_id": "aoo_sos_51f1fe8d1e14c3fe",
+    "term": "Kaşıkçı Elması",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Topkapı Sarayı'nda sergilenen, dünyanın en büyük elmaslarından biri olan tarihî nesnedir.\n💡 İpucu: Kaşıkçı Elması taşınabilir bir eser olduğu için tarihî nesne örneğidir; saray ise tarihî yer olarak sınıflandırılır.",
+    "baglam_farki": null,
+    "pattern": "\\bKaşıkçı\\s+[Ee]lması\\b",
+    "aliases": [
+      "Kaşıkçı Elması",
+      "Spoonmaker's Diamond"
+    ]
+  },
+  {
+    "id": "aoo_sos_3611437e1b2b2818",
+    "base_id": "aoo_sos_3611437e1b2b2818",
+    "term": "nüfus yoğunluğu",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yerdeki nüfusun o yerin yüz ölçümüne bölünmesiyle bulunan orandır.\n💡 İpucu: Kişi sayısını alan büyüklüğüne böl.",
+    "baglam_farki": null,
+    "pattern": "\\bnüfus\\s+yoğunluğu\\b",
+    "aliases": [
+      "nüfus yoğunluğunun",
+      "nüfus yoğunluğuna"
+    ]
+  },
+  {
+    "id": "aoo_sos_77a2c8efa0e49fc6",
+    "base_id": "aoo_sos_77a2c8efa0e49fc6",
+    "term": "tersane",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gemi yapılan ve onarılan tesislere denir.\n💡 İpucu: Denizcilikle ilgili bir yapı olduğunu düşün.",
+    "baglam_farki": null,
+    "pattern": "\\btersane\\b",
+    "aliases": [
+      "tersanesi",
+      "tersaneler",
+      "tersanede"
+    ]
+  },
+  {
+    "id": "aoo_sos_e6e6cfe1f03796f7",
+    "base_id": "aoo_sos_e6e6cfe1f03796f7",
+    "term": "II. Meşrutiyet",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1908'de ilan edilen, meclisin yeniden açıldığı ve anayasal düzenin güçlendiği dönemdir.\n💡 İpucu: I. Meşrutiyet'in ardından gelen ikinci anayasal dönemdir.",
+    "baglam_farki": null,
+    "pattern": "\\bII\\.\\s*Meşrutiyet\\b",
+    "aliases": [
+      "İkinci Meşrutiyet",
+      "2. Meşrutiyet"
+    ]
+  },
+  {
+    "id": "aoo_sos_c1e66bd07a2a59fc",
+    "base_id": "aoo_sos_c1e66bd07a2a59fc",
+    "term": "geri dönüşüm",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kullanılmış atıkların yeniden işlenerek ham madde veya ürüne dönüştürülmesidir.\n💡 İpucu: Çöpü ayrıştırıp tekrar kullanıma kazandır.",
+    "baglam_farki": null,
+    "pattern": "\\bgeri\\s+dönüşüm\\b",
+    "aliases": [
+      "geri dönüşümü",
+      "geri dönüşümün",
+      "geri dönüşüme"
+    ]
+  },
+  {
+    "id": "aoo_sos_41e193b762fcbc7a",
+    "base_id": "aoo_sos_41e193b762fcbc7a",
+    "term": "Stylus",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Eski Mısır ve Mezopotamya'da kil tabletlere veya yazı yüzeylerine yazı yazmak için kullanılan ucu sivri, çubuk biçiminde yazı aracıdır.\n💡 İpucu: Yazıyı oluşturan araçtır, yazı sistemi değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bStylus\\b",
+    "aliases": [
+      "stilus"
+    ]
+  },
+  {
+    "id": "aoo_sos_ed6973e2fada3222",
+    "base_id": "aoo_sos_ed6973e2fada3222",
+    "term": "Parşömen",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hayvan derisinin işlenmesiyle elde edilen, üzerine yazı yazılan dayanıklı bir malzemedir.\n💡 İpucu: Papirüsün yerine geçen deri tabakasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bParşömen\\b",
+    "aliases": [
+      "parsomen"
+    ]
+  },
+  {
+    "id": "aoo_sos_92ddcc873c975b03",
+    "base_id": "aoo_sos_92ddcc873c975b03",
+    "term": "Hayrat",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Karşılık beklenmeden, yalnızca Allah rızası için yapılan iyilik ve yardım işleridir; cami, köprü, çeşme gibi yapılar bu kapsamdadır.\n💡 İpucu: Vakıfların topluma kazandırdığı yapılar hayrat sayılır.",
+    "baglam_farki": null,
+    "pattern": "\\bHayrat\\b",
+    "aliases": [
+      "hayratlar"
+    ]
+  },
+  {
+    "id": "aoo_sos_3f283f63e8f36ca2",
+    "base_id": "aoo_sos_3f283f63e8f36ca2",
+    "term": "Şifahane",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı Devleti'nde hastaların tedavi edildiği, günümüz hastanesine karşılık gelen sağlık kurumudur.\n💡 İpucu: Vakıflar sayesinde yaptırılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bŞifahane\\b",
+    "aliases": [
+      "şifahaneler"
+    ]
+  },
+  {
+    "id": "aoo_sos_6f7a1d0be11d3149",
+    "base_id": "aoo_sos_6f7a1d0be11d3149",
+    "term": "Aşevi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı Devleti'nde yoksullara ve yolculara ücretsiz yemek dağıtan hayır kurumudur; imaret olarak da bilinir.\n💡 İpucu: Vakıf sistemiyle işletilirdi.",
+    "baglam_farki": null,
+    "pattern": "\\bAşevi\\b",
+    "aliases": [
+      "aş evi",
+      "imaret"
+    ]
+  },
+  {
+    "id": "aoo_sos_25ea4e1759b265db",
+    "base_id": "aoo_sos_25ea4e1759b265db",
+    "term": "Akdeniz İçin Birlik",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Akdeniz havzasındaki ülkeler arasında barış, güvenlik ve iş birliğini geliştirmek amacıyla 2008'de kurulan uluslararası teşkilattır.\n💡 İpucu: Merkezi İspanya'nın Barselona kentindedir.",
+    "baglam_farki": null,
+    "pattern": "\\bAkdeniz\\s+İçin\\s+Birlik\\b",
+    "aliases": [
+      "Akdeniz için Birlik Teşkilatı"
+    ]
+  },
+  {
+    "id": "aoo_sos_c87a996641d05c27",
+    "base_id": "aoo_sos_c87a996641d05c27",
+    "term": "Toplumsal Rol",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bireyin toplum içinde bulunduğu konuma (anne, doktor, öğrenci gibi) göre sergilemesi beklenen davranışlardır.\n💡 İpucu: Aynı kişi birden fazla role sahip olabilir ve roller değiştikçe sorumluluklar da değişir.",
+    "baglam_farki": null,
+    "pattern": "\\b(rol|rolleri|roller)\\b",
+    "aliases": [
+      "sosyal rol",
+      "toplumsal rol"
+    ]
+  },
+  {
+    "id": "aoo_sos_74bbfc8a7d09952a",
+    "base_id": "aoo_sos_74bbfc8a7d09952a",
+    "term": "Yer Şekilleri",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yeryüzünün dış görünüşünü oluşturan dağ, ova, plato, vadi gibi şekillerin tümüdür.\n💡 İpucu: Yerleşme yerlerinin seçiminde ve ekonomik faaliyet çeşitliliğinde etkili bir doğal faktördür.",
+    "baglam_farki": null,
+    "pattern": "\\bYer\\s+şekilleri\\b",
+    "aliases": [
+      "yer şekli",
+      "jeomorfoloji"
+    ]
+  },
+  {
+    "id": "aoo_sos_455df630794409b3",
+    "base_id": "aoo_sos_455df630794409b3",
+    "term": "Abbâsî Devleti",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Emevî Devleti'nin yıkılmasından sonra 750'de Ebu'l Abbas tarafından kurulan ve başkenti Bağdat olan İslam devletidir.\n💡 İpucu: Mevali politikasına son vererek İslamiyet'in yayılmasını hızlandırmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bAbbâsî(ler)?\\b",
+    "aliases": [
+      "Abbasiler",
+      "Abbasî Devleti",
+      "Abbasi Devleti"
+    ]
+  },
+  {
+    "id": "aoo_sos_8e202a7cbbd4c758",
+    "base_id": "aoo_sos_8e202a7cbbd4c758",
+    "term": "Emevî Devleti",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dört Halife Dönemi'nden sonra kurulup başkenti Şam olan, Arap milliyetçiliğine dayanan mevali politikası uygulayan İslam devletidir.\n💡 İpucu: 750'de Abbâsîler tarafından yıkılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bEmevî(ler)?\\b",
+    "aliases": [
+      "Emeviler",
+      "Emevi Devleti",
+      "Emevî Devleti"
+    ]
+  },
+  {
+    "id": "aoo_sos_9180bb76597e21a9",
+    "base_id": "aoo_sos_9180bb76597e21a9",
+    "term": "Arap Milliyetçiliği",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapların üstün bir millet olduğu düşüncesine dayanan, Emevîler döneminde devlet yönetiminde Arap olmayan Müslümanlara ayrımcılık yapılmasına yol açan anlayıştır.\n💡 İpucu: Mevali politikasının temelinde yatar.",
+    "baglam_farki": null,
+    "pattern": "\\bArap\\s+milliyetçiliğine\\b",
+    "aliases": [
+      "Arap milliyetçiliği"
+    ]
+  },
+  {
+    "id": "aoo_sos_ca87bd32fbfbf54c",
+    "base_id": "aoo_sos_ca87bd32fbfbf54c",
+    "term": "Türkistan",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Orta Asya'da, Türklerin tarih boyunca devlet kurup yaşadıkları geniş ve dağlarla çevrili kurak bölgedir.\n💡 İpucu: İlk Türk devletlerinin temel geçim kaynağı burada hayvancılıktı.",
+    "baglam_farki": null,
+    "pattern": "\\bTürkistan\\b",
+    "aliases": [
+      "Orta Asya Türkistanı"
+    ]
+  },
+  {
+    "id": "aoo_sos_a91b6662fee7658c",
+    "base_id": "aoo_sos_a91b6662fee7658c",
+    "term": "Kamuoyu",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Toplumu ilgilendiren bir konuda halkın benimsediği ortak düşünce ve kanaattir.\n💡 İpucu: Sadece bir kişinin değil, toplumun ortak görüşünü yansıtır.",
+    "baglam_farki": null,
+    "pattern": "\\bKamuoyu\\b",
+    "aliases": [
+      "kamoyu"
+    ]
+  },
+  {
+    "id": "aoo_sos_1f121dfdbb657a0e",
+    "base_id": "aoo_sos_1f121dfdbb657a0e",
+    "term": "Medya",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gazete, radyo, televizyon, dergi ve internet gibi haber ve bilgiyi topluma ulaştıran yazılı, görsel ve işitsel kitle iletişim araçlarının tümüdür.\n💡 İpucu: Kamuoyunun oluşmasında en etkili araçlardandır.",
+    "baglam_farki": null,
+    "pattern": "\\bMedya\\b",
+    "aliases": [
+      "kitle iletişim araçları"
+    ]
+  },
+  {
+    "id": "aoo_sos_966fd0d04d799f02",
+    "base_id": "aoo_sos_966fd0d04d799f02",
+    "term": "Siyasi Parti",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Belirli ortak görüş ve idealleri gerçekleştirmek için kurulan, yönetimde söz sahibi olmak amacıyla örgütlenmiş kuruluşlardır.\n💡 İpucu: Demokrasilerin vazgeçilmez unsurlarından biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bSiyasi\\s+parti\\b",
+    "aliases": [
+      "siyasi partiler",
+      "parti"
+    ]
+  },
+  {
+    "id": "aoo_sos_04401b91935b93b7",
+    "base_id": "aoo_sos_04401b91935b93b7",
+    "term": "Millî Egemenlik",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yönetim gücünün kaynağının millet olmasıdır; egemenlik bir kişiye veya zümreye değil, tüm ulusa aittir.\n💡 İpucu: TBMM'nin açılışı ve Cumhuriyet'in ilanı bu ilkeye dayanır.",
+    "baglam_farki": null,
+    "pattern": "\\bMillî\\s+Egemenlik\\b",
+    "aliases": [
+      "Milli Egemenlik",
+      "ulusal egemenlik"
+    ]
+  },
+  {
+    "id": "aoo_sos_22d62ff723cdcd40",
+    "base_id": "aoo_sos_22d62ff723cdcd40",
+    "term": "Hat Sanatı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazıyı ölçülü ve estetik biçimde yazma sanatıdır; İslam kültüründe Kur'an yazılarıyla gelişmiştir.\n💡 İpucu: Türkler İslamiyet'i kabul ettikten sonra hat ve tezhip sanatları gelişmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bHat\\s+ve\\s+tezhip\\b",
+    "aliases": [
+      "hat sanatı",
+      "hüsn-i hat"
+    ]
+  },
+  {
+    "id": "aoo_sos_24129feb35c81e12",
+    "base_id": "aoo_sos_24129feb35c81e12",
+    "term": "Türbe",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Büyük din ve devlet adamlarının anısını yaşatmak için mezarlarının üzerine yapılan anıt yapıdır.\n💡 İpucu: İslam mimarisinin etkisiyle Türklerde yaygınlaşmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bTürbe\\b",
+    "aliases": [
+      "türbeler"
+    ]
+  },
+  {
+    "id": "aoo_sos_167a272aaf5f026d",
+    "base_id": "aoo_sos_167a272aaf5f026d",
+    "term": "Tapınak",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbadet amacıyla kullanılan kutsal yapı.\n💡 İpucu: Sümerlerde tapınaklar aynı zamanda depo ve ekonomik merkez olarak da işlev görürdü.",
+    "baglam_farki": null,
+    "pattern": "\\btapınaklarında\\b|\\btapınak\\b",
+    "aliases": [
+      "tapınaklar",
+      "tapınaklarda"
+    ]
+  },
+  {
+    "id": "aoo_sos_0cc928757ed72531",
+    "base_id": "aoo_sos_0cc928757ed72531",
+    "term": "Dilekçe",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir isteği, şikâyeti veya başvuruyu resmî makama yazılı olarak bildirme belgesi.\n💡 İpucu: Dilekçe hakkı, vatandaşın yönetime katılma yollarından biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bdilekçe\\b",
+    "aliases": [
+      "dilekçeler",
+      "dilekçe verme"
+    ]
+  },
+  {
+    "id": "aoo_sos_6945213e7a9cc53f",
+    "base_id": "aoo_sos_6945213e7a9cc53f",
+    "term": "Özgürlük",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin başkalarına zarar vermeden istediği gibi davranabilmesi ve düşüncesini ifade edebilmesi.\n💡 İpucu: Özgürlük sınırsız değildir; başkalarının haklarıyla sınırlanır.",
+    "baglam_farki": null,
+    "pattern": "\\bözgürlüklerini\\b|\\bözgürlüğüne\\b",
+    "aliases": [
+      "özgürlük",
+      "özgürlükler"
+    ]
+  },
+  {
+    "id": "aoo_sos_ffe3762c52d4f5d4",
+    "base_id": "aoo_sos_ffe3762c52d4f5d4",
+    "term": "Tasarruf",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kaynakları israf etmeden, ihtiyaç kadar kullanıp geri kalanını biriktirme veya verimli kullanma.\n💡 İpucu: Su tasarrufu, musluğu gereksiz yere açık bırakmamak gibi küçük alışkanlıklarla başlar.",
+    "baglam_farki": null,
+    "pattern": "\\btasarruf\\b",
+    "aliases": [
+      "tasarrufu",
+      "tasarruflu"
+    ]
+  },
+  {
+    "id": "aoo_sos_32a4c8c0ef0abd50",
+    "base_id": "aoo_sos_32a4c8c0ef0abd50",
+    "term": "Yayla",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yüksek kesimlerde yaz aylarında hayvan otlatmak ve serinlemek için çıkılan geniş çayırlık alan.\n💡 İpucu: Yaylalar çiçek çeşitliliği sayesinde arıcılığa elverişlidir.",
+    "baglam_farki": null,
+    "pattern": "\\byaylalar\\b|\\byayla\\b",
+    "aliases": [
+      "yaylaları",
+      "yaylacılık"
+    ]
+  },
+  {
+    "id": "aoo_sos_83127fbfb55c3660",
+    "base_id": "aoo_sos_83127fbfb55c3660",
+    "term": "Arıcılık",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bal ve arı ürünleri elde etmek amacıyla arı yetiştirme faaliyeti.\n💡 İpucu: Bol çiçekli bitki örtüsü ve yaylalar arıcılığı destekler.",
+    "baglam_farki": null,
+    "pattern": "\\barıcılık\\b",
+    "aliases": [
+      "arıcılığı",
+      "arıcılığa"
+    ]
+  },
+  {
+    "id": "aoo_sos_96785a91228ab67e",
+    "base_id": "aoo_sos_96785a91228ab67e",
+    "term": "Seracılık",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cam veya plastik örtü altında, iklim koşullarından korunarak bitki yetiştirme faaliyeti.\n💡 İpucu: Seracılık genellikle ılıman ve güneşli bölgelerde yaygındır.",
+    "baglam_farki": null,
+    "pattern": "\\bseracılık\\b",
+    "aliases": [
+      "seracılığı",
+      "sera"
+    ]
+  },
+  {
+    "id": "aoo_sos_45c19a09cf94b434",
+    "base_id": "aoo_sos_45c19a09cf94b434",
+    "term": "Dijital okuryazarlık",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dijital araçları ve internet kaynaklarını güvenli, bilinçli ve verimli biçimde kullanabilme becerisi.\n💡 İpucu: Güçlü şifre kullanmak ve bilgiyi farklı kaynaklardan doğrulamak bu becerinin parçasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bdijital\\s+okuryazarlık\\b",
+    "aliases": [
+      "dijital okuryazar"
+    ]
+  },
+  {
+    "id": "aoo_sos_88009cd3df9f9c04",
+    "base_id": "aoo_sos_88009cd3df9f9c04",
+    "term": "İletişim",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Duygu, düşünce ve bilgilerin kaynak, alıcı, ileti, kanal ve geri bildirim ögeleriyle karşılıklı aktarılması süreci.\n💡 İpucu: Geri bildirim, iletişimin sağlıklı işleyip işlemediğini gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\biletişim\\b",
+    "aliases": [
+      "iletişimi",
+      "iletişimde"
+    ]
+  },
+  {
+    "id": "aoo_sos_30bf0bf6188b587b",
+    "base_id": "aoo_sos_30bf0bf6188b587b",
+    "term": "Kitle iletişim araçları",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gazete, dergi, kitap gibi yazılı; radyo, televizyon gibi görsel-işitsel araçlarla geniş kitlelere ulaşan iletişim araçları.\n💡 İpucu: Radyo yazılı değil, işitsel bir kitle iletişim aracıdır.",
+    "baglam_farki": null,
+    "pattern": "\\byazılı\\s+basın\\s+araçlarından\\b",
+    "aliases": [
+      "yazılı basın",
+      "kitle iletişim araçları"
+    ]
+  },
+  {
+    "id": "aoo_sos_d55e36541255304d",
+    "base_id": "aoo_sos_d55e36541255304d",
+    "term": "Donanma",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir devletin deniz kuvvetlerini oluşturan savaş gemileri ve deniz gücünün bütünü.\n💡 İpucu: Donanmaya sahip olmak, denizcilik faaliyetlerinin varlığına işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\bdonanmasına\\b|\\bdonanma\\b",
+    "aliases": [
+      "donanması",
+      "donanmayı"
+    ]
+  },
+  {
+    "id": "aoo_sos_c8592767eaf5a040",
+    "base_id": "aoo_sos_c8592767eaf5a040",
+    "term": "Evlâd-ı Fâtihân",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı'nın Rumeli'yi Türkleştirmek için Anadolu'dan göç ettirip yerleştirdiği Türk boylarına verilen ad.\n💡 İpucu: Bu uygulama, iskân politikasının bir örneğidir.",
+    "baglam_farki": null,
+    "pattern": "\\bEvl[âa]d-ı\\s+F[âa]tih[âa]n\\b",
+    "aliases": [
+      "Evlad-ı Fatihan"
+    ]
+  },
+  {
+    "id": "aoo_sos_b12ce9e3f5d5e834",
+    "base_id": "aoo_sos_b12ce9e3f5d5e834",
+    "term": "İskân politikası",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı'nın fethedilen bölgeleri Türkleştirmek ve güvenliği sağlamak için nüfus yerleştirme uygulaması.\n💡 İpucu: Göç ettirilen toplulukların yerleştirilmesi iskân politikasının temelidir.",
+    "baglam_farki": null,
+    "pattern": "\\bisk[âa]n\\s+politikası\\b",
+    "aliases": [
+      "iskân",
+      "iskan politikası"
+    ]
+  },
+  {
+    "id": "aoo_sos_31946415460acb0f",
+    "base_id": "aoo_sos_31946415460acb0f",
+    "term": "İnovasyon",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yeni bir fikrin, ürünün veya yöntemin geliştirilip insanların yararına sunulması sürecidir. Fikrin bulunması, seçilmesi, geliştirilmesi ve pazara sunulması gibi basamaklardan oluşur.\n💡 İpucu: Soruda 'fikirler arasından en uygununun seçilmesi' ifadesi, inovasyonun çözüm belirleme basamağına işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\bİnovasyon\\b",
+    "aliases": [
+      "inovasyon süreçleri"
+    ]
+  },
+  {
+    "id": "aoo_sos_5758946ee3f90dc7",
+    "base_id": "aoo_sos_5758946ee3f90dc7",
+    "term": "AR-GE",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Araştırma-geliştirme; yeni ürün, bilgi veya teknoloji üretmek için yapılan bilimsel ve sistematik çalışmalardır. İnovasyon sürecinde fikirlerin geliştirilmesine ve test edilmesine katkı sağlar.\n💡 İpucu: Kısaltması 'AR-GE', açılımı 'araştırma-geliştirme'dir; sorularda genellikle inovasyonla birlikte geçer.",
+    "baglam_farki": null,
+    "pattern": "\\bAR-?GE\\b",
+    "aliases": [
+      "Ar-Ge",
+      "araştırma-geliştirme"
+    ]
+  },
+  {
+    "id": "aoo_sos_25a8122cfc33dc3c",
+    "base_id": "aoo_sos_25a8122cfc33dc3c",
+    "term": "Mutlak Monarşi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yönetimin tüm yetkilerinin tek bir kişinin (kral, padişah vb.) elinde toplandığı, hiçbir kurum veya kişinin iktidarı kısıtlayamadığı yönetim biçimidir.\n💡 İpucu: Kanun-ı Esasi ile padişahın yetkileri sınırlandığı için Osmanlı'da mutlak monarşi sona ermiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bmutlak monarşi\\b",
+    "aliases": [
+      "mutlakiyet"
+    ]
+  },
+  {
+    "id": "aoo_sos_7decd44c03ed873d",
+    "base_id": "aoo_sos_7decd44c03ed873d",
+    "term": "Meşrutiyet",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hükümdarın başında bulunduğu, ancak yönetimin bir anayasayla ve seçilmiş bir meclisle sınırlandığı yönetim biçimidir.\n💡 İpucu: 'Meşru' kelimesi yasal, kurallara uygun demektir; meşrutiyette hükümdarın yanında halkı temsil eden bir meclis bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bmeşrutiyet(\\s+yönetimine)?\\b",
+    "aliases": [
+      "meşruti yönetim"
+    ]
+  },
+  {
+    "id": "aoo_sos_204887f9200f67eb",
+    "base_id": "aoo_sos_204887f9200f67eb",
+    "term": "Stratejik Konum",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ülkenin veya bölgenin, askerî, siyasi ve ekonomik açıdan diğer devletler için taşıdığı önem ve avantajdır.\n💡 İpucu: Boğazlar gibi geçiş noktalarına hâkim yerler stratejik öneme sahiptir; Almanya Osmanlı'nın bu gücünden yararlanmak istemiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bstratejik\\b",
+    "aliases": [
+      "coğrafi konumun stratejik önemi"
+    ]
+  },
+  {
+    "id": "aoo_sos_ce2380b75f58e875",
+    "base_id": "aoo_sos_ce2380b75f58e875",
+    "term": "Azınlık Okulları",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı Devleti'nde gayrimüslim toplulukların, kendi dillerinde ve kendi konsolosluklarının denetiminde eğitim verdiği okullardır.\n💡 İpucu: Bu okullar Osmanlı eğitim sisteminde ikiliğe ve kargaşaya neden olmuş, Tevhid-i Tedrisat Kanunu ile tüm okullar tek çatı altında toplanmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bazınlık okulları\\b",
+    "aliases": [
+      "millet okulları"
+    ]
+  },
+  {
+    "id": "aoo_sos_4df4cc58884875b9",
+    "base_id": "aoo_sos_4df4cc58884875b9",
+    "term": "İzmir İktisat Kongresi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1923'te yeni Türk devletinin ekonomik politikalarını belirlemek için toplanan, çiftçi, işçi, tüccar ve sanayicilerin temsil edildiği kongredir. Yerli üretimin ve ekonomik bağımsızlığın güçlendirilmesi amaçlanmıştır.\n💡 İpucu: 'İktisat' kelimesi ekonomi demektir; kongrede ham maddesi yurt içinde olan sanayi dallarının kurulması kararı alınmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bİzmir İktisat Kongresi\\b",
+    "aliases": [
+      "İzmir İktisat Kongresi (17 Şubat - 4 Mart 1923)"
+    ]
+  },
+  {
+    "id": "aoo_sos_5132f418756537bb",
+    "base_id": "aoo_sos_5132f418756537bb",
+    "term": "Cumhuriyet Halk Fırkası",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mustafa Kemal Atatürk tarafından 1923'te kurulan, Türkiye Cumhuriyeti'nin ilk siyasi partisidir. Cumhuriyet'in ilanı ve inkılapların gerçekleştirilmesinde öncü rol oynamıştır.\n💡 İpucu: 'Fırka' kelimesi eski Türkçede parti demektir; 1935'te partinin adı Cumhuriyet Halk Partisi olmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bCumhuriyet Halk Fırkası\\b",
+    "aliases": [
+      "CHF",
+      "CHP"
+    ]
+  },
+  {
+    "id": "aoo_sos_f228b2e9270e0bba",
+    "base_id": "aoo_sos_f228b2e9270e0bba",
+    "term": "Çok Partili Hayat",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ülkede birden fazla siyasi partinin bulunması ve iktidarı seçim yoluyla değiştirebilmesidir. Demokrasinin tam anlamıyla işlemesi için gereklidir.\n💡 İpucu: Atatürk, Mecliste tek parti kalmasını demokrasiye yeterli görmemiş, birden fazla partinin varlığını istemiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bmuhalefet partisi\\b",
+    "aliases": [
+      "çok partili yaşam",
+      "çok partili hayata geçiş"
+    ]
+  },
+  {
+    "id": "aoo_sos_cfacbfa2d04fd0a6",
+    "base_id": "aoo_sos_cfacbfa2d04fd0a6",
+    "term": "Karaborsacılık",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kıtlık dönemlerinde temel gereçleri stoklayıp yasal fiyatın çok üzerinde satarak haksız kazanç elde etmektir.\n💡 İpucu: II. Dünya Savaşı'nda üretim düşünce karaborsacılık artmış, bunu önlemek için Millî Korunma Kanunu çıkarılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bkaraborsacılık(\\s+olayları(nın)?)?\\b",
+    "aliases": [
+      "karaborsa",
+      "stokçuluk"
+    ]
+  },
+  {
+    "id": "aoo_sos_01e68f394023123f",
+    "base_id": "aoo_sos_01e68f394023123f",
+    "term": "Tarihî Eser",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Geçmiş dönemlerden günümüze kalan, insan eliyle yapılmış taşınmaz varlıklardır; cami, köprü, saray, manastır gibi yapılardır. Topkapı Sarayı ve Sümela Manastırı tarihî eser örnekleridir.\n💡 İpucu: İstiklal Madalyası taşınır bir hatıra, Efes Antik Kenti ise tarihî varlık (sit alanı) sayılır; ikisi de klasik anlamda tarihî eser değildir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]arihî?\\s+[Ee]ser\\b",
+    "aliases": [
+      "tarihi eser",
+      "tarihî eser"
+    ]
+  },
+  {
+    "id": "aoo_sos_3dc92fa05bb546f5",
+    "base_id": "aoo_sos_3dc92fa05bb546f5",
+    "term": "Milat",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Miladi takvimde başlangıç noktası olarak kabul edilen Hz. İsa'nın doğduğu gündür. Bu tarihten öncekiler milattan önce (MÖ), sonrakiler milattan sonra (MS) olarak yazılır.\n💡 İpucu: MÖ tarihlerde sayı büyüdükçe günümüzden uzaklaşılır; bu yüzden MÖ 3200, MÖ 800'den daha eskidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]ilat\\b",
+    "aliases": [
+      "milat"
+    ]
+  },
+  {
+    "id": "aoo_sos_7ef64b45d6092c5d",
+    "base_id": "aoo_sos_7ef64b45d6092c5d",
+    "term": "Milattan Önce",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. İsa'nın doğumundan önceki dönemleri ifade eden tarih gösterimidir. Tarih şeridinde MÖ tarihleri sayı büyüdükçe günümüzden daha uzak geçmişe gider.\n💡 İpucu: MÖ 3200 ile MS 2000 karşılaştırılırsa en uzak tarih MÖ 3200'dür; çünkü MÖ'de büyük sayı daha eski demektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]ilattan\\s+[Öö]nce\\b|\\bMÖ\\b",
+    "aliases": [
+      "milattan önce",
+      "MÖ"
+    ]
+  },
+  {
+    "id": "aoo_sos_df9ecedbcb200961",
+    "base_id": "aoo_sos_df9ecedbcb200961",
+    "term": "Milattan Sonra",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. İsa'nın doğumundan sonraki dönemleri ifade eden tarih gösterimidir. MS tarihlerde sayı büyüdükçe günümüze yaklaşılır.\n💡 İpucu: MS 1071 (Malazgirt) gibi tarihler, sayısı büyüdükçe yakınlaşır; en uzak tarih sorularında MS tarihler MÖ'den her zaman daha yakındır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]ilattan\\s+[Ss]onra\\b|\\bMS\\b",
+    "aliases": [
+      "milattan sonra",
+      "MS"
+    ]
+  },
+  {
+    "id": "aoo_sos_aa2f5f7b2b4ba570",
+    "base_id": "aoo_sos_aa2f5f7b2b4ba570",
+    "term": "Basınçlı Sulama",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Suyun borular içindeki basınç yardımıyla bitkiye verildiği modern sulama yöntemidir; damla ve yağmurlama sulama bu sistemin örnekleridir. Su tasarrufu sağlar, toprak kaybını (erozyonu) önler ve ürün kalitesini artırır.\n💡 İpucu: Basınçlı sulama, su ve toprak gibi doğal kaynakların verimli kullanılmasına katkı sağlayan bir tarım tekniğidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]asınçlı\\s+[Ss]ulama\\b",
+    "aliases": [
+      "basınçlı sulama",
+      "damla sulama",
+      "yağmurlama sulama"
+    ]
+  },
+  {
+    "id": "aoo_sos_8fdcb6e792ace98f",
+    "base_id": "aoo_sos_8fdcb6e792ace98f",
+    "term": "İletişim Teknolojileri",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanların bilgi alışverişini kolaylaştıran telefon, internet, bilgisayar gibi araç ve sistemlerdir. Doğru kullanıldığında iletişimi hızlandırır, kontrolsüz kullanıldığında ise sosyal ve sağlık sorunlarına yol açabilir.\n💡 İpucu: Teknolojinin aşırı kullanımının yüz yüze iletişimi azaltması, yanlış kullanımın olumsuz etkilerine örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[İi]leti[şs]im\\s+[Tt]eknolojileri\\b",
+    "aliases": [
+      "iletişim teknolojileri"
+    ]
+  },
+  {
+    "id": "aoo_sos_da1a624797aa79b1",
+    "base_id": "aoo_sos_da1a624797aa79b1",
+    "term": "Ben Dili",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Düşünce ve hislerimizi karşıdaki kişiyi suçlamadan, birinci tekil şahıs (ben) ifadeleriyle anlattığımız iletişim biçimidir. \"Sen böyle yapıyorsun\" yerine \"Ben böyle hissediyorum\" denir.\n💡 İpucu: Ben dili cümleleri \"endişeleniyorum, üzülüyorum\" gibi ben ile başlayan duygu ifadeleri içerir; sen dili ise suçlayıcıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]en\\s+[Dd]ili\\b",
+    "aliases": [
+      "ben dili"
+    ]
+  },
+  {
+    "id": "aoo_sos_f7fd264a7937cf1f",
+    "base_id": "aoo_sos_f7fd264a7937cf1f",
+    "term": "Maltepe Savaşı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı Devleti ile Bizans arasında 1329'da yapılan ve Osmanlı'nın Bizans karşısında üstünlük sağladığı savaştır.\n💡 İpucu: Orhan Bey Dönemi'nde Bizans'a karşı kazanılan bu savaş, Osmanlı'nın Anadolu ve Balkanlar'daki ilerleyişini kolaylaştırdı.",
+    "baglam_farki": null,
+    "pattern": "\\bMaltepe\\s+Savaşı\\b",
+    "aliases": [
+      "Maltepe Muharebesi"
+    ]
+  },
+  {
+    "id": "aoo_sos_ab5fc132bcefdce1",
+    "base_id": "aoo_sos_ab5fc132bcefdce1",
+    "term": "veresiye defteri",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bakkal gibi esnafın, müşterilerinin borçlarını kaydettiği defterdir.\n💡 İpucu: Osmanlı'da 'zimem defteri' denilen bu defterler, borç ödeme geleneğinin simgesiydi.",
+    "baglam_farki": null,
+    "pattern": "\\bveresiye\\s+defteri\\b",
+    "aliases": [
+      "Zimem defteri",
+      "zimem defteri"
+    ]
+  },
+  {
+    "id": "aoo_sos_1a9d114ea80cef6b",
+    "base_id": "aoo_sos_1a9d114ea80cef6b",
+    "term": "başlangıç meridyeni",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "0 derece kabul edilen ve Londra'daki Greenwich Gözlemevi'nden geçen meridyendir.\n💡 İpucu: Doğu ve batı yarım küreler bu meridyene göre ayrılır.",
+    "baglam_farki": null,
+    "pattern": "\\bbaşlangıç\\s+meridyeni\\b",
+    "aliases": [
+      "Greenwich meridyeni"
+    ]
+  },
+  {
+    "id": "aoo_sos_230e7a0ecfff39f2",
+    "base_id": "aoo_sos_230e7a0ecfff39f2",
+    "term": "dağınık yerleşme",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Evlerin birbirinden uzak ve seyrek kurulduğu kırsal yerleşme biçimidir.\n💡 İpucu: Engebeli arazi, bol yağış ve parçalı tarım alanları dağınık yerleşmeyi doğurur.",
+    "baglam_farki": null,
+    "pattern": "\\bdağınık\\s+yerleşme\\b",
+    "aliases": [
+      "dağınık kırsal yerleşme"
+    ]
+  },
+  {
+    "id": "aoo_sos_2ee634822d62c60b",
+    "base_id": "aoo_sos_2ee634822d62c60b",
+    "term": "egemenlik",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir devletin kendi toprakları üzerinde bağımsız olarak yönetme yetkisidir.\n💡 İpucu: Demokraside egemenlik kayıtsız şartsız millete aittir.",
+    "baglam_farki": null,
+    "pattern": "\\begemenlik\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_sos_e5c319b9f6e354a4",
+    "base_id": "aoo_sos_e5c319b9f6e354a4",
+    "term": "saltanat",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir hanedanın tek kişi eliyle ülkeyi yönetmesine dayanan yönetim biçimidir.\n💡 İpucu: Saltanatın kaldırılması, cumhuriyete geçişin önemli adımlarından biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bsaltanat(ın|ı)?\\b",
+    "aliases": [
+      "saltanatın"
+    ]
+  },
+  {
+    "id": "aoo_sos_455576e5a59b3113",
+    "base_id": "aoo_sos_455576e5a59b3113",
+    "term": "Medeni Kanun",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1926'da kabul edilen ve aile, miras, mülkiyet gibi konularda hukuki düzenlemeler getiren kanundur.\n💡 İpucu: Medeni Kanun, kadın-erkek eşitliği ve laik hukuk düzeni açısından önemli bir yeniliktir.",
+    "baglam_farki": null,
+    "pattern": "\\bMedeni\\s+Kanun\\b",
+    "aliases": [
+      "Türk Medeni Kanunu"
+    ]
+  },
+  {
+    "id": "aoo_sos_2d01323c39b1917d",
+    "base_id": "aoo_sos_2d01323c39b1917d",
+    "term": "Büyük Selçuklu Devleti",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Oğuz Türklerinin 1040'ta Tuğrul Bey tarafından kurduğu, İran, Irak, Anadolu ve Orta Asya'da hüküm süren büyük Türk devletidir. Anadolu'nun Türklere açılmasında öncü rol oynamıştır.\n💡 İpucu: Malazgirt Savaşı'nı bu devlet yapmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bBüyük Selçuklu( Devleti)?\\b",
+    "aliases": [
+      "Büyük Selçuklu",
+      "Selçuklu Devleti"
+    ]
+  },
+  {
+    "id": "aoo_sos_691f6e5c4b28bf7b",
+    "base_id": "aoo_sos_691f6e5c4b28bf7b",
+    "term": "Doğu Roma İmparatorluğu",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Roma İmparatorluğu'nun 395'te ikiye ayrılmasıyla doğuda ortaya çıkan, merkezi İstanbul olan devlettir. Türklerin Anadolu'ya yerleşmesiyle uzun süre mücadele etmiştir.\n💡 İpucu: Malazgirt Savaşı'nda Türklerin karşısındaki devlettir.",
+    "baglam_farki": null,
+    "pattern": "\\bDoğu Roma( İmparatorluğu)?\\b",
+    "aliases": [
+      "Bizans",
+      "Doğu Roma"
+    ]
+  },
+  {
+    "id": "aoo_sos_bcd6408e481a01c8",
+    "base_id": "aoo_sos_bcd6408e481a01c8",
+    "term": "Küfe",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Ömer Dönemi'nde Irak'ta kurulan ilk İslam şehirlerinden biridir. Hz. Ali'nin merkez yaptığı için İslam tarihinde önemli bir yeri vardır.\n💡 İpucu: İslam devletinin doğuda kurulan yeni şehirlerinden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bKüfe\\b",
+    "aliases": [
+      "Kufe"
+    ]
+  },
+  {
+    "id": "aoo_sos_b6a3df8ad16ab20e",
+    "base_id": "aoo_sos_b6a3df8ad16ab20e",
+    "term": "Basra",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Ömer Dönemi'nde Irak'ta kurulan, İslam dünyasının önemli liman ve bilim şehirlerinden biridir. Fıkıh ve hadis alimleri burada yetişmiştir.\n💡 İpucu: İslam devletinin doğuda kurulan yeni şehirlerinden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bBasra\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_sos_95192806cacc25f5",
+    "base_id": "aoo_sos_95192806cacc25f5",
+    "term": "Fustat",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Ömer Dönemi'nde Mısır'da kurulan şehirdir; bugünkü Kahire'nin temelini oluşturur. Mısır'ın fethinden sonra İslam yönetim merkezi olmuştur.\n💡 İpucu: Mısır'da kurulan ilk İslam şehridir.",
+    "baglam_farki": null,
+    "pattern": "\\bFustat\\b",
+    "aliases": [
+      "Fustat (Kahire)"
+    ]
+  },
+  {
+    "id": "aoo_sos_378af1ddd12d31a8",
+    "base_id": "aoo_sos_378af1ddd12d31a8",
+    "term": "Divan Teşkilatı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Devlet işlerinin düzenli yürütülmesi için kurulan, yazışma ve kayıt işlerinden sorumlu örgüttür. Hz. Ömer Dönemi'nde İslam devletinde kurulmuştur.\n💡 İpucu: Devletin kurumsallaşmasının göstergesidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Dd]ivan( teşkilatı)?\\b",
+    "aliases": [
+      "divan",
+      "Divan Teşkilatı"
+    ]
+  },
+  {
+    "id": "aoo_sos_16a0bf59b272390b",
+    "base_id": "aoo_sos_16a0bf59b272390b",
+    "term": "Sivil Toplum Kuruluşu",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Devletin dışında, insanların ortak çıkarlarını korumak ve topluma hizmet etmek için gönüllü olarak kurdukları örgütlerdir. Vakıflar, dernekler, sendikalar ve meslek odaları bunlara örnektir.\n💡 İpucu: Kâr amacı gütmezler, toplumsal fayda için çalışırlar.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]ivil [Tt]oplum [Kk]uruluşu\\b",
+    "aliases": [
+      "STK",
+      "sivil toplum kuruluşları",
+      "sivil toplum örgütü"
+    ]
+  },
+  {
+    "id": "aoo_sos_f6e1287c106c3813",
+    "base_id": "aoo_sos_f6e1287c106c3813",
+    "term": "Hidroelektrik Enerji",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Barajlarda biriktirilen suyun yüksekten düşerken oluşturduğu güçle üretilen elektrik enerjisidir. Türkiye'de en çok barajlardan elde edilen yenilenebilir enerji türüdür.\n💡 İpucu: Su kaynaklarına dayalı ekonomik faaliyetin ürünüdür.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]idroelektrik( enerji)?\\b",
+    "aliases": [
+      "hidroelektrik enerji",
+      "hidroelektrik enerji üretimi"
+    ]
+  },
+  {
+    "id": "aoo_sos_4181d264c82b0bf3",
+    "base_id": "aoo_sos_4181d264c82b0bf3",
+    "term": "Yusufeli Barajı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Artvin'de Çoruh Nehri üzerinde kurulmuş, Türkiye'nin en yüksek barajıdır. Hidroelektrik enerji üretimi amacıyla yapılmıştır.\n💡 İpucu: Çoruh Nehri üzerinde yer alır.",
+    "baglam_farki": null,
+    "pattern": "\\bYusufeli Barajı\\b",
+    "aliases": [
+      "Yusufeli Barajı ve Hidroelektrik Santrali"
+    ]
+  },
+  {
+    "id": "aoo_sos_f875276b290e124e",
+    "base_id": "aoo_sos_f875276b290e124e",
+    "term": "Çoruh Nehri",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğu Karadeniz'de doğup Türkiye'den Gürcistan'a akarak Karadeniz'e dökülen nehirdir. Üzerinde Yusufeli Barajı bulunur.\n💡 İpucu: Türkiye'nin hızlı akan akarsularından biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bÇoruh( Nehri)?\\b",
+    "aliases": [
+      "Çoruh"
+    ]
+  },
+  {
+    "id": "aoo_sos_0f25b1ae55bf9aa7",
+    "base_id": "aoo_sos_0f25b1ae55bf9aa7",
+    "term": "Besicilik",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hayvanları kesim veya süt amaçlı besleyerek geçim sağlayan ekonomik faaliyettir. Hayvancılık sektörünün bir koludur.\n💡 İpucu: Tarım ve hayvancılığa dayalı mesleklerdendir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]esicilik\\b",
+    "aliases": [
+      "besi hayvancılığı"
+    ]
+  },
+  {
+    "id": "aoo_sos_ea8eec65e92898f5",
+    "base_id": "aoo_sos_ea8eec65e92898f5",
+    "term": "Tanzimat Fermanı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1839'da Osmanlı Devleti'nde ilan edilen, vatandaşların can, mal ve namus güvenliğini devlet güvencesine alan fermandır. Yönetimde hukuk üstünlüğünü öngörerek Osmanlı'nın yenileşme sürecini başlatmıştır.\n💡 İpucu: Fransız İhtilali'nden etkilenilerek ilan edilmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bTanzimat( Fermanı)?\\b",
+    "aliases": [
+      "Tanzimat Fermanı (1839)",
+      "Gülhane Hatt-ı Hümayunu"
+    ]
+  },
+  {
+    "id": "aoo_sos_4567ea1d608eb616",
+    "base_id": "aoo_sos_4567ea1d608eb616",
+    "term": "Islahat Fermanı",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1856'da Osmanlı Devleti'nde ilan edilen, gayrimüslimlere de Müslümanlarla eşit haklar tanıyan fermandır. Tanzimat Fermanı'nın devamı niteliğindedir.\n💡 İpucu: Fransız İhtilali'nin etkisiyle gelen eşitlik anlayışını yansıtır.",
+    "baglam_farki": null,
+    "pattern": "\\bIslahat( Fermanı)?\\b",
+    "aliases": [
+      "Islahat Fermanı (1856)"
+    ]
+  },
+  {
+    "id": "aoo_sos_7d0172df88349e9f",
+    "base_id": "aoo_sos_7d0172df88349e9f",
+    "term": "Müdafaa-i Hukuk Cemiyetleri",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Millî Mücadele'de Türklerin yaşadığı bölgeleri işgallere karşı savunmak ve halkı direnişe çağırmak için kurulan cemiyetlerdir. Kuvayımilliye birliklerinin örgütlenmesinde öncülük etmişlerdir.\n💡 İpucu: Bölgesel direniş gücü olan Kuvayımilliye'yi bunlar oluşturmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bMüdafaa-?i Hukuk( Cemiyetleri| Cemiyeti)?\\b",
+    "aliases": [
+      "Müdafaa-i Hukuk Cemiyeti",
+      "Reddi İlhak"
+    ]
+  },
+  {
+    "id": "aoo_sos_e2076ea74a76c731",
+    "base_id": "aoo_sos_e2076ea74a76c731",
+    "term": "I. İnönü Zaferi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "6-10 Ocak 1921'de TBMM düzenli ordusunun Yunan ordusuna karşı kazandığı ilk büyük zaferdir. Londra Konferansı'na davet edilme ve Sovyetler Birliği ile antlaşma yapma yolunu açmıştır.\n💡 İpucu: Bu zafer TBMM'nin uluslararası itibarını artırmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bI\\.? İnönü( Zaferi| Muharebesi)?\\b|\\bBirinci İnönü( Zaferi| Muharebesi)?\\b",
+    "aliases": [
+      "I. İnönü Savaşı",
+      "Birinci İnönü Muharebesi",
+      "1. İnönü Savaşı"
+    ]
+  },
+  {
+    "id": "aoo_sos_258bd08468f9f191",
+    "base_id": "aoo_sos_258bd08468f9f191",
+    "term": "Ankara Antlaşması",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "20 Ekim 1921'de TBMM Hükûmeti ile Fransa arasında imzalanan antlaşmadır. Fransa, Hatay dışındaki güney sınırını büyük ölçüde Türkiye lehine çizmiştir.\n💡 İpucu: Sakarya Meydan Muharebesi'nden sonra imzalanmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bAnkara Antlaşması\\b",
+    "aliases": [
+      "Fransa ile Ankara Antlaşması (1921)",
+      "Ankara Antlaşması (1921)"
+    ]
+  },
+  {
+    "id": "aoo_sos_5e8eaae4d1c39fb8",
+    "base_id": "aoo_sos_5e8eaae4d1c39fb8",
+    "term": "Teşkilat-ı Esasiye Kanunu",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "20 Ocak 1921'de kabul edilen, Türkiye'nin ilk anayasasıdır. Ulusal egemenliğin kayıtsız şartsız TBMM'ye ait olduğunu ilan etmiştir.\n💡 İpucu: Millî Mücadele döneminde kabul edilmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bTeşkilat-?ı ?Esasiye? Kanunu\\b",
+    "aliases": [
+      "Teşkilat-ı Esasiye Kanunu (1921)",
+      "1921 Anayasası"
+    ]
+  },
+  {
+    "id": "aoo_sos_b99427c51780952e",
+    "base_id": "aoo_sos_b99427c51780952e",
+    "term": "Tekâlif-i Millîye Emirleri",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ağustos 1921'de ordunun ve Millî Mücadele'nin ihtiyaçlarını karşılamak için halktan mal ve hizmet toplanmasını öngören emirlerdir. Sakarya Meydan Muharebesi öncesinde yayımlanmıştır.\n💡 İpucu: Ordunun iaşe ve silah ihtiyacı bu emirlerle karşılanmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bTekâlif-?i Millîye( Emirleri)?\\b",
+    "aliases": [
+      "Tekalif-i Milliye Emirleri",
+      "Tekâlif-i Millîye"
+    ]
+  },
+  {
+    "id": "aoo_sos_955b35f21211c890",
+    "base_id": "aoo_sos_955b35f21211c890",
+    "term": "Türkiye Selçuklu Devleti",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1075'te Kutalmışoğlu Süleyman Şah tarafından İznik'te kurulan ve Anadolu'yu Türk yurdu hâline getiren ilk büyük Türk devletidir. 1243 Kösedağ Savaşı'nda Moğollara yenilince zayıflayıp dağılmaya başlamıştır.\n💡 İpucu: Anadolu'da kurulmuş, Kösedağ'da Moğollara yenilen devlet sorulduğunda akla gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]ü(r|)kiye(\\s+[Ss]el(ç|c)uklu(\\s+[Dd]evleti)?|\\s+[Ss]el(ç|c)uklular)\\b",
+    "aliases": [
+      "Anadolu Selçuklu Devleti",
+      "Türkkiye Selçukluları",
+      "Anadolu Selçukluları",
+      "Selçuklu Devleti"
+    ]
+  },
+  {
+    "id": "aoo_sos_48410cbf9d88686b",
+    "base_id": "aoo_sos_48410cbf9d88686b",
+    "term": "Orhan Gazi",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı Devleti'nin ikinci padişahıdır (1326-1362). Bursa'yı başkent yapmış, ilk düzenli ordu olan yaya ve müsellemi kurmuş, ilk medreseyi ve divan teşkilatını oluşturmuştur.\n💡 İpucu: 'İlk'lerle başlayan Osmanlı kurumları sorulduğunda Orhan Gazi Dönemi akla gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Oo]rhan\\s+[Gg]azi\\b",
+    "aliases": [
+      "Orhan Bey",
+      "Orhan Gazi Dönemi"
+    ]
+  },
+  {
+    "id": "aoo_sos_3dd59f3f34252b20",
+    "base_id": "aoo_sos_3dd59f3f34252b20",
+    "term": "Matbaa",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kitap, gazete ve benzeri yazıların makineyle hızlı ve çok sayıda basıldığı yerdir. Gutenberg'in hareketli harflerle baskı tekniğini geliştirmesiyle bilgi ve fikirlerin yayılması hızlanmıştır.\n💡 İpucu: Bilginin çoğalması ve kültürel değişim sorulduğunda matbaanın icadı örnek gösterilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]atbaalar?\\b",
+    "aliases": [
+      "matbaalar",
+      "Gutenberg matbaası",
+      "basımevi"
+    ]
+  },
+  {
+    "id": "aoo_sos_539457c01fcdab60",
+    "base_id": "aoo_sos_539457c01fcdab60",
+    "term": "E-ticaret",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Alışverişin internet üzerinden, mağazaya gitmeden bilgisayar veya telefonla yapılmasıdır. Dijital teknolojinin tüketim alışkanlıklarını değiştirmesinin en belirgin örneğidir.\n💡 İpucu: Soruda 'ağa bağlanarak alışveriş' ifadesi geçiyorsa bu kavram kastediliyordur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee][-\\s]?ticaret\\b",
+    "aliases": [
+      "elektronik ticaret",
+      "internet ticareti",
+      "e ticaret"
+    ]
+  },
+  {
+    "id": "aoo_sos_3a6b21400dd38ed5",
+    "base_id": "aoo_sos_3a6b21400dd38ed5",
+    "term": "Atmosfer",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünya'yı çevreleyen ve içinde çeşitli gazlar bulunan hava katmanıdır. Güneş'ten gelen ışınların bir kısmını tutarak yeryüzünü bir serada olduğu gibi ısıtır.\n💡 İpucu: Sera etkisi ve küresel ısınma konularının merkezinde atmosferdeki gazların artışı yer alır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]tmosfer(de|deki|in)?\\b",
+    "aliases": [
+      "atmosferdeki",
+      "dünya atmosferi",
+      "hava küre"
+    ]
+  },
+  {
+    "id": "aoo_sos_eaefce72155c4fce",
+    "base_id": "aoo_sos_eaefce72155c4fce",
+    "term": "Karbondioksit",
+    "subject": "AOO_SOS",
+    "ders": "AOO_SOS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Solumada ve fosil yakıtların yanmasında ortaya çıkan, ısı tutma özelliği olan gazdır. Atmosferde artması küresel ısınmanın başlıca nedenidir.\n💡 İpucu: Sera gazlarının en bilineni olduğundan küresel iklim değişikliği sorularında sıkça geçer.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]arbon\\s?dioksit\\b",
+    "aliases": [
+      "CO2",
+      "karbondioksit gazı",
+      "karbon dioksit"
+    ]
+  }
+]

@@ -53,8 +53,19 @@ export function createClassroomServer() {
     };
   }
 
-  async function install(context, user) {
+  async function install(context, user, options = {}) {
     await isolateRemoteData(context);
+    const defaultOrg = user.id === '00000000-0000-4000-8000-000000000001'
+      ? {
+          id: 'org-e2e-1',
+          name: 'Test Kurumu',
+          invite_code: 'TEST1234',
+          plan: 'institutional',
+          plan_expires_at: null,
+          role: 'owner',
+          joined_at: '2026-11-01T00:00:00Z',
+        }
+      : null;
     await context.addInitScript(({ key, session }) => {
       if (!localStorage.getItem(key)) localStorage.setItem(key, JSON.stringify(session));
     }, {
@@ -67,15 +78,18 @@ export function createClassroomServer() {
     });
     await context.route('**/rest/v1/rpc/**', async route => {
       const rpc = new URL(route.request().url()).pathname.split('/').at(-1);
+      const reply = (status, value) => route.fulfill({
+        status, contentType: 'application/json', body: JSON.stringify(value),
+      });
+      if (rpc === 'get_my_organization') {
+        return reply(200, options.organization !== undefined ? options.organization : defaultOrg);
+      }
       const allowed = ['create_room', 'join_room', 'resume_room', 'list_open_rooms',
         'update_room_member', 'get_room_snapshot', 'leave_room', 'publish_room_announcement', 'close_classroom_room'];
       if (!allowed.includes(rpc)) return route.fallback();
       if (offline.has(user.id)) return route.abort('internetdisconnected');
       const body = route.request().postDataJSON();
       requests.push({ userId: user.id, rpc, body });
-      const reply = (status, value) => route.fulfill({
-        status, contentType: 'application/json', body: JSON.stringify(value),
-      });
       if (rpc === 'list_open_rooms') {
         const list = [...rooms.values()].filter(r => !r.closed).map(r => ({
           roomId: r.id, roomName: r.name,

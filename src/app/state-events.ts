@@ -18,6 +18,7 @@ export type StateEventType =
   | 'board:render-question'
   | 'welcome:home'
   | 'mascot:changed'
+  | 'organization:changed'
   | 'study:changed'
   | 'study:reconcile'
   | 'progress:changed'

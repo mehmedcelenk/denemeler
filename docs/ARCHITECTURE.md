@@ -9,10 +9,10 @@ Bu proje Vite, ES modülleri ve kademeli TypeScript kullanır. React yoktur. Mev
 | İstek | Başlangıç dosyası |
 |---|---|
 | Başlangıç akışı | `src/app/bootstrap.js` |
-| Karşılama portalı ve giriş akışları | `src/features/welcome/init.ts`, `welcome-view.ts` & `src/styles/welcome.css` |
+| Karşılama portalı ve giriş akışları | `src/features/welcome/init.ts`, `welcome-view.ts` & `src/styles/welcome.css`, `src/styles/welcome-auth.css` |
 | `data-action` kaydı ve olay delegasyonu | `src/app/actions.ts`, `src/app/events.js` & özelliklerin `init.ts` modülleri |
 | Çalışma ekranı alt gezinme çubuğu | `index.html` & `src/styles/bottom-nav.css`; eylemler ilgili `welcome`, `subjects`, `booklet`, `classroom` ve `appearance` modüllerinde |
-| Paylaşılan durum, tipler ve olay omurgası | `src/app/state.ts`, `state-types.ts` & `state-events.ts` |
+| Paylaşılan durum, tipler ve olay omurgası | `src/app/state.ts`, `src/app/store/`, `state-types.ts` & `state-events.ts` |
 | Kalıcı depolamanın merkezi kapısı | `src/app/storage.ts`; anahtar sözlüğü: `src/shared/storage-keys.ts` |
 | Soru veri biçimi/doğrulama | `src/data/question.ts` |
 | Dijital ders kitabı & dönemsel ıstılah şeması | `src/data/textbook.ts` |

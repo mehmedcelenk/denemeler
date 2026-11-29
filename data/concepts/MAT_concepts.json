@@ -4112,5 +4112,2594 @@
       "açılış ücreti",
       "kilometre başına"
     ]
+  },
+  {
+    "id": "mat_95646983b02dc642",
+    "base_id": "mat_95646983b02dc642",
+    "term": "paralel doğrular",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hiçbir noktada kesişmeyen, aynı düzlemde aynı yönde uzanan doğrulardır.\n💡 İpucu: Paralel iki doğru bir kesenle kesildiğinde yöndeş, ters ve iç ters açılar oluşur.",
+    "baglam_farki": null,
+    "pattern": "\\bAG\\s*\\/\\/\\s*DF\\b|\\bparalel\\s*doğrular\\b",
+    "aliases": [
+      "paralellik"
+    ]
+  },
+  {
+    "id": "mat_25e0fcd264f5693c",
+    "base_id": "mat_25e0fcd264f5693c",
+    "term": "daire grafiği",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bütünün parçalara oranını daire dilimleriyle gösteren grafiktir.\n💡 İpucu: Her dilimin merkez açısı, o parçanın yüzdesi ile 360°'nin çarpımından bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bdaire\\s*grafiği?\\b",
+    "aliases": [
+      "pasta grafiği"
+    ]
+  },
+  {
+    "id": "mat_6c3c640bb5773dc5",
+    "base_id": "mat_6c3c640bb5773dc5",
+    "term": "Geniş Açı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ölçüsü 180°'den küçük, 90°'den büyük olan açıdır.\n💡 İpucu: Açı ölçüsü 90 ile 180 derece arasındaysa geniş açıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b(geniş açı|genis aci|geniş açıdır)\\b",
+    "aliases": [
+      "geniş açı"
+    ]
+  },
+  {
+    "id": "mat_f99201257199feb9",
+    "base_id": "mat_f99201257199feb9",
+    "term": "Dörtgen İç Açıları Toplamı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Herhangi bir dörtgenin iç açılarının ölçüleri toplamı 360 derecedir.\n💡 İpucu: Dörtgenin üç açısı biliniyorsa dördüncüsünü 360'tan çıkararak bulursun.",
+    "baglam_farki": null,
+    "pattern": "\\b(dörtgeninde|dortgeninde|dörtgenin)\\b",
+    "aliases": [
+      "dörtgen iç açıları toplamı"
+    ]
+  },
+  {
+    "id": "mat_6616a855cc0f70ca",
+    "base_id": "mat_6616a855cc0f70ca",
+    "term": "Çevre Uzunluğu",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir şeklin kenar uzunluklarının toplamıdır.\n💡 İpucu: Dikdörtgende çevre, uzun ve kısa kenarın toplamının 2 katıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b(çevre uzunluğu|cevre uzunlugu|çevresi)\\b",
+    "aliases": [
+      "çevre uzunluğu",
+      "çevre"
+    ]
+  },
+  {
+    "id": "mat_affa7800d4fd8cf1",
+    "base_id": "mat_affa7800d4fd8cf1",
+    "term": "Küpün Açınımı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir küpün yüzlerini kesip düzlem üzerinde açarak elde edilen şekildir; küpte 6 kare yüz yan yana dizilir.\n💡 İpucu: Açınımda aynı satırda karşılıklı gelen yüzler küpte birbirine paraleldir.",
+    "baglam_farki": null,
+    "pattern": "\\b(açınımı|acinimi|açınım)\\b",
+    "aliases": [
+      "küpün açınımı",
+      "açınım"
+    ]
+  },
+  {
+    "id": "mat_4be88168bdbb1081",
+    "base_id": "mat_4be88168bdbb1081",
+    "term": "Sütun Grafiği",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Verilerin dikdörtgen sütunlar halinde gösterildiği grafik türüdür; her sütunun yüksekliği o verinin değerini verir.\n💡 İpucu: Sütunların yüksekliklerini eksendeki ölçekten okuyarak karşılaştırma yaparsın.",
+    "baglam_farki": null,
+    "pattern": "\\b(sütun grafiği|sutun grafigi|grafikte|grafik)\\b",
+    "aliases": [
+      "sütun grafiği",
+      "grafik"
+    ]
+  },
+  {
+    "id": "mat_ca5a458b6fc3398d",
+    "base_id": "mat_ca5a458b6fc3398d",
+    "term": "Tam Sayılarla İşlem",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sıfırın sağındaki sayılar pozitif, solundaki sayılar negatiftir; yukarı ve ileri hareketler pozitif, aşağı ve geri hareketler negatif yönde gösterilir.\n💡 İpucu: Deniz yüzeyini sıfır kabul edip yukarı çıkmayı artı, aşağı inmayı eksi işlemle yazarsın.",
+    "baglam_farki": null,
+    "pattern": "\\b(deniz yüzeyine göre|konumunu veren işlem)\\b",
+    "aliases": [
+      "tam sayılarla işlem",
+      "yönlü sayılar"
+    ]
+  },
+  {
+    "id": "mat_6d2e7a2f94f50b8c",
+    "base_id": "mat_6d2e7a2f94f50b8c",
+    "term": "Aralarında asal",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ortak bölenleri yalnızca 1 olan iki veya daha fazla sayıdır. Örneğin 8 ile 15 aralarında asaldır; ikisini de bölen tek sayı 1'dir.\n💡 İpucu: Sayıları asal çarpanlarına ayır, ortak çarpan yoksa aralarında asaldır.",
+    "baglam_farki": null,
+    "pattern": "\\baralarında\\s+asal",
+    "aliases": [
+      "aralarında asaldır",
+      "aralarında asal sayılar"
+    ]
+  },
+  {
+    "id": "mat_84ad6cba426e28c1",
+    "base_id": "mat_84ad6cba426e28c1",
+    "term": "Bilimsel gösterim",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çok büyük ya da çok küçük sayıları, 1 ile 10 arasında bir sayı ile 10'un kuvveti çarpımı biçiminde yazma yöntemidir. Örneğin 0,00000209 = 2,09 · 10⁻⁶.\n💡 İpucu: Virgülü ilk sıfırdan farklı rakamın sağına getir; kaydırma sayısı 10'un kuvvetini verir.",
+    "baglam_farki": null,
+    "pattern": "\\bbilimsel\\s+gösterim",
+    "aliases": [
+      "bilimsel gösterimi"
+    ]
+  },
+  {
+    "id": "mat_6ccfee0a1b5d91bb",
+    "base_id": "mat_6ccfee0a1b5d91bb",
+    "term": "Birimküp",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kenar uzunluğu 1 birim olan küptür ve hacim ölçümünde temel birim olarak kullanılır. Bir kutuya kaç birimküp sığıyorsa hacmi o kadardır.\n💡 İpucu: Kutunun boyutlarını birimküplerle çarp; içine yerleştirilmiş olanları çıkar.",
+    "baglam_farki": null,
+    "pattern": "\\bbirimküp\\b",
+    "aliases": [
+      "birim küp"
+    ]
+  },
+  {
+    "id": "mat_d61535260d23a598",
+    "base_id": "mat_d61535260d23a598",
+    "term": "Kare prizma",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tabanı kare olan prizmadır; hacmi taban alanı ile yüksekliğin çarpımıdır. Kareli zemine oturan dikdörtgenler prizmasının özel hâlidir.\n💡 İpucu: Hacim için kare tabanın bir kenarını kendisiyle ve yükseklikle çarp.",
+    "baglam_farki": null,
+    "pattern": "\\bkare\\s+prizma",
+    "aliases": [
+      "kare prizmanın",
+      "kare prizmayı"
+    ]
+  },
+  {
+    "id": "mat_629a971b321cc631",
+    "base_id": "mat_629a971b321cc631",
+    "term": "Desimetreküp",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kenarı 1 desimetre olan küpün hacmidir ve 1 litreye eşittir. 1 desimetreküp, 1000 santimetreküptür.\n💡 İpucu: Küçük hacim birimine geçerken her basamakta 1000 ile çarp.",
+    "baglam_farki": null,
+    "pattern": "\\bdesimetreküp\\b",
+    "aliases": [
+      "desimetreküp",
+      "dm³"
+    ]
+  },
+  {
+    "id": "mat_501244f5888b9498",
+    "base_id": "mat_501244f5888b9498",
+    "term": "Dekar",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Alan ölçüsünde kullanılan, 1000 metrekareye eşit bir birimdir. Halk arasında dönüm olarak da bilinir.\n💡 İpucu: Dekar değerini 1000 ile çarparak metrekareye çevir.",
+    "baglam_farki": null,
+    "pattern": "\\bdekardır\\b|\\bdekar\\b",
+    "aliases": [
+      "dönüm"
+    ]
+  },
+  {
+    "id": "mat_67dbe34562172bb6",
+    "base_id": "mat_67dbe34562172bb6",
+    "term": "Çemberin çevresi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çemberin bir tur boyunca uzunluğudur ve çap ile π sayısının çarpımına ya da yarıçapın 2π katına eşittir. Formülü 2πr veya πd biçiminde yazılır.\n💡 İpucu: Yarıçapı 2π ile ya da çapı π ile çarp; π yerine soruda verilen değeri kullan.",
+    "baglam_farki": null,
+    "pattern": "\\bçemberin\\s+çevre\\s+uzunluğu\\b",
+    "aliases": [
+      "çember çevresi",
+      "çemberin çevresi"
+    ]
+  },
+  {
+    "id": "mat_1240028584729c1b",
+    "base_id": "mat_1240028584729c1b",
+    "term": "Katsayı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cebirsel ifadede bilinmeyenin çarpanı olan sayıdır. Örneğin 8x - 3 ifadesinde x'in katsayısı 8'dir.\n💡 İpucu: Katsayıyı bulmak için bilinmeyenin önündeki sayıya bak.",
+    "baglam_farki": null,
+    "pattern": "\\bKatsayıları\\b|\\bkatsayıları\\b",
+    "aliases": [
+      "katsayı"
+    ]
+  },
+  {
+    "id": "mat_b2aad80c36a8431b",
+    "base_id": "mat_b2aad80c36a8431b",
+    "term": "Terim sayısı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cebirsel ifadede artı ve eksi işaretleriyle ayrılan parçaların toplam sayısıdır. Örneğin 8x - 3 ifadesi 8x ve -3 olmak üzere 2 terimlidir.\n💡 İpucu: İfadeyi işaretlerden bölerek parçaları say.",
+    "baglam_farki": null,
+    "pattern": "\\bTerim\\s+sayısı\\b",
+    "aliases": [
+      "terim sayısıdır",
+      "terim sayısı"
+    ]
+  },
+  {
+    "id": "mat_16db10b284894398",
+    "base_id": "mat_16db10b284894398",
+    "term": "Kilogram",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kütle ölçme birimidir; 1 kilogram, 1000 grama eşittir.\n💡 İpucu: Markette bir şeyin 'kaç kilo' olduğunu sorduğumuzda bu birimi kullanırız.",
+    "baglam_farki": null,
+    "pattern": "\\bKilogram\\b|\\bkilogram\\b|\\bkg\\b",
+    "aliases": [
+      "kg",
+      "kilo"
+    ]
+  },
+  {
+    "id": "mat_e6b2cc2ee3d9d3fe",
+    "base_id": "mat_e6b2cc2ee3d9d3fe",
+    "term": "Lira",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türkiye'nin para birimidir; fiyatları ve ödemeleri lira ile ifade ederiz.\n💡 İpucu: Alışverişte ödenen toplam parayı hesaplarken lira kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bLira\\b|\\blira\\b",
+    "aliases": [
+      "TL",
+      "Türk lirası"
+    ]
+  },
+  {
+    "id": "mat_8489c74cb2a15527",
+    "base_id": "mat_8489c74cb2a15527",
+    "term": "Eş Parça",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir bütünün birbirine eşit büyüklükte bölünmüş her bir parçasıdır.\n💡 İpucu: 15 eş parçalı bir şekil denince her parça bütünün 1/15'idir.",
+    "baglam_farki": null,
+    "pattern": "\\beş parça(?:ya|sı|ları)?\\b",
+    "aliases": [
+      "eş parçalara bölünme",
+      "eş parçalar"
+    ]
+  },
+  {
+    "id": "mat_57c36286d51e6a10",
+    "base_id": "mat_57c36286d51e6a10",
+    "term": "Kareli Zemin",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üzerinde eşit kareler bulunan, nokta ve şekillerin konumunu göstermeye yarayan zemindir.\n💡 İpucu: Kareli zeminde her kare 1 birim kabul edilerek sağ-sol, yukarı-aşağı hareketler sayılır.",
+    "baglam_farki": null,
+    "pattern": "\\bKareli zemin\\b|\\bkareli zemin\\b",
+    "aliases": [
+      "kareli kağıt",
+      "ızgara zemin"
+    ]
+  },
+  {
+    "id": "mat_7e7bbb79092607ba",
+    "base_id": "mat_7e7bbb79092607ba",
+    "term": "Birim",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir büyüklüğü ölçerken karşılaştırma için seçilen sabit referans değerdir; örneğin uzunlukta santimetre, kütlede kilogram bir birimdir.\n💡 İpucu: '5 birim aşağı' gibi ifadelerde birim, kareli zemindeki bir karenin kenar uzunluğunu gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bBirim\\b|\\bbirim\\b",
+    "aliases": [
+      "ölçü birimi"
+    ]
+  },
+  {
+    "id": "mat_e6ce377bac3feb9c",
+    "base_id": "mat_e6ce377bac3feb9c",
+    "term": "Saat",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Zaman ölçme birimidir; 1 saat, 60 dakikaya eşittir.\n💡 İpucu: Başlama ve bitiş saati arasındaki fark, etkinliğin süresini verir.",
+    "baglam_farki": null,
+    "pattern": "\\bSaat\\b|\\bsaat\\b",
+    "aliases": [
+      "zaman ölçüsü"
+    ]
+  },
+  {
+    "id": "mat_9494ff896e95a2c9",
+    "base_id": "mat_9494ff896e95a2c9",
+    "term": "Dakika",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Zaman ölçme birimidir; 1 dakika, 60 saniyeye eşittir ve 60 dakika 1 saattir.\n💡 İpucu: Saat farkı hesaplanırken artan dakikalar ayrıca toplanır.",
+    "baglam_farki": null,
+    "pattern": "\\bDakika\\b|\\bdakika\\b",
+    "aliases": [
+      "dk"
+    ]
+  },
+  {
+    "id": "mat_746d692e4000f976",
+    "base_id": "mat_746d692e4000f976",
+    "term": "Yüzey Alanı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir katı cismin tüm yüzlerinin alanlarının toplamıdır.\n💡 İpucu: Dikdörtgenler prizmasında yüzey alanı, 2(ab + ac + bc) formülüyle bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bYüzey alanı\\b|\\byüzey alanı\\b",
+    "aliases": [
+      "toplam yüzey alanı",
+      "yüzey ölçümü"
+    ]
+  },
+  {
+    "id": "mat_da76eb635df0a462",
+    "base_id": "mat_da76eb635df0a462",
+    "term": "Ayrıt",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Katı cisimlerde iki yüzün kesişiminden oluşan doğru parçasıdır.\n💡 İpucu: Dikdörtgenler prizmasının üç ayrıt uzunluğu, kutunun en, boy ve yüksekliğidir.",
+    "baglam_farki": null,
+    "pattern": "\\bAyrıt\\b|\\bayrıt\\b|\\bayrıt uzunlukları\\b",
+    "aliases": [
+      "kenar ayrıtı",
+      "prizma ayrıtı"
+    ]
+  },
+  {
+    "id": "mat_ef96d1569be8ea54",
+    "base_id": "mat_ef96d1569be8ea54",
+    "term": "Santimetrekare",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Alan ölçme birimidir; 1 santimetrekare, kenarı 1 cm olan karenin alanıdır.\n💡 İpucu: Alan sonuçları cm², m² gibi kare birimlerle ifade edilir.",
+    "baglam_farki": null,
+    "pattern": "\\bSantimetrekare\\b|\\bsantimetrekare\\b|\\bcm²\\b",
+    "aliases": [
+      "cm kare",
+      "cm²"
+    ]
+  },
+  {
+    "id": "mat_e6301311fa5d1ba6",
+    "base_id": "mat_e6301311fa5d1ba6",
+    "term": "Toplama İşlemine Göre Ters",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sayıyla toplandığında sonucu 0 yapan sayıdır; örneğin +7'nin toplamaya göre tersi -7'dir.\n💡 İpucu: Bir sayının toplamaya göre tersini bulmak için işaretini değiştirmek yeterlidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]oplama işlemine göre tersi\\b",
+    "aliases": [
+      "tersini alma",
+      "toplama tersi"
+    ]
+  },
+  {
+    "id": "mat_01b943eae3b7b4d9",
+    "base_id": "mat_01b943eae3b7b4d9",
+    "term": "Sayı Doğrusu",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sayıların sırayla ve eşit aralıklarla işaretlendiği düz çizgidir.\n💡 İpucu: Sayı doğrusunda sağa gidildikçe sayılar büyür, sola gidildikçe küçülür.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]ayı doğrusu\\b",
+    "aliases": [
+      "gerçek sayı ekseni",
+      "sayı ekseni"
+    ]
+  },
+  {
+    "id": "mat_6abc2efecc2e594e",
+    "base_id": "mat_6abc2efecc2e594e",
+    "term": "Orantı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki oranın eşitliğine denir; a/b = c/d şeklinde yazılır.\n💡 İpucu: Orantıda çapraz çarpımlar birbirine eşittir.",
+    "baglam_farki": null,
+    "pattern": "\\bOrantı\\b|\\borantı\\b|\\borantısında\\b",
+    "aliases": [
+      "oran-orantı",
+      "doğru orantı"
+    ]
+  },
+  {
+    "id": "mat_909052f762be7a30",
+    "base_id": "mat_909052f762be7a30",
+    "term": "eğim",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir doğrunun yatayla yaptığı açının tanjantı; doğrunun ne kadar dik olduğunu gösteren sayı.\n💡 İpucu: Sağa yatık doğruların eğimi pozitif, sola yatık doğruların eğimi negatiftir.",
+    "baglam_farki": null,
+    "pattern": "\\beğim(i|in|e|ler)?\\b",
+    "aliases": [
+      "eğimi",
+      "eğimler"
+    ]
+  },
+  {
+    "id": "mat_7fee9c71353afc1a",
+    "base_id": "mat_7fee9c71353afc1a",
+    "term": "öteleme",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir şeklin her noktasını aynı yönde ve aynı uzaklıkta kaydırma işlemi.\n💡 İpucu: Ötelemede şeklin boyutu ve biçimi değişmez, yalnızca yeri değişir.",
+    "baglam_farki": null,
+    "pattern": "\\bötele(nme|ndiğinde|me)\\b",
+    "aliases": [
+      "ötelendiğinde",
+      "ötelenmiş"
+    ]
+  },
+  {
+    "id": "mat_4ba4114231c3df35",
+    "base_id": "mat_4ba4114231c3df35",
+    "term": "birim kesir",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Payı 1 olan kesir.\n💡 İpucu: Sayı doğrusunda 0 ile 1 arası eşit parçalara bölününce her parça bir birim kesri gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bbirim kesir\\b",
+    "aliases": [
+      "birim kesri"
+    ]
+  },
+  {
+    "id": "mat_a332ccff522b487f",
+    "base_id": "mat_a332ccff522b487f",
+    "term": "Venn şeması",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kümeleri ve aralarındaki ilişkileri iç içe veya ayrık dairelerle gösteren çizimdir.\n💡 İpucu: İki kümenin ortak elemanları dairelerin kesişim (üst üste binen) bölgesine yazılır.",
+    "baglam_farki": null,
+    "pattern": "\\bVenn şeması\\b",
+    "aliases": [
+      "Venn diyagramı",
+      "venn şeması"
+    ]
+  },
+  {
+    "id": "mat_5bcb92d78d86472a",
+    "base_id": "mat_5bcb92d78d86472a",
+    "term": "oran",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki çokluğun bölme yoluyla karşılaştırılmasıdır; a/b veya a:b biçiminde gösterilir.\n💡 İpucu: Oran sorularında çokluklar aynı birimde olmalı; sadeleştirmeyi unutma.",
+    "baglam_farki": null,
+    "pattern": "\\boran(ı|ın)?\\b",
+    "aliases": [
+      "oran"
+    ]
+  },
+  {
+    "id": "mat_c93d156d1989c94c",
+    "base_id": "mat_c93d156d1989c94c",
+    "term": "birimkare",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kenar uzunluğu 1 birim olan karedir; alan ölçmede temel birim olarak kullanılır.\n💡 İpucu: Bir şekil kaç birimkareden oluşuyorsa alanı o kadar birimkaredir.",
+    "baglam_farki": null,
+    "pattern": "\\bbirimkare(ler|lerin|lerin)?\\b",
+    "aliases": [
+      "birim kare"
+    ]
+  },
+  {
+    "id": "mat_05fe13f774d38d48",
+    "base_id": "mat_05fe13f774d38d48",
+    "term": "üçgen oluşturma koşulu",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir üçgenin oluşması için, iki kenarının uzunlukları toplamı her zaman üçüncü kenardan büyük olmalıdır; aksi hâlde üçgen oluşmaz.\n💡 İpucu: En uzun kenar, diğer iki kenarın toplamına eşit veya daha küçükse üçgen çizilemez.",
+    "baglam_farki": null,
+    "pattern": "\\büçgen\\s+oluşturulamaz\\b|\\büçgen\\s+oluşturma\\b",
+    "aliases": [
+      "üçgen eşitsizliği",
+      "üçgen olma koşulu"
+    ]
+  },
+  {
+    "id": "mat_a5b147dac10517ae",
+    "base_id": "mat_a5b147dac10517ae",
+    "term": "üçgende eşlik",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki üçgenin bütün açıları ve bütün kenarları karşılıklı olarak eşitse bu üçgenler eştir.\n💡 İpucu: Eş üçgenlerde karşılıklı açılar ve kenarlar sırayla eşlenir; harf sırası eşleşmeyi gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bABC\\s*≅\\s*EDF\\b|\\beşlik\\b|\\beş\\s+üçgen\\b",
+    "aliases": [
+      "kongrüans",
+      "eş üçgenler"
+    ]
+  },
+  {
+    "id": "mat_22230a280e9eaab3",
+    "base_id": "mat_22230a280e9eaab3",
+    "term": "ardışık gün problemi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir miktarın ilk gün farklı, sonraki her gün aynı miktarda arttığı durumu modelleyen problemdir.\n💡 İpucu: İlk günkü miktar ile kalan gün sayısı ve günlük artış miktarı çarpılıp toplanır.",
+    "baglam_farki": null,
+    "pattern": "\\bsonraki\\s+her\\s+gün\\b",
+    "aliases": [
+      "günlük sabit artış problemi"
+    ]
+  },
+  {
+    "id": "mat_c39ff9f1b064e14b",
+    "base_id": "mat_c39ff9f1b064e14b",
+    "term": "kesir",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir bütünün eşit parçalarından bazılarını gösteren sayıdır; pay ve payda olmak üzere iki kısımdan oluşur.\n💡 İpucu: Kesirleri toplarken paydalar eşitlenir, yalnız paylar toplanır.",
+    "baglam_farki": null,
+    "pattern": "\\bkesri\\b|\\bkesir\\b",
+    "aliases": [
+      "kesirler"
+    ]
+  },
+  {
+    "id": "mat_1ec2e7b9a7e6c2cb",
+    "base_id": "mat_1ec2e7b9a7e6c2cb",
+    "term": "doğru parçası",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir doğrunun iki nokta ile sınırlanmış kısmıdır; uzunluğu bu iki nokta arasındaki uzaklıktır.\n💡 İpucu: Kareli zeminde doğru parçası, yatay ve dikey kare adımlarıyla karşılaştırılır.",
+    "baglam_farki": null,
+    "pattern": "\\bdoğru\\s+parçalarından\\b|\\bdoğru\\s+parçası\\b",
+    "aliases": [
+      "doğru parçaları"
+    ]
+  },
+  {
+    "id": "mat_69f0225a9fbddfd0",
+    "base_id": "mat_69f0225a9fbddfd0",
+    "term": "Taban Ayrıtı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Prizma veya piramidin tabanını oluşturan çokgenin kenar uzunluğudur.\n💡 İpucu: Kare prizmada taban ayrıtı taban kenarına eşittir.",
+    "baglam_farki": null,
+    "pattern": "\\btaban ayr[ıi]t[ıi]\\b",
+    "aliases": [
+      "taban ayrıtı"
+    ]
+  },
+  {
+    "id": "mat_83b4390bbd1cecc1",
+    "base_id": "mat_83b4390bbd1cecc1",
+    "term": "Yükseklik",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cismin tabanından üst yüzeyine olan dik uzaklıktır.\n💡 İpucu: Hacim hesabında taban alanıyla çarpılır.",
+    "baglam_farki": null,
+    "pattern": "\\by[üu]ksekli[ğg]i\\b",
+    "aliases": [
+      "yükseklik"
+    ]
+  },
+  {
+    "id": "mat_d7d2369d0b7eae90",
+    "base_id": "mat_d7d2369d0b7eae90",
+    "term": "Veri Grubu Karşılaştırma",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki farklı grupla ilgili verilerin yan yana incelenerek benzerlik ve farkların belirlenmesidir.\n💡 İpucu: Soruda 'kız ve erkek', 'A ve B sınıfı' gibi iki grup aranırsa karşılaştırma sorusudur.",
+    "baglam_farki": null,
+    "pattern": "\\biki veri grubunu kar[şs][ıi]la[şs]t[ıi]rmaya\\b",
+    "aliases": [
+      "veri karşılaştırma"
+    ]
+  },
+  {
+    "id": "mat_e0be0aaf6e27f09b",
+    "base_id": "mat_e0be0aaf6e27f09b",
+    "term": "Çözümlenmiş Hâl",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sayının basamak değerlerine göre kuvvetler toplamı şeklinde yazılmasıdır.\n💡 İpucu: Her basamak, basamağın değeri çarpı 10'un kuvveti olarak yazılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[çc]öz[üu]mlenmi[şs] h[âa]li\\b",
+    "aliases": [
+      "çözümlenmiş biçimi"
+    ]
+  },
+  {
+    "id": "mat_8dbb54f8f21d3c44",
+    "base_id": "mat_8dbb54f8f21d3c44",
+    "term": "Karesel Bölge",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Karenin iç ve sınırının oluşturduğu kapalı alandır.\n💡 İpucu: Karesel bölgede tüm kenarlar eşit ve açılar 90°'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bkaresel b[öo]lge\\b",
+    "aliases": [
+      "karesel bölge"
+    ]
+  },
+  {
+    "id": "mat_81d029134a90f1db",
+    "base_id": "mat_81d029134a90f1db",
+    "term": "Cebirsel İfade",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sayıları ve harfleri (değişkenleri) toplama, çıkarma, çarpma ile birleştiren ifadedir.\n💡 İpucu: Aynı harfli terimler toplanarak sadeleştirilir.",
+    "baglam_farki": null,
+    "pattern": "\\bcebirsel ifadesinin\\b|\\bcebirsel ifade\\b",
+    "aliases": [
+      "cebirsel ifade"
+    ]
+  },
+  {
+    "id": "mat_b0227ad9ea53a868",
+    "base_id": "mat_b0227ad9ea53a868",
+    "term": "Doğrunun Denklemi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "ax + by + c = 0 biçiminde yazılan ve düzlemde bir doğruyu tanımlayan denklemdir.\n💡 İpucu: c = 0 ise doğru orijinden geçer.",
+    "baglam_farki": null,
+    "pattern": "\\bdenklemi verilen do[ğg]rulardan\\b|\\bdo[ğg]runun denklemi\\b",
+    "aliases": [
+      "doğru denklemi",
+      "birinci dereceden denklem grafiği"
+    ]
+  },
+  {
+    "id": "mat_3118b70adeb7268e",
+    "base_id": "mat_3118b70adeb7268e",
+    "term": "Orijin",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Koordinat sisteminde x ve y eksenlerinin kesiştiği (0, 0) noktasıdır.\n💡 İpucu: Bir doğru orijinden geçiyorsa denkleminde sabit terim sıfırdır.",
+    "baglam_farki": null,
+    "pattern": "\\borijinden ge[çc]mez\\b|\\borijin\\b",
+    "aliases": [
+      "orijin noktası"
+    ]
+  },
+  {
+    "id": "mat_4523cdc99df6ffa0",
+    "base_id": "mat_4523cdc99df6ffa0",
+    "term": "Nokta",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "En küçük geometrik varlık olup yalnızca konum belirtir; koordinatlarla (x, y) gösterilir.\n💡 İpucu: Bir nokta doğru üzerindeyse denklemini sağlar.",
+    "baglam_farki": null,
+    "pattern": "\\bnoktas[ıi]\\b",
+    "aliases": [
+      "nokta"
+    ]
+  },
+  {
+    "id": "mat_898795947a1c38a0",
+    "base_id": "mat_898795947a1c38a0",
+    "term": "Eşkenar üçgen",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üç kenarının uzunluğu birbirine eşit olan üçgendir. Her açısı 60 derecedir.\n💡 İpucu: Çevresini bulmak için bir kenar uzunluğunu 3 ile çarp.",
+    "baglam_farki": null,
+    "pattern": "\\beşkenar\\s*(üçgen|üçgeni|üçgenin|ucgen)\\b",
+    "aliases": [
+      "eşkenar üçgeni",
+      "eşkenar üçgenin"
+    ]
+  },
+  {
+    "id": "mat_f31d1570eae85f21",
+    "base_id": "mat_f31d1570eae85f21",
+    "term": "Küp",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tüm ayrıtları birbirine eşit olan, 6 yüzü kare olan dikdörtgenler prizmasıdır.\n💡 İpucu: 12 ayrıtı vardır; ayrıt uzunluklarının toplamı = 12 × bir ayrıt.",
+    "baglam_farki": null,
+    "pattern": "\\bküp(ün|ün)?\\b",
+    "aliases": [
+      "küpün"
+    ]
+  },
+  {
+    "id": "mat_b64acebbf253dab0",
+    "base_id": "mat_b64acebbf253dab0",
+    "term": "Rasyonel sayı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "a/b biçiminde yazılabilen sayılardır (b ≠ 0); örnek: -3/5, 11/9.\n💡 İpucu: Sıralarken önce işaretlere, sonra paydaları eşitleyerek büyüklüklere bak.",
+    "baglam_farki": null,
+    "pattern": "\\brasyonel\\s*(sayı|sayıları|sayılarının|sayısının)\\b",
+    "aliases": [
+      "rasyonel sayılar",
+      "rasyonel sayılarının"
+    ]
+  },
+  {
+    "id": "mat_2177319955ef1da8",
+    "base_id": "mat_2177319955ef1da8",
+    "term": "Yüzde hesabı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir çokluğun 100'de birimleriyle ifade edilmesidir; % işaretiyle gösterilir.\n💡 İpucu: İndirim yüzdesi = (indirim miktarı ÷ etiket fiyatı) × 100.",
+    "baglam_farki": null,
+    "pattern": "\\byüzde\\s*(kaç|\\d+)?\\s*(indirim)?\\b",
+    "aliases": [
+      "yüzde indirim",
+      "yüzde kaç indirim"
+    ]
+  },
+  {
+    "id": "mat_b88b18d9a36f3e0e",
+    "base_id": "mat_b88b18d9a36f3e0e",
+    "term": "Cebirsel ifade",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sayıları ve harfleri (değişkenleri) toplama, çıkarma, çarpma ile birleştiren ifadedir; örnek: 5n + 3.\n💡 İpucu: Benzer terimler toplanırken harfleri aynı olanların katsayıları toplanır.",
+    "baglam_farki": null,
+    "pattern": "\\bcebirs(e|el|el ifade|el ifadeler)\\b",
+    "aliases": [
+      "cebirsel ifadeler",
+      "cebirsel ifadeyi"
+    ]
+  },
+  {
+    "id": "mat_6796b24ac60abba6",
+    "base_id": "mat_6796b24ac60abba6",
+    "term": "Dörtgenin iç açıları toplamı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Herhangi bir dörtgenin iç açılarının ölçüleri toplamı 360 derecedir.\n💡 İpucu: Bir iç açıyı bulmak için 360'tan diğer üç açıyı çıkar.",
+    "baglam_farki": null,
+    "pattern": "\\bdörtgen(in)?\\b",
+    "aliases": [
+      "dörtgenin iç açıları",
+      "dörtgen ABCD"
+    ]
+  },
+  {
+    "id": "mat_e0e71b11127ca3e8",
+    "base_id": "mat_e0e71b11127ca3e8",
+    "term": "doğrunun eğimi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğrunun yatay eksene göre eğikliğini gösteren sayıdır; y değişiminin x değişimine oranıdır. ax + by + c = 0 doğrusunda eğim -a/b'dir.\n💡 İpucu: Eğim pozitifse doğru artan, negatifse azalan görünür; dik doğruların eğimleri çarpımı -1'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bdoğrunun\\s+eğimi\\b",
+    "aliases": [
+      "eğim",
+      "doğru eğimi"
+    ]
+  },
+  {
+    "id": "mat_7760e1933d28fa85",
+    "base_id": "mat_7760e1933d28fa85",
+    "term": "eşitsizlik",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki ifadenin eşit olmadığını, büyüklük veya küçüklük ilişkisini gösteren matematiksel ifadedir. Örneğin 3x > 6 bir eşitsizliktir.\n💡 İpucu: Eşitsizliği negatif sayıyla çarparken veya bölerken işaret yönünü mutlaka değiştir.",
+    "baglam_farki": null,
+    "pattern": "\\beşitsizlik\\b",
+    "aliases": [
+      "eşitsizlik ifadesi"
+    ]
+  },
+  {
+    "id": "mat_db85454bb8d4baff",
+    "base_id": "mat_db85454bb8d4baff",
+    "term": "ana doğrusu",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Koniin tepe noktası ile taban çemberi üzerindeki bir noktayı birleştiren doğru parçasıdır. Dik konide tüm ana doğrular eşit uzunluktadır.\n💡 İpucu: Yan yüzey açınımının yarıçapı ana doğrusudur; sektörün yay uzunluğu taban çevresine eşittir.",
+    "baglam_farki": null,
+    "pattern": "\\bana\\s+doğrusu(?:nun)?\\b",
+    "aliases": [
+      "ana doğru",
+      "koni ana doğrusu"
+    ]
+  },
+  {
+    "id": "mat_cd9ecf2647723127",
+    "base_id": "mat_cd9ecf2647723127",
+    "term": "açınım",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir üç boyutlu cismin yüzeylerinin kesilip düzlem üzerine yatırılmasıyla oluşan düz şekildir. Koniin açınımı bir daire dilimi ile taban daireden oluşur.\n💡 İpucu: Açınımda hiçbir yüzey kaybolmaz; alanlar ve kenar uzunlukları korunur.",
+    "baglam_farki": null,
+    "pattern": "\\baçınımı?\\b",
+    "aliases": [
+      "açılım",
+      "yüzey açınımı"
+    ]
+  },
+  {
+    "id": "mat_db1cfc7e47a38c45",
+    "base_id": "mat_db1cfc7e47a38c45",
+    "term": "rastgele",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Her sonucun gerçekleşme şansının eşit olduğu, önceden belirlenmemiş seçim şeklidir. Olasılık hesaplarında temel varsayımdır.\n💡 İpucu: Rastgele seçimde her elemanın seçilme şansı eşittir; bu, olasılık formülünün temelidir.",
+    "baglam_farki": null,
+    "pattern": "\\brastgele\\b",
+    "aliases": [
+      "tesadüfi",
+      "şans eseri"
+    ]
+  },
+  {
+    "id": "mat_3ec5e50577ba3349",
+    "base_id": "mat_3ec5e50577ba3349",
+    "term": "özdeş kart",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Görünüşleri ve seçilme şansları tamamen aynı olan kartlardır. Olasılık deneylerinde her kart eşit şansla çekilir.\n💡 İpucu: Kartlar özdeşse olasılık hesabında sadece sayılar üzerinden işlem yapılır.",
+    "baglam_farki": null,
+    "pattern": "\\bözdeş\\s+karta?\\b",
+    "aliases": [
+      "özdeş kartlar"
+    ]
+  },
+  {
+    "id": "mat_6cd153ed0667f8d6",
+    "base_id": "mat_6cd153ed0667f8d6",
+    "term": "torba",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İçine yazılı kart veya top atılıp rastgele çekilen kapalı bir kaptır. Olasılık sorularında sık kullanılan modeldir.\n💡 İpucu: Torbadan çekilen her kart, torbadaki toplam kart sayısını bir azaltır.",
+    "baglam_farki": null,
+    "pattern": "\\btorba(?:ya|dan)?\\b",
+    "aliases": [
+      "torbadan çekme"
+    ]
+  },
+  {
+    "id": "mat_9920aab5f0624c29",
+    "base_id": "mat_9920aab5f0624c29",
+    "term": "çözümleme",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sayının basamak değerlerine göre toplam biçiminde yazılmasıdır.\n💡 İpucu: Her rakam, bulunduğu basamağın değeriyle çarpılıp toplanır.",
+    "baglam_farki": null,
+    "pattern": "\\bçözümle\\w*\\b",
+    "aliases": [
+      "çözümlenmiş hâli"
+    ]
+  },
+  {
+    "id": "mat_b78bda227c38a43a",
+    "base_id": "mat_b78bda227c38a43a",
+    "term": "ortak ışın",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki açının da kenarı olan aynı başlangıç noktasına sahip ışındır.\n💡 İpucu: Komşu açılarda ortak olan kenar, ortak ışındır.",
+    "baglam_farki": null,
+    "pattern": "\\bortak ışın\\b",
+    "aliases": []
+  },
+  {
+    "id": "mat_70ad9083c59430d0",
+    "base_id": "mat_70ad9083c59430d0",
+    "term": "hacim ölçü birimi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cisimlerin uzayda kapladığı yeri ölçmek için kullanılan birimlerdir.\n💡 İpucu: 1 cm³ = 1000 mm³ olduğundan küçük birime geçerken 1000 ile çarp.",
+    "baglam_farki": null,
+    "pattern": "\\bmilimetreküp\\b|\\bsantimetreküp\\b",
+    "aliases": [
+      "mm³",
+      "cm³"
+    ]
+  },
+  {
+    "id": "mat_3c1cb2ad36b08ae4",
+    "base_id": "mat_3c1cb2ad36b08ae4",
+    "term": "ters açı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kesişen iki doğrunun oluşum noktasının zıt tarafında kalan ve ölçüleri eşit olan iki açıdır.\n💡 İpucu: Ters açıların ölçüleri her zaman birbirine eşittir.",
+    "baglam_farki": null,
+    "pattern": "\\bters\\s*açı\\b",
+    "aliases": [
+      "ters açılar",
+      "ters açıdır"
+    ]
+  },
+  {
+    "id": "mat_00009f8116cfb1ba",
+    "base_id": "mat_00009f8116cfb1ba",
+    "term": "sıklık tablosu",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir verinin kaç kez tekrarlandığını, yani sıklığını gösteren tablodur.\n💡 İpucu: Tablodaki tüm sıklıkları topladığında veri sayısını bulursun.",
+    "baglam_farki": null,
+    "pattern": "\\bsıklık\\s*tablosu\\b",
+    "aliases": [
+      "sıklık tablosu",
+      "frekans tablosu"
+    ]
+  },
+  {
+    "id": "mat_402aefd725abf791",
+    "base_id": "mat_402aefd725abf791",
+    "term": "ondalık gösterim",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kesirlerin virgül kullanılarak yazılan biçimidir.\n💡 İpucu: Payı paydaya bölerek kesri ondalık gösterime çevirebilirsin.",
+    "baglam_farki": null,
+    "pattern": "\\bondalık\\s*gösterimi\\b",
+    "aliases": [
+      "ondalık gösterim",
+      "ondalık yazım",
+      "ondalık gösterimdir"
+    ]
+  },
+  {
+    "id": "mat_a0d6724e764fab37",
+    "base_id": "mat_a0d6724e764fab37",
+    "term": "terim",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sayı örüntüsünde sıranın her bir elemanına terim denir; n. terim ise örüntünün kuralına göre hesaplanır.\n💡 İpucu: n yerine 1, 2, 3 yazarak bulduğun formülü kontrol edebilirsin.",
+    "baglam_farki": null,
+    "pattern": "\\bterimi\\b|\\bterim\\b",
+    "aliases": [
+      "genel terim"
+    ]
+  },
+  {
+    "id": "mat_499c1b1ad03e1ad9",
+    "base_id": "mat_499c1b1ad03e1ad9",
+    "term": "dış açı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çokgenin bir kenarını uzattığımızda komşu iç açı ile birlikte düz açı oluşturan açıdır.\n💡 İpucu: Düzgün çokgende dış açı ölçüsü 360° ÷ kenar sayısı ile bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bdış\\s*açısının\\b|\\bdış\\s*açı\\b",
+    "aliases": [
+      "dış açılar"
+    ]
+  },
+  {
+    "id": "mat_57c42419311110f6",
+    "base_id": "mat_57c42419311110f6",
+    "term": "düzgün çokgen",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bütün kenar uzunlukları ve bütün iç açı ölçüleri eşit olan çokgendir.\n💡 İpucu: Düzgün çokgenin iç açıları toplamı (n−2)·180° formülüyle hesaplanır.",
+    "baglam_farki": null,
+    "pattern": "\\bdüzgün\\s*çokgenin\\b|\\bdüzgün\\s*çokgen\\b",
+    "aliases": [
+      "düzgün çokgenler",
+      "regular polygon"
+    ]
+  },
+  {
+    "id": "mat_947c6806773b6191",
+    "base_id": "mat_947c6806773b6191",
+    "term": "iç açı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çokgenin komşu iki kenarının arasında kalan ve çokgenin içinde kalan açıdır.\n💡 İpucu: n kenarlı çokgenin iç açıları toplamı (n−2)·180°'dir.",
+    "baglam_farki": null,
+    "pattern": "\\biç\\s*açılarının\\b|\\biç\\s*açı\\b",
+    "aliases": [
+      "iç açılar",
+      "iç açıları toplamı"
+    ]
+  },
+  {
+    "id": "mat_a023ddf1d2ab4813",
+    "base_id": "mat_a023ddf1d2ab4813",
+    "term": "merkez açı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tepesi dairenin merkezinde olan ve kolları yarıçaplar olan açıdır.\n💡 İpucu: Daire grafiğinde bir dilimin merkez açısı, o dilimin yüzdesinin 360°'ye uygulanmasıyla bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bmerkez\\s*açısının\\b|\\bmerkez\\s*açı\\b",
+    "aliases": [
+      "merkez açısı"
+    ]
+  },
+  {
+    "id": "mat_bcb31c377d555486",
+    "base_id": "mat_bcb31c377d555486",
+    "term": "asal sayı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1 ve kendisi olmak üzere yalnız iki pozitif tam sayı böleni olan, 1'den büyük doğal sayıdır.\n💡 İpucu: 2, en küçük ve tek çift asal sayıdır; 1 asal değildir.",
+    "baglam_farki": null,
+    "pattern": "\\basal\\s*sayı\\b",
+    "aliases": [
+      "asal sayılar"
+    ]
+  },
+  {
+    "id": "mat_21652afe96254e68",
+    "base_id": "mat_21652afe96254e68",
+    "term": "Eşit Değil",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki değerin aynı olmadığını, aralarında fark bulunduğunu belirtir.\n💡 İpucu: '≠' işaretiyle gösterilir.",
+    "baglam_farki": null,
+    "pattern": "\\beşit\\s*değildir\\b",
+    "aliases": [
+      "eşit değildir"
+    ]
+  },
+  {
+    "id": "mat_5816cb12d4aee921",
+    "base_id": "mat_5816cb12d4aee921",
+    "term": "Merkez",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çemberin ortasındaki noktadır; çember üzerindeki her noktaya eşit uzaklıktadır.\n💡 İpucu: Merkezden çembere uzaklık yarıçap (r) olur.",
+    "baglam_farki": null,
+    "pattern": "\\bmerkezli\\b",
+    "aliases": [
+      "merkez",
+      "O merkezli"
+    ]
+  },
+  {
+    "id": "mat_3b2e48ec5010bc30",
+    "base_id": "mat_3b2e48ec5010bc30",
+    "term": "Litre",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sıvıları ölçmek için kullanılan hacim birimidir.\n💡 İpucu: 1 litre = 1000 cm³'tür.",
+    "baglam_farki": null,
+    "pattern": "\\blitre\\w*\\b",
+    "aliases": [
+      "litre",
+      "litredir",
+      "litreye"
+    ]
+  },
+  {
+    "id": "mat_fe788890536e707c",
+    "base_id": "mat_fe788890536e707c",
+    "term": "Olasılık Spektrumu",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "0 ile 1 arasındaki olasılık değerlerinin 'imkânsız' ve 'kesin' uçlarıyla birlikte bir doğru üzerinde gösterimidir; olasılık bu doğru üzerinde işaretlenir.\n💡 İpucu: Olasılığı kesir olarak hesaplayıp 0, 1/2 ve 1 değerlerine göre spektrum üzerindeki yerine bak.",
+    "baglam_farki": null,
+    "pattern": "\\bolasılık spektrum(lar|ları|larının)?\\b",
+    "aliases": [
+      "olasılık spektrumu"
+    ]
+  },
+  {
+    "id": "mat_9c1c2333556a5e07",
+    "base_id": "mat_9c1c2333556a5e07",
+    "term": "Tam Sayılarda Çıkarma",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tam sayılarla çıkarma yaparken, çıkarılan sayının işareti değiştirilip toplama yapılır; iki eksi birlikte artıya dönüşür.\n💡 İpucu: -(-9) ifadesi +9 demektir; parantez içindeki işaretleri önce sadeleştir.",
+    "baglam_farki": null,
+    "pattern": "\\bişleminin sonucu\\b",
+    "aliases": [
+      "tam sayılarla işlem"
+    ]
+  },
+  {
+    "id": "mat_e3b063fc8a0afe7f",
+    "base_id": "mat_e3b063fc8a0afe7f",
+    "term": "İşçi (İş Yapma) Problemi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir işin belli bir kısmının ne kadar sürede yapıldığı verilerek işin tamamının bitme süresinin bulunduğu problem türüdür.\n💡 İpucu: Yapılan iş kısmını güne bölerek günlük hız (birim iş/gün) bul; sonra 1'i hıza böl.",
+    "baglam_farki": null,
+    "pattern": "\\b(işin (1/6|kalan)|iş yapma|işçi problemi)\\b",
+    "aliases": [
+      "iş problemi",
+      "işçi problemi"
+    ]
+  },
+  {
+    "id": "mat_a1bbb03d8a7a2393",
+    "base_id": "mat_a1bbb03d8a7a2393",
+    "term": "Ters Orantı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki çokluktan biri artarken diğeri aynı oranda azalıyorsa bu çokluklar ters orantılıdır; çarpımları her zaman sabittir.\n💡 İpucu: Ters orantıda x·y = sabit olur; verilen iki çiftin çarpımlarını eşitleyerek bilinmeyeni bul.",
+    "baglam_farki": null,
+    "pattern": "\\bters orantıl(ı|i)\\b",
+    "aliases": [
+      "ters orantı",
+      "ters orantılı"
+    ]
+  },
+  {
+    "id": "mat_7c031399d8190330",
+    "base_id": "mat_7c031399d8190330",
+    "term": "Denklem Kurma ve Çözme",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bilinmeyenin her iki tarafta bulunduğu eşitlikte, x'li terimler bir tarafa, sayılar diğer tarafa toplanarak bilinmeyen bulunur.\n💡 İpucu: Parantezleri dağıttıktan sonra x'li terimleri eşitliğin bir tarafında topla.",
+    "baglam_farki": null,
+    "pattern": "\\bolduğuna göre, x kaçtır\\b",
+    "aliases": [
+      "birinci dereceden denklem",
+      "denklem çözme"
+    ]
+  },
+  {
+    "id": "mat_49fa106f6a09ff6f",
+    "base_id": "mat_49fa106f6a09ff6f",
+    "term": "Daire Diliminin Alanı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Merkez açısı m derece olan daire diliminin alanı, dairenin alanının m/360 katıdır.\n💡 İpucu: Dilim alanını daire alanına bölüp 360 ile çarparak merkez açıyı bul.",
+    "baglam_farki": null,
+    "pattern": "\\bdaire diliminin alanı\\b",
+    "aliases": [
+      "daire dilimi alanı",
+      "merkez açı"
+    ]
+  },
+  {
+    "id": "mat_d6a6fbf114d4b371",
+    "base_id": "mat_d6a6fbf114d4b371",
+    "term": "İşlem Sırası",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birden fazla işlem içeren ifadelerde hangi işlemin önce yapılacağını belirleyen kuraldır. Parantez içi, üslü ifadeler, çarpma-bölme ve toplama-çıkarma sırasıyla yapılır.\n💡 İpucu: Çarpma/bölme her zaman toplama/çıkarmadan önce gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bişlem[ıi]n[ıi]n?\\s+sonucu\\b|\\bişlem[ıi]n\\b|\\bişlem[ıi]\\s+s[ıi]ras\\w*\\b",
+    "aliases": [
+      "işlem önceliği",
+      "işlem sırası"
+    ]
+  },
+  {
+    "id": "mat_383c34c92284ec46",
+    "base_id": "mat_383c34c92284ec46",
+    "term": "Ortak Bölen",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki veya daha fazla sayıyı kalansız bölebilen sayılardır. Örneğin 18 ve 24'ü ikisi de böldüğü için 6, bu sayıların ortak bölenidir.\n💡 İpucu: Ortak bölenler aynı zamanda bu sayıların bölenlerinin kesişimidir.",
+    "baglam_farki": null,
+    "pattern": "\\bortak\\s+b[öo]len\\w*\\b",
+    "aliases": [
+      "ortak bölenler",
+      "greatest common divisor",
+      "ebob"
+    ]
+  },
+  {
+    "id": "mat_895e5d48b28cc543",
+    "base_id": "mat_895e5d48b28cc543",
+    "term": "Alan Ölçü Birimleri",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yüzeylerin büyüklüğünü ölçmek için kullanılan birimlerdir. 1 m² = 10.000 cm² ve 1 cm² = 100 mm²'dir.\n💡 İpucu: Alan birimleri arasında geçişte her basamakta 100 ile çarp ya da böl.",
+    "baglam_farki": null,
+    "pattern": "\\bm\\u00b2\\b|\\bmm\\u00b2\\b|\\bsantimetrekare\\w*\\b|\\bmetrekare\\b|\\bmm\\u00b2\\b",
+    "aliases": [
+      "metrekare",
+      "santimetrekare",
+      "milimetrekare",
+      "alan birimleri"
+    ]
+  },
+  {
+    "id": "mat_59db010a0ca3c9f9",
+    "base_id": "mat_59db010a0ca3c9f9",
+    "term": "Birim Küp",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kenar uzunluğu 1 birim olan küptür ve hacim ölçümünde temel birim olarak kullanılır.\n💡 İpucu: Birim küpler sayılarak cisimlerin hacmi kolayca bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bbirim\\s+k\\u00fcp\\w*\\b",
+    "aliases": [
+      "birim küpler",
+      "unit cube"
+    ]
+  },
+  {
+    "id": "mat_c5199b2fe28d239f",
+    "base_id": "mat_c5199b2fe28d239f",
+    "term": "Asal Çarpan",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sayıyı oluşturan asal sayı çarpanlarıdır. Örneğin 180 = 2²·3²·5 olduğundan asal çarpanları 2, 3 ve 5'tir.\n💡 İpucu: Sayıyı asal sayılara bölerek asal çarpanlara ayır.",
+    "baglam_farki": null,
+    "pattern": "\\basal\\s+[çc]arpan\\w*\\b",
+    "aliases": [
+      "asal çarpanlar",
+      "prime factor"
+    ]
+  },
+  {
+    "id": "mat_244d0bffb8ec0361",
+    "base_id": "mat_244d0bffb8ec0361",
+    "term": "Üçgende kenar-açı ilişkisi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir üçgende büyük açının karşısında büyük kenar, küçük açının karşısında küçük kenar bulunur.\n💡 İpucu: En küçük açıyı bul, karşısındaki kenar en kısa kenardır.",
+    "baglam_farki": null,
+    "pattern": "\\b(en kısa kenar|en uzun kenar)\\b",
+    "aliases": [
+      "kenar-açı ilişkisi"
+    ]
+  },
+  {
+    "id": "mat_0e48c7d0562f1d7f",
+    "base_id": "mat_0e48c7d0562f1d7f",
+    "term": "Dik dairesel silindirin yanal yüzey alanı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dik dairesel silindirin yanal yüzey alanı, taban çevresi ile yüksekliğin çarpımıdır (2πrh).\n💡 İpucu: Yanal alan tabanları içermez; sadece 2πr·h hesapla.",
+    "baglam_farki": null,
+    "pattern": "\\byanal yüzey\\b",
+    "aliases": [
+      "yanal alan",
+      "silindir yanal alanı"
+    ]
+  },
+  {
+    "id": "mat_569345baf3b0ab1c",
+    "base_id": "mat_569345baf3b0ab1c",
+    "term": "Komşu bütünler açılar",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kenarı ortak olan ve ölçüleri toplamı 180° olan iki açıya komşu bütünler açılar denir.\n💡 İpucu: Bütünler açıların toplamı 180°, tümler açıların toplamı 90°'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bkomşu bütünler\\b",
+    "aliases": [
+      "bütünler açılar"
+    ]
+  },
+  {
+    "id": "mat_c375f11a5d194b28",
+    "base_id": "mat_c375f11a5d194b28",
+    "term": "Tam Sayıların Toplama İşlemine Göre Tersi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir tam sayıyla toplandığında sonucu 0 yapan sayıdır; sayının işareti değiştirilerek bulunur.\n💡 İpucu: a sayısının toplamaya göre tersi -a'dır; örneğin 5'in tersi -5'tir.",
+    "baglam_farki": null,
+    "pattern": "\\btersi\\b",
+    "aliases": [
+      "toplama işlemine göre ters",
+      "ters eleman",
+      "işaret değiştirme"
+    ]
+  },
+  {
+    "id": "mat_89c5d7972a93978f",
+    "base_id": "mat_89c5d7972a93978f",
+    "term": "Doğru Orantı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Biri artarken diğeri de aynı oranda artan iki büyüklük arasındaki ilişkidir.\n💡 İpucu: Doğru orantılı paylaşımda pay, toplamın ilgili orana bölünmesiyle bulunur; 7 ve 9 yaş için pay = 240 × 7/16.",
+    "baglam_farki": null,
+    "pattern": "\\bdoğru orantılı\\b",
+    "aliases": [
+      "doğru orantı",
+      "doğru orantılı paylaşım"
+    ]
+  },
+  {
+    "id": "mat_c2d595c905172dc4",
+    "base_id": "mat_c2d595c905172dc4",
+    "term": "indirim",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ürünün fiyatından belirli bir oranda yapılan eksiltme, yani fiyat düşürmedir. İndirim oranı yüzde ile verilir ve etiket fiyatı üzerinden hesaplanır.\n💡 İpucu: İndirimli fiyat = Etiket fiyatı × (1 - indirim oranı) formülüyle bulunur; etiket fiyatı soruluyorsa ters işlem yapılır.",
+    "baglam_farki": null,
+    "pattern": "\\bindirim\\b",
+    "aliases": [
+      "etiket fiyatına indirim",
+      "% indirim"
+    ]
+  },
+  {
+    "id": "mat_02a3227b982ccf79",
+    "base_id": "mat_02a3227b982ccf79",
+    "term": "etiket fiyatı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ürünün üzerine yazılan, henüz indirim uygulanmamış orijinal satış fiyatıdır.\n💡 İpucu: İndirimli fiyatı (1 - indirim oranı)'na bölersen etiket fiyatına ulaşırsın.",
+    "baglam_farki": null,
+    "pattern": "\\betiket fiyatı\\b",
+    "aliases": [
+      "indirim öncesi fiyat"
+    ]
+  },
+  {
+    "id": "mat_135f05c4910f810f",
+    "base_id": "mat_135f05c4910f810f",
+    "term": "yaş problemi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişilerin doğum tarihleri veya yaşları arasındaki ilişkiyi kuran problem türüdür.\n💡 İpucu: İki kişinin yaş farkı her zaman sabittir; yıl değişse de fark korunur.",
+    "baglam_farki": null,
+    "pattern": "\\byaş problemi\\b|\\bdoğmuştur\\b",
+    "aliases": [
+      "yaş hesabı",
+      "yaş farkı"
+    ]
+  },
+  {
+    "id": "mat_bd238a882f5ad797",
+    "base_id": "mat_bd238a882f5ad797",
+    "term": "bölünebilme kuralı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sayının hangi sayılara kalansız bölündüğünü, sayıyı tam bölmeden anlamayı sağlayan kurallardır.\n💡 İpucu: 9 ile bölünebilme için rakamları toplamı 9'un katı olmalıdır; 10 ile bölünebilme için birler basamağı 0 olmalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bbölünebilme kuralı\\b|\\bbölünebildiğine\\b",
+    "aliases": [
+      "9 ile bölünebilme",
+      "bölünebilme kuralları"
+    ]
+  },
+  {
+    "id": "mat_c6a222aadb5b3f44",
+    "base_id": "mat_c6a222aadb5b3f44",
+    "term": "birim çevirme",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Aynı büyüklüğün farklı birimleri arasında geçiş yapmaktır; örneğin 1 litre = 1000 mililitredir.\n💡 İpucu: Litreyi mililitreye çevirirken 1000 ile çarpılır; mililitreden litreye geçerken 1000'e bölünür.",
+    "baglam_farki": null,
+    "pattern": "\\blitre\\b|\\bmililitre\\b",
+    "aliases": [
+      "birim dönüşümü",
+      "hacim birimleri"
+    ]
+  },
+  {
+    "id": "mat_bd066164dc2eb855",
+    "base_id": "mat_bd066164dc2eb855",
+    "term": "tam kare sayı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir tam sayının kendisiyle çarpımı sonucu elde edilen sayıdır; örneğin 16 = 4·4 olduğu için tam karedir.\n💡 İpucu: Karekökü tam sayı çıkan sayılar tam karedir; 1, 4, 9, 16, 25, 36, 49 gibi.",
+    "baglam_farki": null,
+    "pattern": "\\btam\\s+kare\\s+say[ıi]\\b",
+    "aliases": [
+      "tam kare sayılar",
+      "tam kare"
+    ]
+  },
+  {
+    "id": "mat_c5eff6ed7fffbd25",
+    "base_id": "mat_c5eff6ed7fffbd25",
+    "term": "tümler açı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ölçüleri toplamı 90° olan iki açıdır.\n💡 İpucu: Bir açının tümleri = 90° − açı; bütünleri ise 180° − açı.",
+    "baglam_farki": null,
+    "pattern": "\\btümler\\s+açı\\b",
+    "aliases": [
+      "tümler açılar",
+      "tümler"
+    ]
+  },
+  {
+    "id": "mat_a0eb90fb1d7f806e",
+    "base_id": "mat_a0eb90fb1d7f806e",
+    "term": "Üçgende Kenar Bağıntısı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir üçgende iki kenarın uzunlukları toplamı üçüncü kenardan büyük, farkı ise üçüncü kenardan küçüktür. Bu kural, üçgenin çizilebilme şartıdır.\n💡 İpucu: |a − b| < üçüncü kenar < a + b aralığındaki tam sayıları say.",
+    "baglam_farki": null,
+    "pattern": "\\b[üu]çgen(?:de|in)?\\b",
+    "aliases": [
+      "üçgen",
+      "üçgende kenar ilişkisi"
+    ]
+  },
+  {
+    "id": "mat_e25362c4273426ed",
+    "base_id": "mat_e25362c4273426ed",
+    "term": "Taban Yarıçapı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Silindir, koni gibi cisimlerin dairesel tabanının merkezinden kenara olan uzaklıktır. Taban çapının yarısına eşittir.\n💡 İpucu: Hacim hesabında yarıçapı karesiyle çarp, çapla karıştırma.",
+    "baglam_farki": null,
+    "pattern": "\\btaban yarıçap\\w*\\b",
+    "aliases": [
+      "yarıçap",
+      "taban yarıçapı"
+    ]
+  },
+  {
+    "id": "mat_9d40dcf89561a328",
+    "base_id": "mat_9d40dcf89561a328",
+    "term": "Köşe",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çokgenin iki kenarının kesiştiği noktadır. Bir çokgenin köşe sayısı, kenar sayısına eşittir.\n💡 İpucu: Bir masanın köşeleri gibi, çokgenin sivri dönüş noktaları köşelerdir.",
+    "baglam_farki": null,
+    "pattern": "\\b(köşesi|köşeleri|köşe)\\b",
+    "aliases": [
+      "köşe",
+      "köşeler"
+    ]
+  },
+  {
+    "id": "mat_b439e9f87d20bbe0",
+    "base_id": "mat_b439e9f87d20bbe0",
+    "term": "İç Açı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir çokgende iki komşu kenarın, çokgenin içinde kalan tarafta oluşturduğu açıdır.\n💡 İpucu: İç açıyı görmek için çokgenin 'içinde' duruyormuş gibi köşeye bak.",
+    "baglam_farki": null,
+    "pattern": "\\b(iç\\s+açılarından|iç\\s+açısı|iç\\s+açı)\\b",
+    "aliases": [
+      "iç açı",
+      "iç açılar"
+    ]
+  },
+  {
+    "id": "mat_cf7976611861979b",
+    "base_id": "mat_cf7976611861979b",
+    "term": "Kenar",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çokgende iki köşeyi birleştiren doğru parçasıdır. Kare ve dikdörtgende karşılıklı kenarlar eş ve paraleldir.\n💡 İpucu: Çokgenin çevresini oluşturan çizgi parçalarının her biri bir kenardır.",
+    "baglam_farki": null,
+    "pattern": "\\b(kenarlarından|kenarları|kenarı|kenar)\\b",
+    "aliases": [
+      "kenar",
+      "kenarlar"
+    ]
+  },
+  {
+    "id": "mat_14dc5d0d18008515",
+    "base_id": "mat_14dc5d0d18008515",
+    "term": "Milyonlar Bölüğü",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğal sayının sağdan itibaren 7., 8. ve 9. rakamlarının oluşturduğu üçlü gruptur. Örneğin 7 804 037 537 sayısında milyonlar bölüğü 804'tür.\n💡 İpucu: Sayıyı sağdan üçerli gruplara ayır; üçüncü grup (soldan) milyonlar bölüğüdür.",
+    "baglam_farki": null,
+    "pattern": "\\b(milyonlar\\s+bölüğündeki|milyonlar\\s+bölüğü|milyonlar\\s+bölüğü)\\b",
+    "aliases": [
+      "milyonlar bölüğü"
+    ]
+  },
+  {
+    "id": "mat_30736beb31e125bd",
+    "base_id": "mat_30736beb31e125bd",
+    "term": "Eş Kare",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Boyutları (kenar uzunlukları) tamamen aynı olan karelerdir. İki eş kare birleşince aynı genişlikte bir dikdörtgen oluşur.\n💡 İpucu: 'Eş' sözcüğü geometride 'aynı ölçüde' anlamına gelir; eş kareler üst üste bindirilince tam çakışır.",
+    "baglam_farki": null,
+    "pattern": "\\b(eş\\s+kare|eş\\s+kareler)\\b",
+    "aliases": [
+      "eş kare"
+    ]
+  },
+  {
+    "id": "mat_7d8a54b4fd4cc8df",
+    "base_id": "mat_7d8a54b4fd4cc8df",
+    "term": "Kesir Modeli",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir bütünün eş parçalara bölünüp bazılarının boyanmasıyla kesri gösteren şekildir. Boyanan parça sayısı pay, toplam parça sayısı paydadır.\n💡 İpucu: Boyalı kutuları sayıp tüm kutulara bölünce kesir bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\b(kesir\\s+modeli)\\b",
+    "aliases": [
+      "kesir modeli"
+    ]
+  },
+  {
+    "id": "mat_6732369f92bed945",
+    "base_id": "mat_6732369f92bed945",
+    "term": "Sayı Örüntüsü",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Belirli bir kurala göre sıralanan sayılar dizisidir. Kural genellikle sabit bir artış veya çarpım ilişkisidir.\n💡 İpucu: Ardışık terimler arasındaki farkı bul; fark sabitse kural 'önceki sayı + fark'tır.",
+    "baglam_farki": null,
+    "pattern": "\\b(sayı\\s+örüntüsü|sayı\\s+örüntüsünün|örgü\\s+örüntüsü)\\b",
+    "aliases": [
+      "sayı örüntüsü",
+      "örüntü"
+    ]
+  },
+  {
+    "id": "mat_2b9656ceb8e1178f",
+    "base_id": "mat_2b9656ceb8e1178f",
+    "term": "Adım",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Örüntüdeki her bir sıra konumudur; n. adım, dizinin n. terimidir. Örüntü kuralı genellikle adım numarasına bağlı bir formülle yazılır.\n💡 İpucu: Adım numarasını n ile gösterip terimi n cinsinden yazınca istenen adım kolayca bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\b(adımındaki|adımı|adım)\\b",
+    "aliases": [
+      "adım",
+      "adım sayısı"
+    ]
+  },
+  {
+    "id": "mat_dabd1c6ae7a5f075",
+    "base_id": "mat_dabd1c6ae7a5f075",
+    "term": "Negatif Tam Sayı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sıfırdan küçük tam sayılardır; sayı doğrusunda sıfırın solunda yer alır. Örneğin -3 bir negatif tam sayıdır.\n💡 İpucu: Negatif sayılarda 'büyük' demek sayı doğrusunda sıfıra yakın demektir; -5, -9'dan büyüktür.",
+    "baglam_farki": null,
+    "pattern": "\\b(negatif\\s+tam\\s+sayı|negatif\\s+tam\\s+sayının)\\b",
+    "aliases": [
+      "negatif tam sayı"
+    ]
+  },
+  {
+    "id": "mat_153e92fe61f16e26",
+    "base_id": "mat_153e92fe61f16e26",
+    "term": "Tam Sayılarda İşlem",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Pozitif ve negatif sayıların toplama, çıkarma, çarpma ve bölme işlemleridir. İşaret kurallarına dikkat edilerek yapılır.\n💡 İpucu: Aynı işaretli sayılar toplanınca işaret korunur; ters işaretlilerde büyük olanın işareti sonuca geçer.",
+    "baglam_farki": null,
+    "pattern": "\\b(toplamı\\s+kaçtır|işleminin\\s+sonucu)\\b",
+    "aliases": [
+      "tam sayılarla işlem"
+    ]
+  },
+  {
+    "id": "mat_c677243201e480ba",
+    "base_id": "mat_c677243201e480ba",
+    "term": "Paralel Doğrularda Açılar",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki paralel doğruyu bir kesen kestiğinde oluşan açılar arasında eşitlik ve bütünler ilişkileri vardır. Yöndeş ve iç ters açılar eşit, iç ters bütünler açıların toplamı 180°'dir.\n💡 İpucu: Verilen açıları paralel doğrular arasında yöndeş veya iç ters açı olarak eşleştir; bilinmeyen açıyı bu ilişkilerle bul.",
+    "baglam_farki": null,
+    "pattern": "\\b[Pp]aralel\\s+doğrularda\\s+açılar\\b|kesen\\s+doğrular",
+    "aliases": [
+      "paralel iki doğrunun kesenle yaptığı açılar",
+      "iç ters açılar",
+      "yöndeş açılar"
+    ]
+  },
+  {
+    "id": "mat_7938fb368c6b76b8",
+    "base_id": "mat_7938fb368c6b76b8",
+    "term": "Dikdörtgenin Çevresi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dikdörtgenin çevre uzunluğu, kısa ve uzun kenar uzunluklarının toplamının 2 katıdır: 2 · (x + y).\n💡 İpucu: Çevre formülünde kenarları topladıktan sonra 2 ile çarpmayı unutma; sadece 2'ye bölmek hatalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Dd]ikdörtgenin\\s+çevre\\s+uzunluğu\\b",
+    "aliases": [
+      "dikdörtgen çevresi",
+      "çevre uzunluğunu bulmak"
+    ]
+  },
+  {
+    "id": "mat_1b55e9f7916cd47f",
+    "base_id": "mat_1b55e9f7916cd47f",
+    "term": "Rasyonel Sayıların Sıralanması",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Paydaları eşitleyip payları karşılaştırarak kesirlerin büyükten küçüğe ya da küçükten büyüğe dizilmesidir. Negatif sayılarda mutlak değer büyüdükçe sayı küçülür.\n💡 İpucu: Negatif kesirlerde payı büyük olan daha küçüktür.",
+    "baglam_farki": null,
+    "pattern": "\\b(rasyonel sayıların? (küçükten büyüğe )?sıralanışı|sıralanışı)\\b",
+    "aliases": [
+      "rasyonel sayı sıralama",
+      "negatif kesir sıralama"
+    ]
+  },
+  {
+    "id": "mat_b14229257a5363a4",
+    "base_id": "mat_b14229257a5363a4",
+    "term": "Kalan Üzerinden Kesir Problemi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir bütünün bir kısmı alındıktan sonra kalan miktar üzerinden ikinci kesrin hesaplanmasıdır. İkinci işlem tüm bütüne değil, kalan kısma uygulanır.\n💡 İpucu: İkinci kesri her zaman kalan miktarla çarp.",
+    "baglam_farki": null,
+    "pattern": "\\b(kalanın|geriye kalanı|kalan(ı)? (okuyor|sayfa))\\b",
+    "aliases": [
+      "kalan üzerinden hesaplama",
+      "kalanın kesri"
+    ]
+  },
+  {
+    "id": "mat_61a767695a823396",
+    "base_id": "mat_61a767695a823396",
+    "term": "Cebirsel İfade Kurma",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sözel olarak verilen bir durumu harflerle matematiksel biçime çevirmektir. Her nesnenin özelliği (örneğin tavuğun 2, koyunun 4 ayağı olması) ifadeye yansıtılır.\n💡 İpucu: Nesne sayısını özellik katsayısıyla çarpıp topla.",
+    "baglam_farki": null,
+    "pattern": "\\b(cebirsel (ifade|kural)|veren cebirsel)\\b",
+    "aliases": [
+      "cebirsel ifade yazma",
+      "ifade kurma"
+    ]
+  },
+  {
+    "id": "mat_3ef9389fcd160e78",
+    "base_id": "mat_3ef9389fcd160e78",
+    "term": "Devirli Ondalık Gösterim",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ondalık gösterimde bir ya da birkaç rakamın sonsuza kadar tekrarlanmasıdır. Tekrar eden kısım devir çizgisi ile gösterilir.\n💡 İpucu: Devir çizgisi altındaki rakamlar sonsuz tekrar eder.",
+    "baglam_farki": null,
+    "pattern": "\\b(devir(çizgisi|li ondalık gösterim|li)|açınımları)\\b",
+    "aliases": [
+      "devirli ondalık",
+      "periyodik ondalık gösterim"
+    ]
+  },
+  {
+    "id": "mat_c80b80d824203874",
+    "base_id": "mat_c80b80d824203874",
+    "term": "Kesirlerle Bölme Problemi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir bütünün parçalara ayrılıp her parçanın bütüne oranının bulunmasıdır. Parça kesirleri toplanıp 1'den çıkarılarak kalan kesir bulunur.\n💡 İpucu: Kalan oranı = 1 - parça kesirlerinin toplamı.",
+    "baglam_farki": null,
+    "pattern": "\\b(kaçta kaçıdır|tüm hayvanların sayısının)\\b",
+    "aliases": [
+      "bütünün kesri",
+      "kesir problemi"
+    ]
+  },
+  {
+    "id": "mat_d4586f5f9bff4101",
+    "base_id": "mat_d4586f5f9bff4101",
+    "term": "dikme",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dikme, bir doğruya 90 derecelik (dik) açı yapacak şekilde çizilen doğru parçasıdır.\n💡 İpucu: Dikme çizmek için cetvelin dik kenarını veya kareli zeminin çizgilerini kullanabilirsin.",
+    "baglam_farki": null,
+    "pattern": "\\bdikme\\b",
+    "aliases": [
+      "dikme çizilemez",
+      "dikme çizmek",
+      "dik inen doğru"
+    ]
+  },
+  {
+    "id": "mat_6de4eafc22397029",
+    "base_id": "mat_6de4eafc22397029",
+    "term": "merkezli çember",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Merkezli çember, adı geçen nokta merkez olmak üzere çizilen çemberdir; örneğin 'A merkezli çember' ifadesi merkezi A noktası olan çemberi belirtir.\n💡 İpucu: Çemberin merkezinden çember üzerindeki her noktaya olan uzaklık yarıçapa eşittir.",
+    "baglam_farki": null,
+    "pattern": "\\b[AB]\\s*merkezli\\b",
+    "aliases": [
+      "A merkezli",
+      "B merkezli",
+      "merkezli çember"
+    ]
+  },
+  {
+    "id": "mat_cff5251c78b6f10d",
+    "base_id": "mat_cff5251c78b6f10d",
+    "term": "kesir gösterimi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kesir gösterimi, bir bütünün parçalarının pay ve payda ile ifade edilmesidir; örneğin satılan kırmızı balonların tüm kırmızı balonlara oranı bir kesir gösterimidir.\n💡 İpucu: Pay, incelenen parçayı; payda ise bütünü gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bkesir\\s*g[öo]sterimi\\b",
+    "aliases": [
+      "kesir gösterimi",
+      "kesir gösterimi en büyük",
+      "kesirle gösterme"
+    ]
+  },
+  {
+    "id": "mat_4f9559c607063c19",
+    "base_id": "mat_4f9559c607063c19",
+    "term": "şekil örüntüsü",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Şekillerin belirli bir kurala göre sıralanıp tekrarlandığı dizidir. Her adımda şekillerin sayısı veya yapısı aynı kurala göre değişir.\n💡 İpucu: Adım sayısını kuraldaki n yerine koyarak o adımdaki şekil sayısı bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bşekil örüntüsü\\b|\\börüntü\\w*\\b",
+    "aliases": [
+      "örüntü",
+      "örüntüler",
+      "adım örüntüsü"
+    ]
+  },
+  {
+    "id": "mat_66fe355bc67adbfb",
+    "base_id": "mat_66fe355bc67adbfb",
+    "term": "tam sayılarda bölme işlemi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İşaretli iki tam sayı bölünürken işaretler aynı ise sonuç pozitif, farklı ise negatiftir. Sıfır her sayıya bölündüğünde sonuç sıfırdır.\n💡 İpucu: Önce işareti belirle, sonra sayıları böl; 0 : 3 = 0 olur.",
+    "baglam_farki": null,
+    "pattern": "\\b(?:tam sayı\\w*)\\b.*\\b(?:bölme|işlem)\\b|\\bişlemin(?:in)? sonucu\\b",
+    "aliases": [
+      "işaretli sayılarda bölme",
+      "tamsayı işlemi"
+    ]
+  },
+  {
+    "id": "mat_cfcd34fa45676427",
+    "base_id": "mat_cfcd34fa45676427",
+    "term": "ölçek",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Haritadaki uzunluğun gerçek uzunluğa oranıdır ve genellikle 1/b biçiminde yazılır. Gerçek uzunluk, harita uzunluğu b ile çarpılarak bulunur.\n💡 İpucu: Ölçekte payda büyüdükçe haritadaki uzunluk küçülür; birimleri aynı tür yapmayı unutma.",
+    "baglam_farki": null,
+    "pattern": "\\bölçekl[ei]\\b|\\bölçek\\b",
+    "aliases": [
+      "harita ölçeği",
+      "ölçekli harita"
+    ]
+  },
+  {
+    "id": "mat_66b019cf2347d0a5",
+    "base_id": "mat_66b019cf2347d0a5",
+    "term": "yüzde indirimi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ürünün satış fiyatının belirli yüzdesi kadar düşürülmesidir. İndirim sonrası fiyat, satış fiyatının (100 - indirim yüzdesi)/100 katıdır.\n💡 İpucu: İndirimli fiyat = fiyat × (100 - %) ÷ 100 formülüyle hızlıca bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bindirim\\b|\\byüzde\\s*\\d+\\s*indirim\\b",
+    "aliases": [
+      "indirim",
+      "yüzde indirim",
+      "iskonto"
+    ]
+  },
+  {
+    "id": "mat_2c6ee4b9b4376fc8",
+    "base_id": "mat_2c6ee4b9b4376fc8",
+    "term": "sayı örüntüsü terimi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sayı örüntüsünde her adıma karşılık gelen sayıdır. Terim, adım numarası n ile kural cebirsel olarak ifade edilir.\n💡 İpucu: Kuraldaki n yerine istenen adım numarası yazılarak o adımın terimi bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bterim\\w*\\b|\\bsayı örüntüsü\\b",
+    "aliases": [
+      "terim",
+      "örgü terimi",
+      "n'inci terim"
+    ]
+  },
+  {
+    "id": "mat_c25e3d0183c24ffe",
+    "base_id": "mat_c25e3d0183c24ffe",
+    "term": "paralel iki doğru arasında açı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki paralel doğruyu kesen bir doğrunun oluşturduğu açılar arasında eşitlik ve bütünler olma ilişkileri vardır. Yöndeş ve ters (Z) açılar eşittir.\n💡 İpucu: Paralel doğrular arasında Z ve M kuralı açıları kullanılarak bilinmeyen açı bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bparalel\\s+iki\\s+doğru\\b|\\bA[B]\\s*//\\s*\\[?D[E]\\]?\\b",
+    "aliases": [
+      "paralel doğrularda açı",
+      "Z kuralı",
+      "yöndeş açılar"
+    ]
+  },
+  {
+    "id": "mat_3f45995bca9189f6",
+    "base_id": "mat_3f45995bca9189f6",
+    "term": "Benzerlik oranı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Benzer iki şeklin karşılıklı kenar uzunluklarının birbirine oranıdır. Benzer şekillerde açılar eş, kenarlar bu oranla orantılıdır.\n💡 İpucu: Benzerlik oranı k ise çevreler de k ile orantılıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bBenzerlik oranı\\b",
+    "aliases": [
+      "benzerlik katsayısı"
+    ]
+  },
+  {
+    "id": "mat_dffb05ca4de93a55",
+    "base_id": "mat_dffb05ca4de93a55",
+    "term": "Abaküs",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sayıları boncuk veya çubuklarla göstermeye yarayan hesap aracıdır. Her basamakta duran boncuk sayısı, o basamağın rakamını verir.\n💡 İpucu: Sağdan sola doğru birler, onlar, yüzler... basamakları okunur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]baküs\\b",
+    "aliases": [
+      "abaküs modeli"
+    ]
+  },
+  {
+    "id": "mat_815c61654fd29580",
+    "base_id": "mat_815c61654fd29580",
+    "term": "çarpanların toplamı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir doğal sayıyı tam olarak bölen tüm sayıların (çarpanların) birbirine eklenmesiyle bulunan değerdir. Örneğin 6'nın çarpanları 1, 2, 3, 6 olduğundan toplamı 12'dir.\n💡 İpucu: Çarpanları bulurken 1'i ve sayının kendisini unutma; küçük sayılarda ikili ikili kontrol et.",
+    "baglam_farki": null,
+    "pattern": "\\bçarpanlarının?\\s+toplamı\\b",
+    "aliases": [
+      "çarpan toplamı"
+    ]
+  },
+  {
+    "id": "mat_b8266483ba5299ab",
+    "base_id": "mat_b8266483ba5299ab",
+    "term": "kök-yaprak gösterimi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Verileri 'kök' ve 'yaprak' olarak ikiye ayırıp gruplandıran bir veri gösterim biçimidir. Örneğin 43 yaşındaki biri, kök 4 ve yaprak 3 olarak yazılır.\n💡 İpucu: En büyük ve en küçük veriyi bulmak için ilk kökten son köke doğru oku; yapraklar sıralıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bkök[-\\s]?yaprak\\s+gösterim\\w*\\b",
+    "aliases": [
+      "kök yaprak grafiği",
+      "stem and leaf"
+    ]
+  },
+  {
+    "id": "mat_09188b1054c22e46",
+    "base_id": "mat_09188b1054c22e46",
+    "term": "uzunluk birimleri (metre-kilometre)",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Metre ve kilometre uzunluk ölçü birimleridir; 1 kilometre 1000 metreye eşittir. Yani metre cinsinden ölçülen uzunluğu 1000'e bölerek kilometreye çeviririz.\n💡 İpucu: Küçük birimden büyük birime geçerken bölme işlemi yapılır: m → km için 1000'e böl.",
+    "baglam_farki": null,
+    "pattern": "\\b(kilometre\\s+cinsinden|metre\\s+olan)\\b",
+    "aliases": [
+      "metre",
+      "kilometre",
+      "m-km dönüşümü"
+    ]
+  },
+  {
+    "id": "mat_f4b45e42a28bceaa",
+    "base_id": "mat_f4b45e42a28bceaa",
+    "term": "kesir problemi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir bütünün parçalarını pay ve payda ile gösteren sayılardır. Pay, bütünün kaç parça alındığını; payda ise bütünün kaç eş parçaya bölündüğünü gösterir.\n💡 İpucu: 'Tamamı için X litre daha gerekiyor' denince kalan kesri bul: 1 - 2/5 = 3/5, sonra 3/5 = 12 litre ise tamamı 20 litredir.",
+    "baglam_farki": null,
+    "pattern": "\\b\\d+/\\d+\\s*['’]?\\s*(si|si\\s+su|ile\\s+doludur)\\b",
+    "aliases": [
+      "birim kesir",
+      "pay ve payda"
+    ]
+  },
+  {
+    "id": "mat_17aa35d056ef7df3",
+    "base_id": "mat_17aa35d056ef7df3",
+    "term": "karenin özellikleri",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Karenin dört kenarı eşit, dört iç açısı da 90°'dir; karşılıklı kenarları hem paralel hem eşittir. Ayrıca bir iç açısı ile bir dış açısının ölçüsü birbirine eşittir.\n💡 İpucu: Karede 'yalnızca bir kenar çifti paraleldir' ifadesi yanlıştır; karede iki çift karşılıklı kenar paraleldir.",
+    "baglam_farki": null,
+    "pattern": "\\bkarenin\\s+özellikler\\w*\\b",
+    "aliases": [
+      "kare özellikleri"
+    ]
+  },
+  {
+    "id": "mat_20206b307d7e5655",
+    "base_id": "mat_20206b307d7e5655",
+    "term": "alan ölçme ve kaplama",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yüzeyin kaplanması, o yüzeyin alanının birim kareler ile ölçülmesidir. Dikdörtgenin alanı = kısa kenar × uzun kenar; karenin alanı = bir kenar × bir kenar.\n💡 İpucu: Kaç karton gerektiğini bulmak için panonun alanını tek kartonun alanına böl: (120·150) ÷ (30·30) = 20.",
+    "baglam_farki": null,
+    "pattern": "\\bkaplan\\w*\\b",
+    "aliases": [
+      "döşeme",
+      "kaplama problemi",
+      "birim kare ile kaplama"
+    ]
+  },
+  {
+    "id": "mat_2bdf4f5f2bf7694b",
+    "base_id": "mat_2bdf4f5f2bf7694b",
+    "term": "sayı cümlesi",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir problemdeki verilenleri ve isteneni matematiksel işlemlerle (toplama, çarpma vb.) gösteren ifadedir. Problem çözülmeden önce işlem sırasını yazmaya yarar.\n💡 İpucu: Problemdeki her grubu 'koltuk sayısı × kişi sayısı' biçiminde çarpıp toplamayı dene.",
+    "baglam_farki": null,
+    "pattern": "\\bsayı cümlesi\\b",
+    "aliases": [
+      "işlem cümlesi",
+      "sayı cümleleri"
+    ]
+  },
+  {
+    "id": "mat_36130cfb6c0e8407",
+    "base_id": "mat_36130cfb6c0e8407",
+    "term": "Tepe Değeri",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir veri setinde en çok tekrar eden sayıdır.\n💡 İpucu: Tablodaki sayıları say; hangisi en çok geçiyorsa tepe değeri odur.",
+    "baglam_farki": null,
+    "pattern": "\\btepe değer\\w*",
+    "aliases": [
+      "mod",
+      "en çok tekrar eden değer"
+    ]
+  },
+  {
+    "id": "mat_10083d15200a5e30",
+    "base_id": "mat_10083d15200a5e30",
+    "term": "Basamak Değeri",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir rakamın, sayı içinde bulunduğu basamağa göre kazandığı değerdir; örneğin 3,07 sayısındaki 7 rakamının basamak değeri 7/100'dür.\n💡 İpucu: Virgülden sonraki ilk basamakta 7 varsa basamak değeri 7/10 olur.",
+    "baglam_farki": null,
+    "pattern": "\\bbasamak değer\\w*",
+    "aliases": [
+      "basamak değeri"
+    ]
+  },
+  {
+    "id": "mat_c28fbf91579aadfc",
+    "base_id": "mat_c28fbf91579aadfc",
+    "term": "yansıma",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir şeklin bir doğruya göre simetriğinin alınmasıyla oluşan dönüşümdür.\n💡 İpucu: Yansımada şeklin boyutu değişmez, yalnızca yönü ters döner.",
+    "baglam_farki": null,
+    "pattern": "\\byansıma\\w*\\b",
+    "aliases": [
+      "yansıması",
+      "yansıma"
+    ]
+  },
+  {
+    "id": "mat_bf73ac4c3eced1da",
+    "base_id": "mat_bf73ac4c3eced1da",
+    "term": "tam kare",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir tam sayının karesi olarak yazılabilen sayıdır.\n💡 İpucu: 1, 4, 9, 16, 25 gibi sayılar tam karedir.",
+    "baglam_farki": null,
+    "pattern": "\\btam\\s+kare\\b",
+    "aliases": [
+      "tam kare"
+    ]
+  },
+  {
+    "id": "mat_1ac4715f004e22b5",
+    "base_id": "mat_1ac4715f004e22b5",
+    "term": "dik dairesel silindir",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tabanları birbirine paralel eş daireler olan ve yan yüzeyi tabanlara dik olan silindirdir.\n💡 İpucu: Hacmi π·r²·h formülüyle bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bdik\\s+dairesel\\s+silindir\\w*\\b",
+    "aliases": [
+      "dik dairesel silindirin",
+      "dik dairesel silindir"
+    ]
+  },
+  {
+    "id": "mat_176e9fdcb01f1dae",
+    "base_id": "mat_176e9fdcb01f1dae",
+    "term": "yay uzunluğu",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir çember üzerindeki iki nokta arasındaki yay parçasının uzunluğudur.\n💡 İpucu: Formülü 2πr·(a/360) şeklindedir; a merkez açının ölçüsüdür.",
+    "baglam_farki": null,
+    "pattern": "\\byay\\w*\\s+uzunlu\\w*\\b",
+    "aliases": [
+      "yayın uzunluğu",
+      "yay uzunluğu"
+    ]
+  },
+  {
+    "id": "mat_090eb462f4154027",
+    "base_id": "mat_090eb462f4154027",
+    "term": "katsayılar toplamı",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cebirsel ifadede tüm terimlerin katsayılarının toplanmasıyla bulunan değerdir.\n💡 İpucu: Değişkenlerin yerine 1 yazarak da katsayılar toplamı bulunabilir.",
+    "baglam_farki": null,
+    "pattern": "\\bkatsayılar\\s+toplamı\\b",
+    "aliases": [
+      "katsayılar toplamı"
+    ]
+  },
+  {
+    "id": "mat_a7d3ec5161f43242",
+    "base_id": "mat_a7d3ec5161f43242",
+    "term": "pozitif tam sayı çarpan",
+    "subject": "MAT",
+    "ders": "MAT",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sayıyı kalansız bölen ve pozitif olan tam sayılardır.\n💡 İpucu: Asal çarpanlara ayırma ile tüm çarpanlar sistematik olarak bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bpozitif\\s+tam\\s+sayı\\s+çarpan\\w*\\b",
+    "aliases": [
+      "pozitif tam sayı çarpanlarının",
+      "pozitif tam sayı çarpan"
+    ]
   }
 ]

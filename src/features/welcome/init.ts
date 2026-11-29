@@ -1,5 +1,4 @@
 import { consumeRecoveryTokenFromLocation } from './auth-recovery.ts';
-import { hydrateAccountRole } from './account-role.ts';
 import { canStudyLocally, enterGuestMode, isStudyGeneration } from './study-session.ts';
 import { registerActions } from '../../app/actions.ts';
 import { openDisplayNameEditor, closeDisplayNameEditor, saveDisplayName } from './display-name.ts';
@@ -14,14 +13,15 @@ import {
 } from './auth-modal.ts';
 import {
   closeProfileMenu, DEFAULT_SUBJECTS, hideWelcomePortal, renderWelcomePortal,
-  resetTeamInput, setWelcomeBusy, setWelcomeProgram, showWelcomeError,
-  showWelcomePortal, updateResumeAction, updateWelcomeActiveRoom, type ProgramMode,
+  setWelcomeBusy, setWelcomeProgram, showWelcomeError,
+  showWelcomePortal, updateWelcomeActiveRoom, type ProgramMode,
 } from './welcome-view.ts';
 import {
   closeOnlineRoomModal, initOnlineRoomController, openOnlineRoomModal,
   refreshOpenRooms, submitCreateRoom, submitJoinByName, submitJoinListedRoom,
 } from './online-room-controller.ts';
 import { initArenaReport, renderArenaReport } from './arena-report.ts';
+import { consumePendingOrgInviteFromUrl, initOrganizationController } from './organization-controller.ts';
 import { closeProfileScreen, reconcileRequiredSetup, requireResponsibleCourses } from './profile-screen.ts';
 
 let initialized = false;
@@ -33,7 +33,6 @@ interface WelcomeSession {
 
 export interface WelcomeDependencies {
   readonly closeSubjectDrawer: () => void;
-  readonly dismissResumeBanner: () => void;
   readonly getSavedSession: () => WelcomeSession | null;
   readonly createRoom?: (roomName: string, userName?: string) => Promise<void>;
   readonly joinRoom: (target: { roomId?: string; name?: string }, userName?: string) => Promise<void>;
@@ -46,7 +45,6 @@ export interface WelcomeDependencies {
 let dependencies: WelcomeDependencies;
 let transitionPending = false;
 let roomHomeScrollY: number | null = null;
-function hasSavedSession(): boolean { return dependencies.getSavedSession() !== null; }
 
 async function loadProgramSubject(): Promise<boolean> {
   return dependencies.loadSubject(DEFAULT_SUBJECTS[state.programMode]);
@@ -72,6 +70,19 @@ async function runWelcomeTransition(action: () => Promise<void>, roomAction = fa
     transitionPending = false;
     setWelcomeBusy(false);
   }
+}
+
+function signOut(_element: HTMLElement, event: Event): Promise<void> {
+  event.stopPropagation();
+  closeProfileMenu();
+  return runWelcomeTransition(async () => {
+    await roomService.leaveRoom();
+    await handleSignOut();
+    if (!isAuthenticated()) {
+      reconcileRequiredSetup();
+      closeProfileScreen();
+    }
+  }, true);
 }
 
 async function startMode(mode: 'all' | 'rematch', openDrawer = false, subjectId?: string, preferredCourses?: readonly string[]): Promise<void> {
@@ -118,8 +129,6 @@ function returnHome(): void {
   notifyStateChange('welcome:home');
   roomHomeScrollY = roomService.getState().roomId ? window.scrollY : null;
   dependencies.closeSubjectDrawer();
-  dependencies.dismissResumeBanner();
-  updateResumeAction(hasSavedSession());
   showWelcomeError();
   showWelcomePortal();
 }
@@ -151,7 +160,6 @@ export async function resumeSavedSession(): Promise<void> {
     if (!await dependencies.loadSubject(subject)) throw new Error('Saved subject could not be loaded.');
     if (!isStudyGeneration(generation)) return;
     dependencies.setUnifiedMode('all');
-    dependencies.dismissResumeBanner();
     hideWelcomePortal();
     const scheduleFrame = typeof requestAnimationFrame === 'function' ? requestAnimationFrame : (fn: () => void) => setTimeout(fn, 0);
     scheduleFrame(() => {
@@ -178,14 +186,15 @@ export function initWelcome(welcomeDependencies: WelcomeDependencies, options: W
   initialized = true;
   dependencies = welcomeDependencies;
   initArenaReport();
+  const pendingOrgInvite = consumePendingOrgInviteFromUrl();
+  initOrganizationController();
   onStateChange('study:changed', () => {
     setWelcomeProgram(state.programMode);
-    updateResumeAction(hasSavedSession());
     renderArenaReport();
     if (!state.progressReady) showWelcomeError('İlerleme taşınamadı. Tarayıcı depolamasında yer açıp yeniden deneyin.');
   });
 
-  renderWelcomePortal({ programMode: state.programMode, canResume: hasSavedSession() });
+  renderWelcomePortal({ programMode: state.programMode });
   initOnlineRoomController({
     listOpenRooms: () => dependencies.listOpenRooms ? dependencies.listOpenRooms() : Promise.resolve([]),
     onCreateRoom: (name) => connectToRoom((userName) => dependencies.createRoom
@@ -204,9 +213,7 @@ export function initWelcome(welcomeDependencies: WelcomeDependencies, options: W
     if (!state.allData.length) void loadProgramSubject();
   });
   registerActions({
-    'welcome-open-online': el => { closeProfileMenu(); openOnlineRoomModal(el); },
-    'welcome-open-team': el => { closeProfileMenu(); openOnlineRoomModal(el); },
-    'welcome-close-team': () => resetTeamInput(true),
+    'welcome-open-online': el => { closeProfileMenu(); closeProfileScreen(); openOnlineRoomModal(el); },
     'online-close-modal': () => closeOnlineRoomModal(),
     'online-refresh-rooms': () => refreshOpenRooms(),
     'online-create-room': () => submitCreateRoom(),
@@ -231,19 +238,21 @@ export function initWelcome(welcomeDependencies: WelcomeDependencies, options: W
     'welcome-cancel-auth': () => hideAuthModal(),
     'welcome-submit-auth': () => void submitAuth(),
     'welcome-toggle-auth-mode': () => toggleAuthMode(),
-    'welcome-signout': (_element, event) => {
-      event?.stopPropagation();
-      closeProfileMenu();
-      return runWelcomeTransition(async () => {
-        await roomService.leaveRoom();
-        await handleSignOut();
-        updateResumeAction(hasSavedSession());
-      }, true);
-    },
+    'welcome-signout': signOut,
+    'setup-signout': signOut,
     'welcome-home': () => returnHome(),
-    'welcome-resume': () => resumeSavedSession(),
-    'bottom-nav-questions': () => requireResponsibleCourses(() => void resumeSavedSession())
-      ? undefined : (roomService.getState().roomId && state.allData.length > 0 ? returnToRoom() : resumeSavedSession()),
+    'bottom-nav-questions': () => {
+      closeOnlineRoomModal();
+      if (!document.body.classList.contains('welcome-active') && !document.body.classList.contains('profile-active')) {
+        dependencies.setUnifiedMode('all');
+        return;
+      }
+      document.getElementById('btnUnifiedTrigger')?.click();
+      if (!requireResponsibleCourses(() => void resumeSavedSession())) {
+        if (roomService.getState().roomId && state.allData.length > 0) returnToRoom();
+        else void resumeSavedSession();
+      }
+    },
   });
 
   const generation = state.studyGeneration;
@@ -251,16 +260,18 @@ export function initWelcome(welcomeDependencies: WelcomeDependencies, options: W
     showAuthModal('reset', 'Yeni şifrenizi belirleyin.');
   } else if (!isAuthenticated() || (!roomService.getState().roomId && options.autoShow !== false)) {
     showWelcomePortal();
-    if (isAuthenticated()) {
+    if (pendingOrgInvite && !isAuthenticated()) {
+      showAuthModal('signin', 'Kuruma katılmak için hesabınla giriş yap veya kayıt ol.');
+    } else if (isAuthenticated()) {
       requireResponsibleCourses();
-      void Promise.all([syncCloudProgress().then(reconcileRequiredSetup), hydrateAccountRole().then(reconcileRequiredSetup)]).then(() => {
-        if (isStudyGeneration(generation)) { reconcileRequiredSetup(); updateResumeAction(hasSavedSession()); }
+      void syncCloudProgress().then(reconcileRequiredSetup).then(() => {
+        if (isStudyGeneration(generation)) { reconcileRequiredSetup(); }
       });
     }
   } else {
     requireResponsibleCourses(() => void resumeSavedSession());
     hideWelcomePortal();
-    void Promise.all([syncCloudProgress().then(reconcileRequiredSetup), hydrateAccountRole().then(reconcileRequiredSetup)]).finally(() => {
+    void syncCloudProgress().then(reconcileRequiredSetup).finally(() => {
       if (isStudyGeneration(generation) && !document.body.classList.contains('setup-required-active')) void resumeSavedSession();
     });
   }

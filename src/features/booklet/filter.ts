@@ -1,4 +1,6 @@
 import { state, store, notifyStateChange, onStateChange, BookletFilterMode } from '../../app/state.ts';
+import { canUseInstitutionalFeature } from '../../shared/entitlements.ts';
+import { showInstitutionalUpgradeNotice } from '../../app/institutional-notice.ts';
 import { matchesSubject } from '../../data/subjects.js';
 import { Question } from '../../data/question.ts';
 import { getQuestionInstitutionMetrics, getQuestionRoomMetrics } from '../../shared/question-filter.ts';
@@ -11,7 +13,7 @@ const MODE_META: Record<UnifiedMode, { label: string; icon: string; title: strin
   all: {
     label: 'Sorular',
     title: 'Tüm Sorular (Test Modu)',
-    icon: `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`
   },
   rematch: {
     label: 'Rövanş',
@@ -81,6 +83,10 @@ if (typeof document !== 'undefined') {
 
 export function setUnifiedMode(mode: UnifiedMode): void {
   closeUnifiedDropdown();
+  if (mode === 'institution' && !canUseInstitutionalFeature(state.organization, 'course_analytics')) {
+    showInstitutionalUpgradeNotice('course_analytics');
+    return;
+  }
   if (mode !== 'all' && typeof document !== 'undefined' && document.body.classList.contains('welcome-active')) {
     notifyStateChange('subjects:drawer-opened');
   }
@@ -198,11 +204,8 @@ export function updateUnifiedToggleUI(): void {
   else if (activeMode === 'institution') activeBadge = instBadge;
   else if (activeMode === 'room') activeBadge = roomBadge;
 
-  const questionsBtn = document.getElementById('btnBottomQuestions');
-  questionsBtn?.classList.toggle('is-active-tab', !isLibraryActive);
 
-  const KAYITLAR_ICON = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>`;
-
+  const canCourseAnalytics = canUseInstitutionalFeature(state.organization, 'course_analytics');
   const roomItemHtml = state.isRoomActive ? `
         <button type="button" class="unified-dropdown-item ${activeMode === 'room' ? 'is-selected' : ''}" id="btnUnifiedRoom" data-action="set-unified-mode" data-mode="room" role="menuitem">
           ${MODE_META.room.icon}
@@ -212,12 +215,13 @@ export function updateUnifiedToggleUI(): void {
 
   if (pill) {
     pill.innerHTML = `
-      <button type="button" class="btn-top-unified btn-top-unified-trigger ${isLibraryActive ? 'is-active-tab active' : ''} ${isDropdownOpen ? 'is-expanded' : ''}" id="btnUnifiedTrigger" data-action="toggle-unified-dropdown" data-mode="${activeMode}" title="Kayıtlar: Rövanş, Tekrar, Kayıtlı, Kurs ve Notlar" aria-expanded="${isDropdownOpen}" aria-haspopup="menu">
-        ${KAYITLAR_ICON}
+      <button type="button" class="btn-top-unified btn-top-unified-trigger ${!document.body.classList.contains('welcome-active') || isLibraryActive ? 'is-active-tab active' : ''} ${isDropdownOpen ? 'is-expanded' : ''}" id="btnUnifiedTrigger" data-action="toggle-unified-dropdown" data-mode="${activeMode}" title="Kayıtlar: Rövanş, Tekrar, Kayıtlı, Kurs ve Notlar" aria-expanded="${isDropdownOpen}" aria-haspopup="menu">
+        ${MODE_META.all.icon}
         <span class="top-unified-label">Kayıtlar</span>
         ${activeBadge}
       </button>
       <div class="unified-dropdown-menu ${isDropdownOpen ? 'is-open' : ''}" id="unifiedDropdownMenu" role="menu">
+        <button type="button" class="unified-dropdown-item ${activeMode === 'all' ? 'is-selected' : ''}" id="btnBottomQuestions" data-action="bottom-nav-questions" data-mode="all" role="menuitem">${MODE_META.all.icon}<span class="top-unified-label">Sorular</span></button>
         <button type="button" class="unified-dropdown-item ${activeMode === 'rematch' ? 'is-selected' : ''}" id="btnUnifiedRematch" data-action="set-unified-mode" data-mode="rematch" role="menuitem">
           ${MODE_META.rematch.icon}
           <span class="top-unified-label">Rövanş</span>
@@ -233,7 +237,7 @@ export function updateUnifiedToggleUI(): void {
           <span class="top-unified-label">Kayıtlı</span>
           ${starredBadge}
         </button>
-        <button type="button" class="unified-dropdown-item ${activeMode === 'institution' ? 'is-selected' : ''}" id="btnUnifiedInstitution" data-action="set-unified-mode" data-mode="institution" role="menuitem">
+        <button type="button" class="unified-dropdown-item ${activeMode === 'institution' ? 'is-selected' : ''} ${canCourseAnalytics ? '' : 'is-locked'}" id="btnUnifiedInstitution" data-action="set-unified-mode" data-mode="institution" role="menuitem" ${canCourseAnalytics ? '' : 'title="Kurumsal paket özelliği"'}>
           ${MODE_META.institution.icon}
           <span class="top-unified-label">Kurs</span>
           ${instBadge}
@@ -260,6 +264,10 @@ export function updateFilterButtonsUI(): void {
 }
 
 onStateChange('filter:updated', () => {
+  updateUnifiedToggleUI();
+});
+
+onStateChange('organization:changed', () => {
   updateUnifiedToggleUI();
 });
 

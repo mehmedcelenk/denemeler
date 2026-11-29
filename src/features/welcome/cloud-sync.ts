@@ -4,6 +4,7 @@ import { choices, type Choice } from '../../data/question.ts';
 import { parseSavedChoicesValue } from '../../shared/saved-choices.ts';
 import type { AuthSession, UserProgressData } from '../../data/supabase-auth.ts';
 import { fetchInstitutionQuestionStats } from '../../data/institution-stats.ts';
+import { canUseInstitutionalFeature } from '../../shared/entitlements.ts';
 import { signOutFromSupabase, fetchUserProgressFromSupabase,
   saveUserProgressToSupabase, refreshTokenUsingSupabase } from '../../data/supabase-auth.ts';
 import { store, state, notifyStateChange, onStateChange } from '../../app/state.ts';
@@ -57,9 +58,21 @@ onStateChange('study:changed', () => {
   saveFlight = null;
 });
 
+onStateChange('organization:changed', () => {
+  void refreshInstitutionStats();
+});
+
 export async function refreshInstitutionStats(): Promise<void> {
   try {
-    const stats = await fetchInstitutionQuestionStats();
+    if (!canUseInstitutionalFeature(state.organization, 'course_analytics')) {
+      store.setInstitutionStats({});
+      notifyStateChange('filter:updated');
+      notifyStateChange('drawer:topics-refresh');
+      return;
+    }
+    const session = await ensureFreshSession();
+    if (!session) return;
+    const stats = await fetchInstitutionQuestionStats(session);
     if (stats) {
       store.setInstitutionStats(stats);
       notifyStateChange('filter:updated');
@@ -203,20 +216,6 @@ export async function syncCloudProgress(): Promise<void> {
   }
   if (cloud.lastSession && typeof cloud.lastSession === 'object' && !readJson(StorageKeys.RESUME_STATE, (v): v is Record<string, unknown> => typeof v === 'object' && v !== null, null)) {
     writeJson(StorageKeys.RESUME_STATE, cloud.lastSession);
-  }
-
-  if (typeof document !== 'undefined') {
-    const hasResume = Boolean(readJson(
-      StorageKeys.RESUME_STATE,
-      (v): v is Record<string, unknown> => typeof v === 'object' && v !== null,
-      null
-    ));
-    if (hasResume) {
-      const welcomeBtn = document.getElementById('btnWelcomeResume');
-      if (welcomeBtn) welcomeBtn.style.display = 'flex';
-      const consoleBtn = document.getElementById('btnResumeLastSession');
-      if (consoleBtn) consoleBtn.title = 'Son çalıştığın soruya dön';
-    }
   }
 
   notifyStateChange('booklet:refresh');

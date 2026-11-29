@@ -982,5 +982,2396 @@
     "baglam_farki": null,
     "pattern": "\\bTasavvufî\\s+ahlâk\\s+teorisi\\b",
     "aliases": []
+  },
+  {
+    "id": "aof_ahlak_a06a8be6d3d85816",
+    "base_id": "aof_ahlak_a06a8be6d3d85816",
+    "term": "İbn Arabi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tasavvufta vahdet-i vücut görüşüyle tanınan ünlü İslam düşünürü ve mutasavvıftır.\n💡 İpucu: Futuhat-ı Mekkiyye adlı eseriyle bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bİbn\\s+Arabi\\b",
+    "aliases": [
+      "Muhyiddin İbn Arabi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_e2576efd5eb288fa",
+    "base_id": "aof_ahlak_e2576efd5eb288fa",
+    "term": "Feridüddin Attar",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mevlana'yı da etkileyen ünlü İranlı mutasavvıf şairdir.\n💡 İpucu: Mantıku't-Tayr adlı eseriyle tanınır.",
+    "baglam_farki": null,
+    "pattern": "\\bFeridüddin\\s+Attar\\b",
+    "aliases": [
+      "Attar"
+    ]
+  },
+  {
+    "id": "aof_ahlak_c23d896eb1a11ac8",
+    "base_id": "aof_ahlak_c23d896eb1a11ac8",
+    "term": "Buhari",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis ilminin en önemli âlimlerinden olup Sahih-i Buhari'nin derleyicisidir.\n💡 İpucu: Hadis denince akla gelen ilk isimdir.",
+    "baglam_farki": null,
+    "pattern": "\\bBuhari\\b",
+    "aliases": [
+      "İmam Buhari"
+    ]
+  },
+  {
+    "id": "aof_ahlak_80f936a779c8d159",
+    "base_id": "aof_ahlak_80f936a779c8d159",
+    "term": "Eşari",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam'da akıl yerine nakli öne çıkaran kelam mezhebinin kurucusudur.\n💡 İpucu: Maturidi'nin akılcı çizgisine karşıt görüşleriyle bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bEşari\\b",
+    "aliases": [
+      "Eş'arilik",
+      "Eşariyye"
+    ]
+  },
+  {
+    "id": "aof_ahlak_4c17f71fd348c828",
+    "base_id": "aof_ahlak_4c17f71fd348c828",
+    "term": "Mesnevi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mevlana'nın tasavvufi öğretilerini anlattığı ünlü eseridir.\n💡 İpucu: Her biri bir hikâye anlatan beyitlerden oluşur.",
+    "baglam_farki": null,
+    "pattern": "\\bMesnevi\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_f49743f363504942",
+    "base_id": "aof_ahlak_f49743f363504942",
+    "term": "Tehafütü't-Tehafüt",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbn Rüşd'ün, Gazali'nin filozoflara yönelttiği eleştirilere verdiği cevaptır.\n💡 İpucu: Felsefe ile din arasındaki tartışmanın önemli bir halkasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bTehafütü't-Tehafüt\\b",
+    "aliases": [
+      "Tehafüt"
+    ]
+  },
+  {
+    "id": "aof_ahlak_1a994c51a972c14e",
+    "base_id": "aof_ahlak_1a994c51a972c14e",
+    "term": "er-Risale",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kuşeyri'nin tasavvufun esaslarını anlattığı temel eseridir.\n💡 İpucu: Tasavvuf literatürünün klasiklerindendir.",
+    "baglam_farki": null,
+    "pattern": "\\ber-Risale\\b",
+    "aliases": [
+      "Kuşeyri'nin er-Risalesi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_abfaca6689731662",
+    "base_id": "aof_ahlak_abfaca6689731662",
+    "term": "Futuhat-ı Mekkiyye",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbn Arabi'nin tasavvufi görüşlerini geniş biçimde açıkladığı eseridir.\n💡 İpucu: Vahdet-i vücut düşüncesinin temel kaynaklarındandır.",
+    "baglam_farki": null,
+    "pattern": "\\bFutuhat-ı\\s+Mekkiyye\\b",
+    "aliases": [
+      "Futuhat"
+    ]
+  },
+  {
+    "id": "aof_ahlak_00cb8809d5787884",
+    "base_id": "aof_ahlak_00cb8809d5787884",
+    "term": "İbn Sina",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam felsefesinin en büyük filozoflarından olup tıp ve felsefede eserler vermiştir.\n💡 İpucu: Batı'da Avicenna adıyla tanınır.",
+    "baglam_farki": null,
+    "pattern": "\\bİbn\\s+Sina\\b",
+    "aliases": [
+      "İbni Sina"
+    ]
+  },
+  {
+    "id": "aof_ahlak_c40684f5050c228c",
+    "base_id": "aof_ahlak_c40684f5050c228c",
+    "term": "Gazali",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kelam, felsefe ve tasavvufu birleştiren ünlü İslam âlimidir.\n💡 İpucu: İhya-u Ulumi'd-Din adlı eseriyle tanınır.",
+    "baglam_farki": null,
+    "pattern": "\\bGazali\\b",
+    "aliases": [
+      "Gazzali",
+      "İmam Gazali"
+    ]
+  },
+  {
+    "id": "aof_ahlak_c55edc934f7ba1a3",
+    "base_id": "aof_ahlak_c55edc934f7ba1a3",
+    "term": "Maturidi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam'da akla da yer veren kelam mezhebinin kurucusudur.\n💡 İpucu: Eşari'nin karşısında akılcı çizgiyi temsil eder.",
+    "baglam_farki": null,
+    "pattern": "\\bMaturidi\\b",
+    "aliases": [
+      "Maturidilik",
+      "Maturidiyye"
+    ]
+  },
+  {
+    "id": "aof_ahlak_ec0076899bb56962",
+    "base_id": "aof_ahlak_ec0076899bb56962",
+    "term": "Mürcie",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İman ile ameli birbirinden ayıran ve büyük günah işleyenin durumunu Allah'a bırakan mezheptir.\n💡 İpucu: Ameli imandan ayrı tutan görüşüyle bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bMürcie\\b",
+    "aliases": [
+      "Mürcie mezhebi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_e0ec1e1a5ec89e8e",
+    "base_id": "aof_ahlak_e0ec1e1a5ec89e8e",
+    "term": "Hanefi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İmam Ebu Hanife'nin görüşlerine dayanan fıkıh mezhebidir.\n💡 İpucu: Akla ve kıyasa geniş yer veren mezheptir.",
+    "baglam_farki": null,
+    "pattern": "\\bHanefi\\b",
+    "aliases": [
+      "Hanefilik",
+      "Hanefiyye"
+    ]
+  },
+  {
+    "id": "aof_ahlak_409c9b26eefc83fc",
+    "base_id": "aof_ahlak_409c9b26eefc83fc",
+    "term": "vicdan azabı",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin yaptığı kötü bir işten dolayı içinde duyduğu derin pişmanlık ve rahatsızlıktır.\n💡 İpucu: Dışarıdan kimse cezalandırmasa da insanı içten rahatsız eder.",
+    "baglam_farki": null,
+    "pattern": "\\bvicdan\\s+azabı\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_9214ab764a77767f",
+    "base_id": "aof_ahlak_9214ab764a77767f",
+    "term": "eşref-i mahlukat",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yaratılmışların en şereflisi anlamında insanı tanımlayan ifadedir.\n💡 İpucu: İnsanın varlıklar içindeki üstün konumunu anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\beşref-i\\s+mahlukat\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_7460c2e3de9bd14b",
+    "base_id": "aof_ahlak_7460c2e3de9bd14b",
+    "term": "Azizüddin Nesefi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam ahlakı ve tasavvufu üzerine eserler veren ünlü âlimdir.\n💡 İpucu: İnsan-ı kamil konusundaki görüşleriyle bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bAzizüddin\\s+Nesefi\\b",
+    "aliases": [
+      "Nesefi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_5791f9b68873af1d",
+    "base_id": "aof_ahlak_5791f9b68873af1d",
+    "term": "rezilet",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahlakta erdemin karşıtı olan kötü huy ve aşırılıklardır.\n💡 İpucu: Erdemin zıddı olarak düşünülebilir.",
+    "baglam_farki": null,
+    "pattern": "\\brezilet\\b",
+    "aliases": [
+      "reziletler"
+    ]
+  },
+  {
+    "id": "aof_ahlak_e5e360e34abd5632",
+    "base_id": "aof_ahlak_e5e360e34abd5632",
+    "term": "riyazet",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Nefsi terbiye etmek için uygulanan manevi çile ve alıştırmalardır.\n💡 İpucu: Nefsin isteklerini dizginlemeyi amaçlar.",
+    "baglam_farki": null,
+    "pattern": "\\briyazet\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_d5ae7e44632a6457",
+    "base_id": "aof_ahlak_d5ae7e44632a6457",
+    "term": "cesaret",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Korkulacak durumlarda doğru olanı yapabilme erdemidir.\n💡 İpucu: Öfke gücünün dengeli kullanımıyla ilgilidir.",
+    "baglam_farki": null,
+    "pattern": "\\bcesaret\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_5f7d4372799de558",
+    "base_id": "aof_ahlak_5f7d4372799de558",
+    "term": "öfke gücü",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın kızma ve savunma tepkilerini yöneten iç gücüdür.\n💡 İpucu: Cesaret erdemi bu gücün dengelenmesiyle oluşur.",
+    "baglam_farki": null,
+    "pattern": "\\böfke\\s+gücü\\b",
+    "aliases": [
+      "öfke gücüyle"
+    ]
+  },
+  {
+    "id": "aof_ahlak_d0bd9de67ca168b8",
+    "base_id": "aof_ahlak_d0bd9de67ca168b8",
+    "term": "nazari güç",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın düşünme ve bilme yeteneğini ifade eden akli güçtür.\n💡 İpucu: Hikmet erdemiyle ilişkilidir.",
+    "baglam_farki": null,
+    "pattern": "\\bnazari\\s+güç\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_d3b22f72d80b29a4",
+    "base_id": "aof_ahlak_d3b22f72d80b29a4",
+    "term": "ameli güç",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın eyleme ve davranışa yönelten iç gücüdür.\n💡 İpucu: Ahlaki davranışların ortaya çıkmasını sağlar.",
+    "baglam_farki": null,
+    "pattern": "\\bameli\\s+güç\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_a553cd0525136a1a",
+    "base_id": "aof_ahlak_a553cd0525136a1a",
+    "term": "arzu gücü",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın istek ve iştahlarını yöneten iç gücüdür.\n💡 İpucu: İffet erdemi bu gücün dengelenmesiyle oluşur.",
+    "baglam_farki": null,
+    "pattern": "\\barzu\\s+gücü\\b",
+    "aliases": [
+      "arzu gücüyle"
+    ]
+  },
+  {
+    "id": "aof_ahlak_9fcc2b60577c046f",
+    "base_id": "aof_ahlak_9fcc2b60577c046f",
+    "term": "hasen",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hem ahlaki anlamda iyiyi hem de estetik anlamda güzeli ifade eden kavramdır.\n💡 İpucu: İyi ve güzel anlamlarını birlikte taşır.",
+    "baglam_farki": null,
+    "pattern": "\\bhasen\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_a55d3c4fc215b168",
+    "base_id": "aof_ahlak_a55d3c4fc215b168",
+    "term": "muhlis",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yaptığı işi gösterişsiz, yalnızca Allah için yapan samimi kişidir.\n💡 İpucu: İhlas sahibi anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bmuhlis\\b",
+    "aliases": [
+      "ihlas"
+    ]
+  },
+  {
+    "id": "aof_ahlak_f74a82b5a41d6986",
+    "base_id": "aof_ahlak_f74a82b5a41d6986",
+    "term": "mahmud",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Övülmeye değer, beğenilen anlamında kullanılan ahlaki kavramdır.\n💡 İpucu: Övgüye layık davranışları ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\bmahmud\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_5935eed908c4f118",
+    "base_id": "aof_ahlak_5935eed908c4f118",
+    "term": "hayır",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahlakta iyi ve faydalı olanı ifade eden temel kavramdır.\n💡 İpucu: Şerrin karşıtıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bhayır\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_92b2163486aa630c",
+    "base_id": "aof_ahlak_92b2163486aa630c",
+    "term": "Etik",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahlakın doğasını, iyi-kötü kavramlarını ve doğru davranış ilkelerini inceleyen felsefe alanıdır.\n💡 İpucu: Günlük dilde 'ahlak' ile karıştırılır; etik daha çok kuramsal sorgulamadır.",
+    "baglam_farki": null,
+    "pattern": "\\betik\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_850660a96ab93d93",
+    "base_id": "aof_ahlak_850660a96ab93d93",
+    "term": "İlmihal",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbadet ve günlük yaşama dair dinî bilgileri pratik biçimde öğreten el kitabıdır.\n💡 İpucu: 'Hal' kökünden gelir; öğrenilmesi gereken temel dinî davranışları anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bilmihal\\b",
+    "aliases": [
+      "ilmihâl"
+    ]
+  },
+  {
+    "id": "aof_ahlak_97dcd371c20ae7a0",
+    "base_id": "aof_ahlak_97dcd371c20ae7a0",
+    "term": "Ahlak ilmi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahlaki ilke ve kuralları sistematik biçimde ortaya koyup öğretilmesini kolaylaştıran ilim dalıdır.\n💡 İpucu: Felsefi sorgulamadan çok, kuralları düzenli biçimde sunmayı amaçlar.",
+    "baglam_farki": null,
+    "pattern": "\\bahlak ilmi\\b",
+    "aliases": [
+      "ahlâk ilmi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_5b04c84f36df5415",
+    "base_id": "aof_ahlak_5b04c84f36df5415",
+    "term": "İhtiyara mecbur",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gazali'nin ifadesiyle insanın seçim yapmak zorunda olması, yani irade sahibi bir varlık olarak tercih etmeye mecbur kalmasıdır.\n💡 İpucu: 'İhtiyar' burada 'seçme' anlamındadır; yaşlanma ile ilgisi yoktur.",
+    "baglam_farki": null,
+    "pattern": "\\bihtiyara mecbur\\b",
+    "aliases": [
+      "ihtiyâra mecbur"
+    ]
+  },
+  {
+    "id": "aof_ahlak_8aad4217b992d418",
+    "base_id": "aof_ahlak_8aad4217b992d418",
+    "term": "el-Futuhat el-Mekkiyye",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbn Arabi'nin tasavvufi ahlak ve manevi bilgileri içeren ünlü eseridir.\n💡 İpucu: 'Mekke fetihleri' anlamına gelmez; Mekke'de kaleme alınan manevi 'açılımlar' anlamındadır.",
+    "baglam_farki": null,
+    "pattern": "\\bel[- ]Futuhat\\s+el[- ]Mekkiyye\\b",
+    "aliases": [
+      "Fütûhât-ı Mekkiyye",
+      "Futuhat el-Mekkiyye"
+    ]
+  },
+  {
+    "id": "aof_ahlak_bc190a25f2a3d408",
+    "base_id": "aof_ahlak_bc190a25f2a3d408",
+    "term": "Kelami ahlak teorisi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahlaki değerleri kelam (İslam itikadı) çerçevesinde, ilahi emir ve irade temelinde açıklayan yaklaşımdır.\n💡 İpucu: Ahlakın kaynağını büyük ölçüde vahye ve Allah'ın iradesine bağlar.",
+    "baglam_farki": null,
+    "pattern": "\\bkelami ahlak teorisi\\b",
+    "aliases": [
+      "kelâmî ahlâk teorisi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_a4a3b82fdb5832b4",
+    "base_id": "aof_ahlak_a4a3b82fdb5832b4",
+    "term": "Nassi ahlak teorisi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahlaki değerleri doğrudan naslara (Kur'an ve sünnet) dayandırarak temellendiren yaklaşımdır.\n💡 İpucu: 'Nass' kelimesi 'açık hüküm/delil' anlamına gelir; kaynağı vahiydir.",
+    "baglam_farki": null,
+    "pattern": "\\bnassi ahlak teorisi\\b",
+    "aliases": [
+      "nassî ahlâk teorisi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_6ba3af0048988921",
+    "base_id": "aof_ahlak_6ba3af0048988921",
+    "term": "Mutezili ahlak teorisi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İyi ve kötünün akılla bilinebileceğini savunan, aklı ahlakın temellendirilmesinde öne çıkaran Mutezile yaklaşımıdır.\n💡 İpucu: 'Hüsün-kubuh' (iyi-kötü) meselesinde aklın belirleyiciliğini savunur.",
+    "baglam_farki": null,
+    "pattern": "\\bmutezili ahlak teorisi\\b",
+    "aliases": [
+      "Mutezilî ahlâk teorisi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_2d7b12e1d4175fc5",
+    "base_id": "aof_ahlak_2d7b12e1d4175fc5",
+    "term": "Fail-i muhtar",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yaptıklarında özgür olan, alternatifler arasından kendi tercihini yapabilen insan anlamındadır.\n💡 İpucu: 'Muhtar' seçme yetkisi olan demektir; insanın irade özgürlüğünü vurgular.",
+    "baglam_farki": null,
+    "pattern": "\\bfail[- ]i muhtar\\b",
+    "aliases": [
+      "fâil-i muhtâr"
+    ]
+  },
+  {
+    "id": "aof_ahlak_412e67414691bbdc",
+    "base_id": "aof_ahlak_412e67414691bbdc",
+    "term": "Vefa",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Verilen sözü tutma, dostluk ve bağlılıkta sadık kalma erdemidir.\n💡 İpucu: Adalet erdeminin kapsamındaki erdemlerden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bvefa\\b",
+    "aliases": [
+      "vefâ"
+    ]
+  },
+  {
+    "id": "aof_ahlak_86d74f89a0dfb64e",
+    "base_id": "aof_ahlak_86d74f89a0dfb64e",
+    "term": "Dayanıklılık",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Zorluklar karşısında yılmadan direnme ve sabır gösterme özelliğidir.\n💡 İpucu: Adalet erdeminin değil, cesaret erdeminin kapsamına girer.",
+    "baglam_farki": null,
+    "pattern": "\\bdayanıklılık\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_2512773fac3812ad",
+    "base_id": "aof_ahlak_2512773fac3812ad",
+    "term": "Ölçülülük",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arzu ve isteklerde aşırılığa kaçmadan dengeli davranma erdemidir.\n💡 İpucu: 'İtidal' ile eş anlamlıdır; ifrat ve tefrit arasındaki orta yoldur.",
+    "baglam_farki": null,
+    "pattern": "\\bölçülülük\\b",
+    "aliases": [
+      "itidal"
+    ]
+  },
+  {
+    "id": "aof_ahlak_ee061c123c27c570",
+    "base_id": "aof_ahlak_ee061c123c27c570",
+    "term": "Tevekkül",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gerekli çabayı gösterdikten sonra sonucu Allah'a bırakıp güvenme tutumudur.\n💡 İpucu: Tembellik değildir; önce sebeplere sarılmayı, sonra teslimiyeti içerir.",
+    "baglam_farki": null,
+    "pattern": "\\btevekkül\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_7bb54da0ad7b9ac0",
+    "base_id": "aof_ahlak_7bb54da0ad7b9ac0",
+    "term": "kaza",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın ezelde belirlediği kaderin zamanı gelince gerçekleşmesidir.\n💡 İpucu: Kaderin hayata geçmiş hâli.",
+    "baglam_farki": null,
+    "pattern": "\\bkaza\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_33e464cac145e746",
+    "base_id": "aof_ahlak_33e464cac145e746",
+    "term": "kader",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın olacak her şeyi ezelden bilip belirlemesidir.\n💡 İpucu: Olayların önceden takdir edilmesi.",
+    "baglam_farki": null,
+    "pattern": "\\bkader\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_5e411abc28606248",
+    "base_id": "aof_ahlak_5e411abc28606248",
+    "term": "saik",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişiyi bir davranışa yönelten iç veya dış etkendir.\n💡 İpucu: Davranışın arkasındaki itici güç.",
+    "baglam_farki": null,
+    "pattern": "\\bsaik\\b",
+    "aliases": [
+      "saikler"
+    ]
+  },
+  {
+    "id": "aof_ahlak_3640e96c968b807b",
+    "base_id": "aof_ahlak_3640e96c968b807b",
+    "term": "müstağni",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hiçbir şeye ihtiyaç duymayan, kendine yeterli olan demektir.\n💡 İpucu: Muhtaç olmanın karşıtı.",
+    "baglam_farki": null,
+    "pattern": "\\bm[üu]sta[ğg]ni\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_4a747e3246ddecc4",
+    "base_id": "aof_ahlak_4a747e3246ddecc4",
+    "term": "sadâkat",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sözde, işte ve ilişkilerde doğruluktan ayrılmamaktır.\n💡 İpucu: Bağlılıkta ve sözde samimiyet.",
+    "baglam_farki": null,
+    "pattern": "\\bsad[âa]kat\\b",
+    "aliases": [
+      "sadakat"
+    ]
+  },
+  {
+    "id": "aof_ahlak_bbffc340171bde34",
+    "base_id": "aof_ahlak_bbffc340171bde34",
+    "term": "kerem",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cömertlik ve el açıklığı göstererek iyilik yapmaktır.\n💡 İpucu: Karşılık beklemeden verme erdemi.",
+    "baglam_farki": null,
+    "pattern": "\\bkerem\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_8220371e102c923e",
+    "base_id": "aof_ahlak_8220371e102c923e",
+    "term": "vefâ",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Verilen sözü tutma ve bağlılığı sürdürme erdemidir.\n💡 İpucu: Sözünde ve dostlukta sebat.",
+    "baglam_farki": null,
+    "pattern": "\\bvef[âa]\\b",
+    "aliases": [
+      "vefa"
+    ]
+  },
+  {
+    "id": "aof_ahlak_fb64ae839761a584",
+    "base_id": "aof_ahlak_fb64ae839761a584",
+    "term": "mükâfat",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yapılan iyi bir iş karşılığında verilen ödüldür.\n💡 İpucu: Cezanın karşıtı; iyiliğin karşılığı.",
+    "baglam_farki": null,
+    "pattern": "\\bm[üu]k[âa]fat\\b",
+    "aliases": [
+      "mükafat"
+    ]
+  },
+  {
+    "id": "aof_ahlak_55444f2fd2bd27d5",
+    "base_id": "aof_ahlak_55444f2fd2bd27d5",
+    "term": "yiğitlik",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tehlikeler karşısında korkmadan doğru olanı yapma erdemidir.\n💡 İpucu: Cesaretin ahlaki adı.",
+    "baglam_farki": null,
+    "pattern": "\\byi[ğg]itlik\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_329cf5468829a16f",
+    "base_id": "aof_ahlak_329cf5468829a16f",
+    "term": "tevazu",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kendini üstün görmeyip alçakgönüllü davranmaktır.\n💡 İpucu: Kibir karşıtı; haddini bilme.",
+    "baglam_farki": null,
+    "pattern": "\\btevazu\\b",
+    "aliases": [
+      "tevâzu"
+    ]
+  },
+  {
+    "id": "aof_ahlak_a75b1a2844725446",
+    "base_id": "aof_ahlak_a75b1a2844725446",
+    "term": "hikmet",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Eşyanın ve olayların gerçeğini bilip ona göre doğru davranmaktır.\n💡 İpucu: Bilgelikle eylemi birleştiren erdem.",
+    "baglam_farki": null,
+    "pattern": "\\bhikmet\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_ea124665334d1ea0",
+    "base_id": "aof_ahlak_ea124665334d1ea0",
+    "term": "sebat",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir işi zorluklara rağmen kararlılıkla sürdürmektir.\n💡 İpucu: Vazgeçmeden devam etme.",
+    "baglam_farki": null,
+    "pattern": "\\bsebat\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_2f292f9164193f39",
+    "base_id": "aof_ahlak_2f292f9164193f39",
+    "term": "iffet",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arzu ve istekleri ahlakın sınırları içinde tutma erdemidir.\n💡 İpucu: Nefse hâkimiyet ve ölçülü arzu.",
+    "baglam_farki": null,
+    "pattern": "\\biffet\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_a2a4d4bdb2fb588c",
+    "base_id": "aof_ahlak_a2a4d4bdb2fb588c",
+    "term": "amel",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnanç ve niyetin davranışa dönüşmesi, yapılan iştir.\n💡 İpucu: İmanın eyleme yansıması.",
+    "baglam_farki": null,
+    "pattern": "\\bamel\\b",
+    "aliases": [
+      "ameller"
+    ]
+  },
+  {
+    "id": "aof_ahlak_1dd4d52dc210c2cf",
+    "base_id": "aof_ahlak_1dd4d52dc210c2cf",
+    "term": "ahlâk felsefesi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahlaki ilkelerin neler olduğunu ve aralarındaki düzeni akıl yoluyla inceleyen disiplindir.\n💡 İpucu: Ahlakın temellendirilmesiyle uğraşır.",
+    "baglam_farki": null,
+    "pattern": "\\bahl[âa]k felsefesi\\b",
+    "aliases": [
+      "ahlak felsefesi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_a3914b8ea1508f06",
+    "base_id": "aof_ahlak_a3914b8ea1508f06",
+    "term": "ahlâk sosyolojisi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahlaki değer ve davranışların toplum içindeki oluşumunu ve etkilerini inceler.\n💡 İpucu: Ahlakı toplumsal açıdan ele alır.",
+    "baglam_farki": null,
+    "pattern": "\\bahl[âa]k sosyolojisi\\b",
+    "aliases": [
+      "ahlak sosyolojisi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_9e03cae10f294562",
+    "base_id": "aof_ahlak_9e03cae10f294562",
+    "term": "ahlâk psikolojisi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahlaki davranışın bireydeki duygusal ve zihinsel temellerini inceler.\n💡 İpucu: Ahlakı bireyin iç dünyasında araştırır.",
+    "baglam_farki": null,
+    "pattern": "\\bahl[âa]k psikolojisi\\b",
+    "aliases": [
+      "ahlak psikolojisi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_88f026df2cf030e7",
+    "base_id": "aof_ahlak_88f026df2cf030e7",
+    "term": "mütemmim cüz",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir bütünü eksiksiz hâle getiren tamamlayıcı parçadır.\n💡 İpucu: Olmazsa bütün eksik kalır.",
+    "baglam_farki": null,
+    "pattern": "\\bm[üu]temmim c[üu]z[üu]\\b",
+    "aliases": [
+      "mütemmim cüzü"
+    ]
+  },
+  {
+    "id": "aof_ahlak_6312edf87ef969d4",
+    "base_id": "aof_ahlak_6312edf87ef969d4",
+    "term": "sahih iman",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnanılması gerekenlere doğru ve samimi biçimde inanmaktır.\n💡 İpucu: Geçerli ve bozulmamış inanç.",
+    "baglam_farki": null,
+    "pattern": "\\bsahih iman\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_4eb6bab090db5e5c",
+    "base_id": "aof_ahlak_4eb6bab090db5e5c",
+    "term": "ihtiyar",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın seçenekler arasından birini tercih etmesidir.\n💡 İpucu: İradeyle yapılan seçme.",
+    "baglam_farki": null,
+    "pattern": "\\bihtiyar\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ahlak_a98efcea4c7cdedf",
+    "base_id": "aof_ahlak_a98efcea4c7cdedf",
+    "term": "Tasavvuf",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam'da Allah sevgisiyle kişinin iç dünyasını arındırıp O'na yakınlaşmayı amaçlayan manevi yol ve öğretidir. Felsefe ve kelamdan farklı olarak hürriyeti bir gaye olarak görür.\n💡 İpucu: Tasavvufta özgürlük araç değil, ulaşılmak istenen nihai hedeftir.",
+    "baglam_farki": null,
+    "pattern": "\\bTasavvuf\\b|\\bTasavvufta\\b",
+    "aliases": [
+      "Sufizm",
+      "sufilik"
+    ]
+  },
+  {
+    "id": "aof_ahlak_9bfb3b00172f2316",
+    "base_id": "aof_ahlak_9bfb3b00172f2316",
+    "term": "Hürriyet",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin kendi davranışlarını iradesiyle belirleyebilmesi, dış baskı ve zorlamadan bağımsız olmasıdır. Tasavvufta bir gaye, felsefe ve kelamda ise genellikle bir araç veya hareket noktasıdır.\n💡 İpucu: Hürriyet tasavvufta ulaşılan hedef, diğer ilimlerde ise yolda kullanılan bir araçtır.",
+    "baglam_farki": null,
+    "pattern": "\\bHürriyet\\b",
+    "aliases": [
+      "Özgürlük"
+    ]
+  },
+  {
+    "id": "aof_ahlak_05b57f2516f942e1",
+    "base_id": "aof_ahlak_05b57f2516f942e1",
+    "term": "Nefs",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın içsel varlığı, benliği ve istekler kaynağıdır. Tasavvufta arıtılması gereken, bitkisel, hayvani ve insani seviyeleri olan bir güçtür.\n💡 İpucu: Nefs beslenme, büyüme, hareket ve idrak gibi seviyelere göre güçlere ayrılır.",
+    "baglam_farki": null,
+    "pattern": "\\bNefs\\b|\\bnefs'\\b",
+    "aliases": [
+      "Benlik"
+    ]
+  },
+  {
+    "id": "aof_ahlak_e7cacc70d1c698e2",
+    "base_id": "aof_ahlak_e7cacc70d1c698e2",
+    "term": "Nass",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ayet ve hadis gibi kesin anlam taşıyan dinî delillerin genel adıdır. Ahlakî değerlendirmelerde bu delillerde geçen terimler esas alınır.\n💡 İpucu: Nasslarda günah ve kötülük 'seyyiat', iyilik ve salih amel ise 'salihat' terimiyle ifade edilir.",
+    "baglam_farki": null,
+    "pattern": "\\bNasslarda\\b|\\bNass\\b",
+    "aliases": [
+      "Naslar",
+      "kesin delil"
+    ]
+  },
+  {
+    "id": "aof_ahlak_5da3828f7bad0bb9",
+    "base_id": "aof_ahlak_5da3828f7bad0bb9",
+    "term": "Seyyiat",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Nasslarda günah ve kötülük anlamında kullanılan terimdir. Salihat (iyi ameller) teriminin karşıtıdır.\n💡 İpucu: İyilikler 'salihat', kötülükler 'seyyiat' olarak adlandırılır.",
+    "baglam_farki": null,
+    "pattern": "\\bSeyyiat\\b",
+    "aliases": [
+      "Günahlar",
+      "kötülükler"
+    ]
+  },
+  {
+    "id": "aof_ahlak_5168894407eee98d",
+    "base_id": "aof_ahlak_5168894407eee98d",
+    "term": "Salihat",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Nasslarda iyi ve salih amelleri ifade eden terimdir. Seyyiat teriminin karşıtıdır.\n💡 İpucu: Salihat iyilik, seyyiat kötülük anlamındadır.",
+    "baglam_farki": null,
+    "pattern": "\\bSalihat\\b",
+    "aliases": [
+      "Salih ameller",
+      "iyi işler"
+    ]
+  },
+  {
+    "id": "aof_ahlak_d742df2f3524e973",
+    "base_id": "aof_ahlak_d742df2f3524e973",
+    "term": "Mu'tezile",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Akıl ve insan iradesine büyük önem veren İslam kelam ekolüdür. İyilik ve kötülüğün akılla bilinebileceğini savunur.\n💡 İpucu: Maturidilik, ahlaki değerlerde akıl ve iradeye verdiği önemle Mu'tezile'ye en yakın mezheptir.",
+    "baglam_farki": null,
+    "pattern": "\\bMu'tezile\\b",
+    "aliases": [
+      "Mutezile"
+    ]
+  },
+  {
+    "id": "aof_ahlak_26543384d11e0b2d",
+    "base_id": "aof_ahlak_26543384d11e0b2d",
+    "term": "Eş'ari",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ebu'l-Hasan el-Eş'ari'nin kurduğu, iyilik ve kötülüğün akılla değil vahiy ile belirlendiğini savunan kelam ekolüdür.\n💡 İpucu: Eş'arilikte iyi-kötü ayrımı için akıl değil, dinin bildirmesi esastır.",
+    "baglam_farki": null,
+    "pattern": "\\bEş'ari\\b",
+    "aliases": [
+      "Eş'arilik",
+      "Eş'arî"
+    ]
+  },
+  {
+    "id": "aof_ahlak_7228c255545467bf",
+    "base_id": "aof_ahlak_7228c255545467bf",
+    "term": "Halife",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın yeryüzünde Allah'ı temsil eden varlık olmasıdır. Allah'ın sıfat ve isimlerinin insanda görünmesi bu temsili destekler.\n💡 İpucu: İnsanın halife olması, Allah'ın isim ve sıfatlarının insanda tecelli etmesiyle açıklanır.",
+    "baglam_farki": null,
+    "pattern": "\\bhalifesi\\b|\\bhalife\\b",
+    "aliases": [
+      "Hilafet",
+      "yeryüzü temsilcisi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_2580ab609a65b429",
+    "base_id": "aof_ahlak_2580ab609a65b429",
+    "term": "Kelam",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam inanç esaslarını akıl ve delillerle inceleyen ilimdir. Hürriyet konusunu tasavvuftan farklı biçimde ele alır.\n💡 İpucu: Kelam ilmi inanç konularını akılla savunur; tasavvuftan farklı yöntemler kullanır.",
+    "baglam_farki": null,
+    "pattern": "\\bkelamda\\b|\\bKelam\\b",
+    "aliases": [
+      "İlm-i kelam",
+      "teoloji"
+    ]
+  },
+  {
+    "id": "aof_ahlak_37ae5f8cbb677f37",
+    "base_id": "aof_ahlak_37ae5f8cbb677f37",
+    "term": "Kıst",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Nasslarda adalet ve hakkaniyet anlamında kullanılan terimdir.\n💡 İpucu: Kıst, Kur'an'da adalet anlamında geçen bir kavramdır.",
+    "baglam_farki": null,
+    "pattern": "\\bKıst\\b",
+    "aliases": [
+      "Adalet"
+    ]
+  },
+  {
+    "id": "aof_ahlak_c053eb762bbc3477",
+    "base_id": "aof_ahlak_c053eb762bbc3477",
+    "term": "Kalenderi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dinî kurallara bağlı olmayan, zahiri ibadetleri reddeden tasavvufi bir akımdır.\n💡 İpucu: Kalenderilik serbest yaşamıyla bilinen tasavvufi bir harekettir.",
+    "baglam_farki": null,
+    "pattern": "\\bKalenderi\\b",
+    "aliases": [
+      "Kalenderilik"
+    ]
+  },
+  {
+    "id": "aof_ahlak_4cfa8136137dda78",
+    "base_id": "aof_ahlak_4cfa8136137dda78",
+    "term": "Melek",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Nurdan yaratılmış, günahsız ve ibadetle görevli varlıklardır. Kur'an'ın ahlaki konularda muhatabı değildir.\n💡 İpucu: Kur'an'ın ahlaki hitabı meleklere değil, insana yöneliktir.",
+    "baglam_farki": null,
+    "pattern": "\\bMelek\\b",
+    "aliases": [
+      "Melekler"
+    ]
+  },
+  {
+    "id": "aof_ahlak_a66dc421d5352cca",
+    "base_id": "aof_ahlak_a66dc421d5352cca",
+    "term": "Şeytan",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanı kötülüğe ve isyana teşvik eden, Allah'a isyan etmiş varlıktır.\n💡 İpucu: Şeytan ahlaki sınavda insanın karşı tarafını temsil eder.",
+    "baglam_farki": null,
+    "pattern": "\\bŞeytan\\b",
+    "aliases": [
+      "İblis"
+    ]
+  },
+  {
+    "id": "aof_ahlak_a4357be759c157bf",
+    "base_id": "aof_ahlak_a4357be759c157bf",
+    "term": "Ahlaki fiiller",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın iyi veya kötü olarak değerlendirilen iradeli davranışlarıdır. Maturidi'ye göre bir kısmı kendinden, bir kısmı da durumlara göre iyi veya kötüdür.\n💡 İpucu: Ahlaki fiiller kendinden iyi-kötü olanlar ve duruma göre değişenler olarak ikiye ayrılır.",
+    "baglam_farki": null,
+    "pattern": "\\bahlaki\\s+fiiller\\b|\\bahlâki\\s+fiiller\\b",
+    "aliases": [
+      "Ahlaki eylemler",
+      "insan davranışları"
+    ]
+  },
+  {
+    "id": "aof_ahlak_9e30c4e8895c3ea0",
+    "base_id": "aof_ahlak_9e30c4e8895c3ea0",
+    "term": "Hakikat",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir şeyin gerçek ve doğru hâlidir. Filozoflara göre hakikatin nihai belirleyicisi akıldır.\n💡 İpucu: Filozoflara göre gerçeği belirleyen en üst merci akıldır.",
+    "baglam_farki": null,
+    "pattern": "\\bHakikat\\b|\\bhakikatları\\b",
+    "aliases": [
+      "Gerçek",
+      "hakikatin nihai belirleyicisi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_8fd55e80900c2a72",
+    "base_id": "aof_ahlak_8fd55e80900c2a72",
+    "term": "Araç",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir amaca ulaşmak için kullanılan şeydir. Felsefe ve kelamda hürriyet bir araç olarak görülür.\n💡 İpucu: Hürriyet felsefe ve kelamda amaç değil araçtır.",
+    "baglam_farki": null,
+    "pattern": "\\bAraçtır\\b|\\bAraç\\b",
+    "aliases": [
+      "Vasıl"
+    ]
+  },
+  {
+    "id": "aof_ahlak_aad3be643badd83d",
+    "base_id": "aof_ahlak_aad3be643badd83d",
+    "term": "Gayе",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ulaşılması istenen nihai hedef ve amaçtır. Tasavvufta hürriyet bir gayedir.\n💡 İpucu: Tasavvufta hürriyet ulaşılmak istenen nihai hedeftir.",
+    "baglam_farki": null,
+    "pattern": "\\bGayedir\\b|\\bGayе\\b",
+    "aliases": [
+      "Amaç",
+      "hedef"
+    ]
+  },
+  {
+    "id": "aof_ahlak_41a78355d6a94b1d",
+    "base_id": "aof_ahlak_41a78355d6a94b1d",
+    "term": "Nebat",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bitkiler âlemine verilen isimdir. Kur'an'ın ahlaki konularda muhatabı değildir.\n💡 İpucu: Nebat bitki demektir; ahlaki sorumluluk insana aittir.",
+    "baglam_farki": null,
+    "pattern": "\\bNebat\\b",
+    "aliases": [
+      "Bitki"
+    ]
+  },
+  {
+    "id": "aof_ahlak_3194aebf05c5b695",
+    "base_id": "aof_ahlak_3194aebf05c5b695",
+    "term": "Melekе",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tekrarlanan davranışlar sonucu kazanılan ve kişiden kolayca çıkmayan yetilerdir. Ahlakın temelini oluşturur.\n💡 İpucu: Ahlak, tekrarlanan davranışlarla kazanılan meleke (yetenek) olarak tanımlanır.",
+    "baglam_farki": null,
+    "pattern": "\\bMelekelerin\\b|\\bMeleke\\b",
+    "aliases": [
+      "Melekeler",
+      "yetenekler"
+    ]
+  },
+  {
+    "id": "aof_ahlak_592d6c475a6fb369",
+    "base_id": "aof_ahlak_592d6c475a6fb369",
+    "term": "Cismani",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bedenle ilgili, maddi olan anlamına gelir. İnsanın cismani ve ruhani güçleri birlikte bulunur.\n💡 İpucu: İnsan hem cismani (bedensel) hem ruhani güçlere sahiptir.",
+    "baglam_farki": null,
+    "pattern": "\\bCismani\\b",
+    "aliases": [
+      "Bedensel",
+      "fiziksel"
+    ]
+  },
+  {
+    "id": "aof_ahlak_c271acf2005a8dbb",
+    "base_id": "aof_ahlak_c271acf2005a8dbb",
+    "term": "Ruhani",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ruhla ilgili, manevi ve görünmez olan anlamına gelir. İnsanın ruhani melekeleri ahlaki gelişimde önemlidir.\n💡 İpucu: Ruhani güçler insanı yücelten manevi yetilerdir.",
+    "baglam_farki": null,
+    "pattern": "\\bRuhani\\b",
+    "aliases": [
+      "Ruhsal",
+      "manevi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_6b61c6755ae963e1",
+    "base_id": "aof_ahlak_6b61c6755ae963e1",
+    "term": "Fütüvvetname",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Esnaf ve zanaatkârların meslek ahlakını, dürüstlük ve dayanışma kurallarını anlatan eserlere fütüvvetname denir.\n💡 İpucu: 'Fütüvvet' gençlik ve yiğitlik demektir; bu kitaplar meslek erbabına ahlak dersi verir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ff]ütüvvetname\\w*\\b",
+    "aliases": [
+      "fütüvvetnameler",
+      "fütüvvetname türü"
+    ]
+  },
+  {
+    "id": "aof_ahlak_64e458d82f8e7e9b",
+    "base_id": "aof_ahlak_64e458d82f8e7e9b",
+    "term": "Adab kitabı",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Görgü, nezaket ve günlük hayatta uyulması gereken davranış kurallarını öğreten eserlere adab kitabı denir.\n💡 İpucu: 'Edeb' kelimesinden gelir; toplum içinde nasıl davranılacağını anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]dab kitaplar\\w*\\b",
+    "aliases": [
+      "adab kitapları",
+      "edep kitapları"
+    ]
+  },
+  {
+    "id": "aof_ahlak_0de161a6c2040899",
+    "base_id": "aof_ahlak_0de161a6c2040899",
+    "term": "Ruzname",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Günlük olayları veya günlük hesapları kaydetmek için tutulan defterlere ruzname denir.\n💡 İpucu: Farsça 'ruz' (gün) kökünden gelir; günlük kayıt anlamı taşır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Rr]uzname\\w*\\b",
+    "aliases": [
+      "ruznameler",
+      "ruzname"
+    ]
+  },
+  {
+    "id": "aof_ahlak_cbe2c9023756eb85",
+    "base_id": "aof_ahlak_cbe2c9023756eb85",
+    "term": "Menakıbname",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kişinin, özellikle din büyüklerinin erdemlerini ve hayatını anlatan eserlere menakıbname denir.\n💡 İpucu: 'Menkıbe' (övülecek davranış) kelimesinden gelir; veli ve âlimlerin hayatı anlatılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]enakib kitaplar\\w*\\b",
+    "aliases": [
+      "menakib kitapları",
+      "menakıbname",
+      "menakıbnameler"
+    ]
+  },
+  {
+    "id": "aof_ahlak_d37d2fd4decc62ca",
+    "base_id": "aof_ahlak_d37d2fd4decc62ca",
+    "term": "Tevatür",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yalan üzerinde anlaşmaları mümkün olmayan bir topluluğun, aynı bilgiyi her dönemde aktarmasına tevatür denir.\n💡 İpucu: Haber bu yolla aktarılırsa kesin bilgi sayılır; yani 'kuşaktan kuşağa güvenilir aktarım'.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]evatür\\b",
+    "aliases": [
+      "tevatür",
+      "mütevatir"
+    ]
+  },
+  {
+    "id": "aof_ahlak_a6d387eba6771a22",
+    "base_id": "aof_ahlak_a6d387eba6771a22",
+    "term": "Tahkik",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir konuyu derinlemesine inceleyip gerçeğini ortaya çıkarma aşamasına tahkik denir.\n💡 İpucu: 'Hak' kökünden gelir; bir bilginin doğruluğunu araştırıp sağlamasını yapmak demektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]ahkik\\b",
+    "aliases": [
+      "tahkik"
+    ]
+  },
+  {
+    "id": "aof_ahlak_48baee739851dbf7",
+    "base_id": "aof_ahlak_48baee739851dbf7",
+    "term": "Tafsil",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir konuyu ayrıntılarıyla, parça parça açıklamaya tafsil denir.\n💡 İpucu: 'Tafsîl' ayrıntılandırma demektir; kısaca anlatmanın (icmal) karşıtıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]afsil\\b",
+    "aliases": [
+      "tafsil"
+    ]
+  },
+  {
+    "id": "aof_ahlak_5e05af139e0345ba",
+    "base_id": "aof_ahlak_5e05af139e0345ba",
+    "term": "Tasnif",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bilgileri türlerine göre sınıflandırıp düzenlemeye tasnif denir.\n💡 İpucu: 'Sınıf' kelimesiyle aynı kökten gelir; düzenleme ve gruplama anlamı taşır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]asnif\\b",
+    "aliases": [
+      "tasnif"
+    ]
+  },
+  {
+    "id": "aof_ahlak_073a3bce65676890",
+    "base_id": "aof_ahlak_073a3bce65676890",
+    "term": "Havas-ı selime",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sağlıklı ve bozulmamış beş duyuya havas-ı selime denir.\n💡 İpucu: 'Havas' duyular, 'selime' sağlam demektir; yani 'sağlam duyular'.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]avas-ı selime\\b",
+    "aliases": [
+      "havas-ı selime",
+      "havass-ı selime"
+    ]
+  },
+  {
+    "id": "aof_ahlak_13198037b781db46",
+    "base_id": "aof_ahlak_13198037b781db46",
+    "term": "İhya",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gazali'nin dinî ve ahlaki konuları kapsamlı biçimde işlediği ünlü eserinin adıdır.\n💡 İpucu: Tam adı 'İhyâü Ulûmi'd-Dîn'dir; 'din ilimlerini canlandırma' anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bİhya\\b",
+    "aliases": [
+      "İhya",
+      "İhyâ"
+    ]
+  },
+  {
+    "id": "aof_ahlak_87d327a15970883a",
+    "base_id": "aof_ahlak_87d327a15970883a",
+    "term": "Re'y",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir konuda kişisel görüş ve akıl yürütmeyle varılan yargıya re'y denir.\n💡 İpucu: Rivayetin (aktarılan haberin) karşıtıdır; 'kendi görüşünle düşünme' demektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Rr]e'?y\\b",
+    "aliases": [
+      "re'y",
+      "rey"
+    ]
+  },
+  {
+    "id": "aof_ahlak_1d985ce546870e12",
+    "base_id": "aof_ahlak_1d985ce546870e12",
+    "term": "Eşref-i mahlûkat",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın, Allah'ın isim ve sıfatlarının en güzel biçimde yansıdığı, tüm varlıkların en şerefli ve en değerlisi olması anlamındaki İslamî kavramdır.\n💡 İpucu: İnsanın üstünlüğü doğrudan Allah'ın ahlakî sıfatlarının onda görünmesine bağlanır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]şref[-\\s]?i\\s+[Mm]ahl[uû]kat(t?an)?\\b",
+    "aliases": [
+      "eşref-i mahlukat",
+      "eşrefi mahlukat"
+    ]
+  },
+  {
+    "id": "aof_ahlak_3fb4109ac176ed51",
+    "base_id": "aof_ahlak_3fb4109ac176ed51",
+    "term": "İrade özgürlüğü",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın hangi fiili yapacağına ve neyi tercih edeceğine kendisinin karar verebilmesi imkânıdır.\n💡 İpucu: Sorumluluğun temel şartıdır; irade özgürlüğü olmayan fiilden kişi sorumlu tutulmaz.",
+    "baglam_farki": null,
+    "pattern": "\\b[İi]rade\\s+[öÖ]zg[uü]rl[uü][ğg][uü]\\b",
+    "aliases": [
+      "irade hürriyeti",
+      "hürriyet-i irade"
+    ]
+  },
+  {
+    "id": "aof_ahlak_9cd579f3cdd3f2e7",
+    "base_id": "aof_ahlak_9cd579f3cdd3f2e7",
+    "term": "Hidâyet",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın insanı doğru yola, hak yani İslam dinine ulaştırması ve ona yol göstermesidir.\n💡 İpucu: İnsanın ihtiyaçları arasında maddi olanlarla birlikte manevi ihtiyaç olarak sayılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]id[aâ]yet(i|e|in|in)?\\b",
+    "aliases": [
+      "hidayet",
+      "doğru yol"
+    ]
+  },
+  {
+    "id": "aof_ahlak_ae2755738495012c",
+    "base_id": "aof_ahlak_ae2755738495012c",
+    "term": "Put edinme",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'tan başka bir varlığı veya nesneyi ilah kabul edip ona kulluk etmektir.\n💡 İpucu: İslam'da en büyük günahlardan sayılır ve zulmün en ağır biçimi olarak değerlendirilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Pp]ut\\s+edin(erek|me|mek)?\\b",
+    "aliases": [
+      "putlaştırma",
+      "puta tapma"
+    ]
+  },
+  {
+    "id": "aof_ahlak_05d8089059a87fd3",
+    "base_id": "aof_ahlak_05d8089059a87fd3",
+    "term": "Nefis",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın içindeki istek, arzu ve eğilimlerin kaynağı olan benlik; kötü isteklere yönelen yönüyle günaha sürükleyici güçtür.\n💡 İpucu: Nefs-i levvame ise kötülük yaptığında insanı kınayan, pişmanlık duyan vicdanla ilişkili nefistir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]efs(i|in|in|e|te)?\\b",
+    "aliases": [
+      "nefs-i levvame",
+      "benlik"
+    ]
+  },
+  {
+    "id": "aof_ahlak_62a0a3efa02987de",
+    "base_id": "aof_ahlak_62a0a3efa02987de",
+    "term": "Münker",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Aklın ve dinin kötü, çirkin ve yanlış bulduğu söz ve davranışlardır.\n💡 İpucu: Zıttı maruf yani iyilik ve güzeldir; \"emr-i bi'l-maruf nehy-i ani'l-münker\" ifadesinde geçer.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm][uü]nker\\b",
+    "aliases": [
+      "kötülük",
+      "çirkin iş"
+    ]
+  },
+  {
+    "id": "aof_ahlak_7c066cf1d044adf6",
+    "base_id": "aof_ahlak_7c066cf1d044adf6",
+    "term": "İsm",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Günah, yasaklanmış fiili işlemek anlamına gelen Kur'an kavramıdır.\n💡 İpucu: Zıttı birr yani iyiliktir; ism ile birr iyi-kötü ikilisini oluşturur.",
+    "baglam_farki": null,
+    "pattern": "\\b[İI]sm\\b",
+    "aliases": [
+      "günah"
+    ]
+  },
+  {
+    "id": "aof_ahlak_00c36bf444c19892",
+    "base_id": "aof_ahlak_00c36bf444c19892",
+    "term": "Maruf",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Aklın ve dinin iyi, doğru ve güzel bulduğu söz ve davranışlardır.\n💡 İpucu: Zıttı münker yani kötülüktür; toplumca bilinen ve kabul edilen doğru davranışları ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]ar[uû]f\\b",
+    "aliases": [
+      "iyilik",
+      "bilinen güzel şey"
+    ]
+  },
+  {
+    "id": "aof_ahlak_bb0ce7f433054e8d",
+    "base_id": "aof_ahlak_bb0ce7f433054e8d",
+    "term": "Fazilet",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İyi ve değerli olma, ahlakî üstünlük ve erdem anlamına gelir.\n💡 İpucu: Zıttı rezilet yani kötü ahlak ve alçaklıktır; cesaret, adalet, iffet ve hikmet dört temel fazilettir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ff]azilet(ler)?\\b",
+    "aliases": [
+      "erdem",
+      "faziletler"
+    ]
+  },
+  {
+    "id": "aof_ahlak_73552c1f3a793bd4",
+    "base_id": "aof_ahlak_73552c1f3a793bd4",
+    "term": "Kanaat",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Eline geçenle yetinme, azla yetinip fazlasını istememe erdemidir.\n💡 İpucu: İffet erdemiyle ilişkilidir; israf ve cimriliğin ortasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]anaat\\b",
+    "aliases": [
+      "kanaatkârlık",
+      "hoşnutluk"
+    ]
+  },
+  {
+    "id": "aof_ahlak_a6dd36e4dcd84cb2",
+    "base_id": "aof_ahlak_a6dd36e4dcd84cb2",
+    "term": "İbret",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Geçmiş olaylardan ve başkalarının durumundan ders alarak kendini düzeltme anlamındaki kavramdır.\n💡 İpucu: Kur'an, önceki toplumların başına gelenlerden ibret almamızı ister.",
+    "baglam_farki": null,
+    "pattern": "\\b[İI]bret\\b",
+    "aliases": [
+      "ders çıkarma",
+      "uyarı"
+    ]
+  },
+  {
+    "id": "aof_ahlak_a2eb3b30bfd3d31a",
+    "base_id": "aof_ahlak_a2eb3b30bfd3d31a",
+    "term": "Seyr ü sülûk",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin nefsinin kötülüklerinden arınıp Allah'a yaklaşmak amacıyla manevi bir yol izlemesidir.\n💡 İpucu: Tasavvufta mürşid rehberliğinde yürünen manevi eğitim ve olgunlaşma sürecidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]eyr\\s+[uü]\\s+[Ss][uü]l[uû]k\\b",
+    "aliases": [
+      "manevi yolculuk",
+      "seyr ü süluk"
+    ]
+  },
+  {
+    "id": "aof_ahlak_4aa9020bff8f9d03",
+    "base_id": "aof_ahlak_4aa9020bff8f9d03",
+    "term": "Azap emri",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kötülük ve isyanın karşılığı olarak Allah'ın kullarına verdiği cezayı bildiren emirdir.\n💡 İpucu: Zulüm ve günah işleyenleri ahirette bekleyen cezayla ilişkilendirilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]zap\\s+[Ee]mri\\b",
+    "aliases": [
+      "ceza emri"
+    ]
+  },
+  {
+    "id": "aof_ahlak_e5cd965eef527b6a",
+    "base_id": "aof_ahlak_e5cd965eef527b6a",
+    "term": "Ahiret inancı",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Öldükten sonra diriltilip hesaba çekileceğine, dünyada yapılanların karşılığını ahirette görüleceğine inanmaktır.\n💡 İpucu: İnsanın sorumluluk bilincini güçlendiren temel inanç esaslarından biridir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]hiret\\s+[İi]nanc(ı|ı)\\b",
+    "aliases": [
+      "ahirete iman",
+      "öldükten sonra dirilme inancı"
+    ]
+  },
+  {
+    "id": "aof_ahlak_3b7e40230d585e77",
+    "base_id": "aof_ahlak_3b7e40230d585e77",
+    "term": "Kader inancı",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Her şeyin Allah'ın bilgisi ve takdiri dâhilinde, bir ölçüye göre gerçekleştiğine inanmaktır.\n💡 İpucu: Kader inancı kişiyi tembelliğe değil, çalışıp sonucu Allah'a emanet etmeye yöneltir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]ader\\s+[İi]nanc(ı|ı)\\b",
+    "aliases": [
+      "kadere iman",
+      "kaza ve kader"
+    ]
+  },
+  {
+    "id": "aof_ahlak_2a1c63f0386c1fcd",
+    "base_id": "aof_ahlak_2a1c63f0386c1fcd",
+    "term": "Hilâfet",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın Allah'ın yeryüzündeki temsilcisi olarak O'nun adına düzeni korumakla görevli olmasıdır.\n💡 İpucu: Bu görev, insana verilen emanet ve sorumluluğun ifadesidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]il[aâ]fet\\b",
+    "aliases": [
+      "halifelik",
+      "yeryüzünde temsilcilik"
+    ]
+  },
+  {
+    "id": "aof_ahlak_8c3447639015fca0",
+    "base_id": "aof_ahlak_8c3447639015fca0",
+    "term": "Yaptırım",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kurala uymayanlara uygulanan ceza veya müeyyide yaptırımdır.\n💡 İpucu: Ahlakî normların işlerliğini sağlar; sorumluluğun sonuç boyutunu oluşturur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Yy]aptırım\\b",
+    "aliases": [
+      "müeyyide",
+      "ceza"
+    ]
+  },
+  {
+    "id": "aof_ahlak_8d41b0f927d152a4",
+    "base_id": "aof_ahlak_8d41b0f927d152a4",
+    "term": "İbn Rüşd",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Endülüslü İslam filozofudur. Aristoteles yorumlarıyla ünlüdür ve ahlak felsefesinde erdemleri ele almıştır.\n💡 İpucu: Fârâbî ve İbn Miskeveyh ile birlikte İslam ahlak filozofları arasında anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bİbn\\s*Rüşd\\b",
+    "aliases": [
+      "İbn Rüşd",
+      "Ebu'l-Velid İbn Rüşd",
+      "Averroes"
+    ]
+  },
+  {
+    "id": "aof_ahlak_bb16e0a8e88817d3",
+    "base_id": "aof_ahlak_bb16e0a8e88817d3",
+    "term": "Yusuf Has Hâcib",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "11. yüzyılda Karahanlılar döneminde yaşamış Türk düşünür ve devlet adamıdır. Ahlak ve siyaset konulu Kutadgu Bilig adlı eseriyle tanınır.\n💡 İpucu: Eserinde saadet, akıl, devlet ve adalet kavramlarını sembollerle anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bYusuf\\s*Has\\s*H[âa]cib\\b",
+    "aliases": [
+      "Yusuf Has Hacib",
+      "Yûsuf Has Hâcib"
+    ]
+  },
+  {
+    "id": "aof_ahlak_bf504ac5b1d7befa",
+    "base_id": "aof_ahlak_bf504ac5b1d7befa",
+    "term": "İbn Hazm",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Endülüslü İslam âlimi ve düşünürüdür. Ahlak konulu \"El-ahlak ve's-siyer fi mudavati'n-nufus\" adlı eseriyle tanınır.\n💡 İpucu: Zâhirî hukuk ekolüne bağlılığıyla da bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bİbn\\s*Hazm\\b",
+    "aliases": [
+      "İbn Hazm",
+      "Ali b. Ahmed İbn Hazm"
+    ]
+  },
+  {
+    "id": "aof_ahlak_6606a63ecaac6460",
+    "base_id": "aof_ahlak_6606a63ecaac6460",
+    "term": "İhsan",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İyilik etme ve güzelliği en üst düzeyde yapmadır. Allah'ı görüyormuş gibi kulluk etmek anlamını da taşır.\n💡 İpucu: Hadiste Cibril'in sorularına verilen cevapta iman-islam-ihsan üçlüsü birlikte geçer.",
+    "baglam_farki": null,
+    "pattern": "\\b[İI]hsan\\b",
+    "aliases": [
+      "İhsan",
+      "ihsan"
+    ]
+  },
+  {
+    "id": "aof_ahlak_22a928d6c5596f3f",
+    "base_id": "aof_ahlak_22a928d6c5596f3f",
+    "term": "Amel-i salih",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kur'an'da güzel ve yararlı davranış, salih amel anlamına gelir. İmanla birlikte anılan güzel ahlaki eylemi ifade eder.\n💡 İpucu: Kur'an'da sıkça \"iman edip salih amel işleyenler\" ifadesiyle geçer.",
+    "baglam_farki": null,
+    "pattern": "\\bAmel-?i\\s*salih\\b",
+    "aliases": [
+      "Amel-i salih",
+      "salih amel",
+      "amel-i sâlih"
+    ]
+  },
+  {
+    "id": "aof_ahlak_e5def323142edc9c",
+    "base_id": "aof_ahlak_e5def323142edc9c",
+    "term": "Şakî",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kötü ahlaklı, mutsuz ve bedbaht kimse demektir. Saadetin karşıtı olan şekaveti taşıyan kişidir.\n💡 İpucu: Karşıtı \"saîd\" yani mutlu ve iyi kimsedir.",
+    "baglam_farki": null,
+    "pattern": "\\bŞak[îi]\\b",
+    "aliases": [
+      "Şakî",
+      "şaki"
+    ]
+  },
+  {
+    "id": "aof_ahlak_15471009c4f60ad5",
+    "base_id": "aof_ahlak_15471009c4f60ad5",
+    "term": "Nefsâniyye",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın nefsinden kaynaklanan istek ve davranışlara ait olma hâlidir. Nefsin arzularına dayalı tutumları ifade eder.\n💡 İpucu: Nefsin kötü istekleri \"heva\" ve \"heves\" diye de anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bNefs[âa]niyye\\b",
+    "aliases": [
+      "Nefsâniyye",
+      "nefsaniye",
+      "nefsaniyet"
+    ]
+  },
+  {
+    "id": "aof_ahlak_58c4fcf1cc9021c0",
+    "base_id": "aof_ahlak_58c4fcf1cc9021c0",
+    "term": "Âdâb",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir işi veya ibadeti uygun biçimde, estetik ölçüler içinde yapmaktır. Güzel davranış kurallarına uymayı ifade eder.\n💡 İpucu: \"Âdâbıyla yapmak\" ifadesi estetik zevki de kapsayan davranıştır.",
+    "baglam_farki": null,
+    "pattern": "\\b[ÂA]d[âa]b(ı|ıyla)?\\b",
+    "aliases": [
+      "Âdâb",
+      "adab",
+      "âdâbıyla yapmak"
+    ]
+  },
+  {
+    "id": "aof_ahlak_15b354544ab973cd",
+    "base_id": "aof_ahlak_15b354544ab973cd",
+    "term": "Usve hasene",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kur'an'da Hz. Peygamber için kullanılan \"güzel örnek\" anlamındaki ifadedir. Peygamber'in müminler için örnek alınacak model olduğunu belirtir.\n💡 İpucu: Ahzab Suresi 21. ayette geçer.",
+    "baglam_farki": null,
+    "pattern": "\\bUsve\\s*hasene\\b",
+    "aliases": [
+      "Usve hasene",
+      "üsve-i hasene",
+      "usve-i hasene"
+    ]
+  },
+  {
+    "id": "aof_ahlak_6cfa650d9f0eeaef",
+    "base_id": "aof_ahlak_6cfa650d9f0eeaef",
+    "term": "Bid'at",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dinde sonradan çıkarılan, aslında olmayan inanç ve uygulamadır. İslam'da hoş görülmeyen bir davranıştır.\n💡 İpucu: Karşıtı sünnet yani Peygamber'in yoludur.",
+    "baglam_farki": null,
+    "pattern": "\\bBid'?at\\b",
+    "aliases": [
+      "Bid'at",
+      "bidat"
+    ]
+  },
+  {
+    "id": "aof_ahlak_19301ffb9a9ad1ff",
+    "base_id": "aof_ahlak_19301ffb9a9ad1ff",
+    "term": "Ashab",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'i görüp ona iman eden ve sohbetinde bulunan kimselerdir. İslam'ın ilk neslini oluştururlar.\n💡 İpucu: Tekili \"sahabi\"dir; topluluğuna \"sahabe\" de denir.",
+    "baglam_farki": null,
+    "pattern": "\\bAshab\\b",
+    "aliases": [
+      "Ashab",
+      "sahabe",
+      "Ashab-ı Kiram"
+    ]
+  },
+  {
+    "id": "aof_ahlak_7e8853f225606561",
+    "base_id": "aof_ahlak_7e8853f225606561",
+    "term": "Aşere-i Mübeşşere",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünyada iken cennetle müjdelenen on sahabedir. Hz. Ebubekir, Ömer, Osman ve Ali başta olmak üzere ilk dört halife de bunlardandır.\n💡 İpucu: \"Aşere\" on, \"mübeşşere\" müjdelenmiş demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bAşere-i\\s*M[üu]beşşere\\b",
+    "aliases": [
+      "Aşere-i Mübeşşere",
+      "aşere-i mübeşşire"
+    ]
+  },
+  {
+    "id": "aof_ahlak_2d97de0e457a6001",
+    "base_id": "aof_ahlak_2d97de0e457a6001",
+    "term": "Sırat-ı Müstekim",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dosdoğru yol demektir. İslam inancında iman ve güzel ahlakla gidilen Allah'ın yoludur.\n💡 İpucu: Fatiha Suresi'nde her rekatta istenen yol budur.",
+    "baglam_farki": null,
+    "pattern": "\\bS[ıi]rat-?ı\\s*M[üu]stekim\\b",
+    "aliases": [
+      "Sırat-ı Müstekim",
+      "sıratı müstakim",
+      "sırat-ı müstakim"
+    ]
+  },
+  {
+    "id": "aof_ahlak_a88acbaefecf82f6",
+    "base_id": "aof_ahlak_a88acbaefecf82f6",
+    "term": "Nefse zulüm",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın kendi nefsine, yani kendine kötülük yapması; özellikle günah işleyerek kendi ruhunu zarara uğratması.\n💡 İpucu: Zulüm sadece başkasına değil, günahla kendi nefsine de yapılır; bu yüzden 'nefse zulüm' denir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]efse zulüm\\b|\\b[Nn]efse zulmetmek\\b",
+    "aliases": [
+      "nefse cevr",
+      "kendine zulüm"
+    ]
+  },
+  {
+    "id": "aof_ahlak_d6753050786401d8",
+    "base_id": "aof_ahlak_d6753050786401d8",
+    "term": "Sadakat",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sözünde ve davranışlarında doğru olma, verdiği sözü tutma; başkalarına güven verme erdemi.\n💡 İpucu: Sadakat, adalet erdemine dahil edilen erdemlerden biridir; güvenin temelidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]adakat\\b",
+    "aliases": [
+      "doğruluk",
+      "sıdk"
+    ]
+  },
+  {
+    "id": "aof_ahlak_223fa0f93ce0e153",
+    "base_id": "aof_ahlak_223fa0f93ce0e153",
+    "term": "Vakar",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin kendine yakışır biçimde ağırbaşlı, ölçülü ve ciddi olması; şakada bile sınırı aşmama erdemi.\n💡 İpucu: Vakar, adalet erdemine dahil edilen erdemlerdendir; kişinin saygınlığını korur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Vv]akar\\b",
+    "aliases": [
+      "ağırbaşlılık",
+      "vükûr"
+    ]
+  },
+  {
+    "id": "aof_ahlak_9c3579abc83f5d36",
+    "base_id": "aof_ahlak_9c3579abc83f5d36",
+    "term": "Kutadgu Bilig",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yusuf Has Hacip'in 11. yüzyılda yazdığı, İslam Türk ahlak ve siyaset düşüncesinin ilk büyük eseri.\n💡 İpucu: Eserde mutluluk (kut), erdem ve bilgi ilişkisi öne çıkar; 'kutadgu' mutlu olmak demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bKutadgu Bilig\\b",
+    "aliases": [
+      "Kutadgu Bilig adlı eser"
+    ]
+  },
+  {
+    "id": "aof_ahlak_686232bd4946f898",
+    "base_id": "aof_ahlak_686232bd4946f898",
+    "term": "Yusuf Has Hacip",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "11. yüzyılda yaşayan Karahanlı devlet adamı ve düşünürü; Kutadgu Bilig adlı ahlak eserinin yazarı.\n💡 İpucu: Eserini Karahanlı hükümdarına sunmuş, mutluluk-erdem-bilgi üçlüsünü işlemiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bYusuf Has Hacip\\b",
+    "aliases": [
+      "Yûsuf Has Hâcib"
+    ]
+  },
+  {
+    "id": "aof_ahlak_1655dad0f6a438ba",
+    "base_id": "aof_ahlak_1655dad0f6a438ba",
+    "term": "Meşru",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dinin ve ahlakın uygun gördüğü, caiz ve helal olan davranış; kurallara uygun meşru davranış.\n💡 İpucu: Meşru davranış, başkalarının hakkını ihlal etmeyen ve ahlaki kurallara uyan davranıştır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]eşru\\b",
+    "aliases": [
+      "meşruluk",
+      "meşru davranış"
+    ]
+  },
+  {
+    "id": "aof_ahlak_33ab0a2fa063223f",
+    "base_id": "aof_ahlak_33ab0a2fa063223f",
+    "term": "Nazariyat",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Müslüman filozofların felsefeye verdikleri adlardan biri; teorik, düşünsel ilimler anlamına gelir.\n💡 İpucu: Felsefe, Müslüman filozoflarca daha çok 'hikmet' diye adlandırılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]azariyat\\b",
+    "aliases": [
+      "nazari ilimler"
+    ]
+  },
+  {
+    "id": "aof_ahlak_6b8b4c3e70ee66f9",
+    "base_id": "aof_ahlak_6b8b4c3e70ee66f9",
+    "term": "Cedel",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Söz tartışması, münazara; karşı tarafı yenmek için yapılan tartışma sanatı.\n💡 İpucu: Cedel, felsefenin değil kelam ve mantık geleneğinin tartışma yöntemidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Cc]edel\\b",
+    "aliases": [
+      "cedel ilmi",
+      "münazara"
+    ]
+  },
+  {
+    "id": "aof_ahlak_145caca8376b1d05",
+    "base_id": "aof_ahlak_145caca8376b1d05",
+    "term": "Cebir",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın fiillerinde hiçbir iradesi olmadığı, her şeyin zorunlu olarak gerçekleştiği görüşü.\n💡 İpucu: Cebir görüşü, irade özgürlüğünü tamamen reddeder; Cebriyye mezhebi bu görüşü savunur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Cc]ebir\\b",
+    "aliases": [
+      "cebr"
+    ]
+  },
+  {
+    "id": "aof_ahlak_e8468cf0ff8a1792",
+    "base_id": "aof_ahlak_e8468cf0ff8a1792",
+    "term": "Akliyat",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Akla dayanan, akılla bilinen ilimler ve bilgiler; nakil değil akıl kaynaklı bilgiler.\n💡 İpucu: Akliyat, deneyim ve akılla elde edilen bilgiyi ifade eder; nakliyatın karşıtıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]kliyat\\b",
+    "aliases": [
+      "akli ilimler",
+      "aklıyat"
+    ]
+  },
+  {
+    "id": "aof_ahlak_9a594a7f2e1fbd61",
+    "base_id": "aof_ahlak_9a594a7f2e1fbd61",
+    "term": "Tahsil",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bilgi ve verileri elde etme, toplama aşaması; öğrenme ve derleme faaliyeti.\n💡 İpucu: Tahsil, veri toplama aşamasıdır; anlama ve doğrulama aşaması 'tahkik' olarak adlandırılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]ahsil\\b",
+    "aliases": [
+      "tahsil etmek",
+      "elde etme"
+    ]
+  },
+  {
+    "id": "aof_ahlak_dd170cb3e6246309",
+    "base_id": "aof_ahlak_dd170cb3e6246309",
+    "term": "Tedkik",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir konuyu dikkatle inceleme, araştırma; verileri gözden geçirme faaliyeti.\n💡 İpucu: Tedkik inceleme demektir; rivayetlerin anlaşılması aşaması ise 'tahkik' diye adlandırılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]edkik\\b",
+    "aliases": [
+      "tedkik etmek",
+      "inceleme"
+    ]
+  },
+  {
+    "id": "aof_ahlak_25d8d337dab461d2",
+    "base_id": "aof_ahlak_25d8d337dab461d2",
+    "term": "Tahkir",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birini aşağılama, küçük düşürme; hakaret etme davranışı.\n💡 İpucu: Tahkir, 'tahkik' ile karıştırılmamalı; tahkir aşağılama, tahkik ise doğrulama demektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]ahkir\\b",
+    "aliases": [
+      "tahkir etmek",
+      "aşağılama"
+    ]
+  },
+  {
+    "id": "aof_ahlak_25d8738c7a8a5ed3",
+    "base_id": "aof_ahlak_25d8738c7a8a5ed3",
+    "term": "Hayır ve şer",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İyilik ve kötülük; ahlakta iyi ve kötü olarak değerlendirilen tüm fiiller ve olaylar.\n💡 İpucu: Hayır ve şerrin yaratıcısının kim olduğu, kelam ekolleri arasındaki en önemli tartışma konularından biridir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]ayır ve şer\\b|\\b[Hh]ayır ve şerrin\\b",
+    "aliases": [
+      "hayır-şer",
+      "hayr ü şer"
+    ]
+  },
+  {
+    "id": "aof_ahlak_ef184e1106ac595a",
+    "base_id": "aof_ahlak_ef184e1106ac595a",
+    "term": "Vahdet",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birlik, teklik; özellikle varlığın ve toplumun birliği anlamında kullanılan felsefi kavram.\n💡 İpucu: İslam ahlak düşüncesinde adalet ile vahdet arasında derin bağlantı kurulur; adalet varlıktaki düzene, birliğe işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\b[Vv]ahdet\\b",
+    "aliases": [
+      "birlik",
+      "vahdet düşüncesi"
+    ]
+  },
+  {
+    "id": "aof_ahlak_e052f1431adc89a4",
+    "base_id": "aof_ahlak_e052f1431adc89a4",
+    "term": "Haris el-Muhasibi",
+    "subject": "AOF_AHLAK",
+    "ders": "AOF_AHLAK",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "IX. yüzyılda yaşamış, tasavvufi ahlak düşüncesinin öncüsü Müslüman düşünür.\n💡 İpucu: Adı 'kendini hesaba çeken' anlamına gelir; ahlakta iç muhasebe (muhasebe-i nefis) düşüncesini geliştirmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bHaris el-Muhasibi\\b|\\bHâris el-Muhâsibî\\b",
+    "aliases": [
+      "Muhâsibî",
+      "Muhasibi"
+    ]
   }
 ]

@@ -11,6 +11,17 @@ const TEST_AUTH_SESSION = JSON.stringify({
 
 test.beforeEach(async ({ page }) => {
   await isolateRemoteData(page);
+  await page.route('**/rest/v1/rpc/get_my_organization', route => route.fulfill({
+    json: {
+      id: 'org-e2e-1',
+      name: 'Test Kurumu',
+      invite_code: 'TEST1234',
+      plan: 'institutional',
+      plan_expires_at: null,
+      role: 'owner',
+      joined_at: '2026-11-01T00:00:00Z',
+    },
+  }));
   await page.addInitScript(({ authKey, sessionJson }) => {
     if (!localStorage.getItem(authKey)) localStorage.setItem(authKey, sessionJson);
   }, { authKey: StorageKeys.AUTH_SESSION, sessionJson: TEST_AUTH_SESSION });
@@ -18,6 +29,7 @@ test.beforeEach(async ({ page }) => {
 
 async function openSinglePlayer(page) {
   await page.goto('/');
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question').first()).toBeVisible();
 }
@@ -61,6 +73,7 @@ test('düzen değişimi fosforlamayı silmez ve meal + çeviri dönüşünde mea
   await initialMark.evaluate(el => { el.dataset.sameNodeProbe = 'kept'; });
 
   await page.locator('#btnMasterConsole').click();
+  await page.locator('#consoleGroupAppearance > summary').click();
   await page.locator('[data-action="cycle-column-count"]').click();
   await page.locator('[data-action="cycle-zoom-level"]').click();
   await page.locator('#btnMasterConsole').click();
@@ -185,6 +198,7 @@ test('yazdırma öncesi kalan tüm sorular DOM içine tamamlanır', async ({ pag
   await expect(page.locator('#bookletPagesContainer .booklet-question')).toHaveCount(20);
   await page.evaluate(() => { window.print = () => {}; });
   await page.locator('#btnMasterConsole').click();
+  await page.locator('#consoleMenuPopup details').filter({ hasText: 'Diğer' }).locator('summary').click();
   await page.locator('[data-action="open-pdf-dialog"]').click();
   await page.locator('[data-action="execute-pdf-print"]').click();
 

@@ -1,0 +1,62 @@
+{
+  "522": {
+    "durum": "ret",
+    "neden": "Soruda şekil ve kenar uzunluklarına dair sayısal veriler bulunmadığından matematiksel olarak parametrelenemiyor."
+  },
+  "1046": {
+    "durum": "ret",
+    "neden": "Cevap sıralı üçlü (p,q,r) olduğundan answer_bicimi alanındaki tam_sayi/kesir/kume/bool türleriyle doğrudan temsil edilemiyor; ayrıca mantıksal gerektirme ifadesi izinli Python ifade sözdizimiyle doğal şablonlanamıyor."
+  },
+  "1047": {
+    "durum": "ret",
+    "neden": "Tema veya cevap biçimi desteklenmiyor"
+  },
+  "1048": {
+    "durum": "ret",
+    "neden": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "1049": {
+    "durum": "ret",
+    "neden": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "1054": {
+    "durum": "ret",
+    "neden": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "1055": {
+    "durum": "ret",
+    "neden": "Cevap sembolik cebirsel ifade olduğu ve izinli Python ifadeleriyle sayısal/kesir/küme/bool çıktısı üretilemediği için şablonlanamıyor."
+  },
+  "1180": {
+    "durum": "ret",
+    "neden": "Unterminated string starting at: line 1 column 610 (char 609)"
+  },
+  "1182": {
+    "durum": "ret",
+    "neden": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "2038": {
+    "durum": "ret",
+    "neden": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "2156": {
+    "durum": "ret",
+    "neden": "Doğru cevap 6√3 gibi irrasyonel bir ifade; cevap_bicimi yalnızca tam_sayi, kesir, kume veya bool olabildiği için şablonlanamıyor."
+  },
+  "2565": {
+    "durum": "ret",
+    "neden": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "2569": {
+    "durum": "ret",
+    "neden": "Cevap, sayı doğrusu gösterimi gibi metinsel seçenek olduğundan ve parametreler yalnızca int/koleksiyon olduğundan izinli cevap_bicimi ve ifade şemasıyla güvenli şablonlanamıyor."
+  },
+  "2572": {
+    "durum": "ret",
+    "neden": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "2573": {
+    "durum": "ret",
+    "neden": "Parametreler geçersiz"
+  }
+}

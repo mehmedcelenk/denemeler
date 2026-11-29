@@ -2,6 +2,8 @@ import type { RoomSnapshot } from '../../data/classroom.ts';
 import type { RoomState } from './types.ts';
 import type { PendingAnswers } from './session-store.ts';
 import { showRoomToast } from './toast.ts';
+import { state as appState } from '../../app/state.ts';
+import { canUseInstitutionalFeature } from '../../shared/entitlements.ts';
 
 export function emptyRoomState(): RoomState {
   return { roomId: null, roomName: '', userName: '', isHost: false, connection: 'idle',
@@ -49,7 +51,8 @@ export function mergeSnapshotIntoState(
   let nextCursor = cursor;
   for (const event of snapshot.events) {
     const id = BigInt(event.id);
-    if (!initial && id > nextCursor && state.isHost && event.userId !== snapshot.hostId) {
+    if (!initial && id > nextCursor && state.isHost && event.userId !== snapshot.hostId
+      && canUseInstitutionalFeature(appState.organization, 'classroom_manage')) {
       showRoomToast(roomEventLabels[event.type], event.name);
     }
     if (id > nextCursor) nextCursor = id;

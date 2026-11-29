@@ -84,5 +84,2868 @@
     "aliases": [
       "İlkçağ"
     ]
+  },
+  {
+    "id": "cog_c60ae9c18439339b",
+    "base_id": "cog_c60ae9c18439339b",
+    "term": "biyoçeşitlilik",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir alanda yaşayan canlı türlerinin ve bunların oluşturduğu çeşitliliğin bütünüdür. Tür, gen ve ekosistem çeşitliliğini kapsar.\n💡 İpucu: Sıcak-nemli iklim ve engebeli arazide artar, kurak alanlarda azalır.",
+    "baglam_farki": null,
+    "pattern": "\\bbi[y]?oçeşitlilik\\b",
+    "aliases": [
+      "biyolojik çeşitlilik"
+    ]
+  },
+  {
+    "id": "cog_87861ae897d49905",
+    "base_id": "cog_87861ae897d49905",
+    "term": "paleocoğrafya",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Geçmiş jeolojik dönemlerdeki yer şekilleri, iklim ve canlı dağılışını inceleyen coğrafya dalıdır. Buzullaşma ve levha hareketleri bu kapsamda değerlendirilir.\n💡 İpucu: \"Geçmişte\" olan doğa olayları denince akla gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bpaleocoğrafya\\b",
+    "aliases": [
+      "paleocoğrafik"
+    ]
+  },
+  {
+    "id": "cog_c6c5ca92d0f41ccd",
+    "base_id": "cog_c6c5ca92d0f41ccd",
+    "term": "ekstrem doğa olayı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğal koşulların çok dışına çıkan, seyrek görülen ve büyük etki bırakan doğa olaylarıdır. Kuraklık, sel, fırtına gibi olaylar buna örnektir.\n💡 İpucu: \"Normalin çok ötesinde\" anlamına gelen sıfattır.",
+    "baglam_farki": null,
+    "pattern": "\\bekstrem\\b",
+    "aliases": [
+      "ekstrem doğa olayları"
+    ]
+  },
+  {
+    "id": "cog_f0c4aee5cd6a9678",
+    "base_id": "cog_f0c4aee5cd6a9678",
+    "term": "krater",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gök taşı çarpması veya volkanik patlama sonucu yüzeyde oluşan çukur şeklindeki çöküntüdür.\n💡 İpucu: Hem volkan hem gök taşı için kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bkrater\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_99718e7edb520a87",
+    "base_id": "cog_99718e7edb520a87",
+    "term": "kalkınma projesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bölgeler arası gelişmişlik farkını azaltmak için hazırlanan, yatırım ve hizmetleri kapsayan plandır. DAP, KOP gibi projeler buna örnektir.\n💡 İpucu: \"Proje\" adı geçen sorularda bölgesel kalkınma kastedilir.",
+    "baglam_farki": null,
+    "pattern": "\\bkalkınma projesi\\b",
+    "aliases": [
+      "bölgesel kalkınma projesi"
+    ]
+  },
+  {
+    "id": "cog_48c9e386d6452e82",
+    "base_id": "cog_48c9e386d6452e82",
+    "term": "Doğu Karadeniz Projesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğu Karadeniz bölgesinin kalkınmasını amaçlayan bölgesel gelişim projesidir. Turizm, ulaşım ve doğal kaynakların verimli kullanımını hedefler.\n💡 İpucu: Kısaltması DOKAP'tır.",
+    "baglam_farki": null,
+    "pattern": "\\bDoğu Karadeniz Projesi\\b",
+    "aliases": [
+      "DOKAP"
+    ]
+  },
+  {
+    "id": "cog_51c43a44a725d228",
+    "base_id": "cog_51c43a44a725d228",
+    "term": "Konya Ovası Kalkınma Projesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Konya Ovası'nda sulama, tarım ve sanayiyi geliştirmeyi amaçlayan bölgesel kalkınma projesidir. Su kaynaklarının verimli kullanımını hedefler.\n💡 İpucu: Kısaltması KOP'tur; sulama ön plandadır.",
+    "baglam_farki": null,
+    "pattern": "\\bKonya Ovası Kalkınma Projesi\\b",
+    "aliases": [
+      "KOP"
+    ]
+  },
+  {
+    "id": "cog_97b73e441a0e93cb",
+    "base_id": "cog_97b73e441a0e93cb",
+    "term": "buzullaşma",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İklimin soğumasıyla buzulların genişleyip karaları kaplamasıdır. Deniz seviyesini düşürerek kara alanlarını genişletir.\n💡 İpucu: Deniz seviyesi düşünce karalar birleşir.",
+    "baglam_farki": null,
+    "pattern": "\\bbuzullaşma\\b",
+    "aliases": [
+      "buzul çağı"
+    ]
+  },
+  {
+    "id": "cog_0711a5934112390b",
+    "base_id": "cog_0711a5934112390b",
+    "term": "heyelan",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Toprak ve kaya kütlelerinin yer çekimi etkisiyle yamaçtan aşağı kaymasıdır. Yağış ve eğim riski artırır.\n💡 İpucu: \"Toprak kayması\" ile eş anlamlıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bheyelan\\b",
+    "aliases": [
+      "toprak kayması"
+    ]
+  },
+  {
+    "id": "cog_c07bb1ea023e7901",
+    "base_id": "cog_c07bb1ea023e7901",
+    "term": "tsunami",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Deniz tabanındaki deprem veya volkanik patlama sonucu oluşan dev dalgalardır. Kıyılarda büyük yıkıma yol açar.\n💡 İpucu: \"Dev deniz dalgası\" olarak düşünülebilir.",
+    "baglam_farki": null,
+    "pattern": "\\btsunami\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_99f9673993ac8fbe",
+    "base_id": "cog_99f9673993ac8fbe",
+    "term": "kuraklık",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yağışın uzun süre ortalamanın altında kalmasıyla su kaynaklarının azalmasıdır. Tarım ve yaşamı olumsuz etkiler.\n💡 İpucu: Yağışın çok az olduğu alanlarda görülür.",
+    "baglam_farki": null,
+    "pattern": "\\bkuraklık\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_ba10c57ca4ff76ac",
+    "base_id": "cog_ba10c57ca4ff76ac",
+    "term": "göç",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanların yaşadıkları yeri kalıcı veya geçici olarak değiştirmesidir. İş, doğal afet ve savaş gibi nedenlerle olur.\n💡 İpucu: Kırdan kente iş bulmak için yapılan hareket.",
+    "baglam_farki": null,
+    "pattern": "\\bgöç\\b",
+    "aliases": [
+      "göç hareketi"
+    ]
+  },
+  {
+    "id": "cog_24c6495d652dcfae",
+    "base_id": "cog_24c6495d652dcfae",
+    "term": "alt yapı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yol, su, kanalizasyon, elektrik gibi temel hizmet tesislerinin bütünüdür. Hızlı nüfus artışında yetersiz kalabilir.\n💡 İpucu: Şehirlerin \"temel hizmetleri\" olarak düşünülebilir.",
+    "baglam_farki": null,
+    "pattern": "\\balt yapı\\b",
+    "aliases": [
+      "altyapı"
+    ]
+  },
+  {
+    "id": "cog_e8b761cb80f76a4f",
+    "base_id": "cog_e8b761cb80f76a4f",
+    "term": "Kültür Bölgesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanların ortak dil, din, yaşam biçimi ve geleneklerini paylaştıkları geniş coğrafi alanlardır. Sınırları genellikle kademeli geçiş gösterir, keskin çizgilerle ayrılmaz.\n💡 İpucu: Aynı kültür bölgesindeki yerler benzer mimari, kıyafet ve tarım özellikleri taşır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]ültür [Bb]ölgesi\\b|\\b[Kk]ültür [Bb]ölgeleri\\b",
+    "aliases": [
+      "kültür bölgeleri",
+      "büyük kültür bölgeleri"
+    ]
+  },
+  {
+    "id": "cog_1e2788d06d0c7baf",
+    "base_id": "cog_1e2788d06d0c7baf",
+    "term": "İnka Medeniyeti",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güney Amerika'da And Dağları'nın yüksek kesimlerinde kurulmuş, ileri tarım ve taş mimarisiyle ünlü bir Amerika yerli medeniyetidir. Patates ve mısır tarımının yanı sıra merkezi devlet örgütlenmesiyle tanınır.\n💡 İpucu: Amazon yağmur ormanlarında ahşap ev yapan medeniyetler İnka değil, diğer Amerika yerli topluluklarıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bİnka\\w*\\b",
+    "aliases": [
+      "İnkalar",
+      "İnka medeniyeti"
+    ]
+  },
+  {
+    "id": "cog_d542642b448ceb4e",
+    "base_id": "cog_d542642b448ceb4e",
+    "term": "Amazon Havzası",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güney Amerika'da Amazon Nehri ve kollarının yayıldığı, dünyanın en büyük yağmur ormanlarıyla kaplı alçak düzlüklerdir. Yoğun yağış ve sık orman örtüsü nedeniyle tarım yerine avcılık ve balıkçılığa elverişlidir.\n💡 İpucu: Ekvatoral iklim bölgesinde yer aldığı için yıl boyunca sıcak ve yağışlıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bAmazon Havzası\\b",
+    "aliases": [
+      "Amazon"
+    ]
+  },
+  {
+    "id": "cog_e80e3cb80037f726",
+    "base_id": "cog_e80e3cb80037f726",
+    "term": "And Dağları",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güney Amerika'nın batı kıyısı boyunca uzanan, dünyanın en uzun kıyı dağ sırasıdır. Yüksek kesimlerinde İnka gibi medeniyetler şehirler kurmuştur.\n💡 İpucu: Pasifik kıyısı ile Amazon Havzası arasında doğal bir engel oluşturur.",
+    "baglam_farki": null,
+    "pattern": "\\bAnd Dağları\\b",
+    "aliases": [
+      "Andlar"
+    ]
+  },
+  {
+    "id": "cog_a15d9c82601260b9",
+    "base_id": "cog_a15d9c82601260b9",
+    "term": "Türk-İslam Mimarisi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türklerin İslamiyet'i kabulünden sonra Türk kültür ögeleriyle İslam sanatının kaynaşmasıyla oluşan özgün mimari üsluptur. Cami, medrese ve külliye bu mimarinin başlıca yapı türleridir.\n💡 İpucu: Bu eserler Türklerin yoğun yaşadığı ve uzun süre hüküm sürdüğü bölgelerde yoğunlaşır.",
+    "baglam_farki": null,
+    "pattern": "\\bTürk[- ]İslam mimaris\\w*\\b",
+    "aliases": [
+      "Türk İslam mimarisi"
+    ]
+  },
+  {
+    "id": "cog_b0a70fbf7ece7715",
+    "base_id": "cog_b0a70fbf7ece7715",
+    "term": "Medrese",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam dünyasında dinî ve pozitif bilimlerin okutulduğu eğitim kurumudur. Genellikle camilerin yanında veya külliye içinde yer alır.\n💡 İpucu: Osmanlı'da günümüz üniversitelerinin karşılığı sayılan Sahn-ı Seman gibi büyük medreseler kurulmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]edrese\\w*\\b",
+    "aliases": [
+      "medreseler"
+    ]
+  },
+  {
+    "id": "cog_5a22ad765f993147",
+    "base_id": "cog_5a22ad765f993147",
+    "term": "Külliye",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Camiyi merkez alarak çevresinde medrese, kütüphane, hastane, aşevi ve hamam gibi yapıları barındıran yapılar topluluğudur. Osmanlı şehirlerinin sosyal ve kültürel merkezini oluşturur.\n💡 İpucu: Külliyeler şehrin yalnızca ibadet değil eğitim ve yardım işlevlerini de tek çatı altında toplar.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]ülliye\\w*\\b",
+    "aliases": [
+      "külliyeler"
+    ]
+  },
+  {
+    "id": "cog_d13987ee7a25f3f8",
+    "base_id": "cog_d13987ee7a25f3f8",
+    "term": "Ortanca Yaş",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ülkedeki nüfusu yaşça küçükten büyüğe sıraladığımızda tam ortada kalan kişinin yaşıdır. Nüfusun genç ya da yaşlı yapısını gösteren önemli bir göstergedir.\n💡 İpucu: Doğurganlık azaldıkça ve sağlık koşulları iyileştikçe ortanca yaş yükselir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Oo]rtanca yaş\\b",
+    "aliases": [
+      "medyan yaş"
+    ]
+  },
+  {
+    "id": "cog_e9a9f25f49c4425f",
+    "base_id": "cog_e9a9f25f49c4425f",
+    "term": "Ağıl",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hayvanların barındırıldığı, genellikle taş veya kerpiçten yapılan kırsal yerleşme veya yapı türüdür. Türkiye'de daha çok hayvancılığın yapıldığı bölgelerde görülür.\n💡 İpucu: Ağıl, oba ve kom gibi adlar Türkiye'de kırsal yerleşmelerin küçük ve geçici türlerini ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]ğıl\\b",
+    "aliases": [
+      "ağıllar"
+    ]
+  },
+  {
+    "id": "cog_5d94b00cd37c0d5d",
+    "base_id": "cog_5d94b00cd37c0d5d",
+    "term": "Oba",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yayla hayvancılığı yapanların mevsimlik olarak kurduğu küçük ve geçici kırsal yerleşmedir. Genellikle yaz aylarında hayvan otlatmak için kullanılır.\n💡 İpucu: Yörükler gibi göçebe hayvancılık yapan toplulukların bıraktığı yerleşme adlarındandır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Oo]ba\\b",
+    "aliases": [
+      "obalar"
+    ]
+  },
+  {
+    "id": "cog_f3ed26b0bf5802c1",
+    "base_id": "cog_f3ed26b0bf5802c1",
+    "term": "Kom",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğu Anadolu'da hayvancılıkla uğraşanların mevsimlik olarak kullandığı küçük geçici yerleşme türüdür. Yayla yerleşmelerinin bölgesel adlarından biridir.\n💡 İpucu: Kom, oba ve ağıl gibi adlar Türkiye'de geçici kırsal yerleşme tiplerini gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]om\\b",
+    "aliases": [
+      "komlar"
+    ]
+  },
+  {
+    "id": "cog_35bb0ce7f4fd0393",
+    "base_id": "cog_35bb0ce7f4fd0393",
+    "term": "Lhasa",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tibet'in başkenti olan ve Budizmin kutsal merkezlerinden sayılan şehirdir. Dalai Lama'nın geleneksel merkezi olmasıyla tanınır.\n💡 İpucu: Kudüs, Mekke ve Roma dinî açıdan önemli şehirlerken Lhasa Budist dünyasının kutsal şehridir.",
+    "baglam_farki": null,
+    "pattern": "\\bLhasa\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_9f76cb21aba5e51b",
+    "base_id": "cog_9f76cb21aba5e51b",
+    "term": "dış satım",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ülkenin yurt dışına sattığı mal ve hizmetlerin toplamıdır.\n💡 İpucu: Ülkeye döviz girdisi sağlar.",
+    "baglam_farki": null,
+    "pattern": "\\bdış\\s+satım\\b",
+    "aliases": [
+      "ihracat"
+    ]
+  },
+  {
+    "id": "cog_dffef1558c554fc9",
+    "base_id": "cog_dffef1558c554fc9",
+    "term": "dış alım",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ülkenin yurt dışından satın aldığı mal ve hizmetlerin toplamıdır.\n💡 İpucu: Ülkeden döviz çıkışına yol açar.",
+    "baglam_farki": null,
+    "pattern": "\\bdış\\s+alım\\b",
+    "aliases": [
+      "ithalat"
+    ]
+  },
+  {
+    "id": "cog_4751acf45584bd9e",
+    "base_id": "cog_4751acf45584bd9e",
+    "term": "Sümela Manastırı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Trabzon'un Maçka ilçesinde dik bir kayalığa oyulmuş tarihî Rum Ortodoks manastırıdır.\n💡 İpucu: Karadeniz'in simge turistik yapısıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bSümela\\s+Manastırı\\b",
+    "aliases": [
+      "Sümela Manastırı"
+    ]
+  },
+  {
+    "id": "cog_1f0e8e5f201ecd1e",
+    "base_id": "cog_1f0e8e5f201ecd1e",
+    "term": "Ani Arkeolojik Alanı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kars'ta Türkiye-Ermenistan sınırında yer alan, Orta Çağ'dan kalma antik kent kalıntılarıdır.\n💡 İpucu: UNESCO Dünya Mirası listesindedir.",
+    "baglam_farki": null,
+    "pattern": "\\bAni\\s+Arkeolojik\\s+Alanı\\b",
+    "aliases": [
+      "Ani Arkeolojik Alanı"
+    ]
+  },
+  {
+    "id": "cog_4ed4e53d75ce05f5",
+    "base_id": "cog_4ed4e53d75ce05f5",
+    "term": "Çifte Minareli Medrese",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Erzurum'da Selçuklu dönemine ait, iki minaresiyle tanınan tarihî medresedir.\n💡 İpucu: Anadolu Selçuklu mimarisinin önemli örneğidir.",
+    "baglam_farki": null,
+    "pattern": "\\bÇifte\\s+Minareli\\s+Medrese\\b",
+    "aliases": [
+      "Çifte Minareli Medrese"
+    ]
+  },
+  {
+    "id": "cog_5480050e555fb6b5",
+    "base_id": "cog_5480050e555fb6b5",
+    "term": "Kars Kalesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kars şehir merkezindeki tarihî tepede yer alan, Osmanlı döneminde onarılmış kaledir.\n💡 İpucu: Şehrin simgesi konumundadır.",
+    "baglam_farki": null,
+    "pattern": "\\bKars\\s+Kalesi\\b",
+    "aliases": [
+      "Kars Kalesi"
+    ]
+  },
+  {
+    "id": "cog_492e0ec057e67b0c",
+    "base_id": "cog_492e0ec057e67b0c",
+    "term": "Palandöken Dağları",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Erzurum'da yer alan ve kış turizmiyle ünlü yüksek dağ kütlesidir.\n💡 İpucu: Kayak merkeziyle bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bPalandöken\\s+Dağları\\b",
+    "aliases": [
+      "Palandöken Dağları"
+    ]
+  },
+  {
+    "id": "cog_83d3aca4e11749ed",
+    "base_id": "cog_83d3aca4e11749ed",
+    "term": "Birleşmiş Milletler (BM)",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1945'te kurulmuş, dünya barışını korumak ve ülkeler arası işbirliğini sağlamak için çalışan en kapsamlı uluslararası örgüttür.\n💡 İpucu: İkinci Dünya Savaşı sonrası kuruldu; Türkiye de kurucu üyelerindendir.",
+    "baglam_farki": null,
+    "pattern": "\\bBirleşmiş Milletler\\b|\\bBM\\b",
+    "aliases": [
+      "BM",
+      "United Nations"
+    ]
+  },
+  {
+    "id": "cog_b659ee69e41bfaa6",
+    "base_id": "cog_b659ee69e41bfaa6",
+    "term": "İslam İşbirliği Teşkilatı (İİT)",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1969'da kurulmuş, İslam ülkeleri arasındaki dayanışmayı ve işbirliğini geliştirmeyi amaçlayan uluslararası örgüttür.\n💡 İpucu: Üye sayısının çoğunluğu Müslüman nüfuslu ülkelerden oluşur.",
+    "baglam_farki": null,
+    "pattern": "\\bİslam İşbirliği Teşkilatı\\b|\\bİİT\\b",
+    "aliases": [
+      "İİT",
+      "İslam Konferansı Teşkilatı"
+    ]
+  },
+  {
+    "id": "cog_f67a99ff34395050",
+    "base_id": "cog_f67a99ff34395050",
+    "term": "Petrol İhraç Eden Ülkeler Örgütü (OPEC)",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Petrol ihraç eden ülkelerin petrol üretimini ve fiyatlarını birlikte düzenlemek için kurduğu uluslararası ekonomik örgüttür.\n💡 İpucu: Petrol fiyatlarını kontrol ederek dünya ekonomisinde söz sahibidir.",
+    "baglam_farki": null,
+    "pattern": "\\bPetrol İhraç Eden Ülkeler Örgütü\\b|\\bOPEC\\b",
+    "aliases": [
+      "OPEC",
+      "Petrol İhraç Eden Ülkeler Örgütü"
+    ]
+  },
+  {
+    "id": "cog_c3bd2c148cbb6b67",
+    "base_id": "cog_c3bd2c148cbb6b67",
+    "term": "Kuzey Atlantik Antlaşması Örgütü (NATO)",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1949'da kurulmuş, üye ülkelerin ortak savunmasını sağlamayı amaçlayan askeri ittifaktır.\n💡 İpucu: Bir üyeye yapılan saldırı, tüm üyelere yapılmış sayılır.",
+    "baglam_farki": null,
+    "pattern": "\\bKuzey Atlantik Antlaşması Örgütü\\b|\\bNATO\\b",
+    "aliases": [
+      "NATO",
+      "North Atlantic Treaty Organization"
+    ]
+  },
+  {
+    "id": "cog_d6f5a551cb4d4b32",
+    "base_id": "cog_d6f5a551cb4d4b32",
+    "term": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD)",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ekonomik kalkınmayı ve dünya ticaretini desteklemek için gelişmiş ülkelerin oluşturduğu uluslararası ekonomik örgüttür.\n💡 İpucu: Genellikle gelişmiş ülkelerin üye olduğu bir 'zenginler kulübü' olarak bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bEkonomik İşbirliği ve Kalkınma Örgütü\\b|\\bOECD\\b",
+    "aliases": [
+      "OECD"
+    ]
+  },
+  {
+    "id": "cog_8b263e2453a2b2d1",
+    "base_id": "cog_8b263e2453a2b2d1",
+    "term": "Gelişen Sekiz Ülke (D-8)",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gelişmekte olan sekiz Müslüman ülkenin ekonomik işbirliğini güçlendirmek için kurduğu uluslararası örgüttür.\n💡 İpucu: Türkiye'nin de kurucu üyesi olduğu bir örgüttür.",
+    "baglam_farki": null,
+    "pattern": "\\bGelişen Sekiz Ülke\\b|\\bD-?8\\b",
+    "aliases": [
+      "D-8",
+      "Gelişen Sekiz Ülke"
+    ]
+  },
+  {
+    "id": "cog_fbe0454f30574559",
+    "base_id": "cog_fbe0454f30574559",
+    "term": "Karadeniz Ekonomik İşbirliği Teşkilatı (KEİ)",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Karadeniz'e kıyısı olan ülkeler arasında ekonomik işbirliğini geliştirmek için kurulan bölgesel örgüttür.\n💡 İpucu: Türkiye'nin girişimiyle 1992'de kurulmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bKaradeniz Ekonomik İşbirliği Teşkilatı\\b|\\bKEİ\\b",
+    "aliases": [
+      "KEİ",
+      "Karadeniz Ekonomik İşbirliği"
+    ]
+  },
+  {
+    "id": "cog_6b97fd401f27d73d",
+    "base_id": "cog_6b97fd401f27d73d",
+    "term": "Uluslararası Çalışma Örgütü (ILO)",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çalışma koşullarını iyileştirmek ve çalışan haklarını korumak için faaliyet gösteren Birleşmiş Milletler kuruluşudur.\n💡 İpucu: İşçi-işveren-devlet üçlüsünün birlikte temsil edildiği bir örgüttür.",
+    "baglam_farki": null,
+    "pattern": "\\bUluslararası Çalışma Örgütü\\b|\\bILO\\b",
+    "aliases": [
+      "ILO",
+      "Uluslararası Çalışma Örgütü"
+    ]
+  },
+  {
+    "id": "cog_469d1780760a3791",
+    "base_id": "cog_469d1780760a3791",
+    "term": "Güvenlik Konseyi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birleşmiş Milletler'in uluslararası barış ve güvenliği korumakla görevli en etkili organıdır.\n💡 İpucu: 5 daimi üyesinin (ABD, Rusya, Çin, Fransa, İngiltere) veto hakkı vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bGüvenlik Konseyi\\b",
+    "aliases": [
+      "BM Güvenlik Konseyi"
+    ]
+  },
+  {
+    "id": "cog_4571334b92968d6c",
+    "base_id": "cog_4571334b92968d6c",
+    "term": "Uluslararası Adalet Divanı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ülkeler arasındaki hukuki anlaşmazlıkları çözmekle görevli, Birleşmiş Milletler'in başlıca yargı organıdır.\n💡 İpucu: Hollanda'nın Lahey kentinde bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bUluslararası Adalet Divanı\\b",
+    "aliases": [
+      "UAD",
+      "BM Uluslararası Adalet Divanı"
+    ]
+  },
+  {
+    "id": "cog_e71a22caa4a55cc4",
+    "base_id": "cog_e71a22caa4a55cc4",
+    "term": "Dünya Sağlık Örgütü",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünya genelinde halk sağlığını korumak ve hastalıklarla mücadele etmek için çalışan Birleşmiş Milletler kuruluşudur.\n💡 İpucu: Merkezi İsviçre'nin Cenevre kentindedir.",
+    "baglam_farki": null,
+    "pattern": "\\bDünya Sağlık Örgütü\\b",
+    "aliases": [
+      "DSÖ",
+      "WHO"
+    ]
+  },
+  {
+    "id": "cog_e6d06eb58040569d",
+    "base_id": "cog_e6d06eb58040569d",
+    "term": "Ekonomik ve Sosyal Konsey",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birleşmiş Milletler'in ekonomik ve sosyal konularda işbirliğini sağlamakla görevli organıdır.\n💡 İpucu: Savaş değil, kalkınma ve refah konularıyla ilgilenir.",
+    "baglam_farki": null,
+    "pattern": "\\bEkonomik ve Sosyal Konsey\\b",
+    "aliases": [
+      "ECOSOC",
+      "BM Ekonomik ve Sosyal Konseyi"
+    ]
+  },
+  {
+    "id": "cog_742a6d9e24d550a7",
+    "base_id": "cog_742a6d9e24d550a7",
+    "term": "Genel Kurul",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birleşmiş Milletler'in tüm üye ülkelerin eşit temsil edildiği, tartışma ve karar organıdır.\n💡 İpucu: Her ülkenin bir oy hakkı vardır; kararlar bağlayıcı değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bGenel Kurul\\b",
+    "aliases": [
+      "BM Genel Kurulu"
+    ]
+  },
+  {
+    "id": "cog_20cfd7d855e51d45",
+    "base_id": "cog_20cfd7d855e51d45",
+    "term": "Gürültü kirliliği",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanların işitme sağlığını ve huzurunu bozan, aşırı ses kaynaklarından kaynaklanan çevre sorunudur.\n💡 İpucu: Trafiğin yoğun olduğu büyük şehirlerde daha çok görülür.",
+    "baglam_farki": null,
+    "pattern": "\\bGürültü kirliliği\\b",
+    "aliases": [
+      "gürültü"
+    ]
+  },
+  {
+    "id": "cog_23ba424f187bb444",
+    "base_id": "cog_23ba424f187bb444",
+    "term": "Radyoaktif kirlilik",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Radyoaktif maddelerin çevreye yayılmasıyla oluşan, canlılara uzun süre zarar veren kirlilik türüdür.\n💡 İpucu: Nükleer santral kazaları ve nükleer denemeler başlıca kaynaklarıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bRadyoaktif kirlilik\\b",
+    "aliases": [
+      "nükleer kirlilik"
+    ]
+  },
+  {
+    "id": "cog_32ab6dd2f425a9d3",
+    "base_id": "cog_32ab6dd2f425a9d3",
+    "term": "Toprak kirliliği",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kimyasal maddeler, atıklar ve tarım ilaçları nedeniyle toprağın verimliliğinin bozulmasıdır.\n💡 İpucu: Hatalı gübreleme ve bilinçsiz ilaçlama toprağı kirletir.",
+    "baglam_farki": null,
+    "pattern": "\\bToprak kirliliği\\b",
+    "aliases": [
+      "toprak kirlenmesi"
+    ]
+  },
+  {
+    "id": "cog_2412e98bd14d4547",
+    "base_id": "cog_2412e98bd14d4547",
+    "term": "Hava kirliliği",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Isınma, sanayi ve trafik kaynaklı zararlı gazların atmosferde birikmesiyle oluşan çevre sorunudur.\n💡 İpucu: Özellikle kış aylarında kalorifer ve fuel oil kullanımıyla artar.",
+    "baglam_farki": null,
+    "pattern": "\\bHava kirliliği\\b",
+    "aliases": [
+      "hava kirlenmesi"
+    ]
+  },
+  {
+    "id": "cog_7bafc05e97f26447",
+    "base_id": "cog_7bafc05e97f26447",
+    "term": "Su kirliliği",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Evsel ve sanayi atıklarıyla suların bulanıklaşması ve kullanılamaz hâle gelmesidir.\n💡 İpucu: Arıtılmamış atıkların akarsu ve göllere boşaltılması başlıca nedenidir.",
+    "baglam_farki": null,
+    "pattern": "\\bSu kirliliği\\b",
+    "aliases": [
+      "su kirlenmesi"
+    ]
+  },
+  {
+    "id": "cog_0403de4314b6da1d",
+    "base_id": "cog_0403de4314b6da1d",
+    "term": "Enerji tasarrufu",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gereksiz enerji tüketimini azaltarak kaynakların daha verimli kullanılmasıdır.\n💡 İpucu: Yalıtım ve LED ampul kullanımı enerji tasarrufu sağlar.",
+    "baglam_farki": null,
+    "pattern": "\\bEnerji tasarrufu\\b",
+    "aliases": [
+      "enerji tasarrufu sağlanması"
+    ]
+  },
+  {
+    "id": "cog_2ef7c1b7634a4d88",
+    "base_id": "cog_2ef7c1b7634a4d88",
+    "term": "Doğal kaynakların korunması",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Su, toprak, maden gibi kaynakların tükenmesini önlemek için bilinçli kullanılmasıdır.\n💡 İpucu: Geri dönüşüm ve yenilenebilir enerji kullanımı doğal kaynakları korur.",
+    "baglam_farki": null,
+    "pattern": "\\bDoğal kaynakların korunması\\b",
+    "aliases": [
+      "doğal kaynak koruma"
+    ]
+  },
+  {
+    "id": "cog_5ece19de556143f4",
+    "base_id": "cog_5ece19de556143f4",
+    "term": "Gelişmişlik düzeyi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ülkenin ekonomik, sosyal ve teknolojik açıdan ulaştığı ilerleme seviyesidir.\n💡 İpucu: Kişi başına gelir, okuma yazma oranı ve sanayileşme düzeyi ölçüt olarak kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bGelişmişlik düzeyi\\b",
+    "aliases": [
+      "gelişmişlik düzeyleri"
+    ]
+  },
+  {
+    "id": "cog_da0a5739a363af45",
+    "base_id": "cog_da0a5739a363af45",
+    "term": "Deniz seviyesinin alçalması",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Deniz suyu miktarının azalması ya da yer kabuğunun yükselmesiyle deniz yüzeyinin karaya göre aşağı inmesi olayıdır.\n💡 İpucu: Buzul çağlarında su buzullarda tutulduğu için deniz seviyesi alçalır.",
+    "baglam_farki": null,
+    "pattern": "\\bdeniz seviyesinin alçalması\\b",
+    "aliases": [
+      "deniz seviyesi düşmesi"
+    ]
+  },
+  {
+    "id": "cog_4570e797a37263d1",
+    "base_id": "cog_4570e797a37263d1",
+    "term": "Tatlı su kaynaklarının azalması",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İçme ve kullanma suyu olarak yararlanılan göl, akarsu ve yer altı sularının miktarının düşmesidir.\n💡 İpucu: Kuraklık ve aşırı kullanım tatlı su kaynaklarını azaltır.",
+    "baglam_farki": null,
+    "pattern": "\\btatlı su kaynaklarının azalması\\b",
+    "aliases": [
+      "tatlı su kıtlığı"
+    ]
+  },
+  {
+    "id": "cog_8726cc748ef46843",
+    "base_id": "cog_8726cc748ef46843",
+    "term": "Buzulların erimesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Küresel ısınma nedeniyle buzulların kütle kaybederek suya dönüşmesidir.\n💡 İpucu: Buzul erimesi deniz seviyesini yükseltir.",
+    "baglam_farki": null,
+    "pattern": "\\bbuzulların (hızla )?erimesi\\b",
+    "aliases": [
+      "buzul erimesi"
+    ]
+  },
+  {
+    "id": "cog_68bb01fc9195ae75",
+    "base_id": "cog_68bb01fc9195ae75",
+    "term": "Işık kirliliği",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gereksiz ve aşırı yapay aydınlatmanın çevreye ve gökyüzüne verdiği zarardır.\n💡 İpucu: Şehirlerdeki aşırı aydınlatma yıldızların görülmesini engeller.",
+    "baglam_farki": null,
+    "pattern": "\\bışık kirliliği\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_e2e1bd344488e11e",
+    "base_id": "cog_e2e1bd344488e11e",
+    "term": "Ses kirliliği",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsan sağlığını ve yaşam kalitesini bozan istenmeyen yüksek seslerdir.\n💡 İpucu: Trafik ve sanayi gürültüsü ses kirliliğinin başlıca kaynağıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bses kirliliği\\b",
+    "aliases": [
+      "gürültü kirliliği"
+    ]
+  },
+  {
+    "id": "cog_b42248ecdf447c69",
+    "base_id": "cog_b42248ecdf447c69",
+    "term": "Nükleer enerji",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atom çekirdeğinin parçalanması veya birleşmesiyle açığa çıkan enerjidir.\n💡 İpucu: Nükleer enerji sera gazı salmaz ama radyoaktif atık üretir.",
+    "baglam_farki": null,
+    "pattern": "\\bnükleer enerji\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_282546aa0590634c",
+    "base_id": "cog_282546aa0590634c",
+    "term": "Hidrojen enerjisi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yakıt olarak hidrojen kullanılarak elde edilen, yanınca yalnızca su buharı açığa çıkaran enerjidir.\n💡 İpucu: Hidrojen enerjisi temiz bir yakıt olarak görülür.",
+    "baglam_farki": null,
+    "pattern": "\\bhidrojen enerjisi\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_59c12ef372ee226f",
+    "base_id": "cog_59c12ef372ee226f",
+    "term": "Hidrolik enerji",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Akan suyun gücünden yararlanılarak elektrik üretilen yenilenebilir enerjidir.\n💡 İpucu: Hidroelektrik santraller hidrolik enerjiyi kullanır.",
+    "baglam_farki": null,
+    "pattern": "\\bhidrolik enerji\\b",
+    "aliases": [
+      "su enerjisi"
+    ]
+  },
+  {
+    "id": "cog_cdeb7e505656a25d",
+    "base_id": "cog_cdeb7e505656a25d",
+    "term": "Rüzgâr enerjisi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Rüzgârın hareketinden yararlanılarak elektrik üretilen yenilenebilir enerjidir.\n💡 İpucu: Rüzgâr türbinleri rüzgâr enerjisini elektriğe çevirir.",
+    "baglam_farki": null,
+    "pattern": "\\brüzg[âa]r enerjisi\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_5230ae2749266fb2",
+    "base_id": "cog_5230ae2749266fb2",
+    "term": "Dalga enerjisi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Deniz dalgalarının hareketinden yararlanılarak elde edilen yenilenebilir enerjidir.\n💡 İpucu: Kıyı bölgelerinde dalga enerjisi potansiyeli yüksektir.",
+    "baglam_farki": null,
+    "pattern": "\\bdalga enerjisi\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_c1e66bd07a2a59fc",
+    "base_id": "cog_c1e66bd07a2a59fc",
+    "term": "Geri dönüşüm",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kullanılmış atıkların işlenerek yeniden üretime kazandırılmasıdır.\n💡 İpucu: Kâğıt, cam ve plastiği ayrı toplamak geri dönüşümü kolaylaştırır.",
+    "baglam_farki": null,
+    "pattern": "\\bgeri dönüşüm\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_714144234d26174f",
+    "base_id": "cog_714144234d26174f",
+    "term": "fotosentez",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bitkilerin güneş ışığıyla su ve karbondioksitten besin üretme olayıdır.\n💡 İpucu: Bu olay atmosferdeki karbonu tutar, açığa çıkarmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bfotosentez\\b",
+    "aliases": [
+      "fotosentez yapma"
+    ]
+  },
+  {
+    "id": "cog_da7f86c3c358a6fa",
+    "base_id": "cog_da7f86c3c358a6fa",
+    "term": "çölleşme",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kurak alanlarda toprağın ve ekolojik yapının bozularak verimsizleşmesidir.\n💡 İpucu: Aşırı otlatma ve yanlış sulama süreci hızlandırır.",
+    "baglam_farki": null,
+    "pattern": "\\bçölleşme\\b",
+    "aliases": [
+      "çölleşme"
+    ]
+  },
+  {
+    "id": "cog_8b7f74cbdb8797be",
+    "base_id": "cog_8b7f74cbdb8797be",
+    "term": "nüfus politikası",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ülkenin nüfusunun artış hızını ve yapısını yönlendirmek için uyguladığı önlemlerdir.\n💡 İpucu: Türkiye'de dönem dönem artırma ve azaltma yönünde değişmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bnüfus\\s+politika(sı|ları)\\b",
+    "aliases": [
+      "nüfus politikaları"
+    ]
+  },
+  {
+    "id": "cog_8d628dc42d1072a5",
+    "base_id": "cog_8d628dc42d1072a5",
+    "term": "istihdam",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çalışabilecek kişilerin iş bulup çalıştırılması durumudur.\n💡 İpucu: İstihdam sorunu işsizliğin artması demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bistihdam\\b",
+    "aliases": [
+      "istihdam"
+    ]
+  },
+  {
+    "id": "cog_f671b227859c5ade",
+    "base_id": "cog_f671b227859c5ade",
+    "term": "makineleşme",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üretimde insan gücü yerine makinelerin kullanılmaya başlanmasıdır.\n💡 İpucu: Tarımda makineleşme iş gücü ihtiyacını azaltır.",
+    "baglam_farki": null,
+    "pattern": "\\bmakineleşme\\b",
+    "aliases": [
+      "makineleşme"
+    ]
+  },
+  {
+    "id": "cog_b15cd9f00f6e6c15",
+    "base_id": "cog_b15cd9f00f6e6c15",
+    "term": "ekstrem",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yerde normalde pek görülmeyen, uç veya olağan dışı durumdur.\n💡 İpucu: Sıcak bölgede sıfırın altına düşen sıcaklık buna örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bekstrem\\b",
+    "aliases": [
+      "ekstrem durum"
+    ]
+  },
+  {
+    "id": "cog_c325d40cfa9142c4",
+    "base_id": "cog_c325d40cfa9142c4",
+    "term": "Etki Alanı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir şehrin veya merkezin ekonomik, kültürel ve idari olarak çevresindeki yerlere ve dünyaya yaydığı güç ve nüfuz bölgesidir. Fonksiyonları ne kadar çeşitli ve güçlüyse etki alanı o kadar geniştir.\n💡 İpucu: New York gibi küresel şehirlerin etki alanı dünya çapındayken, küçük kasabalarınki sadece yakın çevresidir.",
+    "baglam_farki": null,
+    "pattern": "\\betki\\s+alanı\\b",
+    "aliases": [
+      "etki sahası"
+    ]
+  },
+  {
+    "id": "cog_c2b9507607f8347d",
+    "base_id": "cog_c2b9507607f8347d",
+    "term": "Jeotermal Enerji",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yer altındaki sıcak su ve buharın ısıtma ve elektrik üretiminde kullanılmasıyla elde edilen enerjidir. Yenilenebilir bir kaynak olduğu için tükenme riski taşımaz.\n💡 İpucu: Türkiye jeotermal bakımından zengindir; Denizli, Aydın ve Manisa bu enerjiden yararlanan illerimizdendir.",
+    "baglam_farki": null,
+    "pattern": "\\bjeotermal\\b",
+    "aliases": [
+      "jeotermal enerji"
+    ]
+  },
+  {
+    "id": "cog_ccb0cce0da08a528",
+    "base_id": "cog_ccb0cce0da08a528",
+    "term": "Taş Kömürü",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fosil yakıtların en kalorilisi olan ve derinlerde oluşmuş sert kömür türüdür. Demir-çelik sanayisinde kok tesislerinde kullanılır.\n💡 İpucu: Türkiye'de taş kömürü üretiminin büyük bölümü Zonguldak havzasında yapılır.",
+    "baglam_farki": null,
+    "pattern": "\\btaş\\s+kömürü\\b",
+    "aliases": [
+      "taş kömürü üretimi",
+      "antrasit"
+    ]
+  },
+  {
+    "id": "cog_bc59dd7887449ba1",
+    "base_id": "cog_bc59dd7887449ba1",
+    "term": "Linyit",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kalorisi düşük, genç ve yumuşak bir kömür türüdür. Termik santrallerde elektrik üretiminde yaygın olarak kullanılır.\n💡 İpucu: Türkiye'nin en bol rezervli fosil yakıtı linyittir; Afşin-Elbistan ve Soma önemli havzalarıdır.",
+    "baglam_farki": null,
+    "pattern": "\\blinyit\\b",
+    "aliases": [
+      "kahverengi kömür"
+    ]
+  },
+  {
+    "id": "cog_be2c47b965ea7290",
+    "base_id": "cog_be2c47b965ea7290",
+    "term": "Doğal Gaz",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yer altından çıkarılan, çoğunluğu metan gazından oluşan fosil yakıttır. Temiz yanması nedeniyle konut ısınması ve sanayide yaygın kullanılır.\n💡 İpucu: Türkiye'nin en büyük doğal gaz çıkarma tesisi Zonguldak'ın offshore (deniz içi) sahasındadır.",
+    "baglam_farki": null,
+    "pattern": "\\bdoğal\\s+gaz\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_66c85cd095aaa35a",
+    "base_id": "cog_66c85cd095aaa35a",
+    "term": "Krom",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Paslanmaz çelik ve madeni para yapımında kullanılan, Türkiye'nin en önemli maden ihracat kalemlerinden birini oluşturan metalik bir cevherdir.\n💡 İpucu: Türkiye dünya krom rezervi bakımından önde gelen ülkelerdendir; başlıca sahaları Elazığ-Harput, Guleman ve Fethiye-Köyceğiz'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bkrom\\b",
+    "aliases": [
+      "krom cevheri",
+      "krom rezervi"
+    ]
+  },
+  {
+    "id": "cog_f6a49f782f49878e",
+    "base_id": "cog_f6a49f782f49878e",
+    "term": "Demir Cevheri",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Demir-çelik sanayinin temel ham maddesi olan, yer altından çıkarılan metalik mineraldir.\n💡 İpucu: Türkiye'de başlıca demir cevheri sahaları Divriği (Sivas), Hekimhan (Malatya) ve Saimbeyli'dir (Adana).",
+    "baglam_farki": null,
+    "pattern": "\\bdemir\\s+cevheri\\b",
+    "aliases": [
+      "demir rezervi"
+    ]
+  },
+  {
+    "id": "cog_b6b29aed884caa1c",
+    "base_id": "cog_b6b29aed884caa1c",
+    "term": "Bakır",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Elektrik ve elektronik sanayinde iletken özelliği nedeniyle yaygın kullanılan kırmızı renkli metalik bir cevherdir.\n💡 İpucu: Türkiye'de en önemli bakır işletmeleri Murgul (Artvin), Küre (Kastamonu) ve Ergani (Diyarbakır) civarındadır.",
+    "baglam_farki": null,
+    "pattern": "\\bbakır\\b",
+    "aliases": [
+      "bakır işletmeleri",
+      "bakır madeni"
+    ]
+  },
+  {
+    "id": "cog_886df1bcee625f1d",
+    "base_id": "cog_886df1bcee625f1d",
+    "term": "Sosyal Tabakalaşma",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Toplumun zenginlik, meslek ve güç bakımından farklı katmanlara ayrılmasıdır. İlk şehir yerleşmelerinin ortaya çıkışında belirleyici değildir.\n💡 İpucu: İlk şehirler su, tarım toprağı ve elverişli iklim gibi doğal koşulların bir arada olduğu yerlerde kurulmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bsosyal\\s+tabakalaşma\\b",
+    "aliases": [
+      "toplumsal tabakalaşma"
+    ]
+  },
+  {
+    "id": "cog_a68c64a5d58fe26c",
+    "base_id": "cog_a68c64a5d58fe26c",
+    "term": "Ham Madde",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sanayide işlenmek üzere kullanılan doğal veya yarı işlenmiş maddedir. Sanayi tesislerinin yer seçiminde belirleyici faktörlerden biridir.\n💡 İpucu: Ham madde kaynağına yakın kurulan sanayiler nakliye maliyetini düşürür.",
+    "baglam_farki": null,
+    "pattern": "\\bham\\s+madde\\b",
+    "aliases": [
+      "ham madde kaynakları"
+    ]
+  },
+  {
+    "id": "cog_f2b1fee313215c3a",
+    "base_id": "cog_f2b1fee313215c3a",
+    "term": "ekosistem",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Canlıların birbirleriyle ve cansız çevreleriyle etkileşim içinde oluşturduğu bütündür.\n💡 İpucu: Canlı ve cansız unsurlar birlikte ekosistemi oluşturur.",
+    "baglam_farki": null,
+    "pattern": "\\bekosistem\\w*\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_b987118cb6c0a6c5",
+    "base_id": "cog_b987118cb6c0a6c5",
+    "term": "tropikal yağmur ormanı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ekvator çevresinde bol yağış ve yüksek sıcaklıkla gelişen, tür çeşitliliği çok yüksek ormandır.\n💡 İpucu: Sürekli sıcak ve yağışlı olması tür zenginliğini artırır.",
+    "baglam_farki": null,
+    "pattern": "\\btropikal yağmur orman\\w*\\b",
+    "aliases": [
+      "tropikal yağmur ormanları"
+    ]
+  },
+  {
+    "id": "cog_9f6cfd9b21691066",
+    "base_id": "cog_9f6cfd9b21691066",
+    "term": "mutlak konum",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yerin Ekvator'a ve başlangıç meridyenine göre enlem ve boylam değerleriyle belirlenen konumudur.\n💡 İpucu: Enlem ve boylam mutlak konumu verir.",
+    "baglam_farki": null,
+    "pattern": "\\bmutlak konum\\w*\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_df40281120592923",
+    "base_id": "cog_df40281120592923",
+    "term": "su ekosistemi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Deniz, göl, akarsu gibi sulu ortamlarda canlıların oluşturduğu yaşam birliğidir.\n💡 İpucu: Denizel ve karasal (iç su) olarak ikiye ayrılır.",
+    "baglam_farki": null,
+    "pattern": "\\bsu ekosistem\\w*\\b",
+    "aliases": [
+      "denizel ekosistem",
+      "karasal su ekosistemi"
+    ]
+  },
+  {
+    "id": "cog_5d5996c0ec798da1",
+    "base_id": "cog_5d5996c0ec798da1",
+    "term": "karbon döngüsü",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Karbonun atmosfer, su, canlılar ve yer kabuğu arasında sürekli yer değiştirmesidir.\n💡 İpucu: Yanma ve solunum karbonu atmosfere verir, fotosentez tutar.",
+    "baglam_farki": null,
+    "pattern": "\\bkarbon döngüsü\\w*\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_b7f0b46b575eeae7",
+    "base_id": "cog_b7f0b46b575eeae7",
+    "term": "fosil yakıt",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Canlı kalıntılarının milyonlarca yılda dönüşmesiyle oluşan kömür, petrol ve doğal gaz gibi yakıtlardır.\n💡 İpucu: Yanmaları atmosfere karbon salar.",
+    "baglam_farki": null,
+    "pattern": "\\bfosil yakıt\\w*\\b",
+    "aliases": [
+      "fosil yakıtlar"
+    ]
+  },
+  {
+    "id": "cog_9cc34e2fa5613148",
+    "base_id": "cog_9cc34e2fa5613148",
+    "term": "kireç taşı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kalsiyum karbonat içeren, genellikle tortul kökenli bir kayaçtır.\n💡 İpucu: Ayrışması karbon açığa çıkarır.",
+    "baglam_farki": null,
+    "pattern": "\\bkireç taşı\\w*\\b",
+    "aliases": [
+      "kireçtaşı"
+    ]
+  },
+  {
+    "id": "cog_a675f65a379af335",
+    "base_id": "cog_a675f65a379af335",
+    "term": "akıntı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Deniz ve okyanus sularının sürekli yer değiştirmesiyle oluşan su hareketidir.\n💡 İpucu: Akıntılar canlı türlerinin taşınmasında etkilidir.",
+    "baglam_farki": null,
+    "pattern": "\\bakıntı\\w*\\b",
+    "aliases": [
+      "okyanus akıntısı",
+      "deniz akıntısı"
+    ]
+  },
+  {
+    "id": "cog_db58daca4823ef09",
+    "base_id": "cog_db58daca4823ef09",
+    "term": "plankton",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Suda yaşayan, akıntıyla sürüklenen çok küçük bitki ve hayvan topluluğudur.\n💡 İpucu: Planktonlar su yüzeyine yakın yerlerde yaşar.",
+    "baglam_farki": null,
+    "pattern": "\\bplankton\\w*\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_3a6f4935f3f21a71",
+    "base_id": "cog_3a6f4935f3f21a71",
+    "term": "sulak alan",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bataklık, sazlık, göl ve benzeri sürekli veya mevsimlik su bulunan alanlardır.\n💡 İpucu: Kurutulmaları biyoçeşitliliği azaltır.",
+    "baglam_farki": null,
+    "pattern": "\\bsulak alan\\w*\\b",
+    "aliases": [
+      "sulak alanlar"
+    ]
+  },
+  {
+    "id": "cog_dc86d2762e73fbac",
+    "base_id": "cog_dc86d2762e73fbac",
+    "term": "taban suyu",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yer altında toprağı doyurmuş, ilk su tabakasında biriken sudur.\n💡 İpucu: Sulak alan kurutulunca taban suyu düşer.",
+    "baglam_farki": null,
+    "pattern": "\\btaban suyu\\w*\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_e20279dffc49877d",
+    "base_id": "cog_e20279dffc49877d",
+    "term": "çoraklaşma",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Toprağın tuz birikmesi veya besin kaybıyla verimsiz hale gelmesidir.\n💡 İpucu: Göl tabanındaki tuzlar çoraklaşmaya yol açar.",
+    "baglam_farki": null,
+    "pattern": "\\bçoraklaşma\\w*\\b",
+    "aliases": [
+      "çoraklaşması"
+    ]
+  },
+  {
+    "id": "cog_837bebef7cd380cd",
+    "base_id": "cog_837bebef7cd380cd",
+    "term": "tektonik deprem",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yer kabuğundaki levha hareketleri sonucu oluşan depremdir.\n💡 İpucu: Sulak alan kurutmak deprem oluşturmaz.",
+    "baglam_farki": null,
+    "pattern": "\\btektonik deprem\\w*\\b",
+    "aliases": [
+      "tektonik depremler"
+    ]
+  },
+  {
+    "id": "cog_9a7b0b4e9eaa1b13",
+    "base_id": "cog_9a7b0b4e9eaa1b13",
+    "term": "kütle hareketi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Toprak ve kaya kütlelerinin yer çekimi etkisiyle yer değiştirmesidir.\n💡 İpucu: Heyelan ve toprak kayması kütle hareketidir.",
+    "baglam_farki": null,
+    "pattern": "\\bkütle hareket\\w*\\b",
+    "aliases": [
+      "kütle hareketleri"
+    ]
+  },
+  {
+    "id": "cog_d97b672d3114704e",
+    "base_id": "cog_d97b672d3114704e",
+    "term": "nöbetleşe ekim",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Aynı tarlada farklı ürünlerin sırayla yetiştirilmesi yöntemidir.\n💡 İpucu: Toprağın verimini korumak için uygulanır.",
+    "baglam_farki": null,
+    "pattern": "\\bnöbetleşe ekim\\w*\\b",
+    "aliases": [
+      "nöbetleşe tarım"
+    ]
+  },
+  {
+    "id": "cog_3b2e731d15fdd864",
+    "base_id": "cog_3b2e731d15fdd864",
+    "term": "mevsim normali",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yerde uzun yıllar boyunca ölçülen ortalama hava koşullarıdır.\n💡 İpucu: Normallerin üzerindeki sıcaklık canlıları olumsuz etkiler.",
+    "baglam_farki": null,
+    "pattern": "\\bmevsim normal\\w*\\b",
+    "aliases": [
+      "mevsim normalleri"
+    ]
+  },
+  {
+    "id": "cog_036d9bd68c09c2bd",
+    "base_id": "cog_036d9bd68c09c2bd",
+    "term": "Küresel Isınma",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünya'nın ortalama sıcaklığının insan faaliyetleri sonucu artmasıdır. Fosil yakıtların kullanılması ve ormanların tahribi bu artışın başlıca nedenlerindendir.\n💡 İpucu: Küresel ısınma buzulların erimesi, deniz seviyesinin yükselmesi gibi iklim değişikliği sonuçlarını beraberinde getirir.",
+    "baglam_farki": null,
+    "pattern": "\\bKüresel\\s*Isınma\\b|\\bküresel\\s*ısınmaya\\b",
+    "aliases": [
+      "sera etkisi",
+      "global ısınma"
+    ]
+  },
+  {
+    "id": "cog_b53770d9ac9ac1d6",
+    "base_id": "cog_b53770d9ac9ac1d6",
+    "term": "Buzul Erimesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Küresel ısınma nedeniyle buzulların eriyerek küçülmesidir. Deniz seviyesinin yükselmesine ve tatlı su kaynaklarının azalmasına yol açar.\n💡 İpucu: Buzulların erimesi, buzulların erimesi deniz seviyesini yükseltir ve kıyı bölgelerde su baskınlarına neden olur.",
+    "baglam_farki": null,
+    "pattern": "\\bbuzulların\\s*hızla\\s*erimesi\\b|\\bbuzul\\s*erimesi\\b",
+    "aliases": [
+      "buzul erimesi",
+      " buzul çekilmesi"
+    ]
+  },
+  {
+    "id": "cog_c012d3335ee85696",
+    "base_id": "cog_c012d3335ee85696",
+    "term": "Orman Tahribi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsan faaliyetleri sonucu ormanların yok edilmesidir. Erozyonu artırır, biyolojik çeşitliliği azaltır ve karbon döngüsünü bozar.\n💡 İpucu: Orman tahribi, ormanların yok edilmesi erozyonu hızlandırır ve selleri tetikler.",
+    "baglam_farki": null,
+    "pattern": "\\borman\\s*alanlarının\\s*hızla\\s*yok\\s*edilmesi\\b|\\borman\\s*tahribi\\b|\\bormanların\\s*yok\\s*edilmesi\\b",
+    "aliases": [
+      "orman tahribi",
+      "deforestasyon",
+      "ormansızlaşma"
+    ]
+  },
+  {
+    "id": "cog_844e0be01f6dee4a",
+    "base_id": "cog_844e0be01f6dee4a",
+    "term": "Yerleşmelerin Dikey Büyümesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Nüfus artışı ve arazi kıtlığı nedeniyle şehirlerin yukarı doğru, çok katlı binalarla büyümesidir.\n💡 İpucu: Dikey büyüme, yerleşmelerin dikey büyümesi deprem riski taşıyan bölgelerde daha büyük can kayıplarına yol açabilir.",
+    "baglam_farki": null,
+    "pattern": "\\byerleşmelerin\\s*dikey\\s*yönlü\\s*büyümesi\\b",
+    "aliases": [
+      "dikey büyüme",
+      "dikey yerleşme"
+    ]
+  },
+  {
+    "id": "cog_cb408923682b7e23",
+    "base_id": "cog_cb408923682b7e23",
+    "term": "Organik Tarım",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kimyasal girdi kullanmadan, her aşaması kontrollü ve sertifikalı tarım üretim biçimidir. Toprağı, suyu ve insan sağlığını korumayı amaçlar.\n💡 İpucu: Organik tarım, organik tarım verimi artırmayı değil, güvenilir gıda üretmeyi ve doğayı korumayı hedefler.",
+    "baglam_farki": null,
+    "pattern": "\\bOrganik\\s*Tarım\\b|\\borganik\\s*tarımsal\\s*üretim\\s*biçimi\\b",
+    "aliases": [
+      "organik tarım",
+      "biyolojik tarım"
+    ]
+  },
+  {
+    "id": "cog_8932b847a3691473",
+    "base_id": "cog_8932b847a3691473",
+    "term": "Yenilenebilir Enerji Kaynakları",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tükenmeyen veya hızla yenilenebilen enerji kaynaklarıdır. Güneş, rüzgâr, hidrolik, jeotermal ve biyoenerji bu gruba girer.\n💡 İpucu: Yenilenebilir enerji kaynakları, yenilenebilir enerji kaynakları çevre kirliliği yaratmaz ve tükenme riski taşımaz.",
+    "baglam_farki": null,
+    "pattern": "\\bYenilenebilir\\s*Enerji\\s*Kaynakları\\b|\\byenilenebilir\\s*enerji\\s*kaynaklarının\\b",
+    "aliases": [
+      "yenilenebilir enerji",
+      "temiz enerji"
+    ]
+  },
+  {
+    "id": "cog_8054b52ccf5ef7bc",
+    "base_id": "cog_8054b52ccf5ef7bc",
+    "term": "Güneş Enerjisi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş ışınlarından elektrik veya ısı elde edilmesidir. Güneşlenme süresi uzun bölgelerde daha verimlidir.\n💡 İpucu: Güneş enerjisi, güneş enerjisi Akdeniz ve Güneydoğu Anadolu bölgelerinde daha çok kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bGüneş\\s*Enerjisi\\b",
+    "aliases": [
+      "solar enerji",
+      "güneş gücü"
+    ]
+  },
+  {
+    "id": "cog_540b1c15debb0fbf",
+    "base_id": "cog_540b1c15debb0fbf",
+    "term": "Biyoenerji",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bitki, hayvan atıkları gibi organik maddelerden elde edilen enerjidir. Yakıt ve elektrik üretiminde kullanılır.\n💡 İpucu: Biyoenerji, biyoenerji tarımsal atıkların değerlendirilmesiyle çevreci bir enerji sağlar.",
+    "baglam_farki": null,
+    "pattern": "\\bBiyoenerji\\b",
+    "aliases": [
+      "biyokütle enerjisi",
+      "biyogaz"
+    ]
+  },
+  {
+    "id": "cog_45a550774dc103d8",
+    "base_id": "cog_45a550774dc103d8",
+    "term": "Yer Altı Kaynakları",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yer kabuğunda bulunan madenler ve enerji kaynaklarıdır. Bor, krom gibi madenler Türkiye'nin zengin yer altı kaynakları arasındadır.\n💡 İpucu: Yer altı kaynakları, yer altı kaynakları Türkiye'de bor ve krom rezervleri bakımından dünyada öne çıkar.",
+    "baglam_farki": null,
+    "pattern": "\\bYer\\s*Altı\\s*Kaynakları\\b|\\byer\\s*altı\\s*kaynakları\\b",
+    "aliases": [
+      "madenler",
+      "yer altı zenginlikleri"
+    ]
+  },
+  {
+    "id": "cog_9e2472af014a0305",
+    "base_id": "cog_9e2472af014a0305",
+    "term": "Fosil Yakıtlar",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Milyonlarca yıl önce yaşamış canlıların kalıntılarından oluşan kömür, petrol ve doğalgaz gibi yakıtlardır. Yakıldıklarında atmosfere karbon verirler.\n💡 İpucu: Fosil yakıtlar, fosil yakıtlar küresel ısınmanın başlıca nedeni olan sera gazlarını yayar.",
+    "baglam_farki": null,
+    "pattern": "\\bFosil\\s*Yakıtlar\\b|\\bfosil\\s*yakıtların\\s*yanması\\b",
+    "aliases": [
+      "fosil yakıt",
+      "petrol ve kömür"
+    ]
+  },
+  {
+    "id": "cog_b7ecc90a08d83e29",
+    "base_id": "cog_b7ecc90a08d83e29",
+    "term": "Nüfus Projeksiyonu",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gelecekteki nüfusun mevcut verilere dayanılarak tahmin edilmesidir. Doğum, ölüm ve göç oranlarına göre hesaplanır.\n💡 İpucu: Nüfus projeksiyonu, nüfus projeksiyonu grafikleri nüfusun artış veya azalış eğilimini gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bNüfus\\s*Projeksiyonu\\b|\\bolası\\s*durumunu\\s*gösteren\\b",
+    "aliases": [
+      "nüfus tahmini",
+      "nüfus öngörüsü"
+    ]
+  },
+  {
+    "id": "cog_7c92f4eaf045e6c3",
+    "base_id": "cog_7c92f4eaf045e6c3",
+    "term": "Kırsal Yerleşmenin Şehre Dönüşmesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sanayileşme ve nüfus artışı sonucu köy veya kasabaların büyüyerek şehir hâline gelmesidir.\n💡 İpucu: Kırsal yerleşmenin şehre dönüşmesi, kırsal yerleşmenin şehre dönüşmesi sanayi yatırımları yeni şehirlerin doğuşunu hızlandırır.",
+    "baglam_farki": null,
+    "pattern": "\\bKırsal\\s*Yerleşmenin\\s*Şehre\\s*Dönüşmesi\\b|\\bkırsal\\s*yerleşmeler\\s*hızla\\s*büyüyerek\\s*bir\\s*şehre\\s*dönüşmüştür\\b",
+    "aliases": [
+      "kentleşme",
+      "şehirleşme"
+    ]
+  },
+  {
+    "id": "cog_29827b785dd9a8e5",
+    "base_id": "cog_29827b785dd9a8e5",
+    "term": "UNESCO Dünya Mirası Listesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "UNESCO'nun, tüm insanlığın ortak değeri saydığı doğal veya kültürel varlıkları korumak amacıyla oluşturduğu uluslararası listedir. Bir bölgenin bu listeye girebilmesi için evrensel değere sahip olması gerekir.\n💡 İpucu: Türkiye'den Selimiye Camii, Nemrut Dağı, Göbeklitepe ve Çatalhöyük bu listede yer alır; Erciyes Dağı gibi sadece doğal güzellikler ise genellikle girmez.",
+    "baglam_farki": null,
+    "pattern": "\\bUNESCO Dünya Mirası(?: Listesi)?\\b",
+    "aliases": [
+      "Dünya Mirası Listesi",
+      "UNESCO Dünya Mirası"
+    ]
+  },
+  {
+    "id": "cog_dae3b82a9bbdce7a",
+    "base_id": "cog_dae3b82a9bbdce7a",
+    "term": "Göçebe Yaşam Tarzı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanların sürekli bir yerde oturmayıp mevsimlere veya otlak durumuna göre yer değiştirdikleri yaşam biçimidir. Türk kültüründe hayvancılıkla birlikte gelişmiş, Orta Asya'nın coğrafi özelliklerine uyum sağlamıştır.\n💡 İpucu: Göçebelik, bozkır iklimi ve engebeli arazi gibi coğrafi şartların sonucudur; yerleşik hayata geçiş tarımı beraberinde getirmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bgöçebe yaşam tarzı\\b",
+    "aliases": [
+      "göçebelik",
+      "göçebe hayat"
+    ]
+  },
+  {
+    "id": "cog_7c3f57979f7bfe24",
+    "base_id": "cog_7c3f57979f7bfe24",
+    "term": "Nadas",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tarlanın toprağın verimini geri kazanması için belirli bir süre boş bırakılması uygulamasıdır. Sulamanın yetersiz olduğu az gelişmiş ülkelerde yaygındır.\n💡 İpucu: Nadas, yağışın azlığından dolayı toprakta nem biriktirmek için uygulanır; gelişmiş ülkelerde yerine nöbetleşe ekim yapılır.",
+    "baglam_farki": null,
+    "pattern": "\\bnadas\\b",
+    "aliases": [
+      "nadas uygulaması",
+      "nadasa bırakma"
+    ]
+  },
+  {
+    "id": "cog_56a89abe2b8051e6",
+    "base_id": "cog_56a89abe2b8051e6",
+    "term": "Anız Yakma",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hasattan sonra tarlada kalan sap ve köklerin yakılmasıdır. Toprağın verimini kısa vadede artırsa da uzun vadede toprak yapısını ve organik maddesini bozar.\n💡 İpucu: Anız yakma, geleneksel tarım yöntemlerinin görüldüğü az gelişmiş ülkelerde yaygındır ve çevre kirliliğine yol açar.",
+    "baglam_farki": null,
+    "pattern": "\\banız yakma\\b",
+    "aliases": [
+      "anız yakmak"
+    ]
+  },
+  {
+    "id": "cog_7b233de7a72f63cc",
+    "base_id": "cog_7b233de7a72f63cc",
+    "term": "Sanayileşme",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üretimin el emeğinden makineli üretime geçmesi ve sanayinin ekonomide ağırlık kazanması sürecidir. Almanya bu sürece 19. yüzyılın ilk çeyreğinde girerek günümüzün önemli sanayi ülkelerinden biri olmuştur.\n💡 İpucu: Sanayileşmede kömür-demir yolu üçlüsü önemlidir; Almanya bu kaynakları Ruhr Havzası'nda bolca bulmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]anayileşme\\b",
+    "aliases": [
+      "sanayi devrimi",
+      "endüstrileşme"
+    ]
+  },
+  {
+    "id": "cog_1c5dcd0b71d8362c",
+    "base_id": "cog_1c5dcd0b71d8362c",
+    "term": "Gümrük Vergisi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ülkeye giren yabancı mallardan alınan vergidir. Yüksek tutulursa ithal ürünler pahalılaşır ve yerli üretim korunur.\n💡 İpucu: Almanya sanayileşme sürecinde gümrük vergilerini yüksek tutarak yerli sanayisini dış rekabete karşı korumuştur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Gg]ümrük vergileri?\\b",
+    "aliases": [
+      "gümrük tarifesi",
+      "ithalat vergisi"
+    ]
+  },
+  {
+    "id": "cog_8ebc7477d8c001b8",
+    "base_id": "cog_8ebc7477d8c001b8",
+    "term": "Pazar Alanı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üretilen malların satılmak üzere sunulduğu ve tüketildiği alandır. Gelişmiş ülkeler hem üretim hem de pazar alanı durumundayken, gelişmekte olan ülkeler genellikle ham madde sunar.\n💡 İpucu: Pazar alanı olabilmek için yer altı zenginliği değil, satın alma gücü yüksek tüketici kitlesi gerekir.",
+    "baglam_farki": null,
+    "pattern": "\\bpazar alanı\\b",
+    "aliases": [
+      "pazar bölgeleri",
+      "satış alanı"
+    ]
+  },
+  {
+    "id": "cog_ceb775921e653011",
+    "base_id": "cog_ceb775921e653011",
+    "term": "Küreselleşme",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ülkeler arasındaki ekonomik, kültürel ve siyasi bağların giderek güçlenip dünyanın tek bir pazar gibi bütünleşmesi sürecidir.\n💡 İpucu: 'Küre' kökü, dünyanın bütününü kapsayan bir bütünleşmeyi çağrıştırır.",
+    "baglam_farki": null,
+    "pattern": "\\bküreselleşme\\b",
+    "aliases": [
+      "küreselleşme"
+    ]
+  },
+  {
+    "id": "cog_4d9be92d2ff1b94f",
+    "base_id": "cog_4d9be92d2ff1b94f",
+    "term": "Hidroelektrik",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Su gücünden yararlanılarak elektrik üretilmesidir.\n💡 İpucu: 'Hidro' su, 'elektrik' enerji; akan suyun gücüyle üretim.",
+    "baglam_farki": null,
+    "pattern": "\\bhidroelektrik\\b",
+    "aliases": [
+      "hidroelektrik"
+    ]
+  },
+  {
+    "id": "cog_a0daea7a2b0eaa45",
+    "base_id": "cog_a0daea7a2b0eaa45",
+    "term": "Bölgesel Kalkınma Projesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Geri kalmış bölgelerin ekonomik ve sosyal gelişimini hızlandırmak için hazırlanan planlı yatırım programıdır.\n💡 İpucu: 'Bölgesel' + 'kalkınma' = bir bölgeyi kalkındırma amacı taşıyan proje.",
+    "baglam_farki": null,
+    "pattern": "\\bbölgesel kalkınma proje(si|leri)\\b",
+    "aliases": [
+      "bölgesel kalkınma projesi",
+      "bölgesel kalkınma projeleri"
+    ]
+  },
+  {
+    "id": "cog_7ed767b5e017da15",
+    "base_id": "cog_7ed767b5e017da15",
+    "term": "Güneydoğu Anadolu Projesi (GAP)",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fırat ve Dicle havzasında sulama ve enerji üretimini amaçlayan çok sektörlü bölgesel kalkınma projesidir.\n💡 İpucu: Güneydoğu bölgesinin adını taşıyan, barajlarla anılan proje.",
+    "baglam_farki": null,
+    "pattern": "\\bGüneydoğu Anadolu Projesi\\b",
+    "aliases": [
+      "GAP",
+      "Güneydoğu Anadolu Projesi"
+    ]
+  },
+  {
+    "id": "cog_e80194472aae52cc",
+    "base_id": "cog_e80194472aae52cc",
+    "term": "Doğu Anadolu Projesi (DAP)",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğu Anadolu'nun tarım, hayvancılık ve altyapı sorunlarını çözmeyi hedefleyen bölgesel kalkınma projesidir.\n💡 İpucu: Doğu Anadolu bölgesinin adını taşıyan kalkınma projesi.",
+    "baglam_farki": null,
+    "pattern": "\\bDoğu Anadolu Projesi\\b",
+    "aliases": [
+      "DAP",
+      "Doğu Anadolu Projesi"
+    ]
+  },
+  {
+    "id": "cog_9109ee4a813b72d4",
+    "base_id": "cog_9109ee4a813b72d4",
+    "term": "Doğu Karadeniz Projesi (DOKAP)",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğu Karadeniz illerinde doğal kaynakları değerlendirip yaşam kalitesini yükseltmeyi amaçlayan bölgesel kalkınma projesidir.\n💡 İpucu: Karadeniz'in doğusundaki illeri kapsayan proje.",
+    "baglam_farki": null,
+    "pattern": "\\bDoğu Karadeniz (Kalkınma )?Projesi\\b",
+    "aliases": [
+      "DOKAP",
+      "Doğu Karadeniz Projesi",
+      "Doğu Karadeniz Kalkınma Projesi"
+    ]
+  },
+  {
+    "id": "cog_6a8506835428a37e",
+    "base_id": "cog_6a8506835428a37e",
+    "term": "Konya Ovası Projesi (KOP)",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Konya ve çevresinde sulama, tarım ve kırsal kalkınmayı geliştirmeyi hedefleyen bölgesel projedir.\n💡 İpucu: Konya Ovası'nın adını taşıyan sulama ve kalkınma projesi.",
+    "baglam_farki": null,
+    "pattern": "\\bKonya Ovası Projesi\\b",
+    "aliases": [
+      "KOP",
+      "Konya Ovası Projesi"
+    ]
+  },
+  {
+    "id": "cog_4975d4ba27a7ac05",
+    "base_id": "cog_4975d4ba27a7ac05",
+    "term": "Yeşilırmak Havzası Gelişim Projesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yeşilırmak havzasında toprak, su ve diğer kaynakların geliştirilmesini amaçlayan bölgesel kalkınma projesidir.\n💡 İpucu: Yeşilırmak nehri çevresindeki havzayı geliştirme projesi.",
+    "baglam_farki": null,
+    "pattern": "\\bYeşilırmak Havzası Gelişim Projesi\\b",
+    "aliases": [
+      "Yeşilırmak Havzası Gelişim Projesi"
+    ]
+  },
+  {
+    "id": "cog_94ee32e8ed01d054",
+    "base_id": "cog_94ee32e8ed01d054",
+    "term": "İstatistik Bölge",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Verilerin toplanıp karşılaştırılması için ülkenin düzeylere ayrılarak tanımlandığı bölge türüdür.\n💡 İpucu: 'İstatistik' kelimesi, veri toplama amacıyla oluşturulan bölgeleri anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bistatistik bölge(si|leri)\\b",
+    "aliases": [
+      "istatistik bölge",
+      "istatistik bölgeleri"
+    ]
+  },
+  {
+    "id": "cog_2a31cd65a3c7a39a",
+    "base_id": "cog_2a31cd65a3c7a39a",
+    "term": "Düzey 1 Bölgesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İstatistik bölge sınıflandırmasında en üst kademeyi oluşturan bölge düzeyidir.\n💡 İpucu: 'Düzey 1' en geniş kapsamlı, en üst basamaktır.",
+    "baglam_farki": null,
+    "pattern": "\\bDüzey 1\\b",
+    "aliases": [
+      "Düzey 1"
+    ]
+  },
+  {
+    "id": "cog_eb4e14916efccafe",
+    "base_id": "cog_eb4e14916efccafe",
+    "term": "Düzey 2 Bölgesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İstatistik bölge sınıflandırmasında Düzey 1'in altındaki, illerin gruplandırılmasıyla oluşan bölge düzeyidir.\n💡 İpucu: 'Düzey 2', Düzey 1'in alt basamağıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bDüzey 2\\b",
+    "aliases": [
+      "Düzey 2"
+    ]
+  },
+  {
+    "id": "cog_9ebc147c576bdb1b",
+    "base_id": "cog_9ebc147c576bdb1b",
+    "term": "Düzey 3 Bölgesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İstatistik bölge sınıflandırmasında il düzeyindeki en alt kademeyi oluşturan bölge düzeyidir.\n💡 İpucu: 'Düzey 3' il düzeyinde, en ayrıntılı basamaktır.",
+    "baglam_farki": null,
+    "pattern": "\\bDüzey 3\\b",
+    "aliases": [
+      "Düzey 3"
+    ]
+  },
+  {
+    "id": "cog_acd2a3b4f45cc870",
+    "base_id": "cog_acd2a3b4f45cc870",
+    "term": "Termal Turizm",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Şifalı sıcak su kaynaklarından yararlanmaya dayanan turizm türüdür.\n💡 İpucu: 'Termal' kelimesi ısı ve sıcak su kaynağını çağrıştırır.",
+    "baglam_farki": null,
+    "pattern": "\\btermal\\b",
+    "aliases": [
+      "termal"
+    ]
+  },
+  {
+    "id": "cog_883199525a525d5d",
+    "base_id": "cog_883199525a525d5d",
+    "term": "Rafting",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Akarsuların hızlı ve engebeli kesimlerinde botla yapılan doğa sporudur.\n💡 İpucu: Hızlı akan nehirde botla iniş sporu.",
+    "baglam_farki": null,
+    "pattern": "\\brafting\\b",
+    "aliases": [
+      "rafting"
+    ]
+  },
+  {
+    "id": "cog_4ef74a9c111f73dd",
+    "base_id": "cog_4ef74a9c111f73dd",
+    "term": "Yayla Turizmi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yüksek ve serin platolarda doğa ile iç içe dinlenmeye dayanan turizm türüdür.\n💡 İpucu: 'Yayla' kelimesi yüksek, serin çayırlık alanları anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\byayla\\b",
+    "aliases": [
+      "yayla"
+    ]
+  },
+  {
+    "id": "cog_4cd9681d58553388",
+    "base_id": "cog_4cd9681d58553388",
+    "term": "UNESCO Dünya Mirası",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünyanın ortak mirası sayılan doğal ve kültürel varlıkları belirleyip koruyan uluslararası kuruluştur.\n💡 İpucu: Kültür ve doğa mirasını listeleyen Birleşmiş Milletler kuruluşu.",
+    "baglam_farki": null,
+    "pattern": "\\bUNESCO\\b",
+    "aliases": [
+      "UNESCO"
+    ]
+  },
+  {
+    "id": "cog_6c34f687660d2554",
+    "base_id": "cog_6c34f687660d2554",
+    "term": "Dünya Kültür Mirası Listesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "UNESCO tarafından belirlenen, evrensel değer taşıyan doğal ve kültürel varlıkların yer aldığı listedir.\n💡 İpucu: Dünyanın ortak kültür mirasının sıralandığı liste.",
+    "baglam_farki": null,
+    "pattern": "\\bDünya Kültür Mirası Listesi\\b",
+    "aliases": [
+      "Dünya Kültür Mirası Listesi"
+    ]
+  },
+  {
+    "id": "cog_4047f0f64b6f6c00",
+    "base_id": "cog_4047f0f64b6f6c00",
+    "term": "Safranbolu",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Geleneksel Türk evleriyle ünlü, Dünya Mirası Listesi'nde yer alan Karabük ilçesidir.\n💡 İpucu: Tarihi Osmanlı konaklarıyla bilinen şehir.",
+    "baglam_farki": null,
+    "pattern": "\\bSafranbolu\\b",
+    "aliases": [
+      "Safranbolu"
+    ]
+  },
+  {
+    "id": "cog_8bdd28fd9d032061",
+    "base_id": "cog_8bdd28fd9d032061",
+    "term": "Nemrut Dağı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Adıyaman'da, Kommagene Krallığı'na ait dev heykel ve tümülüslerin bulunduğu Dünya Mirası alanıdır.\n💡 İpucu: Zirvesinde dev tanrı heykelleri bulunan dağ.",
+    "baglam_farki": null,
+    "pattern": "\\bNemrut Dağı\\b",
+    "aliases": [
+      "Nemrut Dağı"
+    ]
+  },
+  {
+    "id": "cog_1a21d4c217c516d6",
+    "base_id": "cog_1a21d4c217c516d6",
+    "term": "Efes",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İzmir Selçuk'ta bulunan, antik dönemin önemli liman kenti kalıntılarıdır.\n💡 İpucu: Celsus Kütüphanesi ile anılan antik kent.",
+    "baglam_farki": null,
+    "pattern": "\\bEfes\\b",
+    "aliases": [
+      "Efes"
+    ]
+  },
+  {
+    "id": "cog_bd45e63dcf22d50b",
+    "base_id": "cog_bd45e63dcf22d50b",
+    "term": "Troya",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çanakkale'de bulunan, Truva Savaşı ile anılan antik kenttir.\n💡 İpucu: Tahta at efsanesiyle bilinen antik kent.",
+    "baglam_farki": null,
+    "pattern": "\\bTroya\\b",
+    "aliases": [
+      "Troya"
+    ]
+  },
+  {
+    "id": "cog_f3f267c108a01545",
+    "base_id": "cog_f3f267c108a01545",
+    "term": "Hierapolis",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Denizli Pamukkale'deki travertenlerin yanında kurulu antik kenttir.\n💡 İpucu: Pamukkale travertenlerinin üzerindeki antik kent.",
+    "baglam_farki": null,
+    "pattern": "\\bHierapolis\\b",
+    "aliases": [
+      "Hierapolis"
+    ]
+  },
+  {
+    "id": "cog_0a38885b437ff5e9",
+    "base_id": "cog_0a38885b437ff5e9",
+    "term": "sürdürülebilirlik",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğal kaynakları gelecek nesillerin ihtiyaçlarını da gözeterek dengeli kullanma yaklaşımıdır.\n💡 İpucu: Bugünü tüketmeden yarını korumak demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bsürdürülebilirlik\\b",
+    "aliases": [
+      "sürdürülebilir kalkınma"
+    ]
+  },
+  {
+    "id": "cog_117ed3046807cc8e",
+    "base_id": "cog_117ed3046807cc8e",
+    "term": "millî park",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğal ve kültürel değerleri korumak için yasal olarak korunan alandır.\n💡 İpucu: Koruma statüsü, alanın tahribatını engellemeyi amaçlar.",
+    "baglam_farki": null,
+    "pattern": "\\bmillî park\\b",
+    "aliases": [
+      "milli park",
+      "millî parka"
+    ]
+  },
+  {
+    "id": "cog_14a005dd3ad286d2",
+    "base_id": "cog_14a005dd3ad286d2",
+    "term": "endemik",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yalnızca belirli bir bölgede doğal olarak yetişen canlı türüdür.\n💡 İpucu: Sadece o yörede bulunur, başka yerde doğal olarak yaşamaz.",
+    "baglam_farki": null,
+    "pattern": "\\bendemik\\b",
+    "aliases": [
+      "endemik bitki"
+    ]
+  },
+  {
+    "id": "cog_450f48a2edfc6bac",
+    "base_id": "cog_450f48a2edfc6bac",
+    "term": "yenilenebilir enerji",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş, rüzgâr ve su gibi kendini sürekli yenileyen kaynaklardan elde edilen enerjidir.\n💡 İpucu: Tükenmez ve çevreye daha az zarar verir.",
+    "baglam_farki": null,
+    "pattern": "\\byenilenebilir enerji\\b",
+    "aliases": [
+      "yenilenebilir enerji kaynakları"
+    ]
+  },
+  {
+    "id": "cog_7e10f57ebb1fce13",
+    "base_id": "cog_7e10f57ebb1fce13",
+    "term": "ekstrem durum",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir bölgede normalde çok seyrek görülen, alışılmışın dışındaki hava veya iklim olayıdır.\n💡 İpucu: 'Ekstrem' kelimesi 'uç, aşırı' anlamına gelir; sıcaklığın o bölgede nadiren sıfırın altına düşmesi gibi.",
+    "baglam_farki": null,
+    "pattern": "\\bekstrem\\b",
+    "aliases": [
+      "ekstrem olay",
+      "ekstrem değer"
+    ]
+  },
+  {
+    "id": "cog_62c2493451ef1be0",
+    "base_id": "cog_62c2493451ef1be0",
+    "term": "Greenpeace",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çevre sorunlarına dikkat çekmek için kurulmuş uluslararası bir sivil toplum örgütüdür.\n💡 İpucu: Devletler arası iş birliğiyle değil, çevre duyarlılığıyla doğdu; bu yüzden savaş sonrası örgütlenmelerden ayrılır.",
+    "baglam_farki": null,
+    "pattern": "\\bGreenpeace\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_df2e8d7953eb61bb",
+    "base_id": "cog_df2e8d7953eb61bb",
+    "term": "OPEC",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Petrol üreten ülkelerin petrol fiyatlarını ve üretimini birlikte düzenlemek için kurduğu örgüttür.\n💡 İpucu: Adı 'Petrol İhraç Eden Ülkeler Örgütü'nün kısaltmasıdır; petrolle ilgilidir.",
+    "baglam_farki": null,
+    "pattern": "\\bOPEC\\b",
+    "aliases": [
+      "Petrol İhraç Eden Ülkeler Örgütü"
+    ]
+  },
+  {
+    "id": "cog_5cae49b1fea5b5b9",
+    "base_id": "cog_5cae49b1fea5b5b9",
+    "term": "NATO",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Soğuk Savaş döneminde Batı ülkelerinin ortak savunma için kurduğu askerî ittifaktır.\n💡 İpucu: Soğuk Savaş'ın ürünüdür; askerî savunma amaçlıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bNATO\\b",
+    "aliases": [
+      "Kuzey Atlantik Antlaşması Örgütü"
+    ]
+  },
+  {
+    "id": "cog_9eecd0b2229826a2",
+    "base_id": "cog_9eecd0b2229826a2",
+    "term": "Birleşmiş Milletler",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "II. Dünya Savaşı sonrası dünya barışını ve iş birliğini sağlamak için kurulan uluslararası örgüttür.\n💡 İpucu: İki dünya savaşının ardından barışı korumak için doğdu.",
+    "baglam_farki": null,
+    "pattern": "\\bBirleşmiş\\s+Milletler\\b",
+    "aliases": [
+      "BM"
+    ]
+  },
+  {
+    "id": "cog_66b57794d4d8f227",
+    "base_id": "cog_66b57794d4d8f227",
+    "term": "Avrupa Birliği",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Avrupa ülkelerinin ekonomik ve siyasi bütünleşme amacıyla oluşturduğu birliktir.\n💡 İpucu: Savaş sonrası Avrupa'da iş birliği arayışıyla ortaya çıktı.",
+    "baglam_farki": null,
+    "pattern": "\\bAvrupa\\s+Birliği\\b",
+    "aliases": [
+      "AB"
+    ]
+  },
+  {
+    "id": "cog_43b1b6c435b8d3ce",
+    "base_id": "cog_43b1b6c435b8d3ce",
+    "term": "soğuk savaş",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "II. Dünya Savaşı sonrası ABD ile SSCB ve müttefikleri arasında silahlı çatışmaya dönüşmeyen gerginlik dönemidir.\n💡 İpucu: 'Soğuk' denmesinin nedeni, gerilim yoğun olsa da doğrudan sıcak çatışma yaşanmamasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bsoğuk\\s+savaş\\b",
+    "aliases": [
+      "Soğuk Savaş"
+    ]
+  },
+  {
+    "id": "cog_3611437e1b2b2818",
+    "base_id": "cog_3611437e1b2b2818",
+    "term": "nüfus yoğunluğu",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir alanda yaşayan insan sayısının o alanın yüzölçümüne bölünmesiyle bulunan değerdir.\n💡 İpucu: Kişi/km² olarak ifade edilir; gelişmişlik göstergesi olarak tek başına yeterli değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bnüfus\\s+yoğunluğu\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_bdc22080ca063714",
+    "base_id": "cog_bdc22080ca063714",
+    "term": "nüfus artış hızı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir toplumda nüfusun belirli bir sürede ne kadar arttığını gösteren orandır.\n💡 İpucu: Doğum, ölüm ve göçlerle belirlenir; gelişmişlikle ilişkilendirilen göstergelerden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bnüfus\\s+artış\\s+hızı\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_07f5a53838ca3d78",
+    "base_id": "cog_07f5a53838ca3d78",
+    "term": "şehirli nüfus oranı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ülke nüfusunun ne kadarının şehirlerde yaşadığını gösteren yüzdedir.\n💡 İpucu: Gelişmişlik arttıkça genellikle bu oran da yükselir.",
+    "baglam_farki": null,
+    "pattern": "\\bşehirli\\s+nüfus\\s+oranı\\b",
+    "aliases": [
+      "kentli nüfus oranı",
+      "kentleşme oranı"
+    ]
+  },
+  {
+    "id": "cog_ef55ce9f6621a419",
+    "base_id": "cog_ef55ce9f6621a419",
+    "term": "Macellan Boğazı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güney Amerika'nın en güneyinde, Atlas ve Büyük Okyanus'u birbirine bağlayan boğazdır.\n💡 İpucu: Panama Kanalı açılınca gemiler bu uzun ve zorlu yolu kullanmaktan vazgeçti.",
+    "baglam_farki": null,
+    "pattern": "\\bMacellan\\s+Boğazı\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_f1adce91bc73a1bb",
+    "base_id": "cog_f1adce91bc73a1bb",
+    "term": "Atlas Okyanusu",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Amerika kıtaları ile Avrupa ve Afrika arasında yer alan büyük okyanustur.\n💡 İpucu: Amerika'nın keşfiyle bu okyanus üzerinden ticaret arttı, önemi yükseldi.",
+    "baglam_farki": null,
+    "pattern": "\\bAtlas\\s+Okyanusu\\b",
+    "aliases": [
+      "Atlantik Okyanusu"
+    ]
+  },
+  {
+    "id": "cog_e514f38fbb7d8edb",
+    "base_id": "cog_e514f38fbb7d8edb",
+    "term": "Hint Okyanusu",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Afrika, Asya ve Avustralya arasında yer alan okyanustur.\n💡 İpucu: Baharat ve ticaret yollarıyla ilişkilidir; keşiflerle önemi değişen sulardan biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bHint\\s+Okyanusu\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_623508668a9fa1e8",
+    "base_id": "cog_623508668a9fa1e8",
+    "term": "Kızıldeniz",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Afrika ile Arap Yarımadası arasında uzanan, Süveyş Kanalı ile Akdeniz'e bağlanan denizdir.\n💡 İpucu: Adı renginden değil, kıyılarındaki kızıl alg ve kumlardan gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bKızıldeniz\\b",
+    "aliases": [
+      "Kızıl Deniz"
+    ]
+  },
+  {
+    "id": "cog_df594ffd760b3386",
+    "base_id": "cog_df594ffd760b3386",
+    "term": "Umman Denizi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arap Yarımadası ile Hindistan arasında, Hint Okyanusu'nun bir parçası olan denizdir.\n💡 İpucu: Basra Körfezi ve Hürmüz Boğazı üzerinden petrol taşımacılığıyla ilişkilidir.",
+    "baglam_farki": null,
+    "pattern": "\\bUmman\\s+Denizi\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_a3682190a878b53f",
+    "base_id": "cog_a3682190a878b53f",
+    "term": "Akdeniz",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Avrupa, Asya ve Afrika arasında yer alan, Cebelitarık Boğazı ile Atlas Okyanusu'na bağlanan denizdir.\n💡 İpucu: Ticaret yolları değiştikçe önemi artıp azalan tarihî denizlerden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bAkdeniz\\b",
+    "aliases": []
+  },
+  {
+    "id": "cog_60d56f301a8088a5",
+    "base_id": "cog_60d56f301a8088a5",
+    "term": "tarımsal üretim",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Toprağı işleyerek bitkisel ve hayvansal ürün elde etme faaliyetidir.\n💡 İpucu: Tarımın ekonomideki payı azalsa da üretim miktarı her zaman azalmaz; verim artabilir.",
+    "baglam_farki": null,
+    "pattern": "\\btarımsal\\s+üretim\\b",
+    "aliases": [
+      "tarım üretimi"
+    ]
+  },
+  {
+    "id": "cog_f9bc331bcdc0f898",
+    "base_id": "cog_f9bc331bcdc0f898",
+    "term": "kentleşme",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Nüfusun ve ekonomik etkinliklerin kırsaldan kentlere kayması sürecidir.\n💡 İpucu: Sanayi ve hizmet sektörü büyüdükçe kentleşme genellikle artar.",
+    "baglam_farki": null,
+    "pattern": "\\bkentleşme\\b",
+    "aliases": [
+      "şehirleşme"
+    ]
+  },
+  {
+    "id": "cog_34731461162e550f",
+    "base_id": "cog_34731461162e550f",
+    "term": "ihracat",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ülkede üretilen mal ve hizmetlerin başka ülkelere satılmasıdır.\n💡 İpucu: 'İhraç etmek' fiilinden gelir; karşıtı ithalattır.",
+    "baglam_farki": null,
+    "pattern": "\\bihracat(a)?\\b",
+    "aliases": [
+      "dış satım"
+    ]
+  },
+  {
+    "id": "cog_64916fd99048a694",
+    "base_id": "cog_64916fd99048a694",
+    "term": "ormanların yok edilmesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ağaçların kesilmesi veya yakılmasıyla orman alanlarının kalıcı olarak azalmasıdır.\n💡 İpucu: Karbon tutan ormanlar yok olunca iklim ve toprak olumsuz etkilenir.",
+    "baglam_farki": null,
+    "pattern": "\\borman\\s+alanlarının\\s+(hızla\\s+)?yok\\s+edilmesi\\b",
+    "aliases": [
+      "ormansızlaşma",
+      "deforestasyon"
+    ]
+  },
+  {
+    "id": "cog_0a991f8466728074",
+    "base_id": "cog_0a991f8466728074",
+    "term": "karbon ayak izi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kişinin veya kurumun etkinlikleri sonucu atmosfere salınan sera gazlarının toplam miktarıdır.\n💡 İpucu: 'Ayak izi' mecazdır; doğrudan salım miktarını düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bkarbon\\s+ayak\\s+izi\\b",
+    "aliases": [
+      "karbon ayak izi"
+    ]
+  },
+  {
+    "id": "cog_d5a4a861824aff72",
+    "base_id": "cog_d5a4a861824aff72",
+    "term": "sera gazı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atmosferde ısıyı tutarak küresel ısınmaya yol açan gazlardır; karbondioksit ve metan başlıcalarıdır.\n💡 İpucu: 'Sera' benzetmesi, cam seranın içini ısıtmasından gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bsera\\s+gaz[ıi]\\b",
+    "aliases": [
+      "sera gazı",
+      "sera gazları"
+    ]
+  },
+  {
+    "id": "cog_1b071346e35633e5",
+    "base_id": "cog_1b071346e35633e5",
+    "term": "kirleten öder ilkesi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çevre kirliliğine yol açan kişi veya kuruluşun, temizleme ve zararı karşılama masrafını üstlenmesini öngören ilkedir.\n💡 İpucu: Zararı veren, bedelini de öder.",
+    "baglam_farki": null,
+    "pattern": "\\bkirleten\\s+öder\\s+ilkesi\\b",
+    "aliases": [
+      "kirleten öder ilkesi"
+    ]
+  },
+  {
+    "id": "cog_c8b5ce9fdbfd1703",
+    "base_id": "cog_c8b5ce9fdbfd1703",
+    "term": "pestisit",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tarımda zararlı böcek ve otlarla mücadele için kullanılan kimyasal maddelerdir.\n💡 İpucu: 'Zararlı öldürücü' anlamındaki tarım ilacı.",
+    "baglam_farki": null,
+    "pattern": "\\bpestisit\\w*\\b",
+    "aliases": [
+      "pestisit",
+      "pestisitler",
+      "pestisitin"
+    ]
+  },
+  {
+    "id": "cog_9af30d4d99cfd1ed",
+    "base_id": "cog_9af30d4d99cfd1ed",
+    "term": "atık yönetimi",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atıkların toplanması, ayrıştırılması, geri dönüştürülmesi ve bertaraf edilmesini kapsayan sistemli süreçtir.\n💡 İpucu: Çöpün oluşumundan yok edilmesine kadar tüm aşamalar.",
+    "baglam_farki": null,
+    "pattern": "\\batık\\s+yönetim\\w*\\b",
+    "aliases": [
+      "atık yönetimi",
+      "atık yönetim sistemleri"
+    ]
+  },
+  {
+    "id": "cog_2eb71d82dde901f2",
+    "base_id": "cog_2eb71d82dde901f2",
+    "term": "karbon salımı",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fosil yakıtların yakılmasıyla atmosfere karbondioksit verilmesidir.\n💡 İpucu: 'Salım', atmosfere bırakılan gaz anlamındadır.",
+    "baglam_farki": null,
+    "pattern": "\\bkarbon\\s+sal[ıi]m\\w*\\b",
+    "aliases": [
+      "karbon salımı",
+      "karbon salımı düşük"
+    ]
+  },
+  {
+    "id": "cog_b535cb7a77437d5c",
+    "base_id": "cog_b535cb7a77437d5c",
+    "term": "çevre politikası",
+    "subject": "COG",
+    "ders": "COG",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çevrenin korunması ve sorunlarının çözümü için devletlerin belirlediği ilke, yasa ve uygulamalar bütünüdür.\n💡 İpucu: Devletin çevre konusundaki yol haritası.",
+    "baglam_farki": null,
+    "pattern": "\\bçevre\\s+politika\\w*\\b",
+    "aliases": [
+      "çevre politikası",
+      "çevre politikaları"
+    ]
   }
 ]

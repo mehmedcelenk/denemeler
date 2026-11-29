@@ -24,7 +24,7 @@ import { initMascot } from '../features/mascot/init.ts';
 import { MASCOT_ENABLED } from '../shared/mascot-config.ts';
 import { initGamification } from '../features/gamification/init.ts';
 import { loadStreak } from '../features/gamification/streak.ts';
-import { dismissResumeBanner, initResumeBanner, loadSessionSnapshot } from '../features/booklet/resume.ts';
+import { loadSessionSnapshot } from '../features/booklet/resume.ts';
 import { initWelcome } from '../features/welcome/init.ts';
 import { requireResponsibleCourses } from '../features/welcome/profile-screen.ts';
 import { parseRecoveryTokenFromHash } from '../features/welcome/auth-recovery.ts';
@@ -53,7 +53,6 @@ export async function startApp() {
   loadLibraryData();
   loadStreak();
   initGamification();
-  initResumeBanner();
   initTheme();
   initAccentColor();
   initEnglish();
@@ -71,7 +70,6 @@ export async function startApp() {
 
     initWelcome({
       closeSubjectDrawer,
-      dismissResumeBanner,
       getSavedSession: loadSessionSnapshot,
       createRoom: (roomName) => roomService.createRoom(roomName),
       joinRoom: (target) => roomService.joinRoom(target),

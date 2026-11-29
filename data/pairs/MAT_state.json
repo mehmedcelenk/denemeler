@@ -1,0 +1,32 @@
+{
+  "chunk": 4,
+  "pending": [
+    {
+      "relation_type": "confused",
+      "term_a": "iç açıortay teoremi",
+      "term_b": "dış açıortay teoremi",
+      "fark": "İç açıortay karşı kenarı içten böler. Dış açıortay karşı kenarın uzantısını dıştan böler. Formüllerdeki işaretler ve bölme yeri farklıdır.",
+      "ipucu": "İç açıortay üçgenin içinde, dış açıortay üçgenin dışında böler."
+    },
+    {
+      "relation_type": "confused",
+      "term_a": "ikizkenar dik üçgen",
+      "term_b": "ikizkenar üçgen",
+      "fark": "İkizkenar üçgen sadece iki kenarı eşittir. İkizkenar dik üçgen ise hem iki kenarı eşit hem de bir açısı 90°'dir (hipotenüs a√2).",
+      "ipucu": "Dik açı varsa hipotenüs a√2'dir; yoksa sadece kenar/açı eşitliği vardır."
+    }
+  ],
+  "accepted_ids": [
+    "mat_1a2ab62aa6360b1c",
+    "mat_1b1176a514c215b9",
+    "mat_4d2d875a34c8caf6",
+    "mat_50b6afca8597e0e8",
+    "mat_64c9c3b479209ad6",
+    "mat_9ecf2aead9867d60",
+    "mat_a286d77987ee4548",
+    "mat_c9f4a8501f738e48",
+    "mat_d86c1f2437334e89",
+    "mat_e02f37b7c42d7076",
+    "mat_e5100f0c02e318d2"
+  ]
+}

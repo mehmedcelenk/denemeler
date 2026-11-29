@@ -1,0 +1,594 @@
+[
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Dış Açı Toplamı Sabiti",
+    "ifade": "\\alpha_1 + \\alpha_2 + \\alpha_3 = 360^\\circ",
+    "ne_zaman_kullanilir": "Bir üçgenin üç dış açısının toplamı sorulduğunda veya dış açılardan ikisi verilip üçüncüsü istendiğinde; ayrıca iç açı toplamı 180° bilgisinden dış açı toplamını hızlıca türetmek için.",
+    "nasil_bulunur": "Her köşede iç açı ile dış açı bütünler olduğundan dış açılar toplamı 3·180° − (iç açılar toplamı) = 540° − 180° = 360° olur. Yani her dış açıyı 180° eksi ilgili iç açı olarak yazıp toplamak yeterlidir.",
+    "ornek": "İç açıları 50°, 60°, 70° olan üçgende dış açılar sırasıyla 130°, 120°, 110° olur; toplamları 130+120+110 = 360°'dir.",
+    "ipucu": "İç açılar toplamı 180° ise dış açılar toplamı her zaman 360°'dir; üçgenin şekli değişse de bu sabit değişmez.",
+    "id": "a34f7da77c88431f3ee0",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "formul",
+    "degiskenler": [
+      "\\alpha_1, \\alpha_2, \\alpha_3: üçgenin üç köşesindeki dış açılar"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "İç Açı Toplamı Kuralı",
+    "ifade": "\\alpha + \\beta + \\gamma = 180^\\circ",
+    "ne_zaman_kullanilir": "Bir üçgenin iç açılarının toplamını bulmak veya üçgenin bilinmeyen bir iç açısını hesaplamak için kullanılır.",
+    "nasil_bulunur": "Üçgenin bilinen iki iç açısı toplanır, bu toplam 180 dereceden çıkarılarak üçüncü açı bulunur.",
+    "ornek": "Bir üçgenin iki açısı 50° ve 60° ise, üçüncü açı 180 - (50 + 60) = 70° olur.",
+    "ipucu": "Herhangi bir üçgenin (dar, dik, geniş) iç açılarının toplamı her zaman 180 derecedir. Bu, Öklid geometrisinin temel aksiyomlarından biridir.",
+    "id": "12effae7eba04db07aec",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "\\alpha",
+      "\\beta",
+      "\\gamma"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "İki İç Açının Toplamıyla Üçüncü Açıyı Bulma Kuralı",
+    "ifade": "\\hat{C} = 180^\\circ - (\\hat{A} + \\hat{B})",
+    "ne_zaman_kullanilir": "Bir üçgende iki açının ölçüsü biliniyorsa üçüncü açının ölçüsünü bulmak için kullanılır.",
+    "nasil_bulunur": "Üçgenin iç açıları toplamı 180° olduğundan bilinen iki açı toplanır ve 180°'den çıkarılır.",
+    "ornek": "A açısı 50°, B açısı 60° ise C açısı 180° - (50° + 60°) = 70° olur.",
+    "ipucu": "Önce bilinen iki açıyı topla, sonra 180°'den çıkar; işlem sırasını karıştırmamak için parantez kullan.",
+    "id": "f78610639b9d6647acce",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "\\hat{A}",
+      "\\hat{B}",
+      "\\hat{C}"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "İkizkenar Üçgende Taban Açıları Eşitliği Kuralı",
+    "ifade": "|AB|=|AC| \\Rightarrow m(\\widehat{B}) = m(\\widehat{C})",
+    "ne_zaman_kullanilir": "Bir üçgende iki kenarın eşit olduğu verildiğinde veya bir üçgenin ikizkenar olduğu belirtildiğinde, bu eşit kenarların karşısındaki taban açılarının eşit olduğunu göstermek için kullanılır.",
+    "nasil_bulunur": "Eşit uzunluktaki iki kenarın ortak olmayan uç noktalarındaki açılar (taban açıları) birbirine eşittir. Eşit kenarların kesiştiği tepe noktasındaki açı ise genellikle farklıdır ve tepe açısı olarak adlandırılır.",
+    "ornek": "|AB|=|AC| olan bir ABC üçgeninde m(\\widehat{B})=70° ise m(\\widehat{C})=70° olur. Tepe açısı m(\\widehat{A})=180°-70°-70°=40° bulunur.",
+    "ipucu": "Eşit kenarları zihinde renklendir; eşit kenarların 'baktığı' açılar eşittir. Taban açıları eşitse üçgen ikizkenardır, tersi de doğrudur.",
+    "id": "cb16a9ad1c84d8ac6f36",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "A",
+      "B",
+      "C",
+      "|AB|",
+      "|AC|",
+      "m(\\widehat{B})",
+      "m(\\widehat{C})"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Dış Açı Teoremi",
+    "ifade": "\\text{Dış Açı} = \\text{Kendisine Komşu Olmayan İç Açı}_1 + \\text{Kendisine Komşu Olmayan İç Açı}_2",
+    "ne_zaman_kullanilir": "Bir üçgenin bir kenarının uzatılmasıyla oluşan dış açının ölçüsü verildiğinde veya dış açıyı bulmak istediğinizde, üçgenin diğer iki iç açısı biliniyorsa kullanılır.",
+    "nasil_bulunur": "Üçgenin bir köşesindeki dış açı, o köşeye komşu olmayan diğer iki köşedeki iç açıların toplamına eşittir. Örneğin, ABC üçgeninde C köşesindeki dış açı, A ve B iç açılarının toplamıdır.",
+    "ornek": "ABC üçgeninde A açısı 40°, B açısı 60° ise, C köşesindeki dış açı 40 + 60 = 100° olur.",
+    "ipucu": "Dış açı, 'uzak' iki iç açının toplamıdır. Kendi yanındaki iç açıyla toplamı 180 derece yapar, bu yüzden dış açı her zaman kendisine komşu olmayan iç açılardan büyüktür.",
+    "id": "334062626138daa23e9b",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "formul",
+    "degiskenler": [
+      "Dış Açı",
+      "Kendisine Komşu Olmayan İç Açı_1",
+      "Kendisine Komşu Olmayan İç Açı_2"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Açıortaylar Arası Açı Kuralı",
+    "ifade": "\\angle AIB = 90^\\circ + \\frac{\\angle C}{2}",
+    "ne_zaman_kullanilir": "Bir üçgende iki iç açıortayın kesişmesiyle oluşan açı sorulduğunda ve üçüncü köşenin açısı bilindiğinde kullanılır.",
+    "nasil_bulunur": "Üçgenin A ve B köşelerindeki iç açıortaylar I noktasında kesişsin. AIB üçgeninde taban açıları sırasıyla A/2 ve B/2 olur. A+B = 180° - C olduğundan, \\angle AIB = 180° - (A+B)/2 = 180° - (180° - C)/2 = 90° + C/2 elde edilir.",
+    "ornek": "C = 40° ise \\angle AIB = 90° + 20° = 110° olur.",
+    "ipucu": "Sonuç her zaman 90°'den büyüktür; C açısı küçüldükçe açıortaylar arası açı 90°'ye yaklaşır.",
+    "id": "ede6a747a03faa314350",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "formul",
+    "degiskenler": [
+      "A, B, C: üçgenin köşeleri",
+      "I: A ve B açılarının iç açıortaylarının kesişim noktası",
+      "\\angle AIB: A ve B açıortayları arasındaki açı",
+      "\\angle C: C köşesindeki iç açı"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Kenar-Açı İlişkisi Kuralı",
+    "ifade": "a > b \\iff \\alpha > \\beta",
+    "ne_zaman_kullanilir": "Bir üçgende kenar uzunlukları arasındaki büyüklük ilişkisi bilindiğinde açıların büyüklük sıralamasını belirlemek veya açı büyüklükleri bilindiğinde kenar uzunluk sıralamasını bulmak için kullanılır.",
+    "nasil_bulunur": "Üçgenin herhangi iki kenarı ve bu kenarların karşısındaki açılar karşılaştırılır. Daha uzun kenarın karşısındaki açı daha büyüktür; daha büyük açının karşısındaki kenar daha uzundur.",
+    "ornek": "ABC üçgeninde |AB| = 8 cm, |AC| = 5 cm ise, |AB| > |AC| olduğundan, |AB|'nin karşısındaki açı olan C açısı, |AC|'nin karşısındaki açı olan B açısından büyüktür (m(C) > m(B)).",
+    "ipucu": "Büyük kenar büyük açının karşısındadır. 'Büyük' kelimesini hem kenar hem açı için hatırla.",
+    "id": "a10051e71e66298cc7b0",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "a: A köşesinin karşısındaki kenar uzunluğu",
+      "b: B köşesinin karşısındaki kenar uzunluğu",
+      "\\alpha: A köşesindeki iç açı",
+      "\\beta: B köşesindeki iç açı"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Eşkenar Üçgende Yükseklik-Açıortay-Kenarortay Çakışması Kuralı",
+    "ifade": "\\text{Eşkenar üçgende her kenara ait yükseklik, açıortay ve kenarortay aynı doğru parçasıdır; ayrıca } h=\\frac{a\\sqrt{3}}{2}",
+    "ne_zaman_kullanilir": "Bir üçgenin eşkenar olduğu bilindiğinde veya üç kenarın eşit olduğu gösterildiğinde; yükseklik, açıortay ya da kenarortaydan biri verilip diğerleri veya kenar uzunluğu istenildiğinde.",
+    "nasil_bulunur": "Eşkenar üçgende bir köşeden karşı kenara indirilen doğru parçası, iki eş üçgen oluşturur. Bu eşlik sayesinde karşı kenarı ikiye böler (kenarortay), dik iner (yükseklik) ve tepe açısını iki eş açıya ayırır (açıortay). Dik üçgende Pisagor bağıntısıyla h^2 + (a/2)^2 = a^2 yazılıp h çekilir.",
+    "ornek": "Kenar uzunluğu 6 cm olan eşkenar üçgende yükseklik h = 6√3/2 = 3√3 cm'dir; bu doğru parçası aynı zamanda açıortay ve kenarortaydır.",
+    "ipucu": "Eşkenar üçgende bir eleman (yükseklik, açıortay, kenarortay) verildiğinde diğer ikisinin de aynı uzunlukta olduğunu hatırla; 30-60-90 dik üçgen oranlarını (1 : √3 : 2) kullanmak işlemi hızlandırır.",
+    "id": "1df52b2fddb524709e8f",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "a: eşkenar üçgenin bir kenar uzunluğu",
+      "h: bir kenara ait yükseklik (aynı zamanda o kenarın açıortayı ve kenarortayı)"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "İki Dış Açının Toplamından Üçüncü Dış Açıyı Bulma Kuralı",
+    "ifade": "\\alpha + \\beta + \\gamma = 360^\\circ",
+    "ne_zaman_kullanilir": "Bir üçgenin üç köşesindeki dış açılardan ikisi verilip üçüncüsü istendiğinde veya dış açılar arasında toplam ilişkisi kurulması gereken sorularda kullanılır.",
+    "nasil_bulunur": "Üçgenin her köşesindeki dış açı, o köşedeki iç açının 180°'ye tamamlayanıdır. Üç iç açının toplamı 180° olduğundan, üç dış açının toplamı 3·180° − 180° = 360° olur. Verilen iki dış açı toplanıp 360°'den çıkarılarak üçüncü dış açı bulunur.",
+    "ornek": "Bir üçgende iki dış açı 110° ve 130° ise üçüncü dış açı 360° − (110° + 130°) = 120° olur.",
+    "ipucu": "Dış açılar toplamı her zaman 360°'dir; iç açılar toplamı 180° ile karıştırmamak için 'dışarısı tam tur' diye düşünülebilir.",
+    "id": "c127296b4a72e8d40039",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "\\alpha",
+      "\\beta",
+      "\\gamma"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "İç Açıortay ile Dış Açıortay Arasındaki Dik Açı Kuralı",
+    "ifade": "\\angle(AIB_{ic}, AIB_{dis}) = 90^\\circ",
+    "ne_zaman_kullanilir": "Bir üçgende aynı köşeye ait iç açıortay ile dış açıortayın birbirine dik olduğunu göstermek veya dik açı içeren açıortay problemlerini çözmek için kullanılır.",
+    "nasil_bulunur": "A köşesindeki iç açıortay, A açısını iki eşit parçaya böler; dış açıortay ise A'nın dış açısını iki eşit parçaya böler. İç açı ile dış açı bütünler (toplamları 180°) olduğundan, bunların yarıları toplamı 90° olur; dolayısıyla iki açıortay arasındaki açı 90°'dir.",
+    "ornek": "A açısı 70° olan ABC üçgeninde iç açıortay A açısını 35°+35°, dış açıortay dış açıyı (110°) 55°+55° böler. İç ve dış açıortay arasındaki açı 35°+55°=90° olur.",
+    "ipucu": "Aynı köşedeki iç ve dış açıortaylar her zaman diktir; bu, açıortayların paralellik/diklik sorularında kısa yoldur.",
+    "id": "cfab891557d5f09b776c",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "A",
+      "B",
+      "C üçgenin köşeleri",
+      "I_{ic}: A açısının iç açıortayı üzerindeki nokta",
+      "I_{dis}: A açısının dış açıortayı üzerindeki nokta"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Bir Dış Açının Komşu Olmayan İki İç Açıya Eşitliğinde Ters Yön Kuralı",
+    "ifade": "\\alpha_{\\text{dış}} = \\beta + \\gamma \\;\\Longleftrightarrow\\; \\beta = \\alpha_{\\text{dış}} - \\gamma",
+    "ne_zaman_kullanilir": "Bir üçgende bir dış açı ve bu dış açıya komşu olmayan iç açılardan biri verildiğinde, diğer komşu olmayan iç açıyı doğrudan bulmak için kullanılır; özellikle dış açıdan iç açıya geri dönüş gereken sorularda pratiklik sağlar.",
+    "nasil_bulunur": "Dış açı teoremi \\alpha_{\\text{dış}} = \\beta + \\gamma biçimindedir. Bilinmeyen iç açı yalnız bırakıldığında \\beta = \\alpha_{\\text{dış}} - \\gamma elde edilir. Yani dış açıdan, bilinen komşu olmayan iç açı çıkarılarak aranan iç açı bulunur.",
+    "ornek": "Bir üçgende dış açı 120°, komşu olmayan iç açılardan biri 45° ise diğer iç açı 120° - 45° = 75° olur.",
+    "ipucu": "Dış açı her zaman komşu olmayan iki iç açının toplamına eşit olduğundan, dış açıdan bir iç açıyı çıkarmak diğerini verir; bu işlemi yaparken dış açının hangi iki iç açının toplamı olduğunu doğru belirle.",
+    "id": "6e39bd7c2fc0ba709525",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "\\alpha_{\\text{dış}}",
+      "\\beta",
+      "\\gamma"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Üçgenin İç Açıortayları Arasındaki Açı Formülü",
+    "ifade": "\\angle BIC = 90^\\circ + \\frac{m(\\angle A)}{2}",
+    "ne_zaman_kullanilir": "Bir üçgende iki köşeden çizilen iç açıortayların kesişim noktasında oluşan açının ölçüsü sorulduğunda veya bu açıdan yola çıkarak üçüncü köşedeki açı bulunmak istendiğinde kullanılır.",
+    "nasil_bulunur": "1. Üçgenin üçüncü köşesindeki (A köşesi) açı ölçüsünü belirle. 2. Bu açıyı 2'ye böl. 3. Sonucu 90 derece ile topla. Elde edilen değer, diğer iki köşeden gelen açıortayların kesişim noktasındaki açıdır.",
+    "ornek": "ABC üçgeninde m(\\angle A) = 60^\\circ ise, B ve C köşelerinden çizilen iç açıortayların kesişim noktası I olsun. m(\\angle BIC) = 90^\\circ + \\frac{60^\\circ}{2} = 90^\\circ + 30^\\circ = 120^\\circ olur.",
+    "ipucu": "Bu formül sadece iç açıortaylar için geçerlidir. Dış açıortaylar için formül \\angle BIC = 90^\\circ - \\frac{m(\\angle A)}{2} şeklindedir. 'İç' ise 'Artı', 'Dış' ise 'Eksi' olarak hatırlanabilir.",
+    "id": "733186f80048592e9db8",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "formul",
+    "degiskenler": [
+      "m(\\angle A): Üçgenin A köşesindeki iç açı ölçüsü",
+      "\\angle BIC: B ve C köşelerinden çizilen iç açıortayların kesişim noktası olan I noktasında oluşan açı"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Açı-Kenar Sıralamasında Ters Bağıntı Kuralı",
+    "ifade": "a > b \\iff \\alpha > \\beta",
+    "ne_zaman_kullanilir": "Bir üçgende kenar uzunlukları ile karşılarındaki açılar arasında büyüklük-küçüklük karşılaştırması yapılırken; verilen kenar sıralamasından açı sıralamasına veya tersine geçmek gerektiğinde kullanılır.",
+    "nasil_bulunur": "Üçgende büyük kenarın karşısında büyük açı, küçük kenarın karşısında küçük açı bulunur. İki kenar eşitse karşılarındaki açılar da eşittir. Sıralama yapılırken her kenarı kendi karşısındaki açıyla eşleştirip aynı yönde sırala; eşitlik varsa '=' işareti korunur.",
+    "ornek": "Kenarları 5, 7, 9 olan bir üçgende karşı açılar sırasıyla \\alpha, \\beta, \\gamma ise 5 < 7 < 9 olduğundan \\alpha < \\beta < \\gamma olur.",
+    "ipucu": "Kenarları uzunluk sırasına diz, sonra her birinin tam karşısındaki açıyı aynı sıraya yaz; sıralama yönü değişmez, sadece kenar-açı eşleşmesi ters çevrilir gibi düşünülür.",
+    "id": "4e3da689ff7aa838f17f",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "a, b: üçgenin iki kenar uzunluğu",
+      "\\alpha, \\beta: bu kenarların karşısındaki iç açılar"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Üçgen Eşitsizliği Kuralı",
+    "ifade": "a < b + c \\quad \\text{ve} \\quad b < a + c \\quad \\text{ve} \\quad c < a + b",
+    "ne_zaman_kullanilir": "Verilen üç kenar uzunluğunun bir üçgen oluşturup oluşturamayacağını kontrol etmek veya bir kenarın alabileceği değer aralığını bulmak için kullanılır.",
+    "nasil_bulunur": "Herhangi bir kenarın uzunluğu, diğer iki kenarın uzunlukları toplamından küçük olmalıdır. Ayrıca, bir kenarın uzunluğu diğer iki kenarın uzunlukları farkının mutlak değerinden büyük olmalıdır (bu durum toplam kuralından türetilir).",
+    "ornek": "Kenarları 3, 4 ve 8 olan bir üçgen çizilemez çünkü 8 > 3 + 4 (8 > 7). Ancak kenarları 3, 4 ve 6 olan bir üçgen çizilebilir çünkü 6 < 3 + 4 (6 < 7).",
+    "ipucu": "En uzun kenarın, diğer iki kenarın toplamından küçük olup olmadığına bakmak yeterlidir. Eğer en uzun kenar diğer ikisinin toplamından küçükse, diğer iki koşul otomatik olarak sağlanır.",
+    "id": "9aad4e9e2893fb578e01",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "a: Birinci kenar uzunluğu",
+      "b: İkinci kenar uzunluğu",
+      "c: Üçüncü kenar uzunluğu"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "İki İç Açıortayın Dış Açıya Göre Simetriği Kuralı",
+    "ifade": "\\angle AOB = 90^\\circ + \\frac{\\angle C}{2}",
+    "ne_zaman_kullanilir": "Bir üçgende iki köşedeki iç açıortayların kesiştiği nokta ile üçüncü köşe arasındaki açı sorulduğunda; özellikle üçüncü açı verilip açıortaylar arası açı isteniyorsa.",
+    "nasil_bulunur": "Üçgenin iç açıları toplamı 180° olduğundan A ve B açılarının yarıları toplamı (180° − C)/2 olur. AOB üçgeninde kalan açı 180° − (A+B)/2 = 90° + C/2 bulunur.",
+    "ornek": "C = 40° ise AOB = 90° + 20° = 110° olur.",
+    "ipucu": "Sonuç her zaman 90°'den büyüktür; C açısı küçüldükçe 90°'ye yaklaşır, C büyüdükçe 180°'ye yaklaşır.",
+    "id": "e5abc578246a70b8e88e",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "A, B, C: üçgenin köşeleri",
+      "O: A ve B köşelerindeki iç açıortayların kesişim noktası",
+      "\\angle C: C köşesindeki iç açı"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Dik Üçgende Kenarortay Teoremi",
+    "ifade": "m_c = \\frac{c}{2}",
+    "ne_zaman_kullanilir": "Bir üçgenin dik üçgen olduğu ve hipotenüse ait kenarortayın uzunluğunun veya hipotenüsün uzunluğunun bilinmesi gerektiğinde kullanılır.",
+    "nasil_bulunur": "Dik üçgenin dik açısının köşesinden hipotenüsün orta noktasına çizilen doğru parçasının (kenarortay) uzunluğu, hipotenüsün uzunluğunun yarısına eşittir. Bu kural, dik üçgenin çevrel çemberinin merkezinin hipotenüsün orta noktası olması ve yarıçapın hipotenüsün yarısı olması gerçeğine dayanır.",
+    "ornek": "Hipotenüsü 10 cm olan bir dik üçgende, dik köşeden hipotenüse çizilen kenarortayın uzunluğu 5 cm'dir.",
+    "ipucu": "Dik üçgenlerde 'hipotenüsün ortası, dik köşeye en yakın noktadır' şeklinde düşünülerek akılda tutulabilir. Hipotenüsün yarısı, dik köşeden hipotenüsün orta noktasına olan mesafedir.",
+    "id": "8b4ab43e423eaf41a6c4",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "m_c: Hipotenüse ait kenarortayın uzunluğu",
+      "c: Hipotenüsün uzunluğu"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Açı-Kenar Sıralamasında Ters Bağıntı Kuralı",
+    "ifade": "\\text{Bir üçgende büyük açının karşısında büyük kenar, küçük açının karşısında küçük kenar bulunur.}",
+    "ne_zaman_kullanilir": "Bir üçgende açılar arasındaki büyüklük ilişkisi verildiğinde kenarların sıralamasını veya kenarlar arasındaki ilişki verildiğinde açıların sıralamasını bulmak için kullanılır.",
+    "nasil_bulunur": "Üçgenin açıları ile karşılarındaki kenarlar arasında doğrudan bir sıralama bağıntısı vardır: A > B > C ise a > b > c olur. Bu bağıntı tersine de geçerlidir: a > b > c ise A > B > C olur.",
+    "ornek": "Bir üçgende A = 80°, B = 60°, C = 40° ise A > B > C olduğundan karşılarındaki kenarlar için a > b > c yazılır.",
+    "ipucu": "Açı büyüdükçe karşısındaki kenar da büyür; ancak açı ile komşu kenarlar arasında böyle bir sıralama bağıntısı yoktur. Sıralamayı her zaman açının karşısındaki kenar üzerinden kur.",
+    "id": "c0860cc608b213d736c3",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "A, B, C üçgenin iç açıları",
+      "a, b, c sırasıyla A, B, C açılarının karşısındaki kenarlar"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Muhteşem Üçlü (30°-60°-90° Dik Üçgen Kenar Oranı) Kuralı",
+    "ifade": "30^\\circ-60^\\circ-90^\\circ \\text{ üçgende } 30^\\circ \\text{'nin karşısı } a \\Rightarrow 60^\\circ \\text{'nin karşısı } a\\sqrt{3},\\ 90^\\circ \\text{'nin karşısı } 2a",
+    "ne_zaman_kullanilir": "Bir dik üçgende açılardan biri 30° (dolayısıyla diğeri 60°) ise ve bir kenar verilip diğerleri isteniyorsa; ayrıca eşkenar üçgenin bir yüksekliği çizildiğinde oluşan iki dik üçgende kenar hesaplamalarında kullanılır.",
+    "nasil_bulunur": "Eşkenar üçgenin bir köşesinden karşı kenara yükseklik çizilir. Eşkenar üçgenin kenarı 2a alınırsa yükseklik tabanı ikiye böler (a ve a). Oluşan dik üçgende hipotenüs 2a, bir dik kenar a olur; Pisagor ile diğer dik kenar √(4a²−a²)=a√3 bulunur. Böylece 30°'nin karşısı a, 60°'nin karşısı a√3, hipotenüs 2a olur.",
+    "ornek": "Bir dik üçgende 30°'nin karşısındaki kenar 5 cm ise hipotenüs 2·5=10 cm, 60°'nin karşısındaki kenar 5√3 cm olur.",
+    "ipucu": "En kısa kenar 30°'nin, en uzun kenar (hipotenüs) 90°'nin karşısındadır; 60°'nin karşısı ise kısa kenarın √3 katıdır. 'Kısa kenar a ise hipotenüs 2a'dır' ezberiyle hızlıca ilerleyebilirsin.",
+    "id": "dfb0f17f94688d6d601e",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "a: 30° açısının karşısındaki kenar uzunluğu",
+      "a√3: 60° açısının karşısındaki kenar uzunluğu",
+      "2a: hipotenüs (90° açısının karşısı)"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Üçgenin İç Açılarının Yarımları Toplamı Kuralı",
+    "ifade": "\\frac{\\alpha}{2} + \\frac{\\beta}{2} + \\frac{\\gamma}{2} = 90^\\circ",
+    "ne_zaman_kullanilir": "Bir üçgenin üç iç açısının yarımlarının toplamının sabit bir değer olup olmadığını kontrol etmek veya bu yarımlardan birini diğer ikisi cinsinden ifade etmek gerektiğinde kullanılır.",
+    "nasil_bulunur": "Üçgenin iç açıları toplamı kuralından (\\alpha + \\beta + \\gamma = 180^\\circ) hareketle, eşitliğin her iki tarafı 2'ye bölünerek elde edilir.",
+    "ornek": "Bir üçgenin iç açıları 50°, 60° ve 70° ise; yarımları 25°, 30° ve 35° olur. Toplam: 25 + 30 + 35 = 90°.",
+    "ipucu": "İç açıların toplamı 180 derece ise, bu açıların yarımşar derecelerinin toplamı doğal olarak 90 derece olur. Bu, dik açı ile ilişkilendirilebilir.",
+    "id": "a1526808ea7effc1ded1",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "\\alpha: Birinci iç açı",
+      "\\beta: İkinci iç açı",
+      "\\gamma: Üçüncü iç açı"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Üçgenin İç Açıortayları Arasındaki Açı Formülü",
+    "ifade": "m(\\widehat{BIC}) = 90^\\circ + \\frac{m(\\widehat{A})}{2}",
+    "ne_zaman_kullanilir": "Bir üçgenin iki köşesinden çizilen iç açıortayların kesişim noktasında oluşan açının, üçüncü köşedeki açı cinsinden bulunması gerektiğinde kullanılır.",
+    "nasil_bulunur": "Üçgenin üçüncü köşesindeki açının ölçüsünü 2'ye bölün, çıkan sonucu 90 dereceye ekleyin.",
+    "ornek": "ABC üçgeninde m(\\widehat{A}) = 40^\\circ ise, B ve C köşelerinden çizilen iç açıortayların kesişim noktası I olsun. m(\\widehat{BIC}) = 90^\\circ + \\frac{40^\\circ}{2} = 90^\\circ + 20^\\circ = 110^\\circ olur.",
+    "ipucu": "Açıortayların kesişim noktası (İç Merkez) ile oluşan açı her zaman 90 dereceden büyüktür. A köşesi büyüdükçe BIC açısı da büyür.",
+    "id": "ac0abd242847ee295418",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "formul",
+    "degiskenler": [
+      "m(\\widehat{BIC}): B ve C köşelerinden çizilen iç açıortayların kesişim noktası olan I noktasında oluşan açı",
+      "m(\\widehat{A}): Üçgenin A köşesindeki iç açı"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "İç Açıortayın Dış Açıya Göre Simetriği Kuralı",
+    "ifade": "\\angle A \\text{ açısının iç açıortayı } [AD] \\text{ ve dış açıortayı } [AE] \\text{ ise } \\angle DAE = 90^\\circ",
+    "ne_zaman_kullanilir": "Bir köşedeki iç ve dış açıortayın birbirine dik olduğunu göstermek veya iç açıortay ile dış açıortay arasındaki açıyı hesaplamak gerektiğinde kullanılır.",
+    "nasil_bulunur": "Bir köşedeki iç açı α, dış açı ise 180°−α'dır. İç açıortay α/2'lik, dış açıortay (180°−α)/2 = 90°−α/2'lik açı oluşturur. İkisinin arasındaki açı α/2 + (90°−α/2) = 90° olur.",
+    "ornek": "Bir üçgende A köşesindeki iç açı 70° ise iç açıortay 35°'lik, dış açıortay ise (180°−70°)/2 = 55°'lik açı yapar. Aralarındaki açı 35° + 55° = 90° bulunur.",
+    "ipucu": "İç ve dış açıortaylar aynı köşeden çıkıyorsa aralarındaki açı her zaman 90°'dir; bu dikliği görünce Pisagor veya dik üçgen özelliklerine geçebilirsin.",
+    "id": "817ac42344ce45d4e44e",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "A: üçgenin bir köşesi",
+      "D: iç açıortayın karşı kenarı kestiği nokta",
+      "E: dış açıortayın karşı kenarın uzantısını kestiği nokta"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "İki İç Açıortayın Dış Açıya Göre Simetriği Kuralı",
+    "ifade": "\\angle BIC = 90^\\circ + \\frac{\\angle A}{2}",
+    "ne_zaman_kullanilir": "Bir üçgende iki iç açıortayın kesişim noktası ile üçüncü köşe arasındaki açı sorulduğunda; özellikle A açısı verilip BIC açısı istenen veya tersi durumlarda kullanılır.",
+    "nasil_bulunur": "ABC üçgeninde B ve C açılarının iç açıortayları I noktasında kesişsin. BIC üçgeninde taban açıları B/2 ve C/2 olur. Açı toplamından BIC = 180° - (B+C)/2 elde edilir. B+C = 180° - A yazılırsa BIC = 90° + A/2 bulunur.",
+    "ornek": "A = 40° ise BIC = 90° + 20° = 110°. Tersine BIC = 130° ise A = 2(130° - 90°) = 80°.",
+    "ipucu": "Sonuç her zaman 90°'den büyüktür; A açısı küçüldükçe BIC açısı 90°'ye yaklaşır, A büyüdükçe BIC açısı büyür. Ters sorularda A = 2(BIC - 90°) yaz.",
+    "id": "038c61268d8fa911e0c2",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "A",
+      "B",
+      "C",
+      "I"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri",
+    "ad": "Açı-Kenar Sıralamasında Ters Bağıntı Kuralı",
+    "ifade": "a > b \\iff A > B",
+    "ne_zaman_kullanilir": "Bir üçgende iki kenarın uzunlukları karşılaştırıldığında, bu kenarların karşısındaki açıların büyüklük sıralamasını belirlemek için kullanılır. Özellikle kenar uzunlukları verilip açı sıralaması sorulduğunda veya açılar verilip kenar sıralaması istendiğinde işe yarar.",
+    "nasil_bulunur": "Üçgende bir kenar diğerinden uzunsa, o kenarın karşısındaki açı da diğer kenarın karşısındaki açıdan büyüktür. Tersine, bir açı diğerinden büyükse karşısındaki kenar da büyüktür. Sıralama yapılırken her kenar ile karşısındaki açı eşleştirilir ve aynı yönde sıralanır.",
+    "ornek": "Kenar uzunlukları a=7, b=5, c=3 olan bir üçgende a>b>c olduğundan karşılarındaki açılar için A>B>C sıralaması yapılır.",
+    "ipucu": "Kenar uzunlukları ile karşılarındaki açılar aynı sırada dizilir; en uzun kenarın karşısında en büyük açı, en kısa kenarın karşısında en küçük açı bulunur.",
+    "id": "31b15ca2837193e2c990",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "a",
+      "b",
+      "A",
+      "B"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgen eşitsizliği ve üçgen çizim koşulları",
+    "ad": "En Uzun Kenar Farkı Kuralı",
+    "ifade": "|a-b| < c < a+b",
+    "ne_zaman_kullanilir": "Üç kenar uzunluğu verildiğinde bu kenarlarla bir üçgen çizilip çizilemeyeceğini hızlıca anlamak için; özellikle en büyük kenarın diğer iki kenarın farkından büyük, toplamından küçük olup olmadığını kontrol ederken.",
+    "nasil_bulunur": "Verilen üç uzunluktan en büyüğünü c, diğer ikisini a ve b al. c'nin, a+b toplamından küçük ve |a-b| farkından büyük olması gerekir. Bu tek kontrol üçgen eşitsizliğinin üç koşulunu birden sağlar.",
+    "ornek": "Kenarlar 4, 7, 9 için c=9, a=4, b=7: |4-7|=3 < 9 < 4+7=11 olduğundan üçgen çizilebilir. Kenarlar 2, 3, 6 için c=6: 6 < 2+3=5 yanlış olduğundan üçgen çizilemez.",
+    "ipucu": "En büyük kenarı ortaya al: 'farktan büyük, toplamdan küçük' cümlesini ezberle. Eşitlik durumları (c = a+b veya c = |a-b|) üçgen oluşturmaz, dejenere durumdur.",
+    "id": "02280d35e7152fdbb7c1",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "a",
+      "b",
+      "c"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgen eşitsizliği ve üçgen çizim koşulları",
+    "ad": "Üçgen Oluşum Aralığı Kuralı",
+    "ifade": "a - b < c < a + b",
+    "ne_zaman_kullanilir": "İki kenar uzunluğu bilinen bir üçgenin üçüncü kenarının alabileceği tam sayı veya reel değer aralığını belirlemek için kullanılır.",
+    "nasil_bulunur": "Bilinen iki kenarın toplamı üçüncü kenarın üst sınırını, farkının mutlak değeri ise alt sınırını verir. Üçüncü kenar bu iki değer arasında (sınırlar dahil olmadan) olmalıdır.",
+    "ornek": "Kenarları 5 ve 8 olan bir üçgenin üçüncü kenarı c ise; 8-5 < c < 8+5 => 3 < c < 13 olur. c tam sayı ise 4, 5, ..., 12 değerlerini alabilir.",
+    "ipucu": "Üçüncü kenar, diğer iki kenarın toplamından küçük ve farkından büyük olmalıdır. Eşitlik durumunda üçgen oluşmaz, doğru parçası oluşur.",
+    "id": "1a9b734f42f8c1326981",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "a: Birinci kenar uzunluğu",
+      "b: İkinci kenar uzunluğu",
+      "c: Üçüncü kenar uzunluğu"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgen eşitsizliği ve üçgen çizim koşulları",
+    "ad": "İki Küçük Kenar Toplamı Testi",
+    "ifade": "a \\le b \\le c \\;\\Rightarrow\\; a+b > c",
+    "ne_zaman_kullanilir": "Üç kenar uzunluğu verildiğinde üçgen çizilip çizilemeyeceğini hızlıca anlamak için; özellikle üç sayıyı sıralamadan karşılaştırma yaparken.",
+    "nasil_bulunur": "Verilen üç uzunluğu küçükten büyüğe sırala. En küçük iki uzunluğun toplamı en büyük uzunluktan büyükse üçgen çizilebilir; değilse çizilemez. Bu, üçgen eşitsizliğinin üç ayrı kontrolünün tek adımda yapılmasıdır.",
+    "ornek": "Kenarlar 4, 7, 9 için sıralama 4 ≤ 7 ≤ 9; 4+7=11 > 9 olduğundan üçgen çizilebilir. Kenarlar 3, 5, 9 için 3+5=8 < 9 olduğundan üçgen çizilemez.",
+    "ipucu": "Sıralamayı unutma: yalnızca en büyük kenarla iki küçüğün toplamını karşılaştırman yeterli; diğer iki eşitsizlik otomatik sağlanır.",
+    "id": "cc20a6bb39c8900e566e",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "ezber_teknigi",
+    "degiskenler": [
+      "a",
+      "b",
+      "c"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Dik üçgende Pisagor teoremi",
+    "ad": "Pisagor Üçlüleri Çarpan Kuralı",
+    "ifade": "a = k(m^2 - n^2), \\quad b = k(2mn), \\quad c = k(m^2 + n^2)",
+    "ne_zaman_kullanilir": "Tam sayı kenar uzunluklarına sahip dik üçgenler (Pisagor üçlüleri) üretmek veya verilen bir Pisagor üçlüsünün temel (ilkel) formunu bulmak istendiğinde kullanılır. Özellikle test sorularında 3-4-5, 5-12-13 gibi bilinen üçlülerin katlarını hızlıca tanımlamak için etkilidir.",
+    "nasil_bulunur": "1. m ve n için m > n > 0 olacak şekilde iki tam sayı seçin. 2. m ve n'nin aynı paritede (ikisi de tek veya ikisi de çift) olmamasına dikkat edin (ilkel üçlü için). 3. Formülleri uygulayarak a, b ve c değerlerini hesaplayın. 4. İstenirse tüm kenarları k çarpanı ile genişletin.",
+    "ornek": "m=3, n=2, k=1 seçelim. a = 1*(3^2 - 2^2) = 9-4=5. b = 1*(2*3*2) = 12. c = 1*(3^2 + 2^2) = 9+4=13. Sonuç: 5-12-13 üçgeni.",
+    "ipucu": "m=2, n=1 seçimi en temel Pisagor üçlüsü olan 3-4-5'i verir. m ve n değerlerini artırdıkça daha büyük üçlüler elde edersiniz. k=1 ise 'ilkel' (aralarında asal) üçlü elde edersiniz.",
+    "id": "2a673ac1a07a86ad9d0c",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "a: Bir dik kenar uzunluğu",
+      "b: Diğer dik kenar uzunluğu",
+      "c: Hipotenüs uzunluğu",
+      "k: Pozitif bir tam sayı çarpanı (ölçek faktörü)",
+      "m: n'den büyük pozitif bir tam sayı",
+      "n: m'den küçük pozitif bir tam sayı"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Özel dik üçgenler (30-60-90 ve 45-45-90)",
+    "ad": "Hipotenüs-En Kısa Kenar Oran Kuralı",
+    "ifade": "h = 2s \\quad \\text{(30-60-90)} \\quad \\text{ve} \\quad h = s\\sqrt{2} \\quad \\text{(45-45-90)}",
+    "ne_zaman_kullanilir": "Bir özel dik üçgenin en kısa kenarı biliniyorsa ve hipotenüs uzunluğu hızlıca bulunmak istendiğinde kullanılır.",
+    "nasil_bulunur": "30-60-90 üçgeninde en kısa kenarı 2 ile çarpın. 45-45-90 üçgeninde en kısa kenarı (dik kenar) √2 ile çarpın.",
+    "ornek": "30-60-90 üçgeninde 30° açısının karşısındaki kenar 5 cm ise, hipotenüs 2 * 5 = 10 cm'dir.",
+    "ipucu": "30-60-90 üçgeninde '2' çarpanı, 45-45-90 üçgeninde 'kök 2' çarpanı hipotenüsü verir. Açı küçüldükçe çarpan büyür (30° için 2, 45° için ~1.41).",
+    "id": "43689c3575a3121723c1",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "h: Hipotenüs uzunluğu",
+      "s: En kısa kenar uzunluğu (30-60-90'da 30°'nin karşısı, 45-45-90'da dik kenarlardan biri)"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Özel dik üçgenler (30-60-90 ve 45-45-90)",
+    "ad": "Kareye Tamamlama Yöntemi",
+    "ifade": "45-45-90 \\text{ üçgeninde } a^2 + a^2 = c^2 \\Rightarrow c = a\\sqrt{2}",
+    "ne_zaman_kullanilir": "45-45-90 özel dik üçgeninde dik kenar uzunluğu verildiğinde hipotenüsü hızlıca bulmak veya tam tersi durumda dik kenarı bulmak için kullanılır.",
+    "nasil_bulunur": "45-45-90 üçgenini, kenar uzunluğu 'a' olan bir karenin köşegeni olarak düşünün. Pisagor teoremi gereği köşegen (hipotenüs), kenarın kök 2 katıdır. Ezberlemek yerine, 'kare köşegeni' mantığıyla a * 1.414 (yaklaşık) veya tam değer olarak a√2 olduğunu hatırlayın.",
+    "ornek": "Dik kenarı 5 cm olan bir 45-45-90 üçgeninin hipotenüsü 5√2 cm'dir.",
+    "ipucu": "45-45-90 üçgeni her zaman bir karenin yarısıdır. Karenin kenarı 'a' ise, köşegeni (üçgenin hipotenüsü) 'a√2' olur. 30-60-90 için bu yöntem doğrudan uygulanmaz, ancak 30-60-90 üçgeni eşkenar üçgenin yarısıdır mantığıyla karıştırılmamalıdır.",
+    "id": "2168cb6a43f6a41a5b53",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "ezber_teknigi",
+    "degiskenler": [
+      "a: Eşit uzunluktaki dik kenarlar",
+      "c: Hipotenüs"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Özel dik üçgenler (30-60-90 ve 45-45-90)",
+    "ad": "Kenar Oranları Çarpanı (k) Yöntemi",
+    "ifade": "30-60-90: \\text{Kenarlar} = k, k\\sqrt{3}, 2k \\quad | \\quad 45-45-90: \\text{Kenarlar} = k, k, k\\sqrt{2}",
+    "ne_zaman_kullanilir": "Üçgenin açıları 30-60-90 veya 45-45-90 ise ve bir kenar uzunluğu biliniyorsa, diğer kenarları hızlıca bulmak için kullanılır.",
+    "nasil_bulunur": "1. Üçgenin tipini belirle (30-60-90 mı, 45-45-90 mı?). 2. Bilinen kenarın hangi 'k' çarpanına denk geldiğini tespit et. 3. k değerini bul. 4. Diğer kenarları k ile çarparak hesapla.",
+    "ornek": "Bir 30-60-90 üçgeninde 60° açısının karşısındaki kenar 6\\sqrt{3} ise, hipotenüs kaçtır? Çözüm: 60° karşısı k\\sqrt{3} = 6\\sqrt{3} => k=6. Hipotenüs 2k = 12.",
+    "ipucu": "30-60-90 üçgeninde '1-2-\\sqrt{3}' sıralamasını hatırla: En küçük açı (30°) en küçük kenarı (1) görür, dik açı (90°) en büyük kenarı (2) görür. 45-45-90'da ise '1-1-\\sqrt{2}' kuralı geçerlidir; hipotenüs her zaman dik kenarların \\sqrt{2} katıdır.",
+    "id": "fc5fc95d33a4f04403a7",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "ezber_teknigi",
+    "degiskenler": [
+      "k: Temel birim uzunluk (30-60-90'da en kısa kenar, 45-45-90'da dik kenar)",
+      "30-60-90: 30° karşısı = k, 60° karşısı = k\\sqrt{3}, Hipotenüs = 2k",
+      "45-45-90: Dik kenarlar = k, Hipotenüs = k\\sqrt{2}"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  },
+  {
+    "konu": "Üçgende açıortay, kenarortay ve yükseklik",
+    "ad": "Açıortay-Yükseklik Diklik Kuralı",
+    "ifade": "\\angle BAD = \\angle DAC \\;\\Rightarrow\\; AD \\perp BC \\iff AB = AC",
+    "ne_zaman_kullanilir": "Bir üçgende A açısının açıortayının aynı zamanda BC kenarına dik olup olmadığı sorgulandığında veya tersine, ikizkenar üçgende açıortayın yükseklik olduğu ispatlanırken kullanılır.",
+    "nasil_bulunur": "Açıortayın BC'yi kestiği nokta D olsun. ABD ve ACD üçgenlerinde AD ortak, BAD ile DAC eşit ve ADB ile ADC açıları incelenir. AB = AC ise bu iki üçgen eş olur ve ADB = ADC = 90° çıkar. Ters yönde AD dik ise eş üçgenlerden AB = AC elde edilir.",
+    "ornek": "AB = AC = 5 cm olan ikizkenar üçgende A açısının açıortayı BC'ye dik iner; BC = 6 cm ise BD = DC = 3 cm ve AD = \\sqrt{5^2 - 3^2} = 4 cm bulunur.",
+    "ipucu": "Açıortay + diklik birlikte görülüyorsa hemen ikizkenarlığı düşün; ikizkenar + açıortay görülüyorsa hemen dikliği düşün.",
+    "id": "3ab8cf33be2cc4dc7135",
+    "subject": "MAT",
+    "seviye": "lise",
+    "tip": "kural",
+    "degiskenler": [
+      "A, B, C üçgenin köşeleri",
+      "AD, A köşesinden BC kenarına çizilen açıortay",
+      "AB, AC üçgenin iki kenarı"
+    ],
+    "kaynak": "EVREN-çift-doğrulama"
+  }
+]

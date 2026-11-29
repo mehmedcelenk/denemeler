@@ -1,0 +1,163 @@
+[
+  {
+    "id": "tar_0996b8ffd3cdaf29",
+    "relation_type": "confused",
+    "domain": "TAR",
+    "term_a": "Batıcılık",
+    "term_b": "Osmanlıcılık",
+    "pattern_a": "(?<!\\w)batıcılık(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)osmanlıcılık(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Batıcılık Avrupa'yı örnek alır; Osmanlıcılık din/ırk farkı gözetmeden eşit vatandaşlık savunur.",
+    "concept_ids": [
+      "tar_1eef15f4341d8c50",
+      "tar_8993ea3c398fc056"
+    ],
+    "source": "data/subjects/TAR.json#4063,8183,1125,1132,4063",
+    "ipucu": "Kaynak soru 8183'te bu ikili karıştırılmıştır."
+  },
+  {
+    "id": "tar_b131ec5a15943852",
+    "relation_type": "confused",
+    "domain": "TAR",
+    "term_a": "Sevr Antlaşması",
+    "term_b": "Ayastefanos Antlaşması",
+    "pattern_a": "(?<!\\w)sevr antlaşması(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)ayastefanos antlaşması(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Sevr I. Dünya Savaşı sonrasıdır ve hukuken geçersizdir. Ayastefanos 1878'de imzalanmış, Berlin Kongresi ile iptal edilmiştir.",
+    "concept_ids": [
+      "tar_165c340ac61b75d8",
+      "tar_e18456ddfc9f5270",
+      "tar_e1e9198f83bfbcfb",
+      "tar_f4bdfcb7ab24b9e0"
+    ],
+    "source": "data/subjects/TAR.json#6818,9547,6818",
+    "ipucu": "İkisi de 'kâğıt üzerinde kalan' veya 'iptal edilen' antlaşmalardır."
+  },
+  {
+    "id": "tar_894b0de31c69009c",
+    "relation_type": "confused",
+    "domain": "TAR",
+    "term_a": "Serav Antlaşması",
+    "term_b": "Nasuh Paşa Antlaşması",
+    "pattern_a": "(?<!\\w)serav antlaşması(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)nasuh paşa antlaşması(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Nasuh Paşa (1612) İran'ın vergisini artırdı; Serav (1618) bu durumu düzeltti. İkisi de Osmanlı-İran antlaşmasıdır.",
+    "concept_ids": [
+      "tar_9c0aa0ecfef78e08",
+      "tar_a2cea68075e92960"
+    ],
+    "source": "data/subjects/TAR.json#587,2102,4948,587,2102,4948",
+    "ipucu": "Nasuh Paşa'daki ağır şartlar Serav ile hafifletildi."
+  },
+  {
+    "id": "tar_a6061afb29295fbe",
+    "relation_type": "confused",
+    "domain": "TAR",
+    "term_a": "Kasr-ı Şirin Antlaşması",
+    "term_b": "Serav Antlaşması",
+    "pattern_a": "(?<!\\w)kasr\\-ı şirin antlaşması(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)serav antlaşması(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Kasr-ı Şirin (1639) bugünkü Türkiye-İran sınırını belirledi; Serav (1618) geçici bir düzeltme antlaşmasıdır.",
+    "concept_ids": [
+      "tar_07f368d80ccbbe25",
+      "tar_a2cea68075e92960"
+    ],
+    "source": "data/subjects/TAR.json#587,3569,4948,587,2102,4948",
+    "ipucu": "Kasr-ı Şirin kalıcı sınır, Serav geçici uzlaşıdır."
+  },
+  {
+    "id": "tar_e1a4d5f6fb7e3f07",
+    "relation_type": "confused",
+    "domain": "TAR",
+    "term_a": "Divan-ı Arz",
+    "term_b": "Divan-ı Tuğra",
+    "pattern_a": "(?<!\\w)divan\\-ı arz(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)divan\\-ı tuğra(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Divan-ı Arz askerî işlere, Divan-ı Tuğra ise resmî yazışma ve tuğra işlerine bakardı.",
+    "concept_ids": [
+      "tar_ce038db041c0fdf5",
+      "tar_f52bf35d4abb5233"
+    ],
+    "source": "data/subjects/TAR.json#65,6797,1101,6797",
+    "ipucu": "Arz=Ordu, Tuğra=Yazışma."
+  },
+  {
+    "id": "tar_72b12e5376e2b644",
+    "relation_type": "confused",
+    "domain": "TAR",
+    "term_a": "Emir-i Dad",
+    "term_b": "Kadı",
+    "pattern_a": "(?<!\\w)emir\\-i dad(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)kadı(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Kadı şeri hukuk davalarına, Emir-i Dad ise örfi hukuk ve kadıdan üstün adalet işlerine bakardı.",
+    "concept_ids": [
+      "tar_51055557763a9bb5",
+      "tar_691fffcede5db6c6"
+    ],
+    "source": "data/subjects/TAR.json#66,62,66,3088",
+    "ipucu": "Emir-i Dad, Kadı'nın üstü ve örfi hukuk temsilcisidir."
+  },
+  {
+    "id": "tar_4dd9c34828d64b13",
+    "relation_type": "confused",
+    "domain": "TAR",
+    "term_a": "Hürriyet ve İtilaf Fırkası",
+    "term_b": "İttihat ve Terakki Cemiyeti",
+    "pattern_a": "(?<!\\w)hürriyet ve itilaf fırkası(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)ittihat ve terakki cemiyeti(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "İttihat ve Terakki II. Meşrutiyet'i ilan ettirdi; Hürriyet ve İtilaf ise ona muhalefet eden partidir.",
+    "concept_ids": [
+      "tar_22e0c97ee2bdf4d7",
+      "tar_3ff6b62d0fa39fa4"
+    ],
+    "source": "data/subjects/TAR.json#2649,5441,9553,2649,9553",
+    "ipucu": "Biri iktidar, diğeri muhalefettir."
+  },
+  {
+    "id": "tar_09db74c30db6090f",
+    "relation_type": "confused",
+    "domain": "TAR",
+    "term_a": "Vatan ve Hürriyet Cemiyeti",
+    "term_b": "İttihat ve Terakki Cemiyeti",
+    "pattern_a": "(?<!\\w)vatan ve hürriyet cemiyeti(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)ittihat ve terakki cemiyeti(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Vatan ve Hürriyet Cemiyeti, Mustafa Kemal tarafından kurulup sonradan İttihat ve Terakki'ye katılmıştır.",
+    "concept_ids": [
+      "tar_3ff6b62d0fa39fa4",
+      "tar_75a07b7b5da6ae02"
+    ],
+    "source": "data/subjects/TAR.json#2649,9553,2649,9553",
+    "ipucu": "Vatan ve Hürriyet, İttihat ve Terakki'nin bir parçası oldu."
+  },
+  {
+    "id": "tar_08885c9766f66fd6",
+    "relation_type": "confused",
+    "domain": "TAR",
+    "term_a": "Zitvatorok Antlaşması",
+    "term_b": "Kasr-ı Şirin Antlaşması",
+    "pattern_a": "(?<!\\w)zitvatorok antlaşması(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)kasr\\-ı şirin antlaşması(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Zitvatorok Avusturya ile (Batı), Kasr-ı Şirin İran ile (Doğu) imzalandı. İkisi de üstünlük kaybı/sınır belirleme içerir.",
+    "concept_ids": [
+      "tar_07f368d80ccbbe25",
+      "tar_b8fc2025a6b62e27"
+    ],
+    "source": "data/subjects/TAR.json#586,10437,587,3569,4948",
+    "ipucu": "Zitvatorok=Avusturya, Kasr-ı Şirin=İran."
+  },
+  {
+    "id": "tar_bfadf02bf14c5369",
+    "relation_type": "confused",
+    "domain": "TAR",
+    "term_a": "Kültepe",
+    "term_b": "Çatalhöyük",
+    "pattern_a": "(?<!\\w)kültepe(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)çatalhöyük(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Kültepe Asur tabletleriyle Anadolu'da yazıyı başlatır; Çatalhöyük Neolitik yerleşimdir, yazı yoktur.",
+    "concept_ids": [
+      "tar_2ccb9a82312bb877"
+    ],
+    "source": "data/subjects/TAR.json#562,2084,6312,562,566,2082",
+    "ipucu": "Kültepe=Tarih Çağı (Yazı), Çatalhöyük=Tarih Öncesi."
+  }
+]

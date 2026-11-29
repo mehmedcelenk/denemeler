@@ -1,0 +1,347 @@
+[
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Üçgenlerde temel kavramlar ve açı özellikleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Üçgen eşitsizliği ve üçgen çizim koşulları"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Dik üçgende Pisagor teoremi"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Özel dik üçgenler (30-60-90 ve 45-45-90)"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Üçgende açıortay, kenarortay ve yükseklik"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Üçgende alan"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Benzerlik ve temel benzerlik teoremleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Çokgenler ve düzgün çokgenler"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Dörtgenler ve özellikleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Paralelkenar, eşkenar dörtgen, dikdörtgen ve kare"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Yamuk ve özellikleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Çemberde temel kavramlar ve açılar"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Çemberde kiriş, teğet ve kesen özellikleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Dik koordinat sistemi ve noktanın konumu"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "İki nokta arasındaki uzaklık ve orta nokta"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Doğru denklemi ve eğim"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Dik üçgende trigonometrik oranlar (sinüs, kosinüs, tanjant, kotanjant)"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Trigonometrik oranların temel özellikleri ve özel açılar"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Birim çember ve trigonometrik fonksiyonların işaretleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Olasılıkta temel kavramlar (deney, olay, örnek uzay)"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "9",
+    "konu": "Basit olayların olasılığı"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Trigonometrik fonksiyonlar ve grafikleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Trigonometrik özdeşlikler"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Toplam-fark ve yarım açı formülleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Trigonometrik denklemler"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Sinüs ve kosinüs teoremleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Üçgende trigonometrik alan formülü"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Çemberde açı, kiriş ve teğet özellikleri (ileri düzey)"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Çemberde kuvvet ve teğet-kiriş teoremleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Dörtgenlerde alan ve benzerlik uygulamaları"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Uzay geometrisi: prizmalar, piramitler ve hacim"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Silindir, koni ve küre yüzey alanı ve hacmi"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Sayma temel ilkeleri (toplama ve çarpma kuralı)"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Permütasyon"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Kombinasyon"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Binom açılımı"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Olasılıkta örnek uzay ve olay çeşitleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "10",
+    "konu": "Koşullu olasılık ve bağımsız olaylar"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "11",
+    "konu": "Trigonometrik fonksiyonlarda periyot ve ters fonksiyonlar"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "11",
+    "konu": "Trigonometrik denklem ve eşitsizlik uygulamaları"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "11",
+    "konu": "Analitik geometride doğru ve çember denklemleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "11",
+    "konu": "Çember ile doğrunun birbirine göre durumları"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "11",
+    "konu": "Elips, hiperbol ve parabol (konikler)"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "11",
+    "konu": "Uzayda doğru ve düzlem"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "11",
+    "konu": "Katı cisimlerde kesit ve hacim problemleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "11",
+    "konu": "Olasılıkta bağımlı ve bağımsız olaylar"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "11",
+    "konu": "Koşullu olasılık ve Bayes teoremi"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "11",
+    "konu": "Beklenen değer ve varyans"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "12",
+    "konu": "Trigonometrik fonksiyonların türev ve integral uygulamaları"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "12",
+    "konu": "Trigonometrik denklemlerin ileri uygulamaları"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "12",
+    "konu": "Analitik geometride vektörler"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "12",
+    "konu": "Vektörlerde iç çarpım ve uygulamaları"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "12",
+    "konu": "Uzay geometrisinde doğru-düzlem ilişkileri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "12",
+    "konu": "Katı cisimlerde yüzey alanı ve hacim problemleri"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "12",
+    "konu": "Olasılıkta dağılımlar (binom ve normal dağılım)"
+  },
+  {
+    "seviye": "lise",
+    "sinif": "12",
+    "konu": "Olasılık problemlerinde sayma ve kombinasyon uygulamaları"
+  },
+  {
+    "seviye": "yks",
+    "sinif": "TYT",
+    "konu": "Temel geometri: açılar, üçgenler ve dörtgenler"
+  },
+  {
+    "seviye": "yks",
+    "sinif": "TYT",
+    "konu": "Çember ve daire"
+  },
+  {
+    "seviye": "yks",
+    "sinif": "TYT",
+    "konu": "Katı cisimler"
+  },
+  {
+    "seviye": "yks",
+    "sinif": "TYT",
+    "konu": "Analitik geometri temelleri"
+  },
+  {
+    "seviye": "yks",
+    "sinif": "TYT",
+    "konu": "Temel trigonometri"
+  },
+  {
+    "seviye": "yks",
+    "sinif": "TYT",
+    "konu": "Temel olasılık ve sayma"
+  },
+  {
+    "seviye": "yks",
+    "sinif": "AYT",
+    "konu": "İleri trigonometri ve trigonometrik denklemler"
+  },
+  {
+    "seviye": "yks",
+    "sinif": "AYT",
+    "konu": "Sinüs ve kosinüs teoremleri uygulamaları"
+  },
+  {
+    "seviye": "yks",
+    "sinif": "AYT",
+    "konu": "Analitik geometri: doğru, çember ve konikler"
+  },
+  {
+    "seviye": "yks",
+    "sinif": "AYT",
+    "konu": "Vektörler ve uzay geometrisi"
+  },
+  {
+    "seviye": "yks",
+    "sinif": "AYT",
+    "konu": "Katı cisimlerde ileri hacim problemleri"
+  },
+  {
+    "seviye": "yks",
+    "sinif": "AYT",
+    "konu": "Olasılık: koşullu olasılık, bağımsızlık ve Bayes"
+  },
+  {
+    "seviye": "yks",
+    "sinif": "AYT",
+    "konu": "Olasılık dağılımları ve beklenen değer"
+  }
+]

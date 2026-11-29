@@ -18,6 +18,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 async function enterSinglePlayer(page) {
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question').first()).toBeVisible();
   await page.locator('#topCenterBadge').click();
@@ -51,6 +52,7 @@ test('karşılama portalı ilk açılışı sade tutar ve program seçimini ders
   await page.locator('#profileProgramSelector [data-program="AOF"]').click();
   await expect(page.locator('#profileProgramSelector [data-program="AOF"]')).toHaveClass(/active/);
   await saveSelectedProgram(page);
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await page.locator('#topCenterBadge').click();
   await expect(page.locator('#drawerOverlay')).toHaveClass(/open/);
@@ -93,7 +95,9 @@ test('ders, arama, cevaplar, görünüm ve İngilizce araçları çalışır', a
   await expect(page.locator('#btnUnifiedInstitution')).toContainText('Kurs');
   await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnMasterConsole').click();
+  await page.locator('#consoleMenuPopup details').filter({ hasText: 'Diğer' }).locator('summary').click();
   await expect(page.locator('[data-action="open-pdf-dialog"]')).toContainText('PDF / Yazdır');
+  await page.locator('#consoleMenuPopup details').filter({ hasText: 'Diğer' }).locator('summary').click();
   await page.locator('#btnMasterConsole').click();
 
   await page.locator('#topCenterBadge').click();
@@ -128,12 +132,16 @@ test('ders, arama, cevaplar, görünüm ve İngilizce araçları çalışır', a
   await page.locator('[data-action="eliminate-wrong-choice"]').first().click();
   await expect(page.locator('.optical-choice-row.marked-incorrect').first()).toBeVisible();
   await page.locator('#btnMasterConsole').click();
+  await page.locator('#consoleGroupAppearance > summary').click();
   await page.locator('[data-action="cycle-theme-mode"]').click();
   await expect(page.locator('body')).not.toHaveClass(/dark-mode/);
   for (let i = 0; i < 3; i++) {
     await page.locator('[data-action="cycle-column-count"]').click();
   }
   await expect(page.locator('.page-columns-body').first()).toHaveClass(/cols-1/);
+  const otherGroup = page.locator('#consoleMenuPopup details').filter({ hasText: 'Diğer' });
+  await otherGroup.locator('summary').click();
+  await expect(otherGroup).toHaveAttribute('open', '');
   await page.locator('[data-action="open-pdf-dialog"]').click();
   await expect(page.locator('#pdfDialogOverlay')).toHaveClass(/open/);
   // İçeriğe tıklama arka planın kapatma eylemini tetiklememeli.
@@ -182,6 +190,7 @@ test('3 ve 4 sütun seçimi masaüstünde uygulanır, mobilde her zaman 1 sütun
   await expect(page.locator('.booklet-page').first()).toBeVisible();
 
   await page.locator('#btnMasterConsole').click();
+  await page.locator('#consoleGroupAppearance > summary').click();
   for (const columns of [3, 4]) {
     await page.locator('[data-action="cycle-column-count"]').click();
     await expect(page.locator('.page-columns-body').first()).toHaveClass(new RegExp(`cols-${columns}`));

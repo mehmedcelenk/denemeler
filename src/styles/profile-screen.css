@@ -1,16 +1,8 @@
-body.setup-required-active .bottom-navigation,
-body.setup-required-active #consoleMenuPopup,
-body.setup-required-active #unifiedDropdownMenu,
-body.setup-required-active .guest-study-status {
-  display: none !important;
-}
-
 /* Adanmış Profil Ekranı — Editoryal, Tek Sütunlu, Alt Bar Uyumlu */
 body.profile-active #welcomePortal,
 body.profile-active #bookletPagesContainer,
 body.profile-active .top-center-badge-container,
 body.profile-active #studyModeChipsBar,
-body.profile-active #resumeSessionBanner,
 body.profile-active #bookletZoomIndicator {
   display: none !important;
 }
@@ -261,4 +253,17 @@ body.profile-active #bookletZoomIndicator {
 .ps-container button:focus-visible {
   outline: 2px solid var(--brand-accent);
   outline-offset: 2px;
+}
+
+.ps-signout-btn {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--paper-border);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--danger-accent);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
 }

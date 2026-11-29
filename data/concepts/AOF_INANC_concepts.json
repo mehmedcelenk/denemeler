@@ -1022,5 +1022,2829 @@
     "sinav_ipucu": "İlahi metnin kelimelerini veya anlamını bilerek değiştirip aslını bozmak.",
     "pattern": "\\btahrîf\\b|\\btahrif\\b|\\btahrif edil\\w*",
     "aliases": []
+  },
+  {
+    "id": "aof_inanc_8318f54ff3631edd",
+    "base_id": "aof_inanc_8318f54ff3631edd",
+    "term": "Tafsîlî iman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İman esaslarını tek tek, ayrıntılı biçimde bilip inanmaktır.\n💡 İpucu: 'Tafsîl' ayrıntı demektir; icmali imanın karşıtıdır.",
+    "baglam_farki": null,
+    "pattern": "\\btafs[iî]l[iî]\\s+iman\\b",
+    "aliases": [
+      "tafsili iman",
+      "tafsîlî iman"
+    ]
+  },
+  {
+    "id": "aof_inanc_c92be50b27df0114",
+    "base_id": "aof_inanc_c92be50b27df0114",
+    "term": "İcmali iman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İman esaslarına toptan, ayrıntıya girmeden inanmaktır.\n💡 İpucu: 'İcmal' özet demektir; tafsili imanın karşıtıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bicmal[iî]\\s+iman\\b",
+    "aliases": [
+      "icmali iman"
+    ]
+  },
+  {
+    "id": "aof_inanc_ec0076899bb56962",
+    "base_id": "aof_inanc_ec0076899bb56962",
+    "term": "Mürcie",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İmanı sadece dille ikrar sayan, kalbin tasdikini şart görmeyen mezheptir.\n💡 İpucu: Ameli imandan saymayan, erteleyen ('ircâ') bir fırkadır.",
+    "baglam_farki": null,
+    "pattern": "\\bM[uü]rcie\\b",
+    "aliases": [
+      "Mürcie mezhebi"
+    ]
+  },
+  {
+    "id": "aof_inanc_e50d7ac08dbbed17",
+    "base_id": "aof_inanc_e50d7ac08dbbed17",
+    "term": "İtikat",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir şeye gönülden bağlanıp kesin olarak inanma ve benimsemedir.\n💡 İpucu: 'Akd' düğüm demektir; kalpte düğüm gibi sağlam inanç.",
+    "baglam_farki": null,
+    "pattern": "\\bitikat\\b",
+    "aliases": [
+      "itikad"
+    ]
+  },
+  {
+    "id": "aof_inanc_84bdb4cf35e9068d",
+    "base_id": "aof_inanc_84bdb4cf35e9068d",
+    "term": "İrade sıfatı",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın dilemesini ve istemesini ifade eden sübûtî sıfattır.\n💡 İpucu: 'Dilemek' fiiliyle hatırlanır; kudretten farklıdır.",
+    "baglam_farki": null,
+    "pattern": "\\birade\\s+s[iı]fat[iı]\\b",
+    "aliases": [
+      "irade sıfatı"
+    ]
+  },
+  {
+    "id": "aof_inanc_e4a65c007aaab06a",
+    "base_id": "aof_inanc_e4a65c007aaab06a",
+    "term": "İsbât-ı vâcib",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın varlığını akıl ve delillerle ispatlama faaliyetidir.\n💡 İpucu: 'Vâcib' zorunlu varlık yani Allah'tır; ispatı demektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[iİ]sb[aâ]t-?[iı]\\s+v[aâ]cib\\b",
+    "aliases": [
+      "isbatı vacib",
+      "isbât-ı vâcib"
+    ]
+  },
+  {
+    "id": "aof_inanc_ec7591a90a3e2c11",
+    "base_id": "aof_inanc_ec7591a90a3e2c11",
+    "term": "Teleolojik delil",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Evrendeki düzen ve amaçlılıktan hareketle Allah'ın varlığını ispatlayan delildir.\n💡 İpucu: 'Gaye ve nizam delili' olarak da bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]eleolojik\\s+delil\\b",
+    "aliases": [
+      "gaye ve nizam delili"
+    ]
+  },
+  {
+    "id": "aof_inanc_cb24347baec8337f",
+    "base_id": "aof_inanc_cb24347baec8337f",
+    "term": "Meleklere İman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın nurdan yarattığı, gözle görülmeyen ve O'nun emirlerini yerine getiren melek adlı varlıkların bulunduğuna inanmaktır. İslam inancının temel esaslarından biridir.\n💡 İpucu: İman esasları arasında yer aldığı için 'iman esasları arasında yer almaz' diyen ifadeler yanlıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bmeleklere iman\\b|\\bmeleklerin varlığına iman\\b",
+    "aliases": [
+      "meleklere iman etmek",
+      "meleklere inanmak"
+    ]
+  },
+  {
+    "id": "aof_inanc_4cfa8136137dda78",
+    "base_id": "aof_inanc_4cfa8136137dda78",
+    "term": "Melek",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın nurdan yarattığı, yeme-içme gibi insani ihtiyaçları olmayan, gözle görülmeyen ve sürekli ibadet eden varlıklardır. Kur'an ve hadislerde özellikleri ve görevleri anlatılmıştır.\n💡 İpucu: Melekler insani fiillerde bulunmaz ve fiziki olarak görünmezler.",
+    "baglam_farki": null,
+    "pattern": "\\bmelek(?:ler|leri|lerin|lere|ler\\u0131)?\\b",
+    "aliases": [
+      "melekler",
+      "meleklere"
+    ]
+  },
+  {
+    "id": "aof_inanc_ed9ca87196d98520",
+    "base_id": "aof_inanc_ed9ca87196d98520",
+    "term": "Mukarrebûn Melekleri",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın huzurunda bulunup sürekli O'na ibadet eden, ulûhiyet makamına en yakın meleklerdir.\n💡 İpucu: Görevleri 'ibadet etmek'tir; insanları korumak veya kaydetmek onların görevi değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bmukarreb\\u00fbn\\b|\\bmukarrebin\\b|\\bmukarreb\\u00fbn melekleri\\b",
+    "aliases": [
+      "mukarrebin melekleri",
+      "mukarrebun"
+    ]
+  },
+  {
+    "id": "aof_inanc_aec689455ec68194",
+    "base_id": "aof_inanc_aec689455ec68194",
+    "term": "Mikâil",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tabiat olaylarıyla, yani yağmurun yağması, rüzgârın esmesi ve rızkın dağıtılması gibi işlerle görevli melektir.\n💡 İpucu: Doğa olayları ve rızık denince Mikâil anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bmik\\u00e2il\\b|\\bmikail\\b",
+    "aliases": [
+      "Mikail a.s.",
+      "Hz. Mikail"
+    ]
+  },
+  {
+    "id": "aof_inanc_d065fcf0c9df7b67",
+    "base_id": "aof_inanc_d065fcf0c9df7b67",
+    "term": "Cin",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ateşten yaratılmış, gözle görülmeyen, evlenebilen, çoğalabilen, doğup ölebilen ve yiyip içebilen varlıklardır. Geleceği bilmezler.\n💡 İpucu: Cinler insani özelliklere sahiptir ama 'geleceği bilmek' onların özelliği değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bcin(?:ler|leri|lerin|lere|ler\\u0131)?\\b",
+    "aliases": [
+      "cinler",
+      "cinlerin özellikleri"
+    ]
+  },
+  {
+    "id": "aof_inanc_d37d2fd4decc62ca",
+    "base_id": "aof_inanc_d37d2fd4decc62ca",
+    "term": "Tevatür",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir haberin yalan birleşmeleri mümkün olmayan kalabalık topluluklar aracılığıyla aktarılmasıdır. Bu yolla gelen kesin bilgiye 'mütevatir haber' denir.\n💡 İpucu: Kur'an'ın hiçbir değişikliğe uğramadan bize ulaşması tevatür yoluyla olmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\btevat\\u00fcr\\b|\\btevatur\\b",
+    "aliases": [
+      "tevatür yolu",
+      "tevatur yoluyla"
+    ]
+  },
+  {
+    "id": "aof_inanc_8ba6f6b49a86683e",
+    "base_id": "aof_inanc_8ba6f6b49a86683e",
+    "term": "Mûcize",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Peygamberlerin peygamberlik iddialarını desteklemek için Allah'ın onlara lütfettiği, insanların benzerini yapmaktan aciz kaldığı olağanüstü hal ve olaylardır.\n💡 İpucu: Kur'an hem lafzı hem de manası bakımından mûcizedir.",
+    "baglam_farki": null,
+    "pattern": "\\bm\\u00fbciz(?:e|dir|dir)\\b|\\bmucize\\b",
+    "aliases": [
+      "muciz",
+      "mucizedir",
+      "mûciz"
+    ]
+  },
+  {
+    "id": "aof_inanc_098999f521746d83",
+    "base_id": "aof_inanc_098999f521746d83",
+    "term": "Tevrat",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Musa'ya indirilen ilahi kitaptır. İçerisinde tevhid inancı ve Hz. Musa'nın tebliğleri yer alır.\n💡 İpucu: Tevrat-Musa, Zebur-Davud, İncil-İsa eşleşmesini karıştırmayın.",
+    "baglam_farki": null,
+    "pattern": "\\btevrat(?:'\\u0131n|\\u0131n|'\\u0131)?\\b",
+    "aliases": [
+      "Tevrat'ın indirildiği peygamber"
+    ]
+  },
+  {
+    "id": "aof_inanc_fcbc2ebd0eed1297",
+    "base_id": "aof_inanc_fcbc2ebd0eed1297",
+    "term": "Eşariyye",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İman ile ameli birbirinden ayıran; imanı kalp tasdiki ve dil ikrarı olarak tanımlayan kelam mezhebidir. Amellerin imandan bir parça olmadığını savunur.\n💡 İpucu: İman-amel ilişkisini geniş tanımlamayan ana mezhep Eşariyye'dir.",
+    "baglam_farki": null,
+    "pattern": "\\be\\u015fariyye\\b|\\be\\u015far\\u00ee\\b|\\be\\u015farilik\\b",
+    "aliases": [
+      "Eş'ariyye",
+      "Eşarilik"
+    ]
+  },
+  {
+    "id": "aof_inanc_ea68f032c9486f1a",
+    "base_id": "aof_inanc_ea68f032c9486f1a",
+    "term": "Mûtezile",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Akla büyük önem veren ve iman ile ameli bir bütün olarak kabul eden kelam mezhebidir. Büyük günah işleyen kişiyi 'fasık' olarak nitelendirir.\n💡 İpucu: Mûtezile iman-amel ilişkisini geniş tanımlayan mezhepler arasındadır.",
+    "baglam_farki": null,
+    "pattern": "\\bm\\u00fbtezile\\b|\\bmutezile\\b",
+    "aliases": [
+      "Mu'tezile",
+      "Mutezile"
+    ]
+  },
+  {
+    "id": "aof_inanc_57ac133c33262787",
+    "base_id": "aof_inanc_57ac133c33262787",
+    "term": "Hâriciyye",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Ali döneminde ortaya çıkan, büyük günah işleyen kişiyi dinden çıkaran ve iman-amel ilişkisini en geniş yorumlayan mezheptir.\n💡 İpucu: Hâriciyye'ye göre amel imanın bir parçasıdır; günah işleyen mümin dinden çıkar.",
+    "baglam_farki": null,
+    "pattern": "\\bh\\u00e2riciyye\\b|\\bhariciyye\\b|\\bharic\\u00ee\\b",
+    "aliases": [
+      "Hariçiler",
+      "Hariciyye",
+      "Havariç"
+    ]
+  },
+  {
+    "id": "aof_inanc_074d3a331b215671",
+    "base_id": "aof_inanc_074d3a331b215671",
+    "term": "Şîa",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Ali ve evlatlarının imamlığına inanan, iman-amel ilişkisini geniş tanımlayan mezheplerden biridir.\n💡 İpucu: Şîa, imanı tasdik, ikrar ve amel bütünlüğü içinde yorumlar.",
+    "baglam_farki": null,
+    "pattern": "\\b\\u015f\\u00eea\\b|\\b\\u015fiilik\\b|\\b\\u015f\\u00ee\\u00ee\\b",
+    "aliases": [
+      "Şia",
+      "Şiilik"
+    ]
+  },
+  {
+    "id": "aof_inanc_99c7cd0fc35b81bf",
+    "base_id": "aof_inanc_99c7cd0fc35b81bf",
+    "term": "Zeydiyye",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Ali'nin torunu Zeyd b. Ali'ye nispet edilen, Şîa'nın en mutedil kolu olarak kabul edilen ve iman-amel ilişkisini geniş tanımlayan mezheptir.\n💡 İpucu: Zeydiyye, Şîa içinde yer alan bir fırkadır.",
+    "baglam_farki": null,
+    "pattern": "\\bzeydiyye\\b|\\bzeyd\\u00ee\\b|\\bzeydilik\\b",
+    "aliases": [
+      "Zeydilik",
+      "Zeydiyye mezhebi"
+    ]
+  },
+  {
+    "id": "aof_inanc_a6d387eba6771a22",
+    "base_id": "aof_inanc_a6d387eba6771a22",
+    "term": "Tahkik",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir şeyi araştırarak, delilleriyle inceleyerek kesin olarak kabul etmektir. Taklidin karşıtıdır.\n💡 İpucu: Tahkik 'araştırarak inanmak', taklid ise 'başkasına uyarak inanmak' demektir.",
+    "baglam_farki": null,
+    "pattern": "\\btahkik\\b",
+    "aliases": [
+      "tahkik imanı"
+    ]
+  },
+  {
+    "id": "aof_inanc_1942f0df9b9f953e",
+    "base_id": "aof_inanc_1942f0df9b9f953e",
+    "term": "Taklid",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Delil araştırmadan, herhangi bir kimseye uyarak inanmaktır. Tahkikin karşıtıdır.\n💡 İpucu: Taklid imanı, araştırmaya dayanmadığı için zayıf kabul edilir.",
+    "baglam_farki": null,
+    "pattern": "\\btaklid\\b",
+    "aliases": [
+      "taklid imanı"
+    ]
+  },
+  {
+    "id": "aof_inanc_6a2ab7651eebe4a2",
+    "base_id": "aof_inanc_6a2ab7651eebe4a2",
+    "term": "Tasvib",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir şeyi beğenip doğru ve uygun bulmaktır. İmandan farklı olarak kalbin onaylaması anlamına gelmez.\n💡 İpucu: Tasvib 'beğenme' iken tasdik 'kesin olarak kabul etme'dir.",
+    "baglam_farki": null,
+    "pattern": "\\btasvib\\b",
+    "aliases": [
+      "tasvip"
+    ]
+  },
+  {
+    "id": "aof_inanc_f720d1492e37b12c",
+    "base_id": "aof_inanc_f720d1492e37b12c",
+    "term": "İnanç Esasları",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir dinin temel inanç ilkeleridir. İslam'da Allah'a, meleklere, kitaplara, peygamberlere, ahiret gününe ve kadere iman bu esasları oluşturur.\n💡 İpucu: İnanç esasları kesin bilgiye dayanır, zamana göre değişmez ve bölünemez bir bütündür.",
+    "baglam_farki": null,
+    "pattern": "\\binan\\u00e7 esaslar\\u0131\\b|\\binan\\u00e7 esaslar\\u0131n\\u0131n \\u00f6zellikleri\\b",
+    "aliases": [
+      "itikad esasları",
+      "inanç esaslarının özellikleri"
+    ]
+  },
+  {
+    "id": "aof_inanc_17bc7e42d20d0b3d",
+    "base_id": "aof_inanc_17bc7e42d20d0b3d",
+    "term": "Hz. Osman Dönemi",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üçüncü halife Hz. Osman'ın yönetim dönemidir. Kur'an-ı Kerim bu dönemde tek nüshada toplanmış ve çoğaltılmıştır.\n💡 İpucu: Kur'an'ın mushaf haline getirilip çoğaltılması Hz. Osman döneminde tamamlanmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bhz\\.? osman\\b|\\bosman d\\u00f6nemi\\b",
+    "aliases": [
+      "Hz. Osman zamanı",
+      "Osman dönemi"
+    ]
+  },
+  {
+    "id": "aof_inanc_d9003a059b144958",
+    "base_id": "aof_inanc_d9003a059b144958",
+    "term": "Muamelât",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslâm dininin insanların birbirleriyle olan ilişkilerini ve davranışlarını düzenleyen değerler alanıdır. İbadet ve itikaddan farklı olarak günlük hayatı, alışverişi ve toplumsal işleri kapsar.\n💡 İpucu: Soruda 'diğer insanlarla ilişkiler' ifadesi geçince akla muamelât gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bMuamel[âa]t\\b",
+    "aliases": [
+      "muamelat",
+      "muamelât"
+    ]
+  },
+  {
+    "id": "aof_inanc_6bfe3fb21393dea4",
+    "base_id": "aof_inanc_6bfe3fb21393dea4",
+    "term": "Semi'",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın her şeyi işitmesi anlamına gelen ilahî sıfattır. Allah hiçbir engel ve vasıtaya bağlı olmadan tüm sesleri eksiksiz duyar.\n💡 İpucu: 'Sem' kökü işitmek demektir; işitme sıfatı Semi'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bSemi'\\b|\\bSemi\\b",
+    "aliases": [
+      "Semi",
+      "Semi'",
+      "semi'",
+      "semi"
+    ]
+  },
+  {
+    "id": "aof_inanc_255f05134ae6abe4",
+    "base_id": "aof_inanc_255f05134ae6abe4",
+    "term": "Basir",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın her şeyi görmesi anlamına gelen ilahî sıfattır. O, hiçbir vasıtaya ihtiyaç duymadan her şeyi görür.\n💡 İpucu: 'Basar' kökü görmek demektir; görme sıfatı Basir'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bBasir\\b",
+    "aliases": [
+      "basir",
+      "Basir"
+    ]
+  },
+  {
+    "id": "aof_inanc_cc6acc839533e6e6",
+    "base_id": "aof_inanc_cc6acc839533e6e6",
+    "term": "Beka",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın sonsuza kadar var olmaya devam etmesi, sonunun olmaması anlamına gelen sıfattır. Kıdem'in (öncesizlik) karşıtıdır.\n💡 İpucu: Kıdem varlığın başlangıcı olmaması, Beka ise sonunun olmamasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bBeka\\b",
+    "aliases": [
+      "beka",
+      "Beka"
+    ]
+  },
+  {
+    "id": "aof_inanc_2580ab609a65b429",
+    "base_id": "aof_inanc_2580ab609a65b429",
+    "term": "Kelam",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın konuşması anlamına gelen ilahî sıfattır. Allah, harf ve sese ihtiyaç duymadan dilediği şekilde konuşur.\n💡 İpucu: Kelam sıfatı, Allah'ın Musa ile konuşması gibi olaylarla bağlantılıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bKelam\\b",
+    "aliases": [
+      "kelam",
+      "Kelam",
+      "Kelâm"
+    ]
+  },
+  {
+    "id": "aof_inanc_17fdcc5bdc530c7e",
+    "base_id": "aof_inanc_17fdcc5bdc530c7e",
+    "term": "Mâturîdîler",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ebu Hanife'nin görüşlerini sistemleştiren Ebu Mansur el-Mâturîdî'nin kurduğu kelam ekolüdür. Ehl-i Sünnet'in iki büyük itikadî mezhebinden biridir.\n💡 İpucu: Mâturîdîlik ağırlıklı olarak Türkler arasında yayılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bM[âa]t[ûu]r[îi]d[îi]ler\\b|\\bM[âa]t[ûu]r[îi]d[îi]yye\\b",
+    "aliases": [
+      "Mâturîdîler",
+      "Maturidiler",
+      "Mâtürîdiyye",
+      "Maturidiyye"
+    ]
+  },
+  {
+    "id": "aof_inanc_26b099d40da3eae9",
+    "base_id": "aof_inanc_26b099d40da3eae9",
+    "term": "Eş'arîler",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ebu'l-Hasan el-Eş'arî'nin kurduğu kelam ekolüdür. Ehl-i Sünnet'in iki büyük itikadî mezhebinden biridir.\n💡 İpucu: Eş'arîlik ağırlıklı olarak Araplar arasında yayılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bEş'ar[îi]ler\\b|\\bEş'ar[îi]yye\\b|\\bEşariler\\b",
+    "aliases": [
+      "Eş'arîler",
+      "Eşariler",
+      "Eş'arîyye",
+      "Eşariyye"
+    ]
+  },
+  {
+    "id": "aof_inanc_d9a56851e2c9111d",
+    "base_id": "aof_inanc_d9a56851e2c9111d",
+    "term": "Muhâlefetün lil-havâdis",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın sonradan olan hiçbir varlığa benzememesi anlamına gelen selbî sıfattır. 'Hiçbir şey O'nun benzeri değildir' ayeti bu sıfata işaret eder.\n💡 İpucu: 'Hâdis' sonradan yaratılmış demektir; Allah yaratıklara benzemez.",
+    "baglam_farki": null,
+    "pattern": "\\bMuh[âa]lefet[üu]n\\s*lil-[hH]av[âa]dis\\b",
+    "aliases": [
+      "Muhâlefetün lil-havâdis",
+      "Muhalefetün lil-havadis"
+    ]
+  },
+  {
+    "id": "aof_inanc_339064c1378188c2",
+    "base_id": "aof_inanc_339064c1378188c2",
+    "term": "Vahdaniyet",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın tek ve bir olması, ortağı ve benzeri bulunmaması anlamına gelen sıfattır. Tevhid inancının temelini oluşturur.\n💡 İpucu: 'Vahid' bir demektir; Vahdaniyet Allah'ın birliği demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bVahdaniyet\\b",
+    "aliases": [
+      "vahdaniyet",
+      "Vahdaniyet"
+    ]
+  },
+  {
+    "id": "aof_inanc_6b87a93cef52be51",
+    "base_id": "aof_inanc_6b87a93cef52be51",
+    "term": "Kıdem",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın varlığının başlangıcı olmaması, kendisinden önce hiçbir varlığın bulunmaması anlamına gelen sıfattır. Beka'nın (sonsuza dek varlık) karşıtıdır.\n💡 İpucu: Kıdem öncesizlik, Beka sonrasızlıktır.",
+    "baglam_farki": null,
+    "pattern": "\\bK[ıi]dem\\b",
+    "aliases": [
+      "Kıdem",
+      "kıdem",
+      "Kıdım"
+    ]
+  },
+  {
+    "id": "aof_inanc_e9489500f150b513",
+    "base_id": "aof_inanc_e9489500f150b513",
+    "term": "Vücud",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın var olması anlamına gelen sıfattır. Allah'ın tüm diğer sıfatlarının ön şartı olan en temel sıfattır.\n💡 İpucu: Vücud 'varlık' demektir; Allah'ın zatının gereği olan sıfattır.",
+    "baglam_farki": null,
+    "pattern": "\\bV[üu]c[ûu]d\\b",
+    "aliases": [
+      "Vücud",
+      "vücud",
+      "Vücud sıfatı"
+    ]
+  },
+  {
+    "id": "aof_inanc_d742df2f3524e973",
+    "base_id": "aof_inanc_d742df2f3524e973",
+    "term": "Mu'tezile",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Akılcı yaklaşımıyla tanınan, İslâm kelam ekollerinden biridir. Allah'ın sıfatlarını zatından ayrı kabul etmeyip 'adl ve tevhid' ilkelerini öne çıkarmıştır.\n💡 İpucu: 'Adalet ve tevhid' ilkeleri nedeniyle 'Adl ve Tevhid ehli' de denir.",
+    "baglam_farki": null,
+    "pattern": "\\bMu'tezile\\b|\\bMutezile\\b",
+    "aliases": [
+      "Mu'tezile",
+      "Mutezile"
+    ]
+  },
+  {
+    "id": "aof_inanc_0ad0b06c999a100c",
+    "base_id": "aof_inanc_0ad0b06c999a100c",
+    "term": "Ehl-i Hadis",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslâm'ı anlamada temel kaynağı Kur'an ve hadisler olarak gören, akla daha az yer veren itikadî yaklaşımdır. Selefî düşünceye dayanır.\n💡 İpucu: Adından da anlaşılacağı gibi hadise büyük önem verir.",
+    "baglam_farki": null,
+    "pattern": "\\bEhl-i\\s+Hadis\\b",
+    "aliases": [
+      "Ehl-i Hadis",
+      "Ehl-i Hadîs"
+    ]
+  },
+  {
+    "id": "aof_inanc_fad1863bbb716084",
+    "base_id": "aof_inanc_fad1863bbb716084",
+    "term": "Şia",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Ali ve onun soyunun halifeliğin gerçek sahibi olduğuna inanan İslâmî ekoldür. İmamet anlayışı itikadının merkezindedir.\n💡 İpucu: 'Şia' kelimesi 'taraftar' anlamına gelir; Hz. Ali'nin taraftarları demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bŞia\\b",
+    "aliases": [
+      "Şia",
+      "şia",
+      "Şiîlik"
+    ]
+  },
+  {
+    "id": "aof_inanc_fba243a59c1338c9",
+    "base_id": "aof_inanc_fba243a59c1338c9",
+    "term": "Ehl-i Sünnet",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslâm inancında çoğunluğun oluşturduğu ana akım ekoldür. Peygamber'in sünnetine bağlı kalarak itikadî konularda selefin yolunu izler.\n💡 İpucu: İki büyük itikadî kolu Mâturîdîlik ve Eş'arîliktir.",
+    "baglam_farki": null,
+    "pattern": "\\bEhl-i\\s+S[üu]nnet\\b",
+    "aliases": [
+      "Ehl-i Sünnet",
+      "Ehl-i Sünnet ve'l-Cemaat"
+    ]
+  },
+  {
+    "id": "aof_inanc_5fd76cf0a5e456a2",
+    "base_id": "aof_inanc_5fd76cf0a5e456a2",
+    "term": "Huruc",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tevrat'ın bölümlerinden biri olup Hz. Musa'nın önderliğinde İsrailoğullarının Mısır'dan çıkışını anlatır. Yunanca adı 'Exodus'tur.\n💡 İpucu: 'Huruç' çıkış demektir; Mısır'dan çıkış olayını anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bHuruc\\b",
+    "aliases": [
+      "Huruc",
+      "Hurûc",
+      "Çıkış"
+    ]
+  },
+  {
+    "id": "aof_inanc_7bc53502fbbc6a21",
+    "base_id": "aof_inanc_7bc53502fbbc6a21",
+    "term": "Yasalar",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tevrat'ın bölümlerinden biri olup dinî ve hukukî kuralları içerir. Yunanca adı 'Levililer' olarak da bilinir.\n💡 İpucu: İsrailoğullarının dinî-hukukî kurallarını içeren bölümdür.",
+    "baglam_farki": null,
+    "pattern": "\\bYasalar\\b",
+    "aliases": [
+      "Yasalar",
+      "Levililer kitabı"
+    ]
+  },
+  {
+    "id": "aof_inanc_bc632aa14b4707f1",
+    "base_id": "aof_inanc_bc632aa14b4707f1",
+    "term": "Tafsili iman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İman edilecek esasları tek tek, ayrıntılı olarak bilerek ve inceleyerek inanmaktır. Kişi, inandığı şeylerin detaylarını araştırıp öğrenir.\n💡 İpucu: 'Tafsil' ayrıntıya girme demektir; iman esaslarını tek tek incelemek şeklinde hatırla.",
+    "baglam_farki": null,
+    "pattern": "\\bTafs[îi]l[îi]\\s*[İi]man\\b|\\btafsili\\s+iman\\b",
+    "aliases": [
+      "Tafsîlî iman",
+      "Tafsilî iman"
+    ]
+  },
+  {
+    "id": "aof_inanc_b2f7bd9e2948a189",
+    "base_id": "aof_inanc_b2f7bd9e2948a189",
+    "term": "Bekâ",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın varlığının sonunun olmaması, sonsuza kadar varlığını sürdürmesidir. O fâni ve ölümlü değildir; O'ndan başka her şey yok olmaya mahkûmdur.\n💡 İpucu: 'Bekâ' kalıcılık demektir; Kıdem'in (başlangıçsızlık) tam karşılığı olan sonsuzluk sıfatıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bBek[âa]\\b",
+    "aliases": [
+      "Beka",
+      "Bekâ sıfatı"
+    ]
+  },
+  {
+    "id": "aof_inanc_2bd12dbf368fac10",
+    "base_id": "aof_inanc_2bd12dbf368fac10",
+    "term": "Mukarrebûn",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'a çok yakın tutulan, O'nun katında üstün mevkie sahip meleklerdir. İbadetle ve Allah'ı anmakla meşgul olan bu meleklerin isimleri Kur'an'da geçmez.\n💡 İpucu: 'Mukarreb' yakınlaştırılmış demektir; ismi Kur'an'da geçmeyen melek grubu olarak hatırla.",
+    "baglam_farki": null,
+    "pattern": "\\bMukarreb[ûu]n\\b",
+    "aliases": [
+      "Mukarrebun",
+      "Mukarrebîn"
+    ]
+  },
+  {
+    "id": "aof_inanc_265138558fb6e113",
+    "base_id": "aof_inanc_265138558fb6e113",
+    "term": "Münker Nekir",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ölen insanın kabrinde imtihan etmekle görevli iki melektir. İnsana Rabbi, dini ve peygamberi sorarak imanını sınarlar.\n💡 İpucu: 'Kabir sorgusu' denince akla Münker ve Nekir melekleri gelir; isimleri Kur'an'da değil hadislerde geçer.",
+    "baglam_farki": null,
+    "pattern": "\\bM[üu]nker\\s*(ve)?\\s*Nekir\\b",
+    "aliases": [
+      "Münker ve Nekir",
+      "Münker-Nekir"
+    ]
+  },
+  {
+    "id": "aof_inanc_a7e662f3ae88f586",
+    "base_id": "aof_inanc_a7e662f3ae88f586",
+    "term": "Hârut Mârut",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Babil'de insanlara sihir öğreten, Kur'an'da adı geçen iki melektir. İnsanları imtihan etmek için gönderilmişlerdir.\n💡 İpucu: Bakara suresinde geçen bu iki melek, sihir öğretmesiyle bilinir; isimleri Kur'an'da yer alır.",
+    "baglam_farki": null,
+    "pattern": "\\bH[âa]r[ûu]t\\s*(ve)?\\s*M[âa]r[ûu]t\\b",
+    "aliases": [
+      "Harut ve Marut",
+      "Hârut ve Mârut"
+    ]
+  },
+  {
+    "id": "aof_inanc_97f485b4152d2c91",
+    "base_id": "aof_inanc_97f485b4152d2c91",
+    "term": "Hz. Osman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üçüncü İslam halifesidir. Kur'an-ı Kerim'i çoğaltıp çeşitli İslam ülkelerine göndererek mushafların tek tip olmasını sağlamıştır.\n💡 İpucu: 'Kur'an'ın çoğaltılması' denince akla Hz. Osman gelir; Hz. Ebu Bekir ise Kur'an'ı ilk kez kitap halinde toplamıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bHz\\.?\\s*Osman\\b",
+    "aliases": [
+      "Osman bin Affan",
+      "Osman"
+    ]
+  },
+  {
+    "id": "aof_inanc_268daa0e8f455f6d",
+    "base_id": "aof_inanc_268daa0e8f455f6d",
+    "term": "A'dât",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tevrat'ın, İsrailoğullarının Kenan ülkesine girme sürecini anlatan bölümüdür. Hz. Musa'nın vefatından sonraki olayları anlatır.\n💡 İpucu: 'A'dât' sayılar demektir; İsrailoğullarının Kenan'a girişini anlatan Tevrat bölümü olarak hatırla.",
+    "baglam_farki": null,
+    "pattern": "\\bA['’]?d[âa]t\\b",
+    "aliases": [
+      "Adât",
+      "Yeuşu"
+    ]
+  },
+  {
+    "id": "aof_inanc_8b9114f9317693f3",
+    "base_id": "aof_inanc_8b9114f9317693f3",
+    "term": "Tecezzi",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Parçalara ayrılma, bölünme demektir. İslam itikad esaslarının 'tecezzi kabul etmemesi', inanç esaslarının bir bütün olarak ele alınması ve bölünmemesi anlamına gelir.\n💡 İpucu: 'Tecezzi' bölünme demektir; itikad esasları bir bütündür, bir kısmı kabul edilip bir kısmı inkâr edilemez.",
+    "baglam_farki": null,
+    "pattern": "\\bTecezz[îi]\\b",
+    "aliases": [
+      "Tecezzi kabul etmemek",
+      "Bölünmemek"
+    ]
+  },
+  {
+    "id": "aof_inanc_40fceee055c9ba49",
+    "base_id": "aof_inanc_40fceee055c9ba49",
+    "term": "Mâtürîdiyye",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İmam Mâtürîdî'nin görüşleri etrafında şekillenen, Ehl-i Sünnet'in itikadi mezheplerinden biri.\n💡 İpucu: \"Mâtürîdiyye\" akıl-vahiy dengesiyle bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bMâtürîdiyye\\b",
+    "aliases": [
+      "Maturidiyye",
+      "Mâtürîdîlik"
+    ]
+  },
+  {
+    "id": "aof_inanc_2c3e9c74dc96d7bc",
+    "base_id": "aof_inanc_2c3e9c74dc96d7bc",
+    "term": "Eş'âriyye",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İmam Eş'arî'nin görüşleri etrafında oluşan, Ehl-i Sünnet'in itikadi mezheplerinden biri.\n💡 İpucu: \"Eş'âriyye\" ile \"Mâtürîdiyye\" Ehl-i Sünnet'in iki ana itikadi ekolüdür.",
+    "baglam_farki": null,
+    "pattern": "\\bEş'?âriyye\\b",
+    "aliases": [
+      "Eşariyye",
+      "Eş'arîlik"
+    ]
+  },
+  {
+    "id": "aof_inanc_c584d6201fbc8c16",
+    "base_id": "aof_inanc_c584d6201fbc8c16",
+    "term": "Kerramiyye",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbn Kerrâm'a nispet edilen, bazı görüşleriyle Ehl-i Sünnet'ten ayrılan itikadi fırka.\n💡 İpucu: \"Kerramiyye\" sıra dışı görüşleriyle tanınan bir fırkadır.",
+    "baglam_farki": null,
+    "pattern": "\\bKerramiyye\\b",
+    "aliases": [
+      "Kerrâmiyye"
+    ]
+  },
+  {
+    "id": "aof_inanc_1e5d4179dffb74c0",
+    "base_id": "aof_inanc_1e5d4179dffb74c0",
+    "term": "Muamelat",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam'da ibadetler dışında kalan, insanlar arası hukuki ve sosyal ilişkileri düzenleyen hükümler alanı.\n💡 İpucu: \"Muamelat\" ibadetin karşıtı olarak gündelik hayat hükümleridir.",
+    "baglam_farki": null,
+    "pattern": "\\bMuamelat\\b",
+    "aliases": [
+      "Muâmelât"
+    ]
+  },
+  {
+    "id": "aof_inanc_305e9a7c8297fb1b",
+    "base_id": "aof_inanc_305e9a7c8297fb1b",
+    "term": "Akâid",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam'ın inanılması zorunlu temel inanç esaslarını konu edinen ilim dalı.\n💡 İpucu: \"Akâid\" kelimesi \"akide\"nin çoğuludur; inanç esasları demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bAkâid\\b",
+    "aliases": [
+      "Akaid"
+    ]
+  },
+  {
+    "id": "aof_inanc_193810b2e242bde9",
+    "base_id": "aof_inanc_193810b2e242bde9",
+    "term": "İtikâd",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gönülden bağlanılan, kesin kabul edilen inanç ve iman esasları.\n💡 İpucu: \"İtikâd\" inançla ilgilidir; amel ve hukuktan ayrılır.",
+    "baglam_farki": null,
+    "pattern": "\\bİtikâd\\b",
+    "aliases": [
+      "İtikat",
+      "İtikad"
+    ]
+  },
+  {
+    "id": "aof_inanc_abbfc5587302409c",
+    "base_id": "aof_inanc_abbfc5587302409c",
+    "term": "İtikâdî esaslar",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kesinlikle inanılması gereken, şüpheye yer bırakmayan temel inanç hükümleri.\n💡 İpucu: \"İtikâdî esaslar\" imanın çekirdeğidir.",
+    "baglam_farki": null,
+    "pattern": "\\bİtikâdî\\s+esaslar\\b",
+    "aliases": [
+      "İtikadi esaslar",
+      "İtikat esasları"
+    ]
+  },
+  {
+    "id": "aof_inanc_eab5c5573a28a854",
+    "base_id": "aof_inanc_eab5c5573a28a854",
+    "term": "Tenzihi sıfat",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ı eksiklik ve yaratılmışlara benzemekten uzak tutan, olumsuzlama yoluyla tanımlanan sıfatlar.\n💡 İpucu: \"Tenzihi sıfat\" Allah'ı noksanlıklardan arındırır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]enz[iî]h[iî]\\s+sıfat\\b",
+    "aliases": [
+      "Tenzîhî sıfat",
+      "Selbî sıfat"
+    ]
+  },
+  {
+    "id": "aof_inanc_94992b6327f09030",
+    "base_id": "aof_inanc_94992b6327f09030",
+    "term": "Muhâlefetü'n li'l-havâdis",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın sonradan yaratılan hiçbir şeye benzemediğini ifade eden tenzihi sıfat.\n💡 İpucu: \"Muhâlefetü'n li'l-havâdis\" = yaratılmışlara benzememek.",
+    "baglam_farki": null,
+    "pattern": "\\bMuhâlefetü'?n\\s+li'?l-?havâdis\\b",
+    "aliases": [
+      "Muhalefetün lil havadis",
+      "Muhâlefetün li'l-havâdis"
+    ]
+  },
+  {
+    "id": "aof_inanc_0b69bdeab5c33a4e",
+    "base_id": "aof_inanc_0b69bdeab5c33a4e",
+    "term": "Kıyam binefsihî",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın varlığında başka bir varlığa ihtiyaç duymadığını ifade eden sıfat.\n💡 İpucu: \"Kıyam binefsihî\" kendi kendine var olmak demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bKıyam\\s+binefsih[iî]\\b",
+    "aliases": [
+      "Kıyâm binefsihî"
+    ]
+  },
+  {
+    "id": "aof_inanc_111e8f423d98c5b1",
+    "base_id": "aof_inanc_111e8f423d98c5b1",
+    "term": "Hareket delili",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Evrendeki hareket ve değişimden yola çıkarak bir ilk hareket ettiricinin varlığını ispatlayan delil.\n💡 İpucu: \"Hareket delili\" değişimden hareketle yaratıcıya ulaşır.",
+    "baglam_farki": null,
+    "pattern": "\\bHareket\\s+delili\\b",
+    "aliases": [
+      "Hareket delîli"
+    ]
+  },
+  {
+    "id": "aof_inanc_d36d511ab41ca72d",
+    "base_id": "aof_inanc_d36d511ab41ca72d",
+    "term": "Burhân-ı Temanü delili",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birden fazla tanrı olsaydı evrende düzenin bozulacağından hareketle Allah'ın birliğini ispatlayan delil.\n💡 İpucu: \"Temanü\" karşılıklı engelleme demektir; çok tanrı düzeni bozar.",
+    "baglam_farki": null,
+    "pattern": "\\bBurhân-?ı\\s+Temanü\\s+delili\\b",
+    "aliases": [
+      "Burhan-ı Temanü",
+      "Burhân-ı Temânu delili"
+    ]
+  },
+  {
+    "id": "aof_inanc_45fc759202859568",
+    "base_id": "aof_inanc_45fc759202859568",
+    "term": "Gaye ve Nizam delili",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Evrendeki düzen ve amaçlılıktan hareketle bir yaratıcının varlığını ispatlayan delil.\n💡 İpucu: \"Gaye ve Nizam\" evrendeki düzenin bir düzenleyicisi olduğunu gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bGaye\\s+ve\\s+Nizam\\s+delili\\b",
+    "aliases": [
+      "Gaye ve Nizam delîli",
+      "Teleolojik delil"
+    ]
+  },
+  {
+    "id": "aof_inanc_53b5c01baf15f4f0",
+    "base_id": "aof_inanc_53b5c01baf15f4f0",
+    "term": "İsrâfil",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kıyametin kopması ve ahiretin başlaması sırasında Sûr'a üflemekle görevli büyük melek.\n💡 İpucu: \"İsrâfil\" Sûr'a üfleyen melektir.",
+    "baglam_farki": null,
+    "pattern": "\\bİsrâfil\\b",
+    "aliases": [
+      "İsrafil"
+    ]
+  },
+  {
+    "id": "aof_inanc_4db67d3e32fb676d",
+    "base_id": "aof_inanc_4db67d3e32fb676d",
+    "term": "Mâlik",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cehennemin bekçiliğiyle görevli melek.\n💡 İpucu: \"Mâlik\" cehennemin görevli meleğidir; \"Rıdvân\" cennetle ilgilidir.",
+    "baglam_farki": null,
+    "pattern": "\\bMâlik\\b",
+    "aliases": [
+      "Malik"
+    ]
+  },
+  {
+    "id": "aof_inanc_7f4f5c8e748684e6",
+    "base_id": "aof_inanc_7f4f5c8e748684e6",
+    "term": "Rıdvân",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cennetin bekçiliğiyle görevli melek.\n💡 İpucu: \"Rıdvân\" cennetle, \"Mâlik\" cehennemle anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bRıdvân\\b",
+    "aliases": [
+      "Ridvan",
+      "Rıdvan"
+    ]
+  },
+  {
+    "id": "aof_inanc_f5933a56123c8fe2",
+    "base_id": "aof_inanc_f5933a56123c8fe2",
+    "term": "Hâzin",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cennet hazinelerinin bekçiliğiyle görevli melek.\n💡 İpucu: \"Hâzin\" hazinelerin bekçisi anlamındadır.",
+    "baglam_farki": null,
+    "pattern": "\\bHâzin\\b",
+    "aliases": [
+      "Hazin"
+    ]
+  },
+  {
+    "id": "aof_inanc_ff3bcf308419af79",
+    "base_id": "aof_inanc_ff3bcf308419af79",
+    "term": "Neviîm",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tanah'ın, peygamberlerin sözlerini ve hayatlarını içeren bölümüdür.\n💡 İpucu: İbranicede 'peygamberler' anlamına gelir; Tanah'ın ikinci ana bölümüdür.",
+    "baglam_farki": null,
+    "pattern": "\\bNeviîm\\b",
+    "aliases": [
+      "Neviim"
+    ]
+  },
+  {
+    "id": "aof_inanc_e9d75dc86b8833a8",
+    "base_id": "aof_inanc_e9d75dc86b8833a8",
+    "term": "Ketübim",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tanah'ın, Mezmurlar ve diğer yazıları kapsayan üçüncü bölümüdür.\n💡 İpucu: İbranicede 'yazılar' demektir; Tanah'ın son bölümüdür.",
+    "baglam_farki": null,
+    "pattern": "\\bKetübim\\b",
+    "aliases": [
+      "Ketubim"
+    ]
+  },
+  {
+    "id": "aof_inanc_32de98d588c35103",
+    "base_id": "aof_inanc_32de98d588c35103",
+    "term": "Telkin",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir düşünce veya inancın, kişiye dışarıdan fark ettirilmeden aşılanmasıdır.\n💡 İpucu: Vahiyden farkı, kaynağının ilahî değil insani olmasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bTelkin\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_inanc_e01f34956d955931",
+    "base_id": "aof_inanc_e01f34956d955931",
+    "term": "Tebliğ",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir bilgi veya emrin, muhatabına eksiksiz ulaştırılmasıdır.\n💡 İpucu: Peygamberlerin vahyi insanlara iletme görevini ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\bTebliğ\\b",
+    "aliases": [
+      "Tebliğ etmek"
+    ]
+  },
+  {
+    "id": "aof_inanc_1718d2373011e1e7",
+    "base_id": "aof_inanc_1718d2373011e1e7",
+    "term": "İlham",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın içine doğan, kaynağı kesin olarak bilinmeyen düşünce veya hisdir.\n💡 İpucu: Vahiyden farkı, peygambere özgü ve kesin bir bildirim olmamasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bİlham\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_inanc_8507e36e0ca39a36",
+    "base_id": "aof_inanc_8507e36e0ca39a36",
+    "term": "Tahkikî iman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Delillere ve araştırmaya dayanan, bilinçli olarak benimsenen imandır.\n💡 İpucu: Taklidî imanın karşıtıdır; sorgulayıp kavrayarak inanmayı ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\bTahkikî iman\\b",
+    "aliases": [
+      "Tahkiki iman"
+    ]
+  },
+  {
+    "id": "aof_inanc_70cd89ebb9714c20",
+    "base_id": "aof_inanc_70cd89ebb9714c20",
+    "term": "İcmalî iman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnanç esaslarına kısaca ve topluca inanmayı ifade eden imandır.\n💡 İpucu: Tafsîlî imanın karşıtıdır; ayrıntıya girmeden genel kabulü anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bİcmalî iman\\b",
+    "aliases": [
+      "İcmali iman"
+    ]
+  },
+  {
+    "id": "aof_inanc_33a20d7b91b94c65",
+    "base_id": "aof_inanc_33a20d7b91b94c65",
+    "term": "Taklidî iman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Araştırmadan, çevreden görüldüğü gibi benimsenen imandır.\n💡 İpucu: Tahkikî imanın karşıtıdır; delile dayanmayan alışılmış inancı anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bTaklidî iman\\b",
+    "aliases": [
+      "Taklidi iman"
+    ]
+  },
+  {
+    "id": "aof_inanc_2d4e97581e7b03fb",
+    "base_id": "aof_inanc_2d4e97581e7b03fb",
+    "term": "Amelî iman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnancın ibadet ve davranışlarla eyleme dönüşmesini ifade eder.\n💡 İpucu: İmanın kalp ve dil boyutuna eklenen davranış boyutudur.",
+    "baglam_farki": null,
+    "pattern": "\\bAmelî iman\\b",
+    "aliases": [
+      "Ameli iman"
+    ]
+  },
+  {
+    "id": "aof_inanc_b755249c24f178c5",
+    "base_id": "aof_inanc_b755249c24f178c5",
+    "term": "Metafizik",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Duyularla kavranamayan varlık ve konuları akılla inceleyen felsefe alanıdır.\n💡 İpucu: Fizik ötesini, yani deneyle ulaşılamayanı konu edinir.",
+    "baglam_farki": null,
+    "pattern": "\\bMetafizik\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_inanc_7e822bdf54fb55e6",
+    "base_id": "aof_inanc_7e822bdf54fb55e6",
+    "term": "Hudus delili",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Evrenin sonradan var olduğundan hareketle bir yaratıcının varlığını kanıtlayan delildir.\n💡 İpucu: 'Sonradan olma' anlamındaki hudûs kavramına dayanır.",
+    "baglam_farki": null,
+    "pattern": "\\bHudus delili\\b",
+    "aliases": [
+      "Hudûs delili"
+    ]
+  },
+  {
+    "id": "aof_inanc_a4242d16644210ad",
+    "base_id": "aof_inanc_a4242d16644210ad",
+    "term": "El-Musavvir",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın her varlığa kendine özgü bir biçim veren ismidir.\n💡 İpucu: 'Tasvir eden, şekil veren' anlamındadır; yaratılışın biçim boyutuna işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\bEl-Musavvir\\b",
+    "aliases": [
+      "Musavvir"
+    ]
+  },
+  {
+    "id": "aof_inanc_8457cffb70cbe998",
+    "base_id": "aof_inanc_8457cffb70cbe998",
+    "term": "Harut-Marut",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kur'an'da Babil halkını sihir konusunda uyaran iki melektir.\n💡 İpucu: Bakara suresinde geçer; sihrin imtihan yönünü anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bHarut-Marut\\b",
+    "aliases": [
+      "Harut ve Marut",
+      "Hârût-Mârût"
+    ]
+  },
+  {
+    "id": "aof_inanc_426facec5f515d52",
+    "base_id": "aof_inanc_426facec5f515d52",
+    "term": "Gayb",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gayb, duyularla ve deneylerle bilinemeyen, görünmeyen âleme verilen isimdir; bilgisinin kaynağı yalnızca Allah'tır.\n💡 İpucu: Gaybı tam olarak yalnız Allah bilir; melekler ve peygamberler ancak O'nun bildirmesiyle bilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Gg]aybı?\\b",
+    "aliases": [
+      "gayb",
+      "gaybı"
+    ]
+  },
+  {
+    "id": "aof_inanc_eef9fa82518ca8cf",
+    "base_id": "aof_inanc_eef9fa82518ca8cf",
+    "term": "Sahabi",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sahabi, Hz. Muhammed'i mümin olarak görüp sohbetinde bulunan ve bu hâl üzere vefat eden kişidir.\n💡 İpucu: Kur'an'ı çoğaltıp İslam ülkelerine gönderen sahabi Hz. Osman'dır; bu nüshalara 'Osman Mushafı' denir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]ahabi(ler|lerin|lere|leri)?\\b|\\b[Ss]ahabe\\b",
+    "aliases": [
+      "sahabi",
+      "sahabe",
+      "ashab"
+    ]
+  },
+  {
+    "id": "aof_inanc_cc5d58b8d9fc97b5",
+    "base_id": "aof_inanc_cc5d58b8d9fc97b5",
+    "term": "Hak Din",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hak din, kaynağı Allah olan, insanları hakikate ve doğruya yönelten din demektir; İslam bunun son ve eksiksiz örneğidir.\n💡 İpucu: İslam âlimleri dinleri 'hak din' ve 'batıl din' olarak ikiye ayırır; hak dinin kaynağı Allah'tır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]ak\\s+[Dd]in(ler|lerin|lere|leri)?\\b",
+    "aliases": [
+      "hak din",
+      "hak dinler"
+    ]
+  },
+  {
+    "id": "aof_inanc_0ba43a79da15ca32",
+    "base_id": "aof_inanc_0ba43a79da15ca32",
+    "term": "İcmali İman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İcmali iman, iman esaslarına topluca, ayrıntısına inmeden 'Allah'a ve bütün emirlerine inandım' diye inanmaktır.\n💡 İpucu: İcmali imanda ayrıntı yoktur; ayrıntılı inanmaya tafsili iman denir.",
+    "baglam_farki": null,
+    "pattern": "\\bİcmali\\s+iman\\b|\\bİcmâlî\\s+iman\\b",
+    "aliases": [
+      "icmali iman",
+      "icmalî iman"
+    ]
+  },
+  {
+    "id": "aof_inanc_adce222187b6e6e1",
+    "base_id": "aof_inanc_adce222187b6e6e1",
+    "term": "Tafsili İman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tafsili iman, iman esaslarının her birini tek tek, ayrıntılı olarak inanmaktır.\n💡 İpucu: 'Allah'a, meleklerine, kitaplarına... inandım' diye tek tek sayarak inanmak tafsili imandır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]afsili\\s+iman\\b|\\b[Tt]afsîlî\\s+iman\\b",
+    "aliases": [
+      "tafsili iman",
+      "tafsîlî iman"
+    ]
+  },
+  {
+    "id": "aof_inanc_02b4edf85b7e0304",
+    "base_id": "aof_inanc_02b4edf85b7e0304",
+    "term": "Tahkîkî İman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnanç esaslarını araştırıp delile, akla ve düşünceye dayanarak gerçekleşen iman biçimidir. Böyle iman eden kişiye muhakkik denir.\n💡 İpucu: Taklidî iman 'duyduğum için inanıyorum', tahkîkî iman 'araştırıp anladığım için inanıyorum' der.",
+    "baglam_farki": null,
+    "pattern": "\\bTahk[iİı]k[iİ]?(?:\\s*[iİ]man)?\\b|\\bMuhakkik\\b",
+    "aliases": [
+      "Tahkiki İman",
+      "Muhakkik"
+    ]
+  },
+  {
+    "id": "aof_inanc_c7f9fbe3c329e8ae",
+    "base_id": "aof_inanc_c7f9fbe3c329e8ae",
+    "term": "Taklidî İman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Araştırma ve delile dayanmadan, çevreden duyarak ve büyüklerine uyarak gerçekleşen iman biçimidir. Böyle iman eden kişiye mukallit denir.\n💡 İpucu: 'Babam böyle inanıyordu' diyerek inanan kişi mukallittir.",
+    "baglam_farki": null,
+    "pattern": "\\bTakl[iİ]d[iİ]?(?:\\s*[iİ]man)?\\b|\\bMukallit\\b",
+    "aliases": [
+      "Taklidi İman",
+      "Mukallit"
+    ]
+  },
+  {
+    "id": "aof_inanc_a2a4d4bdb2fb588c",
+    "base_id": "aof_inanc_a2a4d4bdb2fb588c",
+    "term": "Amel",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İmanın dışa yansıması olan davranış ve işlerdir; namaz kılmak, oruç tutmak gibi. Bazı İslam âlimleri ameli imanın bir parçası sayar.\n💡 İpucu: İman kalpte olan inanç, amel ise onu görünür kılan davranıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bAmel(?:ler|leri)?\\b",
+    "aliases": [
+      "Amel",
+      "Ameller"
+    ]
+  },
+  {
+    "id": "aof_inanc_00022ba474001a84",
+    "base_id": "aof_inanc_00022ba474001a84",
+    "term": "Fer'î Esaslar",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam'ın ibadet, muamelât ve ahlâkla ilgili, inanç dışı kalan hükümleridir. İtikat esaslarının karşıtıdır.\n💡 İpucu: Aslî esaslar 'inanç' kökü, fer'î esaslar bu kökten çıkan 'dallar'dır.",
+    "baglam_farki": null,
+    "pattern": "\\bFer'?[iİ]?(?:\\s*[eE]saslar)?\\b",
+    "aliases": [
+      "Fer'i Esaslar",
+      "Fer'i esaslar"
+    ]
+  },
+  {
+    "id": "aof_inanc_2889cd4c0496f71e",
+    "base_id": "aof_inanc_2889cd4c0496f71e",
+    "term": "Şehâdet",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "'Şahitlik etmek' anlamına gelir; 'Allah'tan başka ilah yoktur, Muhammed O'nun elçisidir' sözünü söyleyerek imanı dile getirmektir.\n💡 İpucu: Kelime-i şehâdet, Müslümanlığın kapısını açan anahtar sözdür.",
+    "baglam_farki": null,
+    "pattern": "\\b[Şş]eh[aâ]det\\b",
+    "aliases": [
+      "Şehadet",
+      "Şehadet kelimesi"
+    ]
+  },
+  {
+    "id": "aof_inanc_16f76fbe3b7d7dbb",
+    "base_id": "aof_inanc_16f76fbe3b7d7dbb",
+    "term": "İslam",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapça 'selm' kökünden gelir; teslim olmak, boyun eğmek, barış yapmak ve kurtuluşa ermek anlamlarına gelir.\n💡 İpucu: İslam 'Allah'a teslim olup O'nun barışına kavuşmak' demektir; baş kaldırmak anlamı yoktur.",
+    "baglam_farki": null,
+    "pattern": "\\b[iİ]slam\\b",
+    "aliases": [
+      "İslam kelimesi",
+      "İslam'ın anlamı"
+    ]
+  },
+  {
+    "id": "aof_inanc_6c2479cb445b204f",
+    "base_id": "aof_inanc_6c2479cb445b204f",
+    "term": "Kelam İlimi",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam inanç esaslarını akıl ve nakil delilleriyle inceleyen, doğru inancı savunan ve yanlış inançları çürütmeye çalışan temel ilimdir.\n💡 İpucu: İslam'ın itikat yani inanç konularını sistematik biçimde ele alan bilim dalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bkelam ilmi\\b|\\bkelâm ilmi\\b|\\bkelam ilmine\\b|\\bkelâm ilmine\\b",
+    "aliases": [
+      "kelam",
+      "kelâm ilmi"
+    ]
+  },
+  {
+    "id": "aof_inanc_9ae73405a133ec3e",
+    "base_id": "aof_inanc_9ae73405a133ec3e",
+    "term": "Bölünmezlik",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnanç esaslarının parçalara ayrılamayacağı, bir kısmına inanıp bir kısmını reddetmenin mümkün olmadığı anlamına gelir.\n💡 İpucu: İman bir bütündür; bir esası inkâr etmek tümünü inkâr sayılır.",
+    "baglam_farki": null,
+    "pattern": "\\bBölünmezlik\\b|\\bbölünmezlik\\b",
+    "aliases": [
+      "inancın bölünmezliği"
+    ]
+  },
+  {
+    "id": "aof_inanc_ebc940176597aa0e",
+    "base_id": "aof_inanc_ebc940176597aa0e",
+    "term": "Değişmezlik",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnanç esaslarının zamanla, ortamla veya kişilere göre değişmediği, her çağda aynı kaldığı anlamına gelir.\n💡 İpucu: İslam inanç ilkeleri zamana ve mekâna göre değişmez, sabittir.",
+    "baglam_farki": null,
+    "pattern": "\\bDeğişmezlik\\b|\\bdeğişmezlik\\b",
+    "aliases": [
+      "inancın değişmezliği"
+    ]
+  },
+  {
+    "id": "aof_inanc_a282d78f532fb015",
+    "base_id": "aof_inanc_a282d78f532fb015",
+    "term": "Kesinlik",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnanç esaslarında şüpheye yer olmadığını, inanılan şeylerin tartışmasız kabul edildiğini ifade eder.\n💡 İpucu: İman kesin bilgi ister; zan ve şüpheyle edilen inanç gerçek inanç sayılmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bKesinlik\\b|\\bkesinlik\\b",
+    "aliases": [
+      "inancın kesinliği"
+    ]
+  },
+  {
+    "id": "aof_inanc_28c4e8354c4ce150",
+    "base_id": "aof_inanc_28c4e8354c4ce150",
+    "term": "es-Semî",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın her şeyi işiten anlamındaki güzel ismidir; gizli açık bütün sesleri ve duaları duyar.\n💡 İpucu: Kur'an'da 'Semî' ile 'Alîm' isimleri çoğu kez birlikte geçer; işitme ile bilme birbirine karışmasın.",
+    "baglam_farki": null,
+    "pattern": "\\bes-Semî\\b|\\bes-Semi\\b|\\bSemî\\b",
+    "aliases": [
+      "es-Semi",
+      "Semî ismi"
+    ]
+  },
+  {
+    "id": "aof_inanc_731ed989264afe67",
+    "base_id": "aof_inanc_731ed989264afe67",
+    "term": "Afak",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın dışındaki evren, yani dış âlem demektir; Allah'ın varlığının delillerine dış dünyada bakmayı ifade eder.\n💡 İpucu: 'Afak' ufuklar, dış âlem; 'enfüs' ise insanın kendi iç dünyasıdır; ikisi birlikte Allah'ı tanımanın iki yoludur.",
+    "baglam_farki": null,
+    "pattern": "\\bafak\\b|\\bâfâk\\b|\\bAfak\\b",
+    "aliases": [
+      "âfâk",
+      "afak ve enfüs"
+    ]
+  },
+  {
+    "id": "aof_inanc_7e3f4b4270146e53",
+    "base_id": "aof_inanc_7e3f4b4270146e53",
+    "term": "Enfüs",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın kendi iç dünyası, beden ve ruh âlemi demektir; insan kendi yaratılışında Allah'ın varlığının izlerini görür.\n💡 İpucu: Kur'an'da 'afak ve enfüs' ifadesiyle Allah'ın ayetlerine hem dış âlemde hem insanda rastlanır.",
+    "baglam_farki": null,
+    "pattern": "\\benfüs\\b|\\bEnfüs\\b|\\benfus\\b",
+    "aliases": [
+      "enfüs",
+      "insanın iç dünyası"
+    ]
+  },
+  {
+    "id": "aof_inanc_0037a85c0532fa89",
+    "base_id": "aof_inanc_0037a85c0532fa89",
+    "term": "A'dat",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tevrat'ın dördüncü bölümüdür; İsrailoğulları'nın Mısır'dan çıkışından sonraki olayları ve sayımlarını konu alır.\n💡 İpucu: Adı 'sayılar' anlamına gelir; İsrailoğulları'nın çöldeki sayımlarını anlatan Tevrat bölümüdür.",
+    "baglam_farki": null,
+    "pattern": "\\bA'?dat\\b",
+    "aliases": [
+      "Adat",
+      "Çıkış Kitabı"
+    ]
+  },
+  {
+    "id": "aof_inanc_a3556b2aa56e8bd2",
+    "base_id": "aof_inanc_a3556b2aa56e8bd2",
+    "term": "On Emir",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Musa'ya Sina Dağı'nda Rab Yahova tarafından verildiğine inanılan on temel kuraldır; Tevrat'ın Huruc (Çıkış) bölümünde yer alır.\n💡 İpucu: Hz. Musa ve Sina Dağı geçen sorularda akla gelmesi gereken kavramdır.",
+    "baglam_farki": null,
+    "pattern": "\\bOn\\s+Emir\\b",
+    "aliases": [
+      "On Emirler",
+      "Aseret ha-Dibrot"
+    ]
+  },
+  {
+    "id": "aof_inanc_4fb2ba4e4a1951ae",
+    "base_id": "aof_inanc_4fb2ba4e4a1951ae",
+    "term": "Firavun",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Eski Mısır hükümdarlarına verilen unvandır; Hz. Musa döneminde İsrailoğulları'na zulmeden ve Kızıldeniz'de boğulan hükümdar olarak anılır.\n💡 İpucu: Hz. Musa kıssalarında Mısır kralını ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\bFiravun\\b",
+    "aliases": [
+      "Firavunlar",
+      "Pharaoh"
+    ]
+  },
+  {
+    "id": "aof_inanc_574a8b2d49bcb81e",
+    "base_id": "aof_inanc_574a8b2d49bcb81e",
+    "term": "Hz. Musa",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İsrailoğulları'na gönderilen peygamberdir; Firavun'un zulmünden kavmini kurtarmış ve Sina Dağı'nda On Emir'i almıştır.\n💡 İpucu: Tevrat, Firavun ve Sina Dağı ile birlikte anılan peygamberdir.",
+    "baglam_farki": null,
+    "pattern": "\\bHz\\.?\\s*Musa\\b",
+    "aliases": [
+      "Musa",
+      "Musa Peygamber",
+      "Mûsâ"
+    ]
+  },
+  {
+    "id": "aof_inanc_d8d7d42ef721f24f",
+    "base_id": "aof_inanc_d8d7d42ef721f24f",
+    "term": "Rab Yahova",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tevrat'ta İsrailoğulları'nın uluhiyetine inandığı ve Hz. Musa'ya hitap eden tanrı adıdır.\n💡 İpucu: Tevrat metinlerinde tanrıyı ifade etmek için kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bRab\\s+Yahova\\b",
+    "aliases": [
+      "Yahova",
+      "Yehova",
+      "Rab"
+    ]
+  },
+  {
+    "id": "aof_inanc_8293400e7e2e5ee7",
+    "base_id": "aof_inanc_8293400e7e2e5ee7",
+    "term": "Trente Konsili",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "1545-1563 yılları arasında toplanan Katolik kilise meclisidir; 1546'da Yeni Ahid'in kapsamını resmi olarak belirlemiştir.\n💡 İpucu: Yeni Ahid'in 27 kitaplık listesini tespit eden konsil olarak hatırlanır.",
+    "baglam_farki": null,
+    "pattern": "\\bTrente\\s+Konsili\\b",
+    "aliases": [
+      "Trento Konsili",
+      "Trent Konsili"
+    ]
+  },
+  {
+    "id": "aof_inanc_930aceba630bd9d8",
+    "base_id": "aof_inanc_930aceba630bd9d8",
+    "term": "Cibril",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'tan peygamberlere vahiy getiren dört büyük melekten biridir; Kur'an-ı Kerim'i Hz. Muhammed'e ulaştıran melektir.\n💡 İpucu: Vahiy meleği olarak da bilinir; ilahi kitapların indirilmesinde aracıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bCibril\\b",
+    "aliases": [
+      "Cebrail",
+      "Cebraîl",
+      "Gabriel"
+    ]
+  },
+  {
+    "id": "aof_inanc_2100115db0a8c2d0",
+    "base_id": "aof_inanc_2100115db0a8c2d0",
+    "term": "Selbi Sıfatlar",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın şanına yakışmayan, acz ve eksiklik ifade eden, yaratılmışlık özelliği taşıdığı için Allah'tan nefyedilmesi (bulunmaması gerektiği) gereken sıfatlardır.\n💡 İpucu: 'Allah doğmamıştır, doğrulmamıştır' gibi olumsuz ifadeler bu sıfatlara örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bSelb[iî]\\s+Sıfatlar\\b",
+    "aliases": [
+      "Selbi Sıfatlar",
+      "Tenzihî Sıfatlar",
+      "Selbî Sıfatlar"
+    ]
+  },
+  {
+    "id": "aof_inanc_4091df6e21c6e2de",
+    "base_id": "aof_inanc_4091df6e21c6e2de",
+    "term": "Marifet",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam düşüncesinde Allah'ı ve hakikati bilmek, tanımak anlamına gelen kavramdır.\n💡 İpucu: İman-marifet-amel üçlüsünde bilgi ve tanıma boyutunu ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\bMarifet\\b",
+    "aliases": [
+      "Marifetullah",
+      "maarifet"
+    ]
+  },
+  {
+    "id": "aof_inanc_1f10ea90edeb9afb",
+    "base_id": "aof_inanc_1f10ea90edeb9afb",
+    "term": "Mü'menun bih",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İman edilmesi gereken şeyler, yani imanın konusunu oluşturan temel inanç esaslarıdır (Allah, melekler, kitaplar, peygamberler, ahiret, kader).\n💡 İpucu: 'İman edilen şeyler' anlamına gelir; imanın neye yönelik olduğunu gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bM[üu]'?menun\\s+bih\\b",
+    "aliases": [
+      "Mümenun bih",
+      "Mü'minun bih"
+    ]
+  },
+  {
+    "id": "aof_inanc_a1a1504d6f24dbec",
+    "base_id": "aof_inanc_a1a1504d6f24dbec",
+    "term": "Kalbi iman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnançla ilgili hususları kalben kabullenme ve kalbin onaylamasıyla gerçekleşen imandır.\n💡 İpucu: İmanın özü kalbin tasdiki olduğundan, kalben kabul 'kalbi iman' olarak adlandırılır.",
+    "baglam_farki": null,
+    "pattern": "\\bKalb[iî]\\s+[iî]man\\b",
+    "aliases": [
+      "kalbi iman",
+      "kalp imanı"
+    ]
+  },
+  {
+    "id": "aof_inanc_a8f2d2e3dff716f2",
+    "base_id": "aof_inanc_a8f2d2e3dff716f2",
+    "term": "Hafaza Melekleri",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanları koruyup iyi ve kötü işlerini kaydeden meleklerdir.\n💡 İpucu: 'Hıfz' (koruma) kökünden; sağında ve solunda iki yazıcı melek olarak düşünülür.",
+    "baglam_farki": null,
+    "pattern": "\\bHafaza\\b",
+    "aliases": [
+      "Hafaza melekleri"
+    ]
+  },
+  {
+    "id": "aof_inanc_a567fe54b007682d",
+    "base_id": "aof_inanc_a567fe54b007682d",
+    "term": "Münker-Nekîr",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kabirde sorgu için gelen iki meleğin adıdır.\n💡 İpucu: 'Münker' hoş karşılanmayan, 'nekîr' tanınmayan anlamındadır.",
+    "baglam_farki": null,
+    "pattern": "\\bM[uü]nker\\s*-?\\s*Nek[iî]r\\b",
+    "aliases": [
+      "Münker ve Nekîr",
+      "Munker-Nekir"
+    ]
+  },
+  {
+    "id": "aof_inanc_e38ae9d60334f87d",
+    "base_id": "aof_inanc_e38ae9d60334f87d",
+    "term": "Hârût-Mârût",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kur'an'da Babil'de insanlara sihir öğrettiği bildirilen iki meleğin adıdır.\n💡 İpucu: Bakara sûresinde geçer; imtihan vesilesi olarak anlatılır.",
+    "baglam_farki": null,
+    "pattern": "\\bH[aâ]r[uû]t\\s*-?\\s*M[aâ]r[uû]t\\b",
+    "aliases": [
+      "Harut-Marut",
+      "Hârût ve Mârût"
+    ]
+  },
+  {
+    "id": "aof_inanc_68e6c6cc5875404e",
+    "base_id": "aof_inanc_68e6c6cc5875404e",
+    "term": "Levililer",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tevrat'ın ibadet, kurban, kefaret ve dinî hükümleri içeren üçüncü bölümüdür.\n💡 İpucu: Adını Levi kabilesinden alır; 'kâhinlerin el kitabı' gibidir.",
+    "baglam_farki": null,
+    "pattern": "\\bLevililer\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_inanc_0992538f969d4eeb",
+    "base_id": "aof_inanc_0992538f969d4eeb",
+    "term": "Tekvin",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tevrat'ın yaratılış ve ilk ataları anlatan ilk bölümüdür.\n💡 İpucu: 'Tekvin' yaratma demektir; İngilizcesi Genesis'tir.",
+    "baglam_farki": null,
+    "pattern": "\\bTekvin\\b",
+    "aliases": [
+      "Tekvin (Yaratılış)"
+    ]
+  },
+  {
+    "id": "aof_inanc_0940275722d034c8",
+    "base_id": "aof_inanc_0940275722d034c8",
+    "term": "Hurûc",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tevrat'ın İsrailoğullarının Mısır'dan çıkışını anlatan ikinci bölümüdür.\n💡 İpucu: 'Hurûc' çıkış demektir; İngilizcesi Exodus'tur.",
+    "baglam_farki": null,
+    "pattern": "\\bHur[uû]c\\b",
+    "aliases": [
+      "Huruc",
+      "Çıkış"
+    ]
+  },
+  {
+    "id": "aof_inanc_fff3aecbba3453ca",
+    "base_id": "aof_inanc_fff3aecbba3453ca",
+    "term": "Tesniye",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tevrat'ın son bölümü olup yasaların tekrarını ve Hz. Musa'nın son konuşmalarını içerir.\n💡 İpucu: 'Tesniye' ikileme/tekrar anlamındadır; İngilizcesi Deuteronomy'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bTesniye\\b",
+    "aliases": [
+      "Tesniye (Yasa'nın Tekrarı)"
+    ]
+  },
+  {
+    "id": "aof_inanc_8cdaf9acf6de9cb9",
+    "base_id": "aof_inanc_8cdaf9acf6de9cb9",
+    "term": "Tanah",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yahudilerin kutsal kitap külliyatının genel adıdır; Tevrat, Neviîm ve Ketuvim'den oluşur.\n💡 İpucu: Üç bölümün İbranice baş harflerinden (T-N-K) türetilmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bTanah\\b",
+    "aliases": [
+      "Tanah (Yahudi Kutsal Kitabı)"
+    ]
+  },
+  {
+    "id": "aof_inanc_4b44a226568e0d05",
+    "base_id": "aof_inanc_4b44a226568e0d05",
+    "term": "Ârâmîce",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Îsâ'nın konuştuğu, Sami diller ailesinden eski bir dildir.\n💡 İpucu: İbranice ve Arapça ile akrabadır; İsa'nın 'Abba' hitabı bu dildendir.",
+    "baglam_farki": null,
+    "pattern": "\\b[aÂ]r[aâ]m[iî]ce\\b",
+    "aliases": [
+      "Aramice",
+      "Aramîce"
+    ]
+  },
+  {
+    "id": "aof_inanc_848e3593ee62a171",
+    "base_id": "aof_inanc_848e3593ee62a171",
+    "term": "Mutezile",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Büyük günah işleyenin durumu tartışmasından doğan, akla ve beş esas ilkesine dayanan kelam mezhebi.\n💡 İpucu: 'Beş esas' (usul-i hamse) ve akılcı yaklaşımıyla bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bMutezile\\b",
+    "aliases": [
+      "Mu'tezile"
+    ]
+  },
+  {
+    "id": "aof_inanc_cbcb6a96ca2a3b90",
+    "base_id": "aof_inanc_cbcb6a96ca2a3b90",
+    "term": "Caferiye",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İmam Cafer es-Sadık'a nispet edilen, Şia içinde fıkıh ve itikat yönüyle öne çıkan mezhep.\n💡 İpucu: Adını İmam Cafer'den alır; Şia'nın fıkhi yorumlarından biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bCaferiye\\b",
+    "aliases": [
+      "Ca'feriyye"
+    ]
+  },
+  {
+    "id": "aof_inanc_beed41fa34ee7b3d",
+    "base_id": "aof_inanc_beed41fa34ee7b3d",
+    "term": "Zeydiye",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Zeyd b. Ali'ye nispet edilen, imametin Ali soyundan gelen herhangi birine geçebileceğini savunan Şii mezhep.\n💡 İpucu: İmamet konusunda diğer Şii gruplardan ayrılır.",
+    "baglam_farki": null,
+    "pattern": "\\bZeydiye\\b",
+    "aliases": [
+      "Zeydiyye"
+    ]
+  },
+  {
+    "id": "aof_inanc_c034353d1d0984c7",
+    "base_id": "aof_inanc_c034353d1d0984c7",
+    "term": "Cehmiyye",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cehm b. Safvan'a nispet edilen, imanı sadece bilgiyle tanımlayan ve Allah'ın sıfatlarını reddeden fırka.\n💡 İpucu: İmanı 'marifet' ile sınırlamasıyla bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bCehmiyye\\b",
+    "aliases": [
+      "Cehmiyye"
+    ]
+  },
+  {
+    "id": "aof_inanc_d3d001a0424e135f",
+    "base_id": "aof_inanc_d3d001a0424e135f",
+    "term": "Hanefi âlimleri",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İmam Ebu Hanife'ye nispet edilen fıkıh mezhebinin alimleri.\n💡 İpucu: İman tanımında 'tasdik ve ikrar' bütünlüğünü vurgulamalarıyla bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bHanefi\\b",
+    "aliases": [
+      "Hanefî"
+    ]
+  },
+  {
+    "id": "aof_inanc_7d49a06d2e3c38c6",
+    "base_id": "aof_inanc_7d49a06d2e3c38c6",
+    "term": "Matüridiyye",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İmam Maturidi'ye nispet edilen, Ehl-i Sünnet kelamının iki büyük ekolünden biri.\n💡 İpucu: Akıl-vahiy dengesiyle bilinir; Hanefi çevrelerde yaygındır.",
+    "baglam_farki": null,
+    "pattern": "\\bMatüridiyye\\b",
+    "aliases": [
+      "Mâtürîdiyye",
+      "Maturidi"
+    ]
+  },
+  {
+    "id": "aof_inanc_cc39ac992552cd0e",
+    "base_id": "aof_inanc_cc39ac992552cd0e",
+    "term": "deyn",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapçada borç, yükümlülük ve hesap verme anlamlarına gelen, 'din' kelimesinin kökü sayılan sözcük.\n💡 İpucu: 'Din' ile aynı kökten gelir; borç ve sorumluluk anlamını taşır.",
+    "baglam_farki": null,
+    "pattern": "\\bdeyn\\b",
+    "aliases": [
+      "deyn"
+    ]
+  },
+  {
+    "id": "aof_inanc_357b9d3ea0e68ef9",
+    "base_id": "aof_inanc_357b9d3ea0e68ef9",
+    "term": "fıtrat",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın doğuştan getirdiği yaratılış özelliği ve doğal eğilimi.\n💡 İpucu: Rûm suresi 30. ayette dine yönelişin doğallığı fıtratla açıklanır.",
+    "baglam_farki": null,
+    "pattern": "\\bfıtrat\\b",
+    "aliases": [
+      "fıtrat"
+    ]
+  },
+  {
+    "id": "aof_inanc_a3a8f4a49d4156a3",
+    "base_id": "aof_inanc_a3a8f4a49d4156a3",
+    "term": "tecezzî",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir bütünün parçalara ayrılması; inanç esaslarının bölünüp bir kısmının kabul edilmesi anlamında kullanılır.\n💡 İpucu: İnanç esasları bir bütündür, tecezzî kabul etmez denir.",
+    "baglam_farki": null,
+    "pattern": "\\btecezzî\\b",
+    "aliases": [
+      "tecezzi",
+      "tecezzî"
+    ]
+  },
+  {
+    "id": "aof_inanc_82c754c3cde9074f",
+    "base_id": "aof_inanc_82c754c3cde9074f",
+    "term": "Hanîf",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. İbrahim'in tevhid inancını benimseyen, putperestlikten uzak duran kişi.\n💡 İpucu: Rûm suresi 30. ayette dine yöneliş Hanîf olarak ifade edilir.",
+    "baglam_farki": null,
+    "pattern": "\\bHanîf\\b",
+    "aliases": [
+      "Hanif"
+    ]
+  },
+  {
+    "id": "aof_inanc_30c15e466badbf6a",
+    "base_id": "aof_inanc_30c15e466badbf6a",
+    "term": "İsrailoğulları",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Yakup'un (İsrail) soyundan gelen topluluktur; Mısır'da köleleştirilip Hz. Musa öncülüğünde kurtarılmıştır.\n💡 İpucu: 'İsrail' adı Hz. Yakup'un lakabıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bİsrailoğulları\\b",
+    "aliases": [
+      "İsrail oğulları",
+      "Beni İsrail"
+    ]
+  },
+  {
+    "id": "aof_inanc_75f9a30653ae4fca",
+    "base_id": "aof_inanc_75f9a30653ae4fca",
+    "term": "Hz. Nuh",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tufan olayıyla bilinen peygamberdir; kendisine on suhuf (sayfa) verildiği kabul edilir.\n💡 İpucu: Suhuf verilen peygamberler arasında ilk akla gelendir.",
+    "baglam_farki": null,
+    "pattern": "\\bHz\\.?\\s*Nuh\\b",
+    "aliases": [
+      "Nuh",
+      "Nuh Peygamber",
+      "Hz Nuh"
+    ]
+  },
+  {
+    "id": "aof_inanc_e9ccedbea3f9e914",
+    "base_id": "aof_inanc_e9ccedbea3f9e914",
+    "term": "Hz. Şit",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Adem'in oğlu olan bir peygamberdir; kendisine 50 suhuf indirildiği rivayet edilir.\n💡 İpucu: Adem'in oğlu olarak suhuf kavramıyla anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bHz\\.?\\s*Şit\\b",
+    "aliases": [
+      "Şit",
+      "Seth",
+      "Hz Şit"
+    ]
+  },
+  {
+    "id": "aof_inanc_bc2b3513885d2e15",
+    "base_id": "aof_inanc_bc2b3513885d2e15",
+    "term": "Hz. İsa",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İncil kendisine verilen peygamberdir; büyük kitap indirilen peygamberler arasında yer alır.\n💡 İpucu: Kendisine İncil verilmiştir, suhuf değil.",
+    "baglam_farki": null,
+    "pattern": "\\bHz\\.?\\s*İbrahim\\b|\\bHz\\.?\\s*İsa\\b",
+    "aliases": [
+      "İsa",
+      "İsa Peygamber",
+      "Hz İsa"
+    ]
+  },
+  {
+    "id": "aof_inanc_defeac79c634487c",
+    "base_id": "aof_inanc_defeac79c634487c",
+    "term": "Hz. Süleyman",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Davud'un oğlu ve İsrailoğulları'na gönderilen bir peygamberdir; kendisine ayrı bir kitap verilmediği kabul edilir.\n💡 İpucu: Zebur babası Davud'a verilmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bHz\\.?\\s*Süleyman\\b",
+    "aliases": [
+      "Süleyman",
+      "Hz Süleyman"
+    ]
+  },
+  {
+    "id": "aof_inanc_43be8090b578721b",
+    "base_id": "aof_inanc_43be8090b578721b",
+    "term": "Hz. Yusuf",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Yakup'un oğlu olan bir peygamberdir; kendisine ayrı bir kitap veya suhuf verilmediği kabul edilir.\n💡 İpucu: Mısır'da yaşadığı için Tevrat'ta kıssası yer alır.",
+    "baglam_farki": null,
+    "pattern": "\\bHz\\.?\\s*Yusuf\\b",
+    "aliases": [
+      "Yusuf",
+      "Hz Yusuf"
+    ]
+  },
+  {
+    "id": "aof_inanc_3bf08c773a709a67",
+    "base_id": "aof_inanc_3bf08c773a709a67",
+    "term": "Rüyâ",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Peygamberlerin vahiy alış şekillerinden biridir; sadık (doğru) rüya, vahyin ilk basamağı sayılır.\n💡 İpucu: Vahyin başlangıcı önce sadık rüyayla olur.",
+    "baglam_farki": null,
+    "pattern": "\\brüya\\b|\\brüyâ\\b",
+    "aliases": [
+      "rüya yoluyla vahiy",
+      "sadık rüya"
+    ]
+  },
+  {
+    "id": "aof_inanc_d8e6a7941293aff2",
+    "base_id": "aof_inanc_d8e6a7941293aff2",
+    "term": "Doğrudan vahyetme",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Vahyin hiçbir aracı olmadan, ilham veya rüya yoluyla peygamberin kalbine doğrudan verilmesidir.\n💡 İpucu: Aracı (elçi, perde) yoksa vahiy doğrudandır.",
+    "baglam_farki": null,
+    "pattern": "\\bDoğrudan\\s+vahyetme\\b",
+    "aliases": [
+      "vasıtasız vahiy"
+    ]
+  },
+  {
+    "id": "aof_inanc_02a1b077d29ac8d8",
+    "base_id": "aof_inanc_02a1b077d29ac8d8",
+    "term": "Dolaylı vahyetme",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Vahyin bir aracı vasıtasıyla (perde arkasından ses, elçi melek) peygambere iletilmesidir.\n💡 İpucu: Cebrail gibi bir elçi varsa vahiy dolaylıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bDolaylı\\s+vahyetme\\b",
+    "aliases": [
+      "vasıtalı vahiy"
+    ]
+  },
+  {
+    "id": "aof_inanc_8636247c56f5f25a",
+    "base_id": "aof_inanc_8636247c56f5f25a",
+    "term": "Elçi ile vahiy",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Vahyin Cebrail gibi bir melek elçi aracılığıyla peygambere iletılmasıdır.\n💡 İpucu: Kur'an'ın çoğu bu yolla, Cebrail ile gelmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bElçi\\s+ile\\s+vayh\\b|\\bElçi\\s+ile\\s+vahiy\\b",
+    "aliases": [
+      "elçi vasıtasıyla vahiy",
+      "melek aracılığıyla vahiy"
+    ]
+  },
+  {
+    "id": "aof_inanc_aa5b2ae8e4eec747",
+    "base_id": "aof_inanc_aa5b2ae8e4eec747",
+    "term": "Perde arkasından konuşarak",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Vahyin, peygamberin bir perde arkasından Allah'ın sözünü duyması şeklinde gerçekleşmesidir.\n💡 İpucu: Hz. Musa'nın Tur Dağı'nda vahiy alışı buna örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bPerde\\s+arkasından\\b",
+    "aliases": [
+      "perde arkasından konuşma"
+    ]
+  },
+  {
+    "id": "aof_inanc_4f7255654ce83086",
+    "base_id": "aof_inanc_4f7255654ce83086",
+    "term": "Açıkça konuşarak",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Vahyin, peygamberin aracısız olarak Allah'ın sözünü doğrudan duyması ve görmesi şeklinde gerçekleşmesidir.\n💡 İpucu: Miraç olayında Hz. Peygamber'in vahiy alışı buna örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bAçıkça\\s+konuşarak\\b",
+    "aliases": [
+      "açık konuşarak vahiy"
+    ]
+  },
+  {
+    "id": "aof_inanc_deb1326857959613",
+    "base_id": "aof_inanc_deb1326857959613",
+    "term": "Gaye Delili",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Evrendeki her şeyin bir amaca ve dengeye göre yaratılmış olmasından hareketle Allah'ın varlığını kanıtlayan delil.\n💡 İpucu: 'Bu evren boşuna yaratılmamış, her şey bir gaye için var' mantığıyla çalışır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Gg]aye\\s+[Dd]elil\\w*\\b",
+    "aliases": [
+      "gaye delili",
+      "maksat delili"
+    ]
+  },
+  {
+    "id": "aof_inanc_88308f05d9dd54b2",
+    "base_id": "aof_inanc_88308f05d9dd54b2",
+    "term": "Nizam Delili",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Evrendeki kusursuz düzen ve uyumdan yola çıkarak Allah'ın varlığını ispata çalışan delil.\n💡 İpucu: Güneş, ay ve gezegenlerin düzenli hareketi bu delile örnek gösterilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]izam\\s+[Dd]elil\\w*\\b",
+    "aliases": [
+      "nizam delili",
+      "intizam delili"
+    ]
+  },
+  {
+    "id": "aof_inanc_e7d3f9338f91fd27",
+    "base_id": "aof_inanc_e7d3f9338f91fd27",
+    "term": "Ahlâk Delili",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın doğuştan sahip olduğu iyilik ve kötülük kavramlarından hareketle Allah'ın varlığını kanıtlayan delil.\n💡 İpucu: Vicdanın kötülüğe karşı duyduğu rahatsızlık, bu delilin temel dayanağıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]hlâk\\s+[Dd]elil\\w*\\b|\\b[Aa]hlak\\s+[Dd]elil\\w*\\b",
+    "aliases": [
+      "ahlak delili",
+      "ahlâk delili"
+    ]
+  },
+  {
+    "id": "aof_inanc_fc0cf132beab7e87",
+    "base_id": "aof_inanc_fc0cf132beab7e87",
+    "term": "Teolojik Delil",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın varlığını kanıtlamak için geliştirilen, dine dayalı akıl yürütmelerin genel adı.\n💡 İpucu: 'Teoloji' ilahiyat anlamına gelir; bu deliller Tanrı'nın varlığı konusuyla ilgilenir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]eolojik\\s+[Dd]elil\\w*\\b",
+    "aliases": [
+      "teolojik delil"
+    ]
+  },
+  {
+    "id": "aof_inanc_7d5ed20b3aefb402",
+    "base_id": "aof_inanc_7d5ed20b3aefb402",
+    "term": "Ontolojik",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Varlık bilimi (ontoloji) ile ilgili olan; bir şeyin neyden yapıldığı veya nasıl var olduğu anlamını taşır.\n💡 İpucu: 'Ontolojik olarak yaratılmıştır' dendiğinde o varlığın maddesinin ne olduğu kastedilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Oo]ntolojik\\b",
+    "aliases": [
+      "ontolojik",
+      "varlık bilimsel"
+    ]
+  },
+  {
+    "id": "aof_inanc_4fb6e7de9c9e350e",
+    "base_id": "aof_inanc_4fb6e7de9c9e350e",
+    "term": "Cinler",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam inancına göre gözle görülmeyen, ateşten yaratılmış, iyilik ve kötülük yapabilme iradesine sahip varlıklar.\n💡 İpucu: Cinler insanlar gibi sorumlu tutulan varlıklardır; iradeleri vardır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Cc]in\\w*\\b",
+    "aliases": [
+      "cin",
+      "cinler"
+    ]
+  },
+  {
+    "id": "aof_inanc_377aa22fb22555ed",
+    "base_id": "aof_inanc_377aa22fb22555ed",
+    "term": "Ruhlar",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsan bedenini canlı tutan, gözle görülmeyen ve ölümle bedenden ayrıldığına inanılan cevher.\n💡 İpucu: Ruhun mahiyeti kesin olarak bilinmez; Kur'an'da 'Rabbimin ilminden az bir şey' denilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Rr]uh\\w*\\b",
+    "aliases": [
+      "ruh",
+      "ruhlar"
+    ]
+  },
+  {
+    "id": "aof_inanc_a5f49f088a887efa",
+    "base_id": "aof_inanc_a5f49f088a887efa",
+    "term": "Muharref Dinler",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Aslında ilahi vahye dayanan ancak zamanla aslından uzaklaşıp bozulan dinler; Yahudilik ve Hıristiyanlık gibi.\n💡 İpucu: 'Tahrif' bozmak demektir; muharref, 'bozulmuş' anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]uharref\\b",
+    "aliases": [
+      "muharref",
+      "bozulmuş dinler"
+    ]
+  },
+  {
+    "id": "aof_inanc_172d8ac0449270df",
+    "base_id": "aof_inanc_172d8ac0449270df",
+    "term": "Milel",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arapça 'millet' kelimesinin çoğulu olup dinler ve inanç toplulukları anlamına gelir.\n💡 İpucu: Kelime anlamı 'dinler' olan bu terim, dinler tarihi ilminde sık kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]ilel\\b",
+    "aliases": [
+      "milel",
+      "milletler"
+    ]
+  },
+  {
+    "id": "aof_inanc_1bbd7b8f45fddbfc",
+    "base_id": "aof_inanc_1bbd7b8f45fddbfc",
+    "term": "Nihal",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "'Nihle' kelimesinin çoğulu olup dinler, inançlar ve mezhepler anlamına gelen dinler tarihi terimi.\n💡 İpucu: 'Milel ve nihal' birlikte kullanıldığında 'dinler ve mezhepler' anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]ihal\\b",
+    "aliases": [
+      "nihal"
+    ]
+  },
+  {
+    "id": "aof_inanc_ba3bd36520ad9862",
+    "base_id": "aof_inanc_ba3bd36520ad9862",
+    "term": "Beşerî",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsan eliyle ortaya çkonmuş, insan yapımı olan; ilahi kaynağa dayanmayan anlamında kullanılır.\n💡 İpucu: 'Beşer' insan demektir; beşerî dinler, insanların uydurduğu dinlerdir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]eşerî\\b",
+    "aliases": [
+      "beşeri",
+      "beşerî"
+    ]
+  },
+  {
+    "id": "aof_inanc_5f9326156f6fdd9a",
+    "base_id": "aof_inanc_5f9326156f6fdd9a",
+    "term": "Hariciyye",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Büyük günah işleyen kişinin dinden çıkacağını savunan İslam'daki ilk mezhep.\n💡 İpucu: 'Haricî' dışarı çıkan demektir; günah işleyeni toplumdan dışladıkları için bu adı almışlardır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]ariciyye\\b",
+    "aliases": [
+      "Hariciyye",
+      "Hariciler"
+    ]
+  },
+  {
+    "id": "aof_inanc_1a0d64f57fe1f7e1",
+    "base_id": "aof_inanc_1a0d64f57fe1f7e1",
+    "term": "Mukallid",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir konuda delile dayanmadan, başkasını taklit ederek inanan kişi.\n💡 İpucu: Kelime anlamı 'taklit eden'dir; delilsiz inanan kişiye denir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]ukallid\\b",
+    "aliases": [
+      "mukallid",
+      "taklitçi"
+    ]
+  },
+  {
+    "id": "aof_inanc_38e698644c059e05",
+    "base_id": "aof_inanc_38e698644c059e05",
+    "term": "Muhsin",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbadetlerini Allah'ı görüyormuş gibi ve Allah'ın kendisini gördüğü bilinciyle yapan kişi.\n💡 İpucu: 'İhsan' en üst ibadet seviyesidir; 'Allah'ı görür gibi kulluk' anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]uhsin\\b",
+    "aliases": [
+      "muhsin",
+      "iyilik eden"
+    ]
+  },
+  {
+    "id": "aof_inanc_a55d3c4fc215b168",
+    "base_id": "aof_inanc_a55d3c4fc215b168",
+    "term": "Muhlis",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbadet ve inancını yalnızca Allah rızası için yapan, samimi mümin.\n💡 İpucu: 'İhlas' samimiyet demektir; riya (gösteriş) karışmamış ibadet anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]uhlis\\b",
+    "aliases": [
+      "muhlis",
+      "samimi"
+    ]
+  },
+  {
+    "id": "aof_inanc_280cc2a4bb03f4b8",
+    "base_id": "aof_inanc_280cc2a4bb03f4b8",
+    "term": "Müsbit",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir şeyin doğruluğunu kabul edip onaylayan, tasdik eden kişi.\n💡 İpucu: 'İspat' kelimesiyle aynı kökten gelir; onaylayan anlamındadır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]üsbit\\b",
+    "aliases": [
+      "müsbit",
+      "ispat eden"
+    ]
+  },
+  {
+    "id": "aof_inanc_bc4de9f4857a055a",
+    "base_id": "aof_inanc_bc4de9f4857a055a",
+    "term": "Davranış Esasları",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir dinde kişinin yapması ve kaçınması gereken eylemlerle ilgili ilkeler.\n💡 İpucu: İbadetler ve muamelat bu esasların kapsamına girer.",
+    "baglam_farki": null,
+    "pattern": "\\b[Dd]avranış\\s+[Ee]sasları\\b",
+    "aliases": [
+      "davranış esasları",
+      "amel esasları"
+    ]
+  },
+  {
+    "id": "aof_inanc_6e2a7025fcf8ba30",
+    "base_id": "aof_inanc_6e2a7025fcf8ba30",
+    "term": "Ukubat",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam hukukunda suç işleyenlere verilecek cezaları düzenleyen hükümler.\n💡 İpucu: 'Ukubet' ceza demektir; İslam ceza hukukunun adıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Uu]kubat\\b",
+    "aliases": [
+      "ukubat",
+      "ceza hukuku"
+    ]
+  },
+  {
+    "id": "aof_inanc_a60164fb8feeaac0",
+    "base_id": "aof_inanc_a60164fb8feeaac0",
+    "term": "Taklit",
+    "subject": "AOF_INANC",
+    "ders": "AOF_INANC",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir konuda araştırma ve delil aramadan başkasını örnek alarak onun gibi inanmak veya davranmak.\n💡 İpucu: İnanç konusunda taklit yeterli görülmez; araştırıp delille inanmak gerekir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]aklit\\b",
+    "aliases": [
+      "taklit",
+      "taklid"
+    ]
   }
 ]

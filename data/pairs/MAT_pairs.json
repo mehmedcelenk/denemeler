@@ -1,0 +1,236 @@
+[
+  {
+    "id": "mat_e5100f0c02e318d2",
+    "relation_type": "confused",
+    "domain": "MAT",
+    "term_a": "EBOB",
+    "term_b": "EKOK",
+    "pattern_a": "\\bEBOB\\b",
+    "pattern_b": "\\bEKOK\\b",
+    "fark": "EBOB parçaları küçültür (bölme), EKOK periyodik tekrarları büyütür (kat).",
+    "concept_ids": [
+      "mat_68711bde142ff7c1",
+      "mat_e1a7a61d4694d105",
+      "mat_ebob_ve_ekok"
+    ],
+    "source": "data/subjects/MAT.json#2568,9603",
+    "ipucu": "Lamba yanma süresi EKOK, poşetleme EBOB."
+  },
+  {
+    "id": "mat_c9f4a8501f738e48",
+    "relation_type": "confused",
+    "domain": "MAT",
+    "term_a": "nokta grafiği",
+    "term_b": "kutu grafiği",
+    "pattern_a": "(?<!\\w)nokta grafiği(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)kutu grafiği(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Nokta grafiği her veri değerinin frekansını nokta sayısıyla gösterir. Kutu grafiği ise çeyrekler ve ortanca ile verinin yayılımını gösterir.",
+    "concept_ids": [
+      "mat_00a251bb8e516b46",
+      "mat_235f340ca7d1e165",
+      "mat_5d1c536f5f89d6ba",
+      "mat_6966f83bd0b4a059"
+    ],
+    "source": "data/subjects/MAT.json#3513,4894,6274,3514,4893,7654",
+    "ipucu": "Nokta grafiğinde 'kaç tane var?', kutu grafiğinde 'nasıl dağılmış?' sorusuna bakılır."
+  },
+  {
+    "id": "mat_4d2d875a34c8caf6",
+    "relation_type": "confused",
+    "domain": "MAT",
+    "term_a": "sabit terim",
+    "term_b": "polinomun x-a ile bölümünden kalan",
+    "pattern_a": "(?<!\\w)sabit terim(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)polinomun x\\-a ile bölümünden kalan(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Sabit terim P(0) değeridir. (x-a) ile bölmeden kalan ise P(a) değeridir. Sadece a=0 ise ikisi eşittir.",
+    "concept_ids": [
+      "mat_155029f70976171f",
+      "mat_3118b70adeb7268e",
+      "mat_3cdcd6ef69769773",
+      "mat_c0196e8ba82ccc85",
+      "mat_c2cfcbf6048e67e1",
+      "mat_dfac5a12a0348191",
+      "mat_e906c90fab3c1ebf",
+      "mat_polinom_ve_ozdeslik"
+    ],
+    "source": "data/subjects/MAT.json#2703,7652",
+    "ipucu": "Sabit terim için x'i tamamen sil (0 yap). Kalan için x'i bölenin köküyle değiştir."
+  },
+  {
+    "id": "mat_1a2ab62aa6360b1c",
+    "relation_type": "confused",
+    "domain": "MAT",
+    "term_a": "çarpma işlemine göre ters",
+    "term_b": "toplama işlemine göre ters",
+    "pattern_a": "(?<!\\w)çarpma işlemine göre ters(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)toplama işlemine göre ters(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Çarpma tersi 1/a (işaret değişmez), toplama tersi -a (işaret değişir).",
+    "concept_ids": [
+      "mat_3fa3c103cf1c156a",
+      "mat_91faae93d015aa28",
+      "mat_c375f11a5d194b28",
+      "mat_e6301311fa5d1ba6"
+    ],
+    "source": "data/subjects/MAT.json#2566,6750,2566,6750",
+    "ipucu": "a·(1/a)=1 ve a+(-a)=0 eşitliklerini hatırla."
+  },
+  {
+    "id": "mat_64c9c3b479209ad6",
+    "relation_type": "confused",
+    "domain": "MAT",
+    "term_a": "paralelkenar",
+    "term_b": "dikdörtgen",
+    "pattern_a": "(?<!\\w)paralelkenar(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)dikdörtgen(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Dikdörtgen, açıları 90° olan özel bir paralelkenardır; paralelkenarda açı şartı yoktur.",
+    "concept_ids": [
+      "mat_20206b307d7e5655",
+      "mat_29110cc99155ed1c",
+      "mat_30736beb31e125bd",
+      "mat_465a048b970947ae",
+      "mat_4b21d58be985a440",
+      "mat_4be88168bdbb1081",
+      "mat_56f0e5b2847c3a0b",
+      "mat_5c2e3eaca36b414d",
+      "mat_5c79d2bdb1742fff",
+      "mat_6616a855cc0f70ca",
+      "mat_6c90a4735e9a2586",
+      "mat_746d692e4000f976",
+      "mat_7938fb368c6b76b8",
+      "mat_98aa3ff763efaf7e",
+      "mat_baeb79f4a9f64e6f",
+      "mat_cf7976611861979b",
+      "mat_d61535260d23a598",
+      "mat_da76eb635df0a462",
+      "mat_df2252aa23885136",
+      "mat_df2c5a11171205a5",
+      "mat_ec336c0fcda9e384",
+      "mat_ecd6e1e61798f722",
+      "mat_f31d1570eae85f21"
+    ],
+    "source": "data/subjects/MAT.json#632,3511,3614,634,2044,2151",
+    "ipucu": "Her dikdörtgen paralelkenardır ama her paralelkenar dikdörtgen değildir."
+  },
+  {
+    "id": "mat_1b1176a514c215b9",
+    "relation_type": "confused",
+    "domain": "MAT",
+    "term_a": "paralelkenar",
+    "term_b": "eşkenar dörtgen",
+    "pattern_a": "(?<!\\w)paralelkenar(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)eşkenar dörtgen(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Eşkenar dörtgen kenarları eşit olan özel paralelkenardır; paralelkenarda kenar eşitliği şartı yoktur.",
+    "concept_ids": [
+      "mat_465a048b970947ae",
+      "mat_98aa3ff763efaf7e",
+      "mat_df2c5a11171205a5",
+      "mat_ec336c0fcda9e384",
+      "mat_ecd6e1e61798f722"
+    ],
+    "source": "data/subjects/MAT.json#632,3511,3614,631,3511,4993",
+    "ipucu": "Eşkenar dörtgende köşegenler dik kesişir, genel paralelkenarda kesmez."
+  },
+  {
+    "id": "mat_9ecf2aead9867d60",
+    "relation_type": "confused",
+    "domain": "MAT",
+    "term_a": "düzgün altıgen dik prizma",
+    "term_b": "dik üçgen dik prizma",
+    "pattern_a": "(?<!\\w)düzgün altıgen dik prizma(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)dik üçgen dik prizma(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Tabanları farklıdır: biri düzgün altıgen, diğeri dik üçgendir. Hacim formülü aynıdır.",
+    "concept_ids": [
+      "mat_6aafca43f3eb692c",
+      "mat_f19f63441d8253e1"
+    ],
+    "source": "data/subjects/MAT.json#638,6376,2155",
+    "ipucu": "Taban alanını doğru geometrik şekle göre hesapla."
+  },
+  {
+    "id": "mat_d86c1f2437334e89",
+    "relation_type": "confused",
+    "domain": "MAT",
+    "term_a": "Olasılık",
+    "term_b": "Sıklık",
+    "pattern_a": "(?<!\\w)olasılık(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)sıklık(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Olasılık teorik bir değerdir (istenen/tüm), sıklık ise deneyde bir olayın kaç kez tekrarlandığıdır.",
+    "concept_ids": [
+      "mat_00009f8116cfb1ba",
+      "mat_00a251bb8e516b46",
+      "mat_20a4664c17a3fea7",
+      "mat_32c06aedff55ee30",
+      "mat_3ec5e50577ba3349",
+      "mat_445005ffcfd513a6",
+      "mat_5b5cec02506f37be",
+      "mat_6ac1ebb260365aaf",
+      "mat_6cd153ed0667f8d6",
+      "mat_7e04e2adbb701a5d",
+      "mat_8d6a4d8a6d86c178",
+      "mat_98c24a9b9d47647e",
+      "mat_a4400010fff2b6ac",
+      "mat_b2fa61593c439086",
+      "mat_b511e21f316758a4",
+      "mat_cff39baaa06c6b97",
+      "mat_db1cfc7e47a38c45",
+      "mat_f7149af296017e68",
+      "mat_fe788890536e707c",
+      "mat_permutasyon_kombinasyon_olasilik"
+    ],
+    "source": "data/subjects/MAT.json#3515,3516,4895,4895,8235,8236",
+    "ipucu": "Olasılık kesir, sıklık tam sayıdır."
+  },
+  {
+    "id": "mat_50b6afca8597e0e8",
+    "relation_type": "confused",
+    "domain": "MAT",
+    "term_a": "Birim Fonksiyon",
+    "term_b": "Sabit Fonksiyon",
+    "pattern_a": "(?<!\\w)birim fonksiyon(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)sabit fonksiyon(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Birim fonksiyon f(x)=x (eğim 1, artan), sabit fonksiyon f(x)=k (eğim 0, yatay). Grafikleri ve değişim davranışları tamamen farklıdır.",
+    "concept_ids": [
+      "mat_5926686eb8768ec2",
+      "mat_605a92835c112688",
+      "mat_fonksiyonlar"
+    ],
+    "source": "data/subjects/MAT.json#5490,7747,10477,5490,10862",
+    "ipucu": "Birimde x artınca y de artar; sabitte x değişse de y hep aynı kalır."
+  },
+  {
+    "id": "mat_e02f37b7c42d7076",
+    "relation_type": "confused",
+    "domain": "MAT",
+    "term_a": "fonksiyonun sıfırı",
+    "term_b": "Karesel Fonksiyon Tepe Noktası",
+    "pattern_a": "(?<!\\w)fonksiyonun sıfırı(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)karesel fonksiyon tepe noktası(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Sıfır, grafiğin x eksenini kestiği nokta (y=0). Tepe noktası, fonksiyonun maksimum veya minimum olduğu yerdir (x=h, y=k).",
+    "concept_ids": [
+      "mat_1c25600acde5abf6",
+      "mat_e388236b72393832"
+    ],
+    "source": "data/subjects/MAT.json#5372,9493,10477,8133,8234,10863",
+    "ipucu": "Sıfır x eksenindedir; tepe noktası grafiğin en uç (zirve/dip) noktasıdır."
+  },
+  {
+    "id": "mat_a286d77987ee4548",
+    "relation_type": "confused",
+    "domain": "MAT",
+    "term_a": "ortanca",
+    "term_b": "açıklık",
+    "pattern_a": "(?<!\\w)ortanca(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)açıklık(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Ortanca, sıralı verinin ortasındaki değerdir (merkezi eğilim). Açıklık, en büyük ile en küçük değer arasındaki farktır (yaygınlık).",
+    "concept_ids": [
+      "mat_11eba0aa78c8b1c4",
+      "mat_4e01133aefa10faa",
+      "mat_5b02dac492d05830",
+      "mat_5d1c536f5f89d6ba",
+      "mat_cb4316ddee18a61a",
+      "mat_d7282e4331caa264"
+    ],
+    "source": "data/subjects/MAT.json#3514,4894,9013,10383",
+    "ipucu": "Ortanca 'orta'ya, açıklık 'uçlar'ın farkına bakar."
+  }
+]

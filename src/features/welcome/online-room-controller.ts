@@ -1,3 +1,7 @@
+import { onStateChange, state } from '../../app/state.ts';
+import { getActiveSession, isGuest } from './study-session.ts';
+import { renderOrganizationCardSection } from './organization-card-view.ts';
+import { getOrganizationCardState } from './organization-controller.ts';
 import type { OpenRoom } from '../../data/classroom.ts';
 import { isAuthenticated, showAuthModal } from './auth-modal.ts';
 import {
@@ -36,10 +40,20 @@ function render(): void {
   renderOnlineRoomModal(modalState);
 }
 
+function renderOrganization(): void {
+  if (typeof document === 'undefined') return;
+  const section = document.getElementById('onlineOrgSection');
+  if (section) section.innerHTML = renderOrganizationCardSection(state.organization, getOrganizationCardState(), !isGuest() && Boolean(getActiveSession()));
+}
+
 export function initOnlineRoomController(actions: OnlineRoomActions): void {
   controllerActions = actions;
   const modal = ensureOnlineRoomModal();
   if (!modal) return;
+  onStateChange('organization:changed', () => { if (!modal.hidden) renderOrganization(); });
+  onStateChange('welcome:home', closeOnlineRoomModal);
+  onStateChange('study:changed', closeOnlineRoomModal);
+  document.addEventListener?.('profile-screen:opening', closeOnlineRoomModal);
   const input = document.getElementById('onlineRoomNameInput');
   input?.addEventListener('input', () => {
     if (modalState.actionError) {
@@ -90,8 +104,11 @@ export function openOnlineRoomModal(trigger?: HTMLElement | null): void {
   lastTrigger = trigger ?? (typeof document !== 'undefined' ? document.activeElement as HTMLElement | null : null);
   modalState.actionError = '';
   modalState.pendingAction = null;
+  document.body.classList.add('online-screen-active');
   setOnlineRoomModalOpen(true);
+  renderOrganization();
   render();
+  window.scrollTo({ top: 0, behavior: 'auto' });
   void refreshOpenRooms();
 }
 
@@ -100,6 +117,7 @@ export function closeOnlineRoomModal(): void {
   modalState.pendingAction = null;
   modalState.actionError = '';
   setOnlineRoomModalOpen(false);
+  if (typeof document !== 'undefined') document.body.classList.remove('online-screen-active');
   lastTrigger?.focus?.();
   lastTrigger = null;
 }
@@ -111,8 +129,8 @@ async function runRoomSubmit(mode: 'create' | 'join', task: () => Promise<void>)
   render();
   try {
     await task();
-    setOnlineRoomModalOpen(false);
     lastTrigger = null;
+    closeOnlineRoomModal();
   } catch (error) {
     modalState.actionError = error instanceof Error ? error.message : 'İşlem tamamlanamadı.';
     void refreshOpenRooms();

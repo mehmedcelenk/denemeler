@@ -4,6 +4,30 @@ import { StorageKeys } from '../../shared/storage-keys.ts';
 export type DockPosition = 'bottom' | 'left' | 'top' | 'right';
 export const DOCK_POSITIONS: readonly DockPosition[] = ['bottom', 'left', 'top', 'right'];
 let currentDockPosition: DockPosition = 'bottom';
+let dockCollapsed = false;
+
+export function isDockCollapsed(): boolean { return dockCollapsed; }
+export function setDockCollapsed(collapsed: boolean): boolean {
+  dockCollapsed = collapsed;
+  if (typeof document !== 'undefined') {
+    document.body.dataset.dockCollapsed = String(collapsed);
+    document.documentElement.dataset.dockCollapsed = String(collapsed);
+    const button = document.getElementById('btnDockCollapse');
+    if (button) {
+      const label = collapsed ? 'Menüyü Göster' : 'Menüyü Gizle';
+      button.setAttribute('aria-expanded', String(!collapsed));
+      button.title = label;
+      button.setAttribute('aria-label', label);
+    }
+    if (collapsed) {
+      if (document.getElementById('consoleMenuPopup')?.classList.contains('open')) document.getElementById('btnMasterConsole')?.click();
+      if (document.getElementById('unifiedDropdownMenu')?.classList.contains('is-open')) document.getElementById('btnUnifiedTrigger')?.click();
+    }
+    document.dispatchEvent(new Event('booklet:layoutchange'));
+  }
+  return collapsed;
+}
+export function toggleDockCollapsed(): boolean { return setDockCollapsed(!dockCollapsed); }
 
 export function normalizeDockPosition(value: string | null | undefined): DockPosition {
   return DOCK_POSITIONS.find(position => position === value) ?? 'bottom';
@@ -41,6 +65,7 @@ export function setDockPosition(position: DockPosition | string, persist = true)
   return next;
 }
 export function initDockPosition(): DockPosition {
+  setDockCollapsed(false);
   let saved: string | null = null;
   try { saved = readString(StorageKeys.DOCK_POSITION); } catch { /* Use the default. */ }
   return setDockPosition(normalizeDockPosition(saved), false);

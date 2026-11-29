@@ -1,0 +1,5419 @@
+[
+  {
+    "id": "aoo_fen_fb4a70d07731ced4",
+    "base_id": "aoo_fen_fb4a70d07731ced4",
+    "term": "Güneş",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çevresinde gezegenlerin döndüğü, sıcak gazlardan oluşan ve Dünya'ya ışık ile ısı veren yıldızdır.\n💡 İpucu: Güneş bizim galaksimizin ortasındaki yıldızlardan biridir ama evrendeki en büyük yıldız değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bGüneş\\b",
+    "aliases": [
+      "güneş"
+    ]
+  },
+  {
+    "id": "aoo_fen_7fd7da8edee2082d",
+    "base_id": "aoo_fen_7fd7da8edee2082d",
+    "term": "Yıldız",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kendi ışığını veren, çok sıcak ve dev gaz küreleridir.\n💡 İpucu: Güneş de Dünya'ya en yakın yıldızdır.",
+    "baglam_farki": null,
+    "pattern": "\\bYıldız\\b",
+    "aliases": [
+      "yıldız"
+    ]
+  },
+  {
+    "id": "aoo_fen_fb430dbfd54283c8",
+    "base_id": "aoo_fen_fb430dbfd54283c8",
+    "term": "Dünya",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üzerinde yaşadığımız, Güneş çevresinde dönen gezegendir.\n💡 İpucu: Dünya'nın şekli geoide (küreye yakın) benzer.",
+    "baglam_farki": null,
+    "pattern": "\\bDünya\\b",
+    "aliases": [
+      "dünya"
+    ]
+  },
+  {
+    "id": "aoo_fen_1ae3da75699882e8",
+    "base_id": "aoo_fen_1ae3da75699882e8",
+    "term": "Sürtünme Kuvveti",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birbirine temas eden yüzeyler arasında, hareketin ters yönünde oluşan kuvvettir.\n💡 İpucu: Sürtünme kuvveti daima harekete karşı yöndedir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]ürtünme\\s+[Kk]uvveti\\b",
+    "aliases": [
+      "sürtünme kuvveti",
+      "sürtünme"
+    ]
+  },
+  {
+    "id": "aoo_fen_9555505f5118200b",
+    "base_id": "aoo_fen_9555505f5118200b",
+    "term": "Tam Gölge",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Işık kaynağının hiç ulaşamadığı, tamamen karanlık olan bölgedir.\n💡 İpucu: Tam gölge, ışık kaynağı engel yaklaştıkça büyür.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]am\\s+[Gg]ölge\\b",
+    "aliases": [
+      "tam gölge"
+    ]
+  },
+  {
+    "id": "aoo_fen_76102e7118bc7de9",
+    "base_id": "aoo_fen_76102e7118bc7de9",
+    "term": "Işık Kaynağı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kendi ışığını üreten cisimlere denir.\n💡 İpucu: Güneş, mum ve ampul birer ışık kaynağıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Iı]şık\\s+[Kk]aynağı\\b",
+    "aliases": [
+      "ışık kaynağı"
+    ]
+  },
+  {
+    "id": "aoo_fen_44ccc7309ee7c53c",
+    "base_id": "aoo_fen_44ccc7309ee7c53c",
+    "term": "Ekran",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üzerine görüntü veya gölge düşürülen düz yüzeydir.\n💡 İpucu: Gölge deneylerinde gölge ekran üzerinde oluşur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]kran\\b",
+    "aliases": [
+      "ekran"
+    ]
+  },
+  {
+    "id": "aoo_fen_33aa3fd762ffaf74",
+    "base_id": "aoo_fen_33aa3fd762ffaf74",
+    "term": "Düz Ayna",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yüzeyi düz olan aynadır.\n💡 İpucu: Düz aynada görüntünün boyu cismin boyuna eşittir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Dd]üz\\s+[Aa]yna\\b",
+    "aliases": [
+      "düz ayna",
+      "düzlem ayna"
+    ]
+  },
+  {
+    "id": "aoo_fen_317b32c143692b99",
+    "base_id": "aoo_fen_317b32c143692b99",
+    "term": "Normal",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ayna yüzeyine dik olan ve ışının temas noktasından geçen hayali çizgidir.\n💡 İpucu: Gelme açısı ve yansıma açısı normal ile ölçülür.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]ormal\\b",
+    "aliases": [
+      "normal"
+    ]
+  },
+  {
+    "id": "aoo_fen_48aa8c5d5edb65c7",
+    "base_id": "aoo_fen_48aa8c5d5edb65c7",
+    "term": "Gelme Açısı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yansıyan yüzeye gelen ışın ile normal arasındaki açıdır.\n💡 İpucu: Gelme açısı her zaman yansıma açısına eşittir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Gg]elme\\s+[Aa]çısı\\b",
+    "aliases": [
+      "gelme açısı",
+      "geliş açısı"
+    ]
+  },
+  {
+    "id": "aoo_fen_a9fb40cf1c351fc4",
+    "base_id": "aoo_fen_a9fb40cf1c351fc4",
+    "term": "Pil",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Devreye elektrik enerjisi veren ve kimyasal enerjiyi elektrik enerjisine dönüştüren devre elemanıdır.\n💡 İpucu: Devredeki ampulün yanması için pille beslenmesi gerekir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Pp]il\\b",
+    "aliases": [
+      "pil"
+    ]
+  },
+  {
+    "id": "aoo_fen_14ca5259c68030d1",
+    "base_id": "aoo_fen_14ca5259c68030d1",
+    "term": "Buharlaşma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sıvı hâldeki maddenin ısı alarak gaz hâle geçmesidir.\n💡 İpucu: Isıtılan suyun kaynaması buharlaşmanın hızlı şeklidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]uharlaşma\\b",
+    "aliases": [
+      "buharlaşma"
+    ]
+  },
+  {
+    "id": "aoo_fen_7c46d1d2621d9cf6",
+    "base_id": "aoo_fen_7c46d1d2621d9cf6",
+    "term": "Donma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sıvı hâldeki maddenin ısı vererek katı hâle geçmesidir.\n💡 İpucu: Buzdolabındaki suyun buza dönüşmesi donmadır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Dd]onma\\b",
+    "aliases": [
+      "donma"
+    ]
+  },
+  {
+    "id": "aoo_fen_f10cf62e367c77e7",
+    "base_id": "aoo_fen_f10cf62e367c77e7",
+    "term": "Erime",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Katı hâldeki maddenin ısı alarak sıvı hâle geçmesidir.\n💡 İpucu: Isınan buzun suya dönüşmesi erimedir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]rime\\b",
+    "aliases": [
+      "erime"
+    ]
+  },
+  {
+    "id": "aoo_fen_7be91fcba1986a7c",
+    "base_id": "aoo_fen_7be91fcba1986a7c",
+    "term": "Karıştırma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki veya daha fazla maddenin belirli sıcaklıklarda bir araya getirilmesidir.\n💡 İpucu: Karışan eşit kütleli suların son sıcaklığı, ilk sıcaklıkların ortalaması olur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]arıştırıl\\w*\\b",
+    "aliases": [
+      "karıştırma",
+      "karıştırılıyor"
+    ]
+  },
+  {
+    "id": "aoo_fen_1e5ab68ba79dd194",
+    "base_id": "aoo_fen_1e5ab68ba79dd194",
+    "term": "Nesli Tükenen Canlılar",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünya üzerinde artık hiçbir bireyi yaşamayan, tamamen yok olmuş canlı türleridir.\n💡 İpucu: Mamut, dinozor ve moa nesli tükenmiş canlılara örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]esli\\s+[Tt]üken\\w*\\s+[Cc]anlı\\w*\\b",
+    "aliases": [
+      "nesli tükenen canlılar",
+      "nesli tükenmiş canlılar"
+    ]
+  },
+  {
+    "id": "aoo_fen_311772c8925ddce0",
+    "base_id": "aoo_fen_311772c8925ddce0",
+    "term": "Takımyıldız",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünya'dan bakıldığında bir arada görünen yıldız kümelerine verilen isimdir.\n💡 İpucu: Küçükayı ve Büyükayı en bilinen takımyıldızlardandır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]akımyıldız\\b",
+    "aliases": [
+      "takımyıldız",
+      "constellation"
+    ]
+  },
+  {
+    "id": "aoo_fen_bd8ec9a29cdb2f20",
+    "base_id": "aoo_fen_bd8ec9a29cdb2f20",
+    "term": "Bulutsu",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Uzaydaki gaz ve toz bulutlarıdır.\n💡 İpucu: Bulutsular yıldızların doğduğu yerlerdir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]ulutsu\\b",
+    "aliases": [
+      "bulutsu",
+      "nebula"
+    ]
+  },
+  {
+    "id": "aoo_fen_ee242bcb72d82160",
+    "base_id": "aoo_fen_ee242bcb72d82160",
+    "term": "Küçükayı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kuzey gökyüzünde görülen ve şekli küçük bir ayıya benzeyen takımyıldızdır.\n💡 İpucu: Küçükayı'daki Kutup Yıldızı, kuzeyi gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bKüçükayı\\b",
+    "aliases": [
+      "Küçükayı takımyıldızı"
+    ]
+  },
+  {
+    "id": "aoo_fen_490959d74078ecf3",
+    "base_id": "aoo_fen_490959d74078ecf3",
+    "term": "Büyükayı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kuzey gökyüzünde görülen ve şekli büyük bir ayıya benzeyen takımyıldızdır.\n💡 İpucu: Büyükayı'nın yıldızları bir kepçeye benzer.",
+    "baglam_farki": null,
+    "pattern": "\\bBüyükayı\\b",
+    "aliases": [
+      "Büyükayı takımyıldızı"
+    ]
+  },
+  {
+    "id": "aoo_fen_09b6d2197b2ee848",
+    "base_id": "aoo_fen_09b6d2197b2ee848",
+    "term": "Andromeda",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Samanyolu'na en yakın büyük galaksidir.\n💡 İpucu: Andromeda çıplak gözle görülebilen en uzak gök cismidir.",
+    "baglam_farki": null,
+    "pattern": "\\bAndromeda\\b",
+    "aliases": [
+      "Andromeda galaksisi"
+    ]
+  },
+  {
+    "id": "aoo_fen_a12bf7c1eb44b747",
+    "base_id": "aoo_fen_a12bf7c1eb44b747",
+    "term": "Tarantula",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Büyük bir örümcek türü olan tarantula, omurgasız hayvanlar sınıfındandır.\n💡 İpucu: Tarantula, zehirli bir örümcek olmasına rağmen insanlar için ölümcül değildir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]arantula\\b",
+    "aliases": [
+      "Tarantula bulutsusu"
+    ]
+  },
+  {
+    "id": "aoo_fen_f011c50f134d264c",
+    "base_id": "aoo_fen_f011c50f134d264c",
+    "term": "Serbest Bırakma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cisme etki eden dış kuvvetler kaldırılıp cismin yalnızca kendi hareketine bırakılmasıdır. Sürtünmesiz ortamda serbest bırakılan cisim, enerji kaybı olmadan hareket eder.\n💡 İpucu: Sürtünme yoksa cismin başlangıçtaki toplam enerjisi sabit kalır; yükseklik azaldıkça hız artar.",
+    "baglam_farki": null,
+    "pattern": "\\bserbest bırakıl\\w*",
+    "aliases": [
+      "serbest bırakıldığında"
+    ]
+  },
+  {
+    "id": "aoo_fen_0dcd465de6aa0ecb",
+    "base_id": "aoo_fen_0dcd465de6aa0ecb",
+    "term": "Sürtünmesiz Ortam",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cisimlerin temas yüzeyleri arasında sürtünme kuvvetinin olmadığı varsayılan ortamdır. Bu ortamda mekanik enerji korunur, enerji ısıya dönüşmez.\n💡 İpucu: Soruda 'sürtünmesiz' ifadesi geçiyorsa enerji korunumu kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bsürtünmesiz\\b",
+    "aliases": [
+      "sürtünme yok"
+    ]
+  },
+  {
+    "id": "aoo_fen_c99be186a4910c37",
+    "base_id": "aoo_fen_c99be186a4910c37",
+    "term": "Dinamometre",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kuvveti ve ağırlığı ölçmeye yarayan, içinde yay bulunan ölçüm aracıdır. Uzayan yayın gösterdiği değere göre kuvvetin büyüklüğü okunur.\n💡 İpucu: Dinamometre ağırlığı (kuvveti) ölçer, kütle terazi ile ölçülür.",
+    "baglam_farki": null,
+    "pattern": "\\bdinamometre\\b",
+    "aliases": [
+      "kuvvet ölçer"
+    ]
+  },
+  {
+    "id": "aoo_fen_e40cf6baca8979da",
+    "base_id": "aoo_fen_e40cf6baca8979da",
+    "term": "Tuz Ruhu",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Halk arasında hidrojen klorürün (HCl) sulu çözeltisine verilen addır. Temizlik malzemesi olarak kullanılır.\n💡 İpucu: Tuz ruhu, sofra tuzu (sodyum klorür) ile karıştırılmamalıdır; farklı bileşiklerdir.",
+    "baglam_farki": null,
+    "pattern": "\\btuz ruhu\\b",
+    "aliases": [
+      "tuzruhu"
+    ]
+  },
+  {
+    "id": "aoo_fen_3c066a9b5c257ef9",
+    "base_id": "aoo_fen_3c066a9b5c257ef9",
+    "term": "Çözücü",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çözelti içinde başka bir maddeyi çözerek onu içinde dağıtan maddedir; genellikle çözeltide fazla olan bileşendir.\n💡 İpucu: Şekerli suda şeker çözünen, su ise çözücüdür.",
+    "baglam_farki": null,
+    "pattern": "\\bçözücü\\b",
+    "aliases": [
+      "çözücü madde"
+    ]
+  },
+  {
+    "id": "aoo_fen_7b2c6aeb57e94779",
+    "base_id": "aoo_fen_7b2c6aeb57e94779",
+    "term": "Hücre Duvarı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bitki hücrelerinin dışında bulunan, selülozdan yapılmış sert ve koruyucu yapıdır. Hücreye dayanıklılık verir.\n💡 İpucu: Hücre duvarı yalnızca bitki hücrelerinde bulunur; hayvan hücresinde yoktur.",
+    "baglam_farki": null,
+    "pattern": "\\bhücre duvarı\\b",
+    "aliases": [
+      "hücre duvarları"
+    ]
+  },
+  {
+    "id": "aoo_fen_f1521494fe54499a",
+    "base_id": "aoo_fen_f1521494fe54499a",
+    "term": "Epitel Hücresi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Vücut yüzeylerini ve organların iç yüzlerini örten dokuya (epitel doku) ait hücredir. Hayvan hücresi özelliği taşır.\n💡 İpucu: Ağız içi epitel hücresi hayvan hücresi olduğu için hücre duvarı ve kloroplast içermez.",
+    "baglam_farki": null,
+    "pattern": "\\bepitel hücre\\w*\\b",
+    "aliases": [
+      "epitel doku hücresi",
+      "ağız içi epitel hücresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_e61bf7103812eb18",
+    "base_id": "aoo_fen_e61bf7103812eb18",
+    "term": "Soğan Zarı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mikroskopta hücre gözlemi yapmak için sık kullanılan, bitki hücresi özelliği taşıyan ince doku örneğidir.\n💡 İpucu: Soğan zarı bitki hücresi olduğu için hücre duvarı vardır ama kloroplastı yoktur.",
+    "baglam_farki": null,
+    "pattern": "\\bsoğan zarı\\b",
+    "aliases": [
+      "soğan zarı hücresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_c11e175d9c63c93f",
+    "base_id": "aoo_fen_c11e175d9c63c93f",
+    "term": "Mitotik Bölünme",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir hücrenin bölünüp kendisiyle aynı genetik yapıda iki yavru hücre oluşturmasıdır. Vücut hücrelerinde görülür ve kromozom sayısı korunur.\n💡 İpucu: Yavru hücreler ana hücreyle aynı kromozom sayısına (2n) sahipse bu mitozdur.",
+    "baglam_farki": null,
+    "pattern": "\\bhücre bölünmesi\\b",
+    "aliases": [
+      "mitoz bölünme",
+      "hücre bölünmeleri"
+    ]
+  },
+  {
+    "id": "aoo_fen_94acf4c43f5ba2c5",
+    "base_id": "aoo_fen_94acf4c43f5ba2c5",
+    "term": "Rejenerasyon",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Canlının vücudundan kopan bir parçanın tamamlanarak yeni bir canlı oluşturmasıdır. Denizyıldızı ve hidra bu yolla ürer.\n💡 İpucu: Rejenerasyonla üreyen canlılar kopan parçadan yeni birey oluşturabilir; denizyıldızı buna örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\brejenerasyon\\w*\\b",
+    "aliases": [
+      "yenilenme"
+    ]
+  },
+  {
+    "id": "aoo_fen_43857e099aeabda9",
+    "base_id": "aoo_fen_43857e099aeabda9",
+    "term": "Denizyıldızı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Derisi dikenliler grubundan, kolları olan ve rejenerasyonla üreyebilen deniz canlısıdır.\n💡 İpucu: Denizyıldızının kopan kolu yenilenerek yeni bir denizyıldızı oluşturabilir.",
+    "baglam_farki": null,
+    "pattern": "\\bdenizyıldızı\\b",
+    "aliases": [
+      "deniz yıldızı"
+    ]
+  },
+  {
+    "id": "aoo_fen_2b996beb303f21e5",
+    "base_id": "aoo_fen_2b996beb303f21e5",
+    "term": "Merkür",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneşe en yakın ve Güneş sistemindeki en küçük gezegendir. Uydusu yoktur.\n💡 İpucu: En küçük gezegen ve uydusuz olma özellikleri Merkür'ü işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\bMerkür\\b",
+    "aliases": [
+      "mercury"
+    ]
+  },
+  {
+    "id": "aoo_fen_d158be41db87d705",
+    "base_id": "aoo_fen_d158be41db87d705",
+    "term": "Mars",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş sistemimizde Dünya'dan sonra gelen, kızılımsı görünüşlü gezegendir. İki uydusu vardır.\n💡 İpucu: Kızıl gezegen olarak bilinen Mars'ın uyduları Phobos ve Deimos'tur.",
+    "baglam_farki": null,
+    "pattern": "\\bMars\\b",
+    "aliases": [
+      "kızıl gezegen"
+    ]
+  },
+  {
+    "id": "aoo_fen_48aecd4e1984d33a",
+    "base_id": "aoo_fen_48aecd4e1984d33a",
+    "term": "Jüpiter",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş sistemindeki en büyük gezegendir ve çok sayıda uydusu vardır.\n💡 İpucu: En büyük gezegen sorulduğunda akla Jüpiter gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\bJüpiter\\b",
+    "aliases": [
+      "jupiter"
+    ]
+  },
+  {
+    "id": "aoo_fen_301119cb807e4984",
+    "base_id": "aoo_fen_301119cb807e4984",
+    "term": "Neptün",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş sistemimizde Güneş'ten en uzakta yer alan gezegendir. Mavi renklidir ve uyduları vardır.\n💡 İpucu: Neptün, Güneş'e en uzak gezegen olarak bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bNeptün\\b",
+    "aliases": [
+      "neptune"
+    ]
+  },
+  {
+    "id": "aoo_fen_1de6f1933fb9d52b",
+    "base_id": "aoo_fen_1de6f1933fb9d52b",
+    "term": "Ay Tutulması",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünya, Güneş ile Ay'ın arasına girdiğinde Dünya'nın gölgesi Ay'ın üzerine düşer ve Ay görünmez olur. Yalnızca dolunay evresinde gerçekleşir.\n💡 İpucu: Ay tutulmasında Güneş–Dünya–Ay sıralaması oluşur; Ay, Dünya'nın gölgesinde kalır.",
+    "baglam_farki": null,
+    "pattern": "\\btutulma\\w*\\b",
+    "aliases": [
+      "tutulma olayı",
+      "Ay tutulması"
+    ]
+  },
+  {
+    "id": "aoo_fen_732b05de1af447d6",
+    "base_id": "aoo_fen_732b05de1af447d6",
+    "term": "Dolunay",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ay'ın, Dünya'dan bakıldığında tamamı aydınlık göründüğü evresidir. Ay tutulması yalnızca bu evrede oluşur.\n💡 İpucu: Dolunay evresinde Güneş, Dünya ve Ay aynı doğrultudadır.",
+    "baglam_farki": null,
+    "pattern": "\\bdolunay\\b",
+    "aliases": [
+      "dolunay evresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_bebfb6f5e1edc434",
+    "base_id": "aoo_fen_bebfb6f5e1edc434",
+    "term": "Dengelenmiş Kuvvetler",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cisme etki eden kuvvetlerin bileşkesi sıfır olduğunda cisim dengede kalır; bu durumda kuvvetler birbirini dengeler. Cisim durgunsa durgun, hareket ediyorsa sabit hızla hareket etmeye devam eder.\n💡 İpucu: Karşı yönlerdeki kuvvetler eşitse cisim dengededir; dördüncü kuvvet, diğer üçünün bileşkesine eşit ve zıt yönde olmalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Dd]engelenmi[sş] kuvvetler\\b|\\b[Dd]engelenmi[sş] kuvvetlerin\\b",
+    "aliases": [
+      "dengelenmiş kuvvet",
+      "denge kuvvetleri"
+    ]
+  },
+  {
+    "id": "aoo_fen_9fff4667f037deb9",
+    "base_id": "aoo_fen_9fff4667f037deb9",
+    "term": "Sesin Yayılması",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ses, titreşen bir kaynaktan çıkarak katı, sıvı ve gaz ortamlarda titreşimlerle yayılır. Boşlukta yayılacak madde bulunmadığı için ses boşlukta yayılmaz.\n💡 İpucu: 'Ses boşlukta yayılır' ifadesi her zaman yanlıştır; ses için ortam (madde) şarttır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]esin yay\\w*\\b|\\b[Ss]es bo[sş]lukta\\b",
+    "aliases": [
+      "sesin yayılması",
+      "ses boşlukta yayılır"
+    ]
+  },
+  {
+    "id": "aoo_fen_30e769ef7c51be1f",
+    "base_id": "aoo_fen_30e769ef7c51be1f",
+    "term": "Burun",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Solunum sisteminin giriş organıdır; alınan havayı nemlendirir, ısıtır ve içindeki kıllarla toz parçacıklarını tutar.\n💡 İpucu: 'Nemlendirme, ısıtma ve kıl ile toz tutma' özellikleri görülünce akla burun gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]urun\\b",
+    "aliases": [
+      "nazal boşluk"
+    ]
+  },
+  {
+    "id": "aoo_fen_36e321114e514027",
+    "base_id": "aoo_fen_36e321114e514027",
+    "term": "Pankreas",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sindirime yardımcı bir organdır; ürettiği enzimlerle protein, karbonhidrat ve yağların ince bağırsakta kimyasal sindirimini gerçekleştirir.\n💡 İpucu: Üç besin grubunun da sindirimini sağlayan enzimleri üreten tek organ pankreastır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Pp]ankreas\\b",
+    "aliases": [
+      "pankreatik"
+    ]
+  },
+  {
+    "id": "aoo_fen_cbca21f0d9356cc6",
+    "base_id": "aoo_fen_cbca21f0d9356cc6",
+    "term": "Hormonlar",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hormonlar, bezlerden kana salgılanan ve vücuttaki düzenleyici kimyasal maddelerdir. Büyüme hormonu hipofizden, adrenalin böbrek üstü bezinden, insülin ve glukagon pankreastan salgılanır.\n💡 İpucu: Kan şekeri düşerse glukagon, yükselirse insülin salgılanır; öfke ve korkuda adrenalin artar.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]ormon\\w*\\b",
+    "aliases": [
+      "hormon",
+      "hormonlarla"
+    ]
+  },
+  {
+    "id": "aoo_fen_2b22197051419a2d",
+    "base_id": "aoo_fen_2b22197051419a2d",
+    "term": "Adrenalin",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Böbrek üstü bezinden salgılanan bir hormondur; korku, öfke ve panik anlarında kandaki miktarı artar. Vücudu tehlikeye hazırlar, kalp atışını hızlandırır.\n💡 İpucu: 'Korku, öfke, heyecan' kelimeleri geçtiğinde akla adrenalin gelir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]drenalin\\b",
+    "aliases": [
+      "adrenalin hormonu"
+    ]
+  },
+  {
+    "id": "aoo_fen_2f18dc3a6aafac18",
+    "base_id": "aoo_fen_2f18dc3a6aafac18",
+    "term": "Glukagon",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Pankreastan salgılanan bir hormondur; kan şekeri düştüğünde salgılanarak kandaki şeker miktarını yükseltir.\n💡 İpucu: Glukagon 'glikojeni parçalar', yani kan şekerini artırır; insülinin tersini yapar.",
+    "baglam_farki": null,
+    "pattern": "\\b[Gg]lukagon\\b",
+    "aliases": [
+      "glukagon hormonu"
+    ]
+  },
+  {
+    "id": "aoo_fen_e99f27c56a463b9d",
+    "base_id": "aoo_fen_e99f27c56a463b9d",
+    "term": "Tiroksin",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tiroid bezinden salgılanan bir hormondur; vücuttaki metabolizma hızını düzenler. Kan şekeri üzerinde etkili değildir.\n💡 İpucu: Tiroksin metabolizmayı hızlandırır ama kan şekerini düzenleyen hormonlar insülin ve glukagondur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]iroksin\\b",
+    "aliases": [
+      "tiroksin hormonu"
+    ]
+  },
+  {
+    "id": "aoo_fen_7912af8f9620844c",
+    "base_id": "aoo_fen_7912af8f9620844c",
+    "term": "Büyüme Hormonu",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Beynin altındaki hipofiz bezinden salgılanan ve vücudun uzamasını, büyümesini sağlayan hormondur.\n💡 İpucu: Büyüme hormonu hipofizden salgılanır; böbrek üstü bezi salgısı değildir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]üyüme hormonu\\b",
+    "aliases": [
+      "büyüme hormonu"
+    ]
+  },
+  {
+    "id": "aoo_fen_5f92c30987b662ac",
+    "base_id": "aoo_fen_5f92c30987b662ac",
+    "term": "Meteoroloji",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hava olaylarının oluşumunu, gelişimini ve değişimini nedenleriyle inceleyen bilim dalıdır. Hava olaylarının canlılar ve dünya üzerindeki sonuçlarını da araştırır.\n💡 İpucu: 'Hava olayları' geçince meteoroloji; 'iklim ve iklim tipleri' geçince klimatoloji akla gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]eteoroloji\\b",
+    "aliases": [
+      "meteoroloji bilim dalı"
+    ]
+  },
+  {
+    "id": "aoo_fen_18426795fb88934f",
+    "base_id": "aoo_fen_18426795fb88934f",
+    "term": "Klimatoloji",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İklimleri, iklim tiplerini ve bunların dünya üzerindeki dağılımını inceleyen bilim dalıdır. Anlık hava olaylarıyla değil, uzun süreli iklim özellikleriyle ilgilenir.\n💡 İpucu: Klimatoloji iklimi, meteoroloji ise hava olaylarını inceler; klimatolog ise bu bilimi yapan kişidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]limatoloji\\b",
+    "aliases": [
+      "iklim bilimi"
+    ]
+  },
+  {
+    "id": "aoo_fen_10c0fd9a39a54497",
+    "base_id": "aoo_fen_10c0fd9a39a54497",
+    "term": "Meteorolog",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Meteoroloji bilimiyle uğraşan, hava olaylarını inceleyip hava durumu tahmini yapan kişidir.\n💡 İpucu: Bilim dalı 'meteoroloji', bu bilimi yapan kişi 'meteorolog'dur; soruda kişi soruluyorsa meteorolog denir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]eteorolog\\b",
+    "aliases": [
+      "hava olayları bilim insanı"
+    ]
+  },
+  {
+    "id": "aoo_fen_256da2780653a156",
+    "base_id": "aoo_fen_256da2780653a156",
+    "term": "Klimatolog",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Klimatoloji bilimiyle uğraşan, iklimleri ve iklim tiplerini inceleyen kişidir.\n💡 İpucu: Klimatolog kişi, klimatoloji ise bilim dalıdır; soruda 'bilim dalı' isteniyorsa klimatoloji cevaptır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]limatolog\\b",
+    "aliases": [
+      "iklim bilimci"
+    ]
+  },
+  {
+    "id": "aoo_fen_232e84be0f2ba66e",
+    "base_id": "aoo_fen_232e84be0f2ba66e",
+    "term": "Eğik Düzlem",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yükü bir yüksekliğe çıkarmak için kullanılan basit makinedir. Eğik düzlem uzadıkça uygulanan kuvvet azalır, kısaldıkça kuvvet artar.\n💡 İpucu: Aynı yüksekliğe çıkarken eğik düzlem ne kadar uzunsa o kadar az kuvvet gerekir; en uzun eğik düzlem en az kuvvetle yükü çıkarır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee][ğg]ik d\\w*\\b",
+    "aliases": [
+      "eğik düzlem",
+      "incline"
+    ]
+  },
+  {
+    "id": "aoo_fen_1c0da8c39ca22a4a",
+    "base_id": "aoo_fen_1c0da8c39ca22a4a",
+    "term": "itme kuvveti",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki cismin birbirini uzaklaştıracak yönde uyguladığı kuvvettir.\n💡 İpucu: Aynı işaretli elektrik yükleri birbirini iter.",
+    "baglam_farki": null,
+    "pattern": "\\bitme kuvveti\\b",
+    "aliases": [
+      "itme"
+    ]
+  },
+  {
+    "id": "aoo_fen_2b687f9b0a248bed",
+    "base_id": "aoo_fen_2b687f9b0a248bed",
+    "term": "grup",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Periyodik sistemde dikey sütunlarda yer alan, benzer özellik gösteren elementler topluluğudur.\n💡 İpucu: Aynı gruptakilerin değerlik elektron sayısı aynıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bgrup(ta|lar)?\\b",
+    "aliases": [
+      "periyodik grup"
+    ]
+  },
+  {
+    "id": "aoo_fen_c9c108f42acec02c",
+    "base_id": "aoo_fen_c9c108f42acec02c",
+    "term": "kromozom",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "DNA'nın proteinlerle paketlenerek oluşturduğu, genleri taşıyan yapıdır.\n💡 İpucu: İnsanda 46 kromozom bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bkromozom(dur)?\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_fen_3b6a765ede676559",
+    "base_id": "aoo_fen_3b6a765ede676559",
+    "term": "gen",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "DNA üzerinde belirli bir özelliği belirleyen kalıtım birimidir.\n💡 İpucu: Genler nükleotid dizilerinden oluşur.",
+    "baglam_farki": null,
+    "pattern": "\\bgen\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_fen_d14fcc353b079809",
+    "base_id": "aoo_fen_d14fcc353b079809",
+    "term": "nükleotid",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "DNA'nın yapı birimi olan, baz, şeker ve fosfattan oluşan moleküldür.\n💡 İpucu: DNA'nın en küçük yapı taşıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bnükleotid\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_fen_7950b166f4ba59aa",
+    "base_id": "aoo_fen_7950b166f4ba59aa",
+    "term": "çaprazlama",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki canlının genotiplerinin birleştirilerek olası yavruların hesaplanmasıdır.\n💡 İpucu: Olasılıklar Punnett karesiyle bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bçaprazlan(dığında|ması)?\\b",
+    "aliases": [
+      "çaprazlama"
+    ]
+  },
+  {
+    "id": "aoo_fen_6e04044d094b96d4",
+    "base_id": "aoo_fen_6e04044d094b96d4",
+    "term": "Ay evresi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ay'ın Dünya'dan görünen aydınlık yüzünün değişen şekilleridir.\n💡 İpucu: Yeni ay, ilk dördün, dolunay ve son dördün temel evrelerdir.",
+    "baglam_farki": null,
+    "pattern": "\\bevresi\\b",
+    "aliases": [
+      "Ay'ın evresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_c6298d0c852d9448",
+    "base_id": "aoo_fen_c6298d0c852d9448",
+    "term": "ağırlık",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cisme yerçekiminin uyguladığı kuvvettir.\n💡 İpucu: Dinamometreyle ölçülür, birimi Newton'dur.",
+    "baglam_farki": null,
+    "pattern": "\\bağırlığı\\b",
+    "aliases": [
+      "ağırlık"
+    ]
+  },
+  {
+    "id": "aoo_fen_55f10450eadfaf18",
+    "base_id": "aoo_fen_55f10450eadfaf18",
+    "term": "Anahtar",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Elektrik devresinde akımın geçişini açan veya kapatan devre elemanıdır. Devre kapalıyken ampul yanar, açıkken akım geçmez ve ampul söner.\n💡 İpucu: Devre şemalarında anahtar sembolü açık ya da kapalı konumda çizilir; konumu akımın akıp akmadığını gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\banahtar(lar|ı|ın|a|da)?\\b",
+    "aliases": [
+      "şalter",
+      "elektrik anahtarı"
+    ]
+  },
+  {
+    "id": "aoo_fen_7aa322f6c3fccaeb",
+    "base_id": "aoo_fen_7aa322f6c3fccaeb",
+    "term": "Devre Şeması",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Elektrik devresindeki elemanların (pil, ampul, anahtar vb.) standart sembollerle çizilmiş gösterimidir. Gerçek görünüm yerine semboller kullanılır.\n💡 İpucu: Devre şemasında ampul çember içinde çarpı (⊗), anahtar açık/kapalı çizgiyle gösterilir.",
+    "baglam_farki": null,
+    "pattern": "\\bdevre şeması\\b",
+    "aliases": [
+      "elektrik devresi şeması"
+    ]
+  },
+  {
+    "id": "aoo_fen_787d8dec682e3d9f",
+    "base_id": "aoo_fen_787d8dec682e3d9f",
+    "term": "Kalorimetre Kabı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Isı alışverişini ölçmek için kullanılan, ısı kaybını önleyen özel kaptır. İçindeki maddeler arasında geçen ısı miktarı hesaplanır.\n💡 İpucu: Kalorimetre kabıyla ısı ölçülür; sıcaklık ise termometreyle ölçülür.",
+    "baglam_farki": null,
+    "pattern": "\\bkalorimetre kabı(ylla|yla|n|)?\\b",
+    "aliases": [
+      "kalorimetre"
+    ]
+  },
+  {
+    "id": "aoo_fen_4ca9977e04034bf5",
+    "base_id": "aoo_fen_4ca9977e04034bf5",
+    "term": "Ayırt Edici Özellik",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir maddeyi diğer maddelerden ayırmaya yarayan, maddeye özel özelliklerdir. Erime ve kaynama sıcaklığı gibi özellikler her saf madde için farklıdır.\n💡 İpucu: Saf maddenin ayırt edici özellikleri sabittir; kütlesiz ve miktarla değişmeyen özelliklerdir.",
+    "baglam_farki": null,
+    "pattern": "\\bayırt edici (bir )?özellik(ler|i)?\\b",
+    "aliases": [
+      "ayırt edici özellikler",
+      "karakteristik özellik"
+    ]
+  },
+  {
+    "id": "aoo_fen_1f3fa045b5efaa43",
+    "base_id": "aoo_fen_1f3fa045b5efaa43",
+    "term": "Buharlaşma Sıcaklığı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sıvının buharlaşmaya başladığı sıcaklık değeri değildir; buharlaşma her sıcaklıkta olur. Kaynama sıcaklığı ise sıvının kaynadığı sabit sıcaklıktır.\n💡 İpucu: Buharlaşma sıcaklığı diye ayırt edici bir özellik yoktur; ayırt edici olan kaynama sıcaklığıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bBuharlaşma sıcaklığı\\b",
+    "aliases": [
+      "buharlaşma noktası"
+    ]
+  },
+  {
+    "id": "aoo_fen_5e5dd8f08f38b48a",
+    "base_id": "aoo_fen_5e5dd8f08f38b48a",
+    "term": "Erime Sıcaklığı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Katı maddenin sıvı hâle geçmeye başladığı sabit sıcaklıktır. Saf maddeler için ayırt edici bir özelliktir.\n💡 İpucu: Erime sırasında madde sıcaklığı sabit kalır; bu onu ayırt edici özellik yapar.",
+    "baglam_farki": null,
+    "pattern": "\\bErime sıcaklığı\\b",
+    "aliases": [
+      "erime noktası"
+    ]
+  },
+  {
+    "id": "aoo_fen_4524caee41c2bb9d",
+    "base_id": "aoo_fen_4524caee41c2bb9d",
+    "term": "Donma Sıcaklığı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sıvı maddenin katı hâle geçtiği sabit sıcaklıktır. Erime sıcaklığı ile aynı değerdedir.\n💡 İpucu: Saf maddede donma sıcaklığı = erime sıcaklığıdır; ikisi de ayırt edici özelliktir.",
+    "baglam_farki": null,
+    "pattern": "\\bDonma sıcaklığı\\b",
+    "aliases": [
+      "donma noktası"
+    ]
+  },
+  {
+    "id": "aoo_fen_719d7c22739c09ec",
+    "base_id": "aoo_fen_719d7c22739c09ec",
+    "term": "Kaynama Sıcaklığı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sıvı maddenin hızla buhar hâline geçtiği (kaynadığı) sabit sıcaklıktır. Saf maddeler için ayırt edici bir özelliktir.\n💡 İpucu: Kaynama sırasında sıcaklık sabit kalır; su için 1 atm basınçta 100 °C'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bKaynama sıcaklığı\\b",
+    "aliases": [
+      "kaynama noktası"
+    ]
+  },
+  {
+    "id": "aoo_fen_402f7073fd6e9b1d",
+    "base_id": "aoo_fen_402f7073fd6e9b1d",
+    "term": "Damıtma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kaynama noktaları farklı sıvıları, karışımı ısıtıp buharlaşıp soğutarak ayırma yöntemidir. Örneğin alkol-su karışımı bu yolla ayrılır.\n💡 İpucu: Sıvı-sıvı karışımları ayırmak için kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Dd]amıtma\\b",
+    "aliases": [
+      "damıtma yöntemi",
+      "destilasyon"
+    ]
+  },
+  {
+    "id": "aoo_fen_4db05d2f82f1768f",
+    "base_id": "aoo_fen_4db05d2f82f1768f",
+    "term": "Başkalaşım (Metamorfoz)",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bazı canlıların yumurtadan çıktıktan sonra, ergin hâle gelene kadar geçirdikleri şekil değişimidir. Kurbağa ve kelebek bu değişimi geçiren canlılardandır.\n💡 İpucu: Balıklar ve memeliler başkalaşım geçirmez.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]aşkalaşım\\b|\\b[Mm]etamorfoz\\b",
+    "aliases": [
+      "başkalaşım geçirme",
+      "metamorfoz"
+    ]
+  },
+  {
+    "id": "aoo_fen_b18aa8254c48cfc7",
+    "base_id": "aoo_fen_b18aa8254c48cfc7",
+    "term": "Fetüs",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Anne karnındaki bebeğin, embriyo evresinden sonra tüm organları belirginleşmiş hâlidir. Gelişimin en son evresidir.\n💡 İpucu: Zigot → Embriyo → Fetüs sırasıyla oluşur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ff]etüs\\b",
+    "aliases": [
+      "fetus"
+    ]
+  },
+  {
+    "id": "aoo_fen_76cf321b7ed59199",
+    "base_id": "aoo_fen_76cf321b7ed59199",
+    "term": "Uranüs",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş sistemine uzaklığına göre 7. sırada yer alan, halkalı ve uyduları olan bir gaz gezegenidir.\n💡 İpucu: Buz devleri grubundandır; Neptün ile benzerdir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Uu]ranüs\\b",
+    "aliases": [
+      "Uranus gezegeni"
+    ]
+  },
+  {
+    "id": "aoo_fen_a7de29459a6f4504",
+    "base_id": "aoo_fen_a7de29459a6f4504",
+    "term": "Dengelenmemiş Kuvvet",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cisme etki eden kuvvetlerin bileşkesi sıfırdan farklı olan kuvvetlerdir. Cismin hareketini hızlandırır, yavaşlatır veya yönünü değiştirir.\n💡 İpucu: Zıt yönlü kuvvetler eşitse cisim dengede kalır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Dd]engelenmemiş\\s+[Kk]uvvet\\b",
+    "aliases": [
+      "dengesiz kuvvet",
+      "net kuvvet"
+    ]
+  },
+  {
+    "id": "aoo_fen_97d654e4da1c30d0",
+    "base_id": "aoo_fen_97d654e4da1c30d0",
+    "term": "tanecik hareketi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Maddeyi oluşturan taneciklerin sürekli hareket etmesidir; sıcaklık arttıkça bu hareket hızlanır.\n💡 İpucu: Gaz tanecikleri serbestçe dolaşırken katı tanecikler yalnızca yerinde titreşir.",
+    "baglam_farki": null,
+    "pattern": "\\btanecik\\w*\\s+(hareket\\w*|h[ıi]z\\w*)\\b",
+    "aliases": [
+      "tanecik hızı",
+      "tanecik hareket enerjisi"
+    ]
+  },
+  {
+    "id": "aoo_fen_a1c4a24fcbc1fe53",
+    "base_id": "aoo_fen_a1c4a24fcbc1fe53",
+    "term": "katı yakıt",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Oda sıcaklığında katı hâlde bulunan ve yakılarak enerji elde edilen maddelerdir; kömür ve linyit bunlara örnektir.\n💡 İpucu: Benzin, mazot ve gaz yağı sıvı yakıttır; katı yakıtla karıştırma.",
+    "baglam_farki": null,
+    "pattern": "\\bkat[ıi]\\s+yak[ıi]t\\w*\\b",
+    "aliases": [
+      "katı yakıtlar"
+    ]
+  },
+  {
+    "id": "aoo_fen_acfc5c0bbd5d5fc5",
+    "base_id": "aoo_fen_acfc5c0bbd5d5fc5",
+    "term": "çizgili kas",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İsteğimizle çalışan, kol ve bacaklarda bulunan kas türüdür; hızlı kasılır ve çabuk yorulur.\n💡 İpucu: Kalp kası yapı olarak çizgili görünse de istemsiz çalışır.",
+    "baglam_farki": null,
+    "pattern": "\\b[çc]izgili\\s+kas\\w*\\b",
+    "aliases": [
+      "iskelet kası",
+      "çizgili kaslar"
+    ]
+  },
+  {
+    "id": "aoo_fen_2749adb350572a60",
+    "base_id": "aoo_fen_2749adb350572a60",
+    "term": "düz kas",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İsteğimiz dışında çalışan, mide, bağırsak ve kan damarlarının yapısında bulunan kas türüdür.\n💡 İpucu: Düz kaslar yavaş kasılır ama yorulmadan uzun süre çalışabilir.",
+    "baglam_farki": null,
+    "pattern": "\\bd[üu]z\\s+kas\\w*\\b",
+    "aliases": [
+      "düz kaslar"
+    ]
+  },
+  {
+    "id": "aoo_fen_8fec43b21b2c6127",
+    "base_id": "aoo_fen_8fec43b21b2c6127",
+    "term": "kalp kası",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yalnızca kalbin yapısında bulunan ve istemsiz çalışan özel kas türüdür.\n💡 İpucu: Kalp kası hem çizgili görünür hem de yorulmadan ömür boyu çalışır.",
+    "baglam_farki": null,
+    "pattern": "\\bkalp\\s+kas\\w*\\b",
+    "aliases": [
+      "kalp kasları"
+    ]
+  },
+  {
+    "id": "aoo_fen_863c631172fca793",
+    "base_id": "aoo_fen_863c631172fca793",
+    "term": "miyop",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yakını iyi görüp uzağı bulanık görmeye yol açan göz kusurudur; kalın kenarlı mercekle düzeltilir.\n💡 İpucu: Miyopta görüntü retinanın önünde oluşur; hipermetropta ise arkasında oluşur.",
+    "baglam_farki": null,
+    "pattern": "\\bmiyop\\w*\\b",
+    "aliases": [
+      "miyopluk"
+    ]
+  },
+  {
+    "id": "aoo_fen_5601a8d5c9df21f1",
+    "base_id": "aoo_fen_5601a8d5c9df21f1",
+    "term": "hipermetrop",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Uzağı iyi görüp yakını bulanık görmeye yol açan göz kusurudur; ince kenarlı mercekle düzeltilir.\n💡 İpucu: Hipermetropta görüntü retinanın arkasında oluşur.",
+    "baglam_farki": null,
+    "pattern": "\\bhipermetrop\\w*\\b",
+    "aliases": [
+      "hipermetropluk"
+    ]
+  },
+  {
+    "id": "aoo_fen_24e7d6c1aa0fec86",
+    "base_id": "aoo_fen_24e7d6c1aa0fec86",
+    "term": "astigmat",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Göz merceğinin veya korneanın düzensiz kavisli olması nedeniyle görüntünün bulanık oluştuğu göz kusurudur.\n💡 İpucu: Astigmatta hem yakın hem uzak bulanık görülebilir; silindirik mercekle düzeltilir.",
+    "baglam_farki": null,
+    "pattern": "\\bastigmat\\w*\\b",
+    "aliases": [
+      "astigmatlık"
+    ]
+  },
+  {
+    "id": "aoo_fen_dd4204b00b5b9f1c",
+    "base_id": "aoo_fen_dd4204b00b5b9f1c",
+    "term": "insülin",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Pankreasın salgıladığı ve kan şekerini düşüren hormondur.\n💡 İpucu: İnsülin kan şekerini düşürür, glukagon ise yükseltir; ikisi zıt çalışır.",
+    "baglam_farki": null,
+    "pattern": "\\bins[üu]lin\\w*\\b",
+    "aliases": []
+  },
+  {
+    "id": "aoo_fen_ce8082b8de444496",
+    "base_id": "aoo_fen_ce8082b8de444496",
+    "term": "kaldıraç",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir destek noktası etrafında dönen çubuk yardımıyla küçük kuvvetle büyük yük kaldırmayı sağlayan basit makinedir.\n💡 İpucu: Kuvvetin, yükün ve desteğin sırası kaldıracın tipini belirler.",
+    "baglam_farki": null,
+    "pattern": "\\bkald[ıi]ra[çc]\\w*\\b",
+    "aliases": [
+      "kaldıraçlar"
+    ]
+  },
+  {
+    "id": "aoo_fen_da35cf47db1b0dd7",
+    "base_id": "aoo_fen_da35cf47db1b0dd7",
+    "term": "destek noktası",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kaldıraçta çubuğun etrafında döndüğü sabit noktadır.\n💡 İpucu: Destek ortadaysa kuvvet ile yük aynı yönde, destek uçtaysa zıt yönde hareket eder.",
+    "baglam_farki": null,
+    "pattern": "\\bdestek(\\s+noktas[ıi])?\\b",
+    "aliases": [
+      "destek"
+    ]
+  },
+  {
+    "id": "aoo_fen_b7f0b46b575eeae7",
+    "base_id": "aoo_fen_b7f0b46b575eeae7",
+    "term": "fosil yakıt",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Milyonlarca yıl önce canlı kalıntılarının yer altında dönüşmesiyle oluşan kömür, petrol ve doğal gaz gibi yakıtlardır.\n💡 İpucu: Fosil yakıtlar yenilenemez ve yakıldıklarında çevreyi kirletir.",
+    "baglam_farki": null,
+    "pattern": "\\bfosil\\s+yak[ıi]t\\w*\\b",
+    "aliases": [
+      "fosil yakıtlar"
+    ]
+  },
+  {
+    "id": "aoo_fen_069d3590574aee77",
+    "base_id": "aoo_fen_069d3590574aee77",
+    "term": "termik santral",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fosil yakıtların yakılmasıyla açığa çıkan ısıdan elektrik enerjisi üreten güç santralidir.\n💡 İpucu: Termik santral fosil yakıt kullanır; hidroelektrik ve rüzgâr santralleri yenilenebilir kaynak kullanır.",
+    "baglam_farki": null,
+    "pattern": "\\btermik\\s+santral\\w*\\b",
+    "aliases": [
+      "termik santraller"
+    ]
+  },
+  {
+    "id": "aoo_fen_a7031b63d8ab2d16",
+    "base_id": "aoo_fen_a7031b63d8ab2d16",
+    "term": "nükleer santral",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atom çekirdeklerinin parçalanmasıyla açığa çıkan enerjiden elektrik üreten güç santralidir.\n💡 İpucu: Nükleer santral fosil yakıt yakmaz, uranyum gibi radyoaktif maddeler kullanır.",
+    "baglam_farki": null,
+    "pattern": "\\bn[üu]kleer\\s+santral\\w*\\b",
+    "aliases": [
+      "nükleer santraller"
+    ]
+  },
+  {
+    "id": "aoo_fen_b29e637cfa793165",
+    "base_id": "aoo_fen_b29e637cfa793165",
+    "term": "hidroelektrik santral",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Suyun akış gücünden yararlanarak elektrik enerjisi üreten güç santralidir.\n💡 İpucu: Hidroelektrik santral yenilenebilir bir kaynak kullanır ve fosil yakıt yakmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bhidroelektrik\\s+santral\\w*\\b",
+    "aliases": [
+      "hidroelektrik santraller"
+    ]
+  },
+  {
+    "id": "aoo_fen_c71c017b2fd7a64f",
+    "base_id": "aoo_fen_c71c017b2fd7a64f",
+    "term": "yalıtkan",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Elektrik yükünü iletmeyen maddedir; cam, plastik ve kauçuk bunlara örnektir.\n💡 İpucu: Yalıtkan maddeler elektrik kablolarının dış kaplamasında kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\byal[ıi]tkan\\w*\\b",
+    "aliases": [
+      "yalıtkanlar"
+    ]
+  },
+  {
+    "id": "aoo_fen_48b9bbda35b7c841",
+    "base_id": "aoo_fen_48b9bbda35b7c841",
+    "term": "erime noktası",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Saf bir katının sıvı hâle geçmeye başladığı sabit sıcaklıktır.\n💡 İpucu: Erime noktası katı hâlden sıvı hâle geçişte, kaynama noktası sıvıdan gaza geçişte görülür.",
+    "baglam_farki": null,
+    "pattern": "\\berime\\s+noktas[ıi]\\w*\\b",
+    "aliases": [
+      "erime noktaları"
+    ]
+  },
+  {
+    "id": "aoo_fen_87edc9a4c2878518",
+    "base_id": "aoo_fen_87edc9a4c2878518",
+    "term": "kaynama noktası",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Saf bir sıvının her yerinde kabarcıklar oluşarak gaz hâle geçtiği sabit sıcaklıktır.\n💡 İpucu: Kaynama noktası dış basınca bağlıdır; yükseklere çıkıldıkça düşer.",
+    "baglam_farki": null,
+    "pattern": "\\bkaynama\\s+noktas[ıi]\\w*\\b",
+    "aliases": [
+      "kaynama noktaları"
+    ]
+  },
+  {
+    "id": "aoo_fen_1ec3b2da581d1c81",
+    "base_id": "aoo_fen_1ec3b2da581d1c81",
+    "term": "fiziksel değişim",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Maddenin kimliğinin değişmediği, yalnızca görünüm veya hâlinin değiştiği olaydır; kesme, öğütme ve erime buna örnektir.\n💡 İpucu: Fiziksel değişimde yeni madde oluşmaz; kimyasal değişimde ise yeni madde oluşur.",
+    "baglam_farki": null,
+    "pattern": "\\bfiziksel\\s+de[ğg]i[şs]im\\w*\\b",
+    "aliases": [
+      "fiziksel değişimler"
+    ]
+  },
+  {
+    "id": "aoo_fen_546aacf441806b11",
+    "base_id": "aoo_fen_546aacf441806b11",
+    "term": "kimyasal değişim",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Maddenin kimliğinin değişerek yeni bir madde oluştuğu olaydır; yanma, paslanma ve kararma buna örnektir.\n💡 İpucu: Gümüşün kararması ve yaprağın sararması kimyasal değişimdir.",
+    "baglam_farki": null,
+    "pattern": "\\bkimyasal\\s+de[ğg]i[şs]im\\w*\\b",
+    "aliases": [
+      "kimyasal değişimler"
+    ]
+  },
+  {
+    "id": "aoo_fen_498e90f25cb42afd",
+    "base_id": "aoo_fen_498e90f25cb42afd",
+    "term": "Güneş Tutulması",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ay, Güneş ile Dünya'nın arasına girdiğinde Ay'ın gölgesinin Dünya üzerine düşmesiyle Güneş'in görünmemesidir. Sadece Ay yeni ay evresindeyken gerçekleşebilir.\n💡 İpucu: Güneş tutulmasında sıralama Güneş–Ay–Dünya şeklindedir; Dünya ortadaysa bu, Ay tutulmasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Gg]üneş\\s+[Tt]utulması\\b",
+    "aliases": [
+      "güneş tutulması",
+      "güneşin tutulması"
+    ]
+  },
+  {
+    "id": "aoo_fen_6df12c54c55e8a7e",
+    "base_id": "aoo_fen_6df12c54c55e8a7e",
+    "term": "Bileşke Kuvvet",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cisme etki eden birden fazla kuvvetin tek bir kuvvet gibi düşünülmesine denir. Aynı doğrultuda zıt yönlü kuvvetler toplanırken yön farkı alınarak bulunur.\n💡 İpucu: Zıt yönlü iki kuvvetin bileşkesi, büyük kuvvetten küçük kuvvet çıkarılır ve yönü büyük kuvvetin yönündedir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]ileşke\\s+[Kk]uvvet\\b",
+    "aliases": [
+      "net kuvvet"
+    ]
+  },
+  {
+    "id": "aoo_fen_fd2265fd56ff1c26",
+    "base_id": "aoo_fen_fd2265fd56ff1c26",
+    "term": "Elektrik İletkeni",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üzerinden elektrik akımının kolayca geçebildiği maddelerdir. Metaller (bakır, demir, gümüş) ve grafit (kurşun kalem ucu) iyi iletkendir.\n💡 İpucu: Plastik, tahta, kâğıt, cam ve kauçuk gibi maddeler yalıtkandır; kurşun kalem ucunun grafit içerdiği için iletken olduğu sık sorulur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]lektrik\\s+[İi]letkeni\\b",
+    "aliases": [
+      "iletken madde",
+      "elektrik ileten madde"
+    ]
+  },
+  {
+    "id": "aoo_fen_86354c2f1044de8b",
+    "base_id": "aoo_fen_86354c2f1044de8b",
+    "term": "Elektrik Yalıtkanı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üzerinden elektrik akımının geçmesine izin vermeyen maddelerdir. Plastik, kauçuk, cam, porselen ve kuru tahta yalıtkan maddelere örnektir.\n💡 İpucu: Elektrik kablolarının dışının plastikle kaplanmasının sebebi, plastiğin yalıtkan olması ve bizi elektrik çarpmasından korumasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]lektrik\\s+[Yy]alıtkanı\\b",
+    "aliases": [
+      "yalıkan madde",
+      "izolatör"
+    ]
+  },
+  {
+    "id": "aoo_fen_d6160d162049dfd5",
+    "base_id": "aoo_fen_d6160d162049dfd5",
+    "term": "Isı Yalıtkanı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Isının iletilmesini zorlaştıran, ısıyı geçirmeyen maddelerdir. Kâğıt, tahta, plastik, yün ve cam yalıtkan maddelere örnektir.\n💡 İpucu: Metaller (demir, gümüş, altın, bakır) ısıyı iyi ilettiği için ısı iletkendir; soruda metal görürsen yalıtkan değildir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Iı]sı\\s+[Yy]alıtkanı\\b",
+    "aliases": [
+      "ısı yalıtım maddesi"
+    ]
+  },
+  {
+    "id": "aoo_fen_45ee7d36cbe53d09",
+    "base_id": "aoo_fen_45ee7d36cbe53d09",
+    "term": "Böbrek",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Boşaltım sisteminde kanı süzerek içindeki zararlı maddeleri ayıklayan ve idrarı oluşturan fasulye biçimli organdır. İnsanda iki adet bulunur.\n💡 İpucu: Kanın süzüldüğü yer böbrektir; idrar kesesi ise idrarı depolar, idrar borusu ve kanalı taşıma işini yapar.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]öbrek\\b",
+    "aliases": [
+      "böbrekler"
+    ]
+  },
+  {
+    "id": "aoo_fen_2456838fd3567467",
+    "base_id": "aoo_fen_2456838fd3567467",
+    "term": "İnce Bağırsak",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sindirimin tamamlandığı ve besinlerin kana geçtiği (emilimin yapıldığı) uzun boru şeklinde organdır. Yemek borusundan sonra mideyle kalın bağırsağı birbirine bağlar.\n💡 İpucu: 'Sindirimin tamamlanması ve kana geçme' ifadesi geçince akla ince bağırsak gelmelidir; emilim burada olur.",
+    "baglam_farki": null,
+    "pattern": "\\b[İi]nce\\s+[Bb]ağırsak\\b",
+    "aliases": [
+      "incebağırsak"
+    ]
+  },
+  {
+    "id": "aoo_fen_909d87c57e56cccc",
+    "base_id": "aoo_fen_909d87c57e56cccc",
+    "term": "Kalın Bağırsak",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sindirilmeyen besin artıklarındaki suyun emildiği ve dışkının oluşturulduğu organdır. Sindirim burada tamamlanmaz, sadece su emilimi yapılır.\n💡 İpucu: Kalın bağırsakta sindirim enzimi yoktur; görevi su emmek ve artıkları dışkı hâline getirmektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]alın\\s+[Bb]ağırsak\\b",
+    "aliases": [
+      "kalınbağırsak"
+    ]
+  },
+  {
+    "id": "aoo_fen_a5640242d8dde93b",
+    "base_id": "aoo_fen_a5640242d8dde93b",
+    "term": "Yemek Borusu",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yutaktan gelen besinleri mideye ileten, kaslı yapısıyla besinleri aşağı doğru iten boru şeklinde organdır. Burada sadece mekanik sindirim yapılır.\n💡 İpucu: Yemek borusunda kimyasal sindirim olmaz; kas hareketleriyle besin mideye itilir, bu olaya peristaltik hareket denir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Yy]emek\\s+[Bb]orusu\\b",
+    "aliases": [
+      "yemekborusu",
+      "özofagus"
+    ]
+  },
+  {
+    "id": "aoo_fen_8eda456f274d7a8d",
+    "base_id": "aoo_fen_8eda456f274d7a8d",
+    "term": "Mide",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Besinlerin kas hareketleriyle mekanik, mide öz suyuyla da kimyasal sindiriminin başladığı kaslı, torba şeklinde organdır. Besinler burada kısmen sindirilir.\n💡 İpucu: Mide öz suyu asidiktir ve proteinlerin sindirimini başlatır; 'kaslar sayesinde mekanik sindirim' ifadesi mideyi işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]ide\\b",
+    "aliases": [
+      "mide"
+    ]
+  },
+  {
+    "id": "aoo_fen_e152a548f17d71e3",
+    "base_id": "aoo_fen_e152a548f17d71e3",
+    "term": "Akciğer solunumu",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Canlının solunum gazlarını akciğer adı verilen organla alıp vermesidir.\n💡 İpucu: Akciğer solunumu yapan hayvanlar kara yaşamına uyum sağlamıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bakciğer solunumu\\b",
+    "aliases": [
+      "akciğer solunumu yapar"
+    ]
+  },
+  {
+    "id": "aoo_fen_912d94c296901f4a",
+    "base_id": "aoo_fen_912d94c296901f4a",
+    "term": "Doğurarak çoğalma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yavrunun anne karnında gelişip canlı olarak dünyaya gelmesidir.\n💡 İpucu: Doğurarak çoğalma memelilerin tipik özelliğidir.",
+    "baglam_farki": null,
+    "pattern": "\\bdoğurarak çoğal\\w*\\b",
+    "aliases": [
+      "doğurarak çoğalır",
+      "doğurarak çoğalma"
+    ]
+  },
+  {
+    "id": "aoo_fen_e02701621875496c",
+    "base_id": "aoo_fen_e02701621875496c",
+    "term": "Omurgasız canlı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Vücudunda omurga adı verilen kemik yapı bulunmayan hayvanlardır.\n💡 İpucu: Böcekler, solucanlar ve yumuşakçalar omurgasızdır.",
+    "baglam_farki": null,
+    "pattern": "\\bomurgasız\\b",
+    "aliases": [
+      "omurgasız canlı",
+      "omurgasızlar"
+    ]
+  },
+  {
+    "id": "aoo_fen_64d1ed39c86e8e22",
+    "base_id": "aoo_fen_64d1ed39c86e8e22",
+    "term": "Nesli tükenme tehlikesi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir canlı türünün sayısının azalarak yok olma riskiyle karşılaşmasıdır.\n💡 İpucu: Bu türler genellikle koruma altına alınır.",
+    "baglam_farki": null,
+    "pattern": "\\bnesli tükenme tehlikesi\\w*\\b",
+    "aliases": [
+      "nesli tükenme tehlikesinde",
+      "nesli tükenme tehlikesi"
+    ]
+  },
+  {
+    "id": "aoo_fen_076083aef94e48f7",
+    "base_id": "aoo_fen_076083aef94e48f7",
+    "term": "Kara delik",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çekim gücü o kadar güçlü olan gök cismidir ki ışık bile ondan kaçamaz.\n💡 İpucu: Kara delikler çok büyük kütleli yıldızların çökmesiyle oluşabilir.",
+    "baglam_farki": null,
+    "pattern": "\\bkara delik\\w*\\b",
+    "aliases": [
+      "kara delik",
+      "kara delikler"
+    ]
+  },
+  {
+    "id": "aoo_fen_5a6bba18b450f68f",
+    "base_id": "aoo_fen_5a6bba18b450f68f",
+    "term": "Kırmızı dev",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yakıtını tüketmeye başlayan bir yıldızın şişerek büyüdüğü evredir.\n💡 İpucu: Kırmızı devler yıldızların yaşam döngüsündeki bir aşamadır.",
+    "baglam_farki": null,
+    "pattern": "\\bkırmızı dev\\b",
+    "aliases": [
+      "kırmızı dev"
+    ]
+  },
+  {
+    "id": "aoo_fen_ab86888971fdd53a",
+    "base_id": "aoo_fen_ab86888971fdd53a",
+    "term": "Galaksi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Milyarlarca yıldız, gaz ve tozun çekimle bir arada bulunduğu büyük gök sistemi.\n💡 İpucu: Güneş Sistemi Samanyolu Galaksisi'nde yer alır.",
+    "baglam_farki": null,
+    "pattern": "\\bgalaksi\\w*\\b",
+    "aliases": [
+      "galaksi",
+      "galaksiler"
+    ]
+  },
+  {
+    "id": "aoo_fen_ff949e835ae8b2ef",
+    "base_id": "aoo_fen_ff949e835ae8b2ef",
+    "term": "Işığın soğurulması",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Işığın bir madde tarafından emilerek enerjisinin maddeye aktarılmasıdır.\n💡 İpucu: Koyu renkli yüzeyler ışığı daha çok soğurur.",
+    "baglam_farki": null,
+    "pattern": "\\bışığın soğurulması\\b",
+    "aliases": [
+      "ışığın soğurulması"
+    ]
+  },
+  {
+    "id": "aoo_fen_4e69ffd7a2d29f21",
+    "base_id": "aoo_fen_4e69ffd7a2d29f21",
+    "term": "Seri bağlama",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Devre elemanlarının tek bir yol üzerinde art arda bağlanmasıdır.\n💡 İpucu: Seri bağlı ampullerin parlaklığı eşittir.",
+    "baglam_farki": null,
+    "pattern": "\\bseri bağlan\\w*\\b",
+    "aliases": [
+      "seri bağlanmıştır",
+      "seri bağlama"
+    ]
+  },
+  {
+    "id": "aoo_fen_98c488c3221f7caa",
+    "base_id": "aoo_fen_98c488c3221f7caa",
+    "term": "Çözelti",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir maddenin başka bir madde içinde homojen olarak dağılmasıyla oluşan karışımdır.\n💡 İpucu: Çözeltiler tek görünümlüdür ve çıplak gözle ayrılamaz.",
+    "baglam_farki": null,
+    "pattern": "\\bçözelti\\w*\\b",
+    "aliases": [
+      "çözelti",
+      "çözeltiye"
+    ]
+  },
+  {
+    "id": "aoo_fen_8f9838aa7e2f90d9",
+    "base_id": "aoo_fen_8f9838aa7e2f90d9",
+    "term": "Mayoz",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üreme hücrelerinin oluştuğu, kromozom sayısının yarıya indiği hücre bölünmesidir.\n💡 İpucu: Mayozda parça değişimi genetik çeşitliliği artırır.",
+    "baglam_farki": null,
+    "pattern": "\\bmayoz\\w*\\b",
+    "aliases": [
+      "mayoz",
+      "mayozla"
+    ]
+  },
+  {
+    "id": "aoo_fen_5eb0973e01e2817f",
+    "base_id": "aoo_fen_5eb0973e01e2817f",
+    "term": "Parça değişimi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mayoz sırasında kromozomların birbirine benzer parçalarını karşılıklı yer değiştirmesidir.\n💡 İpucu: Parça değişimi (krossing-over) genetik çeşitliliği artırır.",
+    "baglam_farki": null,
+    "pattern": "\\bparça değişimi\\b",
+    "aliases": [
+      "parça değişimi"
+    ]
+  },
+  {
+    "id": "aoo_fen_70fc3bdbec4a466f",
+    "base_id": "aoo_fen_70fc3bdbec4a466f",
+    "term": "Basınç",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yüzeye dik olarak etki eden kuvvetin, o yüzeyin alanına bölünmesiyle bulunan büyüklüktür. Aynı ağırlıktaki bir cisim, temas yüzeyi küçüldükçe zemine daha büyük basınç uygular.\n💡 İpucu: Basınç = Kuvvet / Yüzey alanı formülüyle hesaplanır; iğnenin sivri ucu az alana kuvvet uyguladığı için kolayca batırır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]asınç(lar|ları)?\\b",
+    "aliases": [
+      "basınç",
+      "basınçlar",
+      "basınçları"
+    ]
+  },
+  {
+    "id": "aoo_fen_92a7e7dbb9e525e4",
+    "base_id": "aoo_fen_92a7e7dbb9e525e4",
+    "term": "Kuzey yarım küre",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ekvator çizgisinin kuzeyinde kalan, Dünya'nın üst yarısıdır. Türkiye bu yarımkürede yer alır.\n💡 İpucu: Kuzey yarım kürede yaz yaşanırken, Güney yarım kürede aynı anda kış yaşanır; mevsimler ters çalışır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]uzey\\s+[Yy]arım\\s*[Kk]üre\\b",
+    "aliases": [
+      "Kuzey yarım küre",
+      "kuzey yarım küre",
+      "Kuzey Yarımküre"
+    ]
+  },
+  {
+    "id": "aoo_fen_f793136375ced71c",
+    "base_id": "aoo_fen_f793136375ced71c",
+    "term": "Güney yarım küre",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ekvator çizgisinin güneyinde kalan, Dünya'nın alt yarısıdır. Kuzey yarım kürenin tam karşısındadır.\n💡 İpucu: Güney yarım kürede kış mevsimi, Kuzey yarım küredeki yaz mevsimiyle aynı tarihlere denk gelir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Gg]üney\\s+[Yy]arım\\s*[Kk]üre\\b",
+    "aliases": [
+      "Güney yarım küre",
+      "güney yarım küre",
+      "Güney Yarımküre"
+    ]
+  },
+  {
+    "id": "aoo_fen_fcbb723cdaef5be7",
+    "base_id": "aoo_fen_fcbb723cdaef5be7",
+    "term": "Ekvator",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünya'yı Kuzey ve Güney yarım küre olarak ikiye bölen, enleme 0° kabul edilen hayali çemberdir.\n💡 İpucu: Ekvator üzerinde yıl boyunca gece ve gündüz süreleri neredeyse eşittir; mevsim değişimi yaşanmaz.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]kvator\\b",
+    "aliases": [
+      "Ekvator",
+      "ekvator çizgisi"
+    ]
+  },
+  {
+    "id": "aoo_fen_d8772df750203efc",
+    "base_id": "aoo_fen_d8772df750203efc",
+    "term": "İletken",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üzerinden elektrik yükünün veya akımının kolayca geçebildiği maddelerdir. Bakır, demir gibi metaller iyi iletkendir.\n💡 İpucu: İletkende yük kolayca hareket eder; yalıtkanda ise yük geçişi engellenir, bu yüzden elektrik kabloları plastikle kaplanır.",
+    "baglam_farki": null,
+    "pattern": "\\b[İi]letken\\b",
+    "aliases": [
+      "iletken",
+      "iletkendir",
+      "iletkenler"
+    ]
+  },
+  {
+    "id": "aoo_fen_03ecab669ba200ba",
+    "base_id": "aoo_fen_03ecab669ba200ba",
+    "term": "Metal",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Periyodik sistemin çoğunlukla sol ve orta kısmında yer alan, ısı ve elektriği iyi ileten, parlak ve dövülebilir elementlerdir. Bakır, demir ve alüminyum gibi.\n💡 İpucu: Metaller elektrik akımını ilettiği için kabloların içi metal, dışı yalıtkan plastikle kaplanır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]etaller?\\b",
+    "aliases": [
+      "metal",
+      "metaller",
+      "metaller grubu"
+    ]
+  },
+  {
+    "id": "aoo_fen_b24bb3e077a2f2ee",
+    "base_id": "aoo_fen_b24bb3e077a2f2ee",
+    "term": "Genotip",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir canlının sahip olduğu genlerin tamamıdır; harflerle gösterilir (örneğin Ss veya ss).\n💡 İpucu: Genotip iç yapıyı, fenotip ise dışarıdan görünen özelliği (örneğin tohum rengi) anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Gg]enotip(ler|leri)?\\b",
+    "aliases": [
+      "genotip",
+      "genotipler",
+      "genotipleri"
+    ]
+  },
+  {
+    "id": "aoo_fen_a23d44f4a3ec3c7d",
+    "base_id": "aoo_fen_a23d44f4a3ec3c7d",
+    "term": "Besin zinciri",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ekosistemde canlıların birbirini yemesiyle oluşan, enerji aktarımını gösteren sıralamadır. Örneğin bitki → çekirge → kurbağa → yılan.\n💡 İpucu: Besin zinciri her zaman üretici canlıyla (bitki) başlar; enerji her basamakta azalarak aktarılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]esin\\s+[Zz]incir(i|inde|indeki)?\\b",
+    "aliases": [
+      "besin zinciri",
+      "besin zincirinde",
+      "besin zincirindeki"
+    ]
+  },
+  {
+    "id": "aoo_fen_2a3d1d1d2daf0c9d",
+    "base_id": "aoo_fen_2a3d1d1d2daf0c9d",
+    "term": "Üretici canlı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş ışığından yararlanarak kendi besinini kendisi üreten canlılardır. Bitkiler ve bazı algler üreticidir.\n💡 İpucu: Besin zincirinin ilk halkası daima üreticidir; enerji akışı onlardan tüketici canlılara geçer.",
+    "baglam_farki": null,
+    "pattern": "\\b[Üü]retici\\s+[Cc]anlı(dır|lar|ları)?\\b",
+    "aliases": [
+      "üretici canlı",
+      "üretici canlıdır",
+      "üreticiler",
+      "ototrof"
+    ]
+  },
+  {
+    "id": "aoo_fen_eb08f86ecf93e03e",
+    "base_id": "aoo_fen_eb08f86ecf93e03e",
+    "term": "Tüketici canlı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Besin ihtiyacını başka canlıları yiyerek karşılayan canlılardır. Hayvanlar ve mantarlar tüketicidir.\n💡 İpucu: Üreticiyi yiyen canlı 1. derece tüketici, onu yiyen ise 2. derece tüketici olarak adlandırılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]üketici\\s+[Cc]anlı(dır|lar|ları)?\\b",
+    "aliases": [
+      "tüketici canlı",
+      "tüketici canlıdır",
+      "tüketiciler",
+      "heterotrof"
+    ]
+  },
+  {
+    "id": "aoo_fen_429e2d1ad61f1ad0",
+    "base_id": "aoo_fen_429e2d1ad61f1ad0",
+    "term": "İlk Dördün",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ay'ın Yeni Ay ile Dolunay arasındaki yarım ay görünümündeki evresidir. Bu evrede Ay'ın sağ yarısı görünür durumdadır.\n💡 İpucu: 'İlk' kelimesi Ay'ın sağında görünür olmasından gelir; gökyüzünde önce sağ taraf aydınlanır.",
+    "baglam_farki": null,
+    "pattern": "ilk\\s+dördün",
+    "aliases": [
+      "ilk dördün evresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_5fb824a3fab4e0f7",
+    "base_id": "aoo_fen_5fb824a3fab4e0f7",
+    "term": "Son Dördün",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ay'ın Dolunay ile Yeni Ay arasındaki yarım ay görünümündeki evresidir. Bu evrede Ay'ın sol yarısı görünür durumdadır.\n💡 İpucu: 'Son' kelimesi Ay'ın sol tarafının görünür olmasından gelir.",
+    "baglam_farki": null,
+    "pattern": "son\\s+dördün",
+    "aliases": [
+      "son dördün evresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_13b6fd4b8afe13f0",
+    "base_id": "aoo_fen_13b6fd4b8afe13f0",
+    "term": "Şişkin Ay",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İlk Dördün ile Dolunay arasındaki, Ay'ın yarısından fazlasının göründüğü evredir.\n💡 İpucu: Hilalden dolunaya doğru Ay'ın görünür kısmı 'şişer', bu yüzden bu evreye şişkin ay denir.",
+    "baglam_farki": null,
+    "pattern": "şişkin\\s+ay",
+    "aliases": [
+      "şişkin ay evresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_acc10eddad6d7a16",
+    "base_id": "aoo_fen_acc10eddad6d7a16",
+    "term": "Yeni Ay",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ay'ın Dünya'ya bakan yüzünün tamamen karanlıkta kaldığı, Ay'ın görünmediği evredir.\n💡 İpucu: Yeni ayda Güneş–Ay–Dünya aynı doğrultuda ve Ay ortadadır.",
+    "baglam_farki": null,
+    "pattern": "yeni\\s+ay",
+    "aliases": [
+      "yeni ay evresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_5b66e3e23afbff6a",
+    "base_id": "aoo_fen_5b66e3e23afbff6a",
+    "term": "Yarı Saydam Madde",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üzerine düşen ışığın bir kısmını geçiren, bir kısmını soğuran maddelerdir. Bu yüzden arkalarındaki varlıklar bulanık görünür.\n💡 İpucu: Yağlı kâğıt, buzlu cam ve tül perde yarı saydam maddelere örnektir.",
+    "baglam_farki": null,
+    "pattern": "yarı\\s+saydam",
+    "aliases": [
+      "yarı saydam madde",
+      "yarı saydam maddeler"
+    ]
+  },
+  {
+    "id": "aoo_fen_eb127336a2bdc0f5",
+    "base_id": "aoo_fen_eb127336a2bdc0f5",
+    "term": "Saydam Olmayan Madde",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üzerine düşen ışığın tamamını soğuran veya yansıtan, ışığı geçirmeyen maddelerdir.\n💡 İpucu: Tahta, taş ve metal gibi maddeler saydam değildir; arkalarındaki varlıklar görülmez.",
+    "baglam_farki": null,
+    "pattern": "saydam\\s+olmayan",
+    "aliases": [
+      "saydam olmayan madde",
+      "saydam olmayan maddeler",
+      "ışık geçirmeyen madde"
+    ]
+  },
+  {
+    "id": "aoo_fen_fc823a1827b4e6bd",
+    "base_id": "aoo_fen_fc823a1827b4e6bd",
+    "term": "Titreşim Hareketi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Katı maddelerdeki taneciklerin bulundukları yerden ayrılmadan sadece ileri-geri öteleme yapmasıdır.\n💡 İpucu: Sadece titreşim yapan tanecikler katı maddelerin özelliğidir; sıvı ve gazlarda tanecikler yer değiştirebilir.",
+    "baglam_farki": null,
+    "pattern": "titreşim\\s+hareketi",
+    "aliases": [
+      "titreşim hareketi yapar",
+      "titreşim hareketi yapmak"
+    ]
+  },
+  {
+    "id": "aoo_fen_1456f97ad74d25d5",
+    "base_id": "aoo_fen_1456f97ad74d25d5",
+    "term": "Kaynama",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sıvının her yerinde buharlaşmanın gerçekleştiği ve sıcaklığın sabit kaldığı hızlı buharlaşma olayıdır.\n💡 İpucu: Kaynama sırasında sıvı ısı alır ama sıcaklığı değişmez.",
+    "baglam_farki": null,
+    "pattern": "kaynama",
+    "aliases": [
+      "kaynaması",
+      "kaynama noktası"
+    ]
+  },
+  {
+    "id": "aoo_fen_4031eb05b6cb0c7a",
+    "base_id": "aoo_fen_4031eb05b6cb0c7a",
+    "term": "Uyluk Kemiği",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bacakta kalça kemiği ile diz kapağı arasındaki, vücudun en uzun ve en büyük kemiğidir.\n💡 İpucu: Uyluk kemiği uzun kemik grubundandır; silindirik yapıda olup içinde kemik iliği bulunur.",
+    "baglam_farki": null,
+    "pattern": "uyluk\\s+kemiği",
+    "aliases": [
+      "uyluk kemiğine",
+      "femur"
+    ]
+  },
+  {
+    "id": "aoo_fen_aa25d58b377688a3",
+    "base_id": "aoo_fen_aa25d58b377688a3",
+    "term": "Kafatası Kemiği",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Beyni dış etkenlerden koruyan, kafanın iskeletini oluşturan kemiklerdir.\n💡 İpucu: Kafatası kemiği yassı kemik grubundandır; ince ve geniş yapısıyla beyini korur.",
+    "baglam_farki": null,
+    "pattern": "kafatası\\s+kemiği",
+    "aliases": [
+      "kafatası kemikleri",
+      "kafatası kemiğine",
+      "kranium"
+    ]
+  },
+  {
+    "id": "aoo_fen_6d56b5bf292cd9a6",
+    "base_id": "aoo_fen_6d56b5bf292cd9a6",
+    "term": "El Bilek Kemiği",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Elin bilek bölümünde bulunan küçük ve kısa yapılı kemiklerdir.\n💡 İpucu: El bilek kemikleri kısa kemik grubundandır; küp şekline benzerler.",
+    "baglam_farki": null,
+    "pattern": "el\\s+bilek\\s+kemiği",
+    "aliases": [
+      "el bilek kemikleri",
+      "el bilek kemiğine"
+    ]
+  },
+  {
+    "id": "aoo_fen_17b30d221e0e8477",
+    "base_id": "aoo_fen_17b30d221e0e8477",
+    "term": "Pazu Kemiği",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Omuz ile dirsek arasındaki üst kolda bulunan uzun kemiktir.\n💡 İpucu: Pazu kemiği uzun kemik grubundandır; silindirik yapıdadır.",
+    "baglam_farki": null,
+    "pattern": "pazu\\s+kemiği",
+    "aliases": [
+      "pazu kemiğine",
+      "humerus",
+      "kol kemiği"
+    ]
+  },
+  {
+    "id": "aoo_fen_6242c01f4f74dbd9",
+    "base_id": "aoo_fen_6242c01f4f74dbd9",
+    "term": "Akım Şiddeti",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir iletkenden birim zamanda geçen elektrik yükü miktarıdır; birimi amper (A)'dır.\n💡 İpucu: Devredeki yükün ne kadar hızlı aktığını gösterir, ampermetre ile seri bağlanarak ölçülür.",
+    "baglam_farki": null,
+    "pattern": "\\bakım\\s*şiddetini\\b",
+    "aliases": [
+      "elektrik akımı şiddeti"
+    ]
+  },
+  {
+    "id": "aoo_fen_4f7571ed8f8cf980",
+    "base_id": "aoo_fen_4f7571ed8f8cf980",
+    "term": "Su Bileşiği",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki hidrojen ve bir oksijen atomunun birleşmesiyle oluşan, H₂O formülüyle gösterilen bileşiktir.\n💡 İpucu: Formüldeki 2, hidrojen sayısını gösterir; oksijen yazılmazsa sayısı 1'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bSu\\s*bileşiğinin\\b",
+    "aliases": [
+      "su bileşiği"
+    ]
+  },
+  {
+    "id": "aoo_fen_4c019152b1463885",
+    "base_id": "aoo_fen_4c019152b1463885",
+    "term": "Molekül Modeli",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir molekülü oluşturan atomların türünü ve sayısını kürelerle gösteren temsil biçimidir.\n💡 İpucu: Tüm küreler aynı renkteyse molekül elementtir (tek cins atom), farklı renkler varsa bileşiktir.",
+    "baglam_farki": null,
+    "pattern": "\\bmolekül\\s*modellerinden\\b",
+    "aliases": [
+      "molekül modeli"
+    ]
+  },
+  {
+    "id": "aoo_fen_289df2886ac41616",
+    "base_id": "aoo_fen_289df2886ac41616",
+    "term": "Soğan Zarı Hücresi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bitkinin kök hücrelerine benzeyen, kloroplast içermeyen, büyük kofullu tipik bitki hücresidir.\n💡 İpucu: Toprak altında büyüdüğü için ışık görmez; bu yüzden kloroplast taşımaz.",
+    "baglam_farki": null,
+    "pattern": "\\bsoğan\\s*zarı\\s*hücresinde\\b",
+    "aliases": [
+      "soğan zarı hücresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_62229c2978ec0ef1",
+    "base_id": "aoo_fen_62229c2978ec0ef1",
+    "term": "Mitoz Bölünme",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir hücrenin kendisiyle aynı genetik yapıda iki yeni hücre oluşturduğu bölünmedir; kromozom sayısı değişmez.\n💡 İpucu: 2n kromozomlu hücre mitozla bölününce yine 2n iki hücre oluşur; büyüme ve onarım böyledir.",
+    "baglam_farki": null,
+    "pattern": "\\bmitoz\\s*geçirdiğinde\\b",
+    "aliases": [
+      "mitoz bölünme",
+      "hücre bölünmesi"
+    ]
+  },
+  {
+    "id": "aoo_fen_3019abaef063e24e",
+    "base_id": "aoo_fen_3019abaef063e24e",
+    "term": "Tomurcuklanma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Canlının vücudunda oluşan küçük bir çıkıntının (tomurcuğun) gelişip ana canlıya benzer yeni bir birey oluşturmasıdır.\n💡 İpucu: Hidra ve maya mantarı bu yolla çoğalır; tomurcuk ana canlıdan koparak ayrı yaşar.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]omurcuklanarak\\b",
+    "aliases": [
+      "tomurcuklanma"
+    ]
+  },
+  {
+    "id": "aoo_fen_ee110be2fe4a17c4",
+    "base_id": "aoo_fen_ee110be2fe4a17c4",
+    "term": "Hidra",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tatlı sularda yaşayan, tomurcuklanarak eşeysiz üreyen, dokuları gelişmiş bir hayvandır.\n💡 İpucu: Deniz anasıyla akrabadır; avını dokunaçlarıyla yakalar.",
+    "baglam_farki": null,
+    "pattern": "\\bHidra\\b",
+    "aliases": [
+      "hidra"
+    ]
+  },
+  {
+    "id": "aoo_fen_c3bbb57b6d3aa385",
+    "base_id": "aoo_fen_c3bbb57b6d3aa385",
+    "term": "Paremesyum",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Silleriyle hareket ederek beslenen, tatlı sularda yaşayan tek hücreli bir protistadır.\n💡 İpucu: Terliği andıran şekli ve yüzeyindeki titrek tüyleriyle (siller) tanınır.",
+    "baglam_farki": null,
+    "pattern": "\\bParemesyum\\b",
+    "aliases": [
+      "paramecyum",
+      "terliksi hayvan"
+    ]
+  },
+  {
+    "id": "aoo_fen_1306b9c86a9077a8",
+    "base_id": "aoo_fen_1306b9c86a9077a8",
+    "term": "Gazsal Gezegen",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yüzeyi katı olmayan, çoğunlukla hidrojen ve helyum gazından oluşan büyük gezegenlerdir; Jüpiter, Satürn, Uranüs ve Neptün bu gruptandır.\n💡 İpucu: Güneş'e en yakın dört gezegen (Merkür, Venüs, Dünya, Mars) kayacıktır; ondan sonrakiler gazsaldır.",
+    "baglam_farki": null,
+    "pattern": "\\bgazsal\\s*gezegenlerden\\b",
+    "aliases": [
+      "gazsal gezegen",
+      "gaz devleri"
+    ]
+  },
+  {
+    "id": "aoo_fen_537967568bd91d2a",
+    "base_id": "aoo_fen_537967568bd91d2a",
+    "term": "Tutulma Olayı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir gök cisminin, başka bir cismin gölgesine girmesi ya da önüne geçmesiyle görünürlüğünün bozulmasıdır.\n💡 İpucu: Ay Dünya ile Güneş'in arasına girerse güneş tutulması, Ay Dünya'nın gölgesine girerse ay tutulması olur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]utulma\\s*olayı\\b",
+    "aliases": [
+      "tutulma",
+      "güneş tutulması",
+      "ay tutulması"
+    ]
+  },
+  {
+    "id": "aoo_fen_cfce8a2078a2a926",
+    "base_id": "aoo_fen_cfce8a2078a2a926",
+    "term": "Dolunay Evresi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ay'ın, Dünya'dan bakıldığında Güneş'e göre tam karşıda bulunmasıyla tamamen aydınlık göründüğü evredir.\n💡 İpucu: Dolunayda Ay ile Güneş Dünya'nın iki zıt tarafındadır; ay tutulması yalnızca dolunay gecesi olabilir.",
+    "baglam_farki": null,
+    "pattern": "\\bdolunay\\s*evresindedir\\b",
+    "aliases": [
+      "dolunay",
+      "dolunay evresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_1f7b55f46c2aa385",
+    "base_id": "aoo_fen_1f7b55f46c2aa385",
+    "term": "Sürat-Zaman Grafiği",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir hareketlinin süratinin zamana göre nasıl değiştiğini gösteren grafiktir.\n💡 İpucu: Grafik yatay bir doğruysa sürat sabittir; alınan yol, grafik altındaki dikdörtgen alanından bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]ürat[-\\s]?zaman\\s*grafikleri\\b",
+    "aliases": [
+      "sürat-zaman grafiği",
+      "hız-zaman grafiği"
+    ]
+  },
+  {
+    "id": "aoo_fen_aa1787e77e4559be",
+    "base_id": "aoo_fen_aa1787e77e4559be",
+    "term": "Sabit Süratli Hareket",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hareketlinin süratinin hiç değişmediği, eşit zaman aralıklarında eşit yol aldığı harekettir.\n💡 İpucu: Sürat-zaman grafiğinde yatay çizgi bu hareketi gösterir; yol = sürat × zaman formülüyle hesaplanır.",
+    "baglam_farki": null,
+    "pattern": "\\bsabit\\s*süratli\\s*hareket\\b",
+    "aliases": [
+      "sabit sürat",
+      "düzgün doğrusal hareket"
+    ]
+  },
+  {
+    "id": "aoo_fen_eeb43eb8fcf55bd2",
+    "base_id": "aoo_fen_eeb43eb8fcf55bd2",
+    "term": "Sesin boşlukta yayılmaması",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ses dalgalarının iletilebilmesi için maddesel bir ortam gerekir; bu yüzden ses boşlukta yayılmaz.\n💡 İpucu: Uzayda patlamaların duyulmamasının nedeni budur.",
+    "baglam_farki": null,
+    "pattern": "\\bboşlukta\\s+yayılmaz\\b",
+    "aliases": [
+      "sesin boşlukta yayılmaması"
+    ]
+  },
+  {
+    "id": "aoo_fen_7e64ca3491e3da1b",
+    "base_id": "aoo_fen_7e64ca3491e3da1b",
+    "term": "Sesin bir enerji türü olması",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ses, titreşen kaynakların ortama aktardığı bir enerji biçimidir.\n💡 İpucu: Ses yükseldikçe taşıdığı enerji de artar.",
+    "baglam_farki": null,
+    "pattern": "\\bbir\\s+enerji\\s+türüdür\\b",
+    "aliases": [
+      "ses enerjisi"
+    ]
+  },
+  {
+    "id": "aoo_fen_97fda87974175e59",
+    "base_id": "aoo_fen_97fda87974175e59",
+    "term": "Sesin en hızlı katılarda yayılması",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ses en hızlı katılarda, sonra sıvılarda, en yavaş gazlarda yayılır; havada en hızlı yayıldığı ifadesi yanlıştır.\n💡 İpucu: Tanecikler birbirine ne kadar yakınsa ses o kadar hızlı iletilir.",
+    "baglam_farki": null,
+    "pattern": "\\ben\\s+hızlı\\s+havada\\s+yayılır\\b",
+    "aliases": [
+      "sesin yayılma hızı"
+    ]
+  },
+  {
+    "id": "aoo_fen_f26dc994e66c3da0",
+    "base_id": "aoo_fen_f26dc994e66c3da0",
+    "term": "Merkezî sinir sistemi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Beyin ve omurilikten oluşan, vücuttaki sinirsel bilgileri işleyip yöneten sistemdir.\n💡 İpucu: Çevresel sinir sistemi bu merkeze bilgi taşır.",
+    "baglam_farki": null,
+    "pattern": "\\bmerkez[iî]\\s+sinir\\s+sistemi\\b",
+    "aliases": [
+      "MSS"
+    ]
+  },
+  {
+    "id": "aoo_fen_b9b5d62fb186a372",
+    "base_id": "aoo_fen_b9b5d62fb186a372",
+    "term": "Beynin görevleri",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Beyin; konuşma, istemli hareket, öğrenme, hafıza ve hatırlama gibi üst düzey işlevleri yönetir.\n💡 İpucu: Beyincik denge, omurilik soğanı ise solunum gibi hayati reflekslerle ilgilidir.",
+    "baglam_farki": null,
+    "pattern": "\\böğrenme,\\s+hafıza\\s+ve\\s+hatırlama\\b",
+    "aliases": [
+      "beyin merkezleri"
+    ]
+  },
+  {
+    "id": "aoo_fen_949906a9d5e17a91",
+    "base_id": "aoo_fen_949906a9d5e17a91",
+    "term": "Oynar eklem",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki kemik arasında geniş hareket olanağı sağlayan eklem türüdür; omuz, dirsek, kalça ve el bileği eklemleri örnektir.\n💡 İpucu: El bilek eklemi oynar, kafatası eklemleri ise oynamaz eklemdir.",
+    "baglam_farki": null,
+    "pattern": "\\boynar\\s+eklem\\b",
+    "aliases": [
+      "hareketli eklem"
+    ]
+  },
+  {
+    "id": "aoo_fen_43601ffc04234fd7",
+    "base_id": "aoo_fen_43601ffc04234fd7",
+    "term": "Yarı oynar eklem",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sınırlı hareket sağlayan eklem türüdür; omurlar arasındaki eklemler örnektir.\n💡 İpucu: Omurga eklemleri yarı oynar, kafatası eklemleri oynamazdır.",
+    "baglam_farki": null,
+    "pattern": "\\byarı\\s+oynar\\s+eklem\\b",
+    "aliases": [
+      "az hareketli eklem"
+    ]
+  },
+  {
+    "id": "aoo_fen_2ec0b037f4e0e908",
+    "base_id": "aoo_fen_2ec0b037f4e0e908",
+    "term": "Oynamaz eklem",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hareket etmeyen, kemikleri sıkıca birleştiren eklem türüdür; kafatası kemikleri arasındaki eklemler örnektir.\n💡 İpucu: Beyni koruyan kafatasında hareket olmaması güvenlik içindir.",
+    "baglam_farki": null,
+    "pattern": "\\boynamaz\\s+eklem\\b",
+    "aliases": [
+      "hareketsiz eklem"
+    ]
+  },
+  {
+    "id": "aoo_fen_e9d8a28fc3c7bbb1",
+    "base_id": "aoo_fen_e9d8a28fc3c7bbb1",
+    "term": "Gırtlak",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yapısında kıkırdak bulunan, yutaktan gelen havayı soluk borusuna ileten ve ses tellerini barındıran organdır.\n💡 İpucu: Soluk borusuna giden hava gırtlaktan geçer.",
+    "baglam_farki": null,
+    "pattern": "\\bgırtlak\\b",
+    "aliases": [
+      "larinks"
+    ]
+  },
+  {
+    "id": "aoo_fen_f62997ef20ef55cd",
+    "base_id": "aoo_fen_f62997ef20ef55cd",
+    "term": "Sıvı basıncı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sıvının bulunduğu kabın tabanına ve yanlarına uyguladığı basınçtır; sıvının derinliği arttıkça basınç da artar.\n💡 İpucu: Aynı sıvıda derinlik iki katına çıkarsa basınç da iki katına çıkar.",
+    "baglam_farki": null,
+    "pattern": "\\bsıvı\\s+basınc[ıi]\\b",
+    "aliases": [
+      "hidrostatik basınç"
+    ]
+  },
+  {
+    "id": "aoo_fen_15cfe3920d7eb0f8",
+    "base_id": "aoo_fen_15cfe3920d7eb0f8",
+    "term": "Kuvvetin destek ve yük arasında olduğu kaldıraç",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kuvvetin destek ile yük arasında uygulandığı kaldıraç tipidir; cımbız ve pense bu tipe örnektir.\n💡 İpucu: Bu tipte kuvvet kazancı değil, iş kolaylığı sağlanır.",
+    "baglam_farki": null,
+    "pattern": "\\bdestek\\s+ve\\s+yük\\s+arasında\\b",
+    "aliases": [
+      "üçüncü tip kaldıraç"
+    ]
+  },
+  {
+    "id": "aoo_fen_10d3bc9a19a074ca",
+    "base_id": "aoo_fen_10d3bc9a19a074ca",
+    "term": "Jeotermal santral",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yer altından çıkan sıcak su veya buhardan elektrik enerjisi üreten güç santralidir.\n💡 İpucu: Jeotermal kelimesi yer ve ısı anlamlarına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bjeotermal\\s+santral\\b",
+    "aliases": [
+      "jeotermal enerji santrali"
+    ]
+  },
+  {
+    "id": "aoo_fen_d48402de4dec4011",
+    "base_id": "aoo_fen_d48402de4dec4011",
+    "term": "Asidik",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "pH değeri 7'nin altında olan, turnusol kâğıdını kırmızıya çeviren maddelerin özelliğidir.\n💡 İpucu: pH 7'nin altındaysa çözelti asidiktir.",
+    "baglam_farki": null,
+    "pattern": "\\basidik\\b",
+    "aliases": [
+      "asidik özellik",
+      "asitlik"
+    ]
+  },
+  {
+    "id": "aoo_fen_6a36d0a440806e2c",
+    "base_id": "aoo_fen_6a36d0a440806e2c",
+    "term": "Sitozin",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "DNA ve RNA'da bulunan azotlu organik bazlardan biridir ve guanin ile eşleşir.\n💡 İpucu: Bir nükleotidin yapısında yalnızca kendi bazı bulunur, eşleştiği baz değil.",
+    "baglam_farki": null,
+    "pattern": "\\bSitozin\\b",
+    "aliases": [
+      "sitozin bazı",
+      "C"
+    ]
+  },
+  {
+    "id": "aoo_fen_b1c7a6f2bf5da8d9",
+    "base_id": "aoo_fen_b1c7a6f2bf5da8d9",
+    "term": "Guanin",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "DNA ve RNA'da bulunan azotlu organik bazlardan biridir ve sitozin ile eşleşir.\n💡 İpucu: Guanin nükleotidinin yapısında guanin bazı, deoksiriboz şekeri ve fosfat bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bGuanin\\b",
+    "aliases": [
+      "guanin bazı",
+      "G"
+    ]
+  },
+  {
+    "id": "aoo_fen_8a3a2749e37d60e2",
+    "base_id": "aoo_fen_8a3a2749e37d60e2",
+    "term": "Fosfat",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Nükleotidlerin yapısında bulunan, enerji taşımada da görevli molekül grubudur.\n💡 İpucu: Her nükleotidin yapısında bir fosfat grubu bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bFosfat\\b",
+    "aliases": [
+      "fosfat grubu"
+    ]
+  },
+  {
+    "id": "aoo_fen_69a706acaad6fffd",
+    "base_id": "aoo_fen_69a706acaad6fffd",
+    "term": "Baskın Gen",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kendisi heterozigot durumdayken (örneğin Mm) fenotipte kendini gösteren gendir.\n💡 İpucu: Baskın gen varsa, taşıyan canlıda baskın özellik görünür.",
+    "baglam_farki": null,
+    "pattern": "\\bbaskındır\\b|\\bbaskın\\b",
+    "aliases": [
+      "baskın özellik",
+      "dominant"
+    ]
+  },
+  {
+    "id": "aoo_fen_1d7f16db58146368",
+    "base_id": "aoo_fen_1d7f16db58146368",
+    "term": "Üretici",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Besin zincirinde güneş enerjisini kullanarak kendi besinini üreten canlılardır (örneğin bitkiler).\n💡 İpucu: Besin zincirinde genellikle ilk halkada yer alan canlılar üreticidir.",
+    "baglam_farki": null,
+    "pattern": "\\bÜretici\\b|\\büretici\\b",
+    "aliases": [
+      "üretici canlı",
+      "ototrof"
+    ]
+  },
+  {
+    "id": "aoo_fen_9628ffd3cfc18805",
+    "base_id": "aoo_fen_9628ffd3cfc18805",
+    "term": "Saydam",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Işığı tamamen geçiren maddelerdir (örneğin cam, hava, su).\n💡 İpucu: Saydam maddelerin arkası net görünür.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]aydam\\b",
+    "aliases": [
+      "saydam madde"
+    ]
+  },
+  {
+    "id": "aoo_fen_39908e9c2de5ff46",
+    "base_id": "aoo_fen_39908e9c2de5ff46",
+    "term": "Yarı Saydam",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Işığın bir kısmını geçiren, arkasını bulanık gösteren maddelerdir (örneğin yağlı kâğıt).\n💡 İpucu: Yarı saydam maddelerin arkası ışık alır ama net görünmez.",
+    "baglam_farki": null,
+    "pattern": "\\byarı saydam\\b",
+    "aliases": [
+      "yarı saydam madde"
+    ]
+  },
+  {
+    "id": "aoo_fen_4ccc5ec7df64ee61",
+    "base_id": "aoo_fen_4ccc5ec7df64ee61",
+    "term": "Opak",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Işığı hiç geçirmeyen maddelerdir (örneğin tahta, metal, kitap).\n💡 İpucu: Opak maddelerin arkası hiç görünmez.",
+    "baglam_farki": null,
+    "pattern": "\\b[Oo]pak\\b",
+    "aliases": [
+      "saydam olmayan"
+    ]
+  },
+  {
+    "id": "aoo_fen_449983790ae72b7c",
+    "base_id": "aoo_fen_449983790ae72b7c",
+    "term": "Işık Işını",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Işığın izlediği yolun gösterimi için kullanılan, okla gösterilen doğrusal çizgidir.\n💡 İpucu: Işık homojen ortamda her zaman doğrusal olarak yayılır.",
+    "baglam_farki": null,
+    "pattern": "\\bışık ışınları\\w*|\\bışık ışını\\b",
+    "aliases": [
+      "ışık ışınlarının",
+      "ışın"
+    ]
+  },
+  {
+    "id": "aoo_fen_f697774e18e149d9",
+    "base_id": "aoo_fen_f697774e18e149d9",
+    "term": "Elektrik Devresi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Pil, ampul, anahtar ve kabloların birbirine bağlanmasıyla oluşan elektrik akımının geçtiği yoldur.\n💡 İpucu: Devrede akımın geçebilmesi için devrenin kapalı olması gerekir.",
+    "baglam_farki": null,
+    "pattern": "\\belektrik devresi\\w*",
+    "aliases": [
+      "devre",
+      "basit elektrik devresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_97776d0062ab051d",
+    "base_id": "aoo_fen_97776d0062ab051d",
+    "term": "Ampul",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Elektrik enerjisini ışık enerjisine dönüştüren devre elemanıdır.\n💡 İpucu: Ampulün çalışması için devrede akım geçmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\bampul\\w*",
+    "aliases": [
+      "lamba",
+      "ampuldür"
+    ]
+  },
+  {
+    "id": "aoo_fen_9382c3b5a38c2782",
+    "base_id": "aoo_fen_9382c3b5a38c2782",
+    "term": "Bağlantı Kablosu",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Elektrik devresinde elemanları birbirine bağlayan ve akımı ileten teldir.\n💡 İpucu: Bağlantı kabloları elektrik akımını ileten metal tellerdir.",
+    "baglam_farki": null,
+    "pattern": "\\bbağlantı kablosu\\w*",
+    "aliases": [
+      "kablo",
+      "iletken tel"
+    ]
+  },
+  {
+    "id": "aoo_fen_f90b17ea33fcdb73",
+    "base_id": "aoo_fen_f90b17ea33fcdb73",
+    "term": "Hâl Değişimi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Maddenin katı, sıvı ve gaz hâlleri arasında geçiş yapmasıdır (erime, donma, buharlaşma, yoğuşma, süblimleşme).\n💡 İpucu: Hâl değişimi sırasında sıcaklık sabit kalır, madde ısı almaya devam eder.",
+    "baglam_farki": null,
+    "pattern": "\\bhâl değiştir\\w*|\\bhâl değişimi\\b",
+    "aliases": [
+      "hal değişimi",
+      "hâl değiştirmiştir"
+    ]
+  },
+  {
+    "id": "aoo_fen_793a26876a276b4e",
+    "base_id": "aoo_fen_793a26876a276b4e",
+    "term": "El Bilek Kemikleri",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Elin bilek bölümünde bulunan küçük ve yuvarlak kemiklerdir.\n💡 İpucu: Kısa kemiklere örnektir, uzun kemik değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bel bilek kemikleri\\b",
+    "aliases": [
+      "el bileği kemikleri",
+      "bilek kemikleri"
+    ]
+  },
+  {
+    "id": "aoo_fen_defb5abd9a125aea",
+    "base_id": "aoo_fen_defb5abd9a125aea",
+    "term": "Kafatası Kemikleri",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Beyni koruyan, kafanın yapısını oluşturan kemiklerdir.\n💡 İpucu: Düz (yassı) kemiklere örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bkafatası kemikleri\\b",
+    "aliases": [
+      "kafatası kemikleri",
+      "kafa kemikleri"
+    ]
+  },
+  {
+    "id": "aoo_fen_915808a9c2cc7472",
+    "base_id": "aoo_fen_915808a9c2cc7472",
+    "term": "Kürek Kemiği",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sırtta, omuz bölgesinde bulunan yassı ve üçgen biçimli kemiktir.\n💡 İpucu: Düz (yassı) kemiklere örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bkürek kemiği\\b",
+    "aliases": [
+      "kürek kemiği",
+      "skapula"
+    ]
+  },
+  {
+    "id": "aoo_fen_a264a88038954af1",
+    "base_id": "aoo_fen_a264a88038954af1",
+    "term": "Beyaz Cüce",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ömrünün sonuna gelmiş, küçülmüş ve soluk bir yıldız türüdür.\n💡 İpucu: Yıldızdır, takımyıldız değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bbeyaz cüce\\b",
+    "aliases": [
+      "beyaz cüce",
+      "white dwarf"
+    ]
+  },
+  {
+    "id": "aoo_fen_20eed6028cf0877d",
+    "base_id": "aoo_fen_20eed6028cf0877d",
+    "term": "Çukur Ayna",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yansıtıcı yüzeyi içe doğru çukur olan aynadır; ışığı bir noktada toplar.\n💡 İpucu: Teleskop, el feneri ve araba farında kullanılır; otopark aynası tümsek aynadır.",
+    "baglam_farki": null,
+    "pattern": "\\bçukur ayna(?:lar(?:ın|ı)?)?\\b",
+    "aliases": [
+      "çukur aynalar",
+      "içbükey ayna"
+    ]
+  },
+  {
+    "id": "aoo_fen_a31b3c172f26afc0",
+    "base_id": "aoo_fen_a31b3c172f26afc0",
+    "term": "Aynalı Teleskop",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Işığı çukur ayna ile toplayıp uzak cisimleri büyüterek gösteren gözlem aracıdır.\n💡 İpucu: Çukur aynanın ışığı bir noktada toplama özelliğinden yararlanır.",
+    "baglam_farki": null,
+    "pattern": "\\baynalı teleskop\\b",
+    "aliases": [
+      "aynalı teleskop",
+      "Newton teleskopu"
+    ]
+  },
+  {
+    "id": "aoo_fen_e5148abcd9427be5",
+    "base_id": "aoo_fen_e5148abcd9427be5",
+    "term": "Ampul Parlaklığı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ampulün ışık verme şiddetidir; devreden geçen akım arttıkça ampul daha parlak yanar.\n💡 İpucu: Seri bağlı ampuller daha sönük, paralel bağlı ampuller daha parlak yanar.",
+    "baglam_farki": null,
+    "pattern": "\\bampul(?:ler(?:in)?)? parlaklı(?:ğı|kları)\\b",
+    "aliases": [
+      "ampul parlaklığı",
+      "ampullerin parlaklığı"
+    ]
+  },
+  {
+    "id": "aoo_fen_ae8d3e5346522e5a",
+    "base_id": "aoo_fen_ae8d3e5346522e5a",
+    "term": "Azot",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atmosferde en çok bulunan, element sembolü N olan gaz elementtir.\n💡 İpucu: Sembolü N'dir; Al yazımı yanlıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bAzot\\b",
+    "aliases": [
+      "azot",
+      "nitrojen"
+    ]
+  },
+  {
+    "id": "aoo_fen_a765231982119e59",
+    "base_id": "aoo_fen_a765231982119e59",
+    "term": "Sodyum",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yumuşak, gümüş renginde, sembolü Na olan metal elementtir.\n💡 İpucu: Sembolü Latince adı Natrium'dan gelir ve Na'dır.",
+    "baglam_farki": null,
+    "pattern": "\\bSodyum\\b",
+    "aliases": [
+      "sodyum",
+      "sodyum elementi"
+    ]
+  },
+  {
+    "id": "aoo_fen_eeda9c8d5884b58c",
+    "base_id": "aoo_fen_eeda9c8d5884b58c",
+    "term": "Argon",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atmosferde bulunan, kimyasal olarak çok az tepkimeye giren, sembolü Ar olan soy gazdır.\n💡 İpucu: Sembolü Ar'dır ve doğru yazılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bArgon\\b",
+    "aliases": [
+      "argon"
+    ]
+  },
+  {
+    "id": "aoo_fen_d67740474990cd7d",
+    "base_id": "aoo_fen_d67740474990cd7d",
+    "term": "Kükürt",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sarı renkli, sembolü S olan ametal elementtir.\n💡 İpucu: Sembolü S'dir ve doğru yazılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bKükürt\\b",
+    "aliases": [
+      "kükürt",
+      "sülfür"
+    ]
+  },
+  {
+    "id": "aoo_fen_6f9bb1bca64894b8",
+    "base_id": "aoo_fen_6f9bb1bca64894b8",
+    "term": "Berilyum",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hafif, sert, sembolü Be olan metal elementtir.\n💡 İpucu: Sembolü Be'dir ve doğru yazılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bBerilyum\\b",
+    "aliases": [
+      "berilyum"
+    ]
+  },
+  {
+    "id": "aoo_fen_914521ca41ca61c0",
+    "base_id": "aoo_fen_914521ca41ca61c0",
+    "term": "Zeytinyağı-Su Karışımı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birbiri içinde çözünmeyen, yoğunlukları farklı iki sıvının oluşturduğu heterojen karışımdır.\n💡 İpucu: Ayırma hunisi ile yoğunluk farkından yararlanılarak ayrılır.",
+    "baglam_farki": null,
+    "pattern": "\\bzeytinyağı[- ]su\\b",
+    "aliases": [
+      "zeytinyağı-su karışımı",
+      "yağ-su karışımı"
+    ]
+  },
+  {
+    "id": "aoo_fen_550a43de1ceda734",
+    "base_id": "aoo_fen_550a43de1ceda734",
+    "term": "Çekirdek",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hücrenin yönetim ve denetim merkezidir; kalıtım maddesini (DNA) taşır ve bölünmeyi yönetir.\n💡 İpucu: Hücre zarı madde geçişini, çekirdek ise yönetimi sağlar.",
+    "baglam_farki": null,
+    "pattern": "\\bÇekirdek\\b",
+    "aliases": [
+      "çekirdek",
+      "nükleus",
+      "hücre çekirdeği"
+    ]
+  },
+  {
+    "id": "aoo_fen_11255d23530c0f40",
+    "base_id": "aoo_fen_11255d23530c0f40",
+    "term": "Sitoplazma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hücre zarı ile çekirdek arasını dolduran, yaşamsal olayların gerçekleştiği sıvı ortamdır.\n💡 İpucu: Organeller sitoplazma içinde bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bSitoplazma\\b",
+    "aliases": [
+      "sitoplazma",
+      "hücre sıvısı"
+    ]
+  },
+  {
+    "id": "aoo_fen_410add364058569b",
+    "base_id": "aoo_fen_410add364058569b",
+    "term": "Bölünerek Üreme",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Canlının ikiye bölünerek kendine benzer yeni canlılar oluşturmasıdır.\n💡 İpucu: Paramesyum gibi tek hücreli canlılar bölünerek çoğalır.",
+    "baglam_farki": null,
+    "pattern": "\\bbölünerek üreyen\\b",
+    "aliases": [
+      "bölünerek çoğalma",
+      "bölünme ile üreme"
+    ]
+  },
+  {
+    "id": "aoo_fen_116563772b069ef3",
+    "base_id": "aoo_fen_116563772b069ef3",
+    "term": "Paramesyum",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tatlı sularda yaşayan, sil (kirpik) yardımıyla hareket eden tek hücreli (protista) canlıdır.\n💡 İpucu: Bölünerek (ikiye bölünmeyle) ürer.",
+    "baglam_farki": null,
+    "pattern": "\\bParamesyum\\b",
+    "aliases": [
+      "paramesyum",
+      "terliksi hayvan"
+    ]
+  },
+  {
+    "id": "aoo_fen_88478c3193fc86e5",
+    "base_id": "aoo_fen_88478c3193fc86e5",
+    "term": "Denizanası",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Denizlerde yaşayan, tentakelleriyle avlanan, yumurtlayarak üreyen hayvandır.\n💡 İpucu: Bölünerek değil, yumurtayla ürer.",
+    "baglam_farki": null,
+    "pattern": "\\bDenizanası\\b",
+    "aliases": [
+      "denizanası",
+      "medüz"
+    ]
+  },
+  {
+    "id": "aoo_fen_8f6eadfaa63c8f72",
+    "base_id": "aoo_fen_8f6eadfaa63c8f72",
+    "term": "Mercan",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Denizlerde yaşayan, kireçli iskelet oluşturan ve çoğunlukla yumurtayla üreyen hayvan kolonisidir.\n💡 İpucu: Bölünerek değil, yumurtayla ürer.",
+    "baglam_farki": null,
+    "pattern": "\\bMercan\\b",
+    "aliases": [
+      "mercan",
+      "mercan resifi"
+    ]
+  },
+  {
+    "id": "aoo_fen_51e96a65a5a2baf6",
+    "base_id": "aoo_fen_51e96a65a5a2baf6",
+    "term": "Gezegen",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş çevresinde dolaşan, kendi ışığını vermeyip Güneş'ten aldığı ışığı yansıtan gök cismidir.\n💡 İpucu: Gezegenler yapılarına göre karasal (taş benzeri) ve gaz devleri olarak ikiye ayrılır.",
+    "baglam_farki": null,
+    "pattern": "\\bgezegen\\w*\\b",
+    "aliases": [
+      "gezegen",
+      "gezegenler"
+    ]
+  },
+  {
+    "id": "aoo_fen_ba4e22ecab573634",
+    "base_id": "aoo_fen_ba4e22ecab573634",
+    "term": "Venüs",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş'e en yakın ikinci gezegendir ve en sıcak gezegen olarak bilinir.\n💡 İpucu: Venüs, Dünya'ya en yakın gezegendir ve karasal gezegenler grubundadır.",
+    "baglam_farki": null,
+    "pattern": "\\bVenüs\\b",
+    "aliases": [
+      "Venüs",
+      "Venus"
+    ]
+  },
+  {
+    "id": "aoo_fen_a323aac4584f0cdf",
+    "base_id": "aoo_fen_a323aac4584f0cdf",
+    "term": "Karasal Gezegen",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yüzeyi kayalık ve toprak benzeri olan, Güneş'e yakın ve boyutları küçük gezegenlerdir.\n💡 İpucu: Merkür, Venüs, Dünya ve Mars karasal gezegenlerdir; Jüpiter, Satürn, Uranüs ve Neptün ise gaz devleridir.",
+    "baglam_farki": null,
+    "pattern": "\\bkarasal gezegen\\w*\\b",
+    "aliases": [
+      "karasal gezegen",
+      "karasal gezegenler",
+      "taş gezegen"
+    ]
+  },
+  {
+    "id": "aoo_fen_ab03e0bdd23b3c16",
+    "base_id": "aoo_fen_ab03e0bdd23b3c16",
+    "term": "Satürn",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş'e uzaklık sıralamasında altıncı sırada yer alan ve etkileyici halkalarıyla tanınan gaz devi gezegendir.\n💡 İpucu: Satürn, gaz devleri arasında yer aldığı için karasal gezegen değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bSatürn\\b",
+    "aliases": [
+      "Satürn"
+    ]
+  },
+  {
+    "id": "aoo_fen_00d86ed71cf9a727",
+    "base_id": "aoo_fen_00d86ed71cf9a727",
+    "term": "Isı Yalıtımı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Isının bir ortamdan başka bir ortama geçişini engellemek veya azaltmak için alınan önlemlerdir.\n💡 İpucu: Ahşap, cam yünü ve strafor gibi maddeler ısı yalıtımında kullanılır; metaller ise ısıyı iyi ilettiği için yalıtım malzemesi olamaz.",
+    "baglam_farki": null,
+    "pattern": "\\bısı yalıtım\\w*\\b",
+    "aliases": [
+      "ısı yalıtımı",
+      "ısı yalıtım malzemesi"
+    ]
+  },
+  {
+    "id": "aoo_fen_2c38dc1deb3022db",
+    "base_id": "aoo_fen_2c38dc1deb3022db",
+    "term": "İç Salgı Bezi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Salgılarını kan yoluyla vücudun diğer bölümlerine ulaştıran hormon bezleridir.\n💡 İpucu: Hipofiz, tiroit, pankreas ve böbrek üstü bezi iç salgı bezleridir; salgıları kana karışır.",
+    "baglam_farki": null,
+    "pattern": "\\biç salgı bezi\\b|\\biç salgı bezleri\\b",
+    "aliases": [
+      "iç salgı bezi",
+      "iç salgı bezleri",
+      "endokrin bez"
+    ]
+  },
+  {
+    "id": "aoo_fen_3b8350dd3abbbe0c",
+    "base_id": "aoo_fen_3b8350dd3abbbe0c",
+    "term": "Hormon",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İç salgı bezlerinin ürettiği ve kan yoluyla hedef organlara taşınarak düzenleyici görev yapan kimyasal maddelerdir.\n💡 İpucu: İnsülin kan şekerini düşürür, glukagon yükseltir; tiroksin tiroit bezinden salgılanır.",
+    "baglam_farki": null,
+    "pattern": "\\bhormon\\w*\\b",
+    "aliases": [
+      "hormon",
+      "hormonlar"
+    ]
+  },
+  {
+    "id": "aoo_fen_201149fd74c93bea",
+    "base_id": "aoo_fen_201149fd74c93bea",
+    "term": "Hipofiz Bezi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Beynin altında yer alan ve diğer iç salgı bezlerinin çalışmasını yöneten hormonların ana kontrol merkezidir.\n💡 İpucu: Hipofiz bezi, vücuttaki hormon dengesinin şefi gibidir; büyüme hormonunu salgılar.",
+    "baglam_farki": null,
+    "pattern": "\\bHipofiz bezi\\b",
+    "aliases": [
+      "hipofiz bezi",
+      "hipofiz"
+    ]
+  },
+  {
+    "id": "aoo_fen_50250854f2c4c422",
+    "base_id": "aoo_fen_50250854f2c4c422",
+    "term": "Tiroit Bezi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Boyun bölgesinde yer alan ve tiroksin hormonunu salgılayan iç salgı bezidir.\n💡 İpucu: Tiroksin hormonu vücudun metabolizma hızını düzenler; tiroit bezi boyunda bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bTiroit bezi\\b",
+    "aliases": [
+      "tiroit bezi",
+      "tiroid"
+    ]
+  },
+  {
+    "id": "aoo_fen_d8bc90d430b05b62",
+    "base_id": "aoo_fen_d8bc90d430b05b62",
+    "term": "İnsülin",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Pankreas tarafından salgılanan ve kandaki şeker miktarını düşüren hormondur.\n💡 İpucu: İnsülin eksikliği veya etkisizliği şeker hastalığı (diyabet) olarak bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bİnsülin\\b",
+    "aliases": [
+      "insülin",
+      "insulin"
+    ]
+  },
+  {
+    "id": "aoo_fen_1ba35284b711291e",
+    "base_id": "aoo_fen_1ba35284b711291e",
+    "term": "Böbrek Üstü Bezi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Böbreklerin üzerinde yer alan ve adrenalin gibi hormonları salgılayan iç salgı bezidir.\n💡 İpucu: Böbrek üstü bezi, adrenalin salgılayarak ani tehlike anlarında vücudu hazırlar.",
+    "baglam_farki": null,
+    "pattern": "\\bBöbrek üstü bezi\\b",
+    "aliases": [
+      "böbrek üstü bezi",
+      "böbreküstü bezi",
+      "adrenal bez",
+      "sürrenal bez"
+    ]
+  },
+  {
+    "id": "aoo_fen_abc2bb0275dfc589",
+    "base_id": "aoo_fen_abc2bb0275dfc589",
+    "term": "Yarım Daire Kanalları",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İç kulakta bulunan ve vücudun dengesini sağlayan sıvı dolu kanallardır.\n💡 İpucu: Yarım daire kanallarındaki sıvının hareketi beyincikle birlikte denge duyusunu oluşturur.",
+    "baglam_farki": null,
+    "pattern": "\\bYarım daire kanallar\\w*\\b",
+    "aliases": [
+      "yarım daire kanalları",
+      "yarım daire kanalı"
+    ]
+  },
+  {
+    "id": "aoo_fen_a6d4135416e8fa40",
+    "base_id": "aoo_fen_a6d4135416e8fa40",
+    "term": "Salyangoz",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İç kulakta yer alan ve ses dalgalarını sinir uyarılarına çevirerek işitmeyi sağlayan salyangoz biçimli yapıdır.\n💡 İpucu: Salyangoz içindeki tüylü hücreler sesi algılar ve işitme sinirine iletir.",
+    "baglam_farki": null,
+    "pattern": "\\bSalyangoz\\b",
+    "aliases": [
+      "salyangoz",
+      "koklea"
+    ]
+  },
+  {
+    "id": "aoo_fen_3a32b45e96162b96",
+    "base_id": "aoo_fen_3a32b45e96162b96",
+    "term": "Östaki Borusu",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Orta kulakla boğaz arasını bağlayan ve kulak içindeki basıncı dengeleyen borudur.\n💡 İpucu: Östaki borusu sayesinde yükseklik değişiminde kulakta basınç dengesi sağlanır.",
+    "baglam_farki": null,
+    "pattern": "\\bÖstaki borusu\\b",
+    "aliases": [
+      "östaki borusu",
+      "östaki"
+    ]
+  },
+  {
+    "id": "aoo_fen_1a877543af54dbae",
+    "base_id": "aoo_fen_1a877543af54dbae",
+    "term": "Kulak Zarı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Orta kulakta yer alan ve ses dalgalarıyla titreşerek sesi içeri ileten ince zardır.\n💡 İpucu: Kulak zarı, ses dalgalarını titreşime çeviren ilk önemli yapıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bKulak zarı\\b",
+    "aliases": [
+      "kulak zarı"
+    ]
+  },
+  {
+    "id": "aoo_fen_edc4d3d3076ca9df",
+    "base_id": "aoo_fen_edc4d3d3076ca9df",
+    "term": "Karaciğer",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Vücudun en büyük iç organı olup safra salgılayarak yağların sindirimine yardım eden organdır.\n💡 İpucu: Karaciğer safra üreterek yağ sindirimine katılır ama safra enzim içermez.",
+    "baglam_farki": null,
+    "pattern": "\\bKaraciğer\\b",
+    "aliases": [
+      "karaciğer"
+    ]
+  },
+  {
+    "id": "aoo_fen_1916ff17276ac8bd",
+    "base_id": "aoo_fen_1916ff17276ac8bd",
+    "term": "İklim",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir bölgede uzun yıllar gözlenen sıcaklık, yağış ve rüzgâr gibi hava olaylarının ortalamasıdır.\n💡 İpucu: İklim uzun süreli ortalamaları, hava durumu ise kısa süreli anlık olayları anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\biklim\\b",
+    "aliases": [
+      "iklim"
+    ]
+  },
+  {
+    "id": "aoo_fen_0f0c84266c5dbfac",
+    "base_id": "aoo_fen_0f0c84266c5dbfac",
+    "term": "Derinlik",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sıvı içindeki bir noktanın sıvı yüzeyine olan uzaklığıdır.\n💡 İpucu: Sıvı basıncı derinlikle doğru orantılıdır; derine indikçe basınç artar.",
+    "baglam_farki": null,
+    "pattern": "\\bderinlik\\w*\\b",
+    "aliases": [
+      "derinlik",
+      "derinliği"
+    ]
+  },
+  {
+    "id": "aoo_fen_a3154f6ed3896710",
+    "base_id": "aoo_fen_a3154f6ed3896710",
+    "term": "Periyot",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Periyodik sistemde yatay sıralara verilen addır; aynı periyottaki elementler aynı katman sayısına sahiptir.\n💡 İpucu: Element hangi periyottaysa o kadar elektron katmanı vardır; örneğin 3. periyot elementlerinin 3 katmanı bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Pp]eriyotta?\\b",
+    "aliases": [
+      "periyotta"
+    ]
+  },
+  {
+    "id": "aoo_fen_68214fdee456bb9f",
+    "base_id": "aoo_fen_68214fdee456bb9f",
+    "term": "Kezzap",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tuz ruhu olarak da bilinen hidroklorik asidin (HCl) halk arasındaki adıdır; güçlü bir asittir.\n💡 İpucu: Kezzap asit özelliği gösterir; turnusol kâğıdını kırmızıya çevirir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]ezzap\\b",
+    "aliases": [
+      "kezzap"
+    ]
+  },
+  {
+    "id": "aoo_fen_a9d8c99a0bf6e005",
+    "base_id": "aoo_fen_a9d8c99a0bf6e005",
+    "term": "Melez Döl",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir özelliği belirleyen iki aleli birbirinden farklı olan bireydir; örneğin Uu genotipli bezelye melezdir.\n💡 İpucu: Melez bireylerde baskın alel özelliği görünür; Uu bezelye uzun boylu görünür.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]elez\\s+[Dd]öl\\b",
+    "aliases": [
+      "melez döl",
+      "hibrit"
+    ]
+  },
+  {
+    "id": "aoo_fen_797220fb3fc82d8e",
+    "base_id": "aoo_fen_797220fb3fc82d8e",
+    "term": "Saf Döl",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir özelliği belirleyen iki aleli aynı olan bireydir; örneğin UU veya uu genotipli bezelye saf döldür.\n💡 İpucu: Saf döl bireyler döllerine her zaman aynı aleli geçirir; uu bezelye kısa boyludur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]af\\s+[Dd]öl\\b",
+    "aliases": [
+      "saf döl",
+      "arı döl"
+    ]
+  },
+  {
+    "id": "aoo_fen_69962ff23275af70",
+    "base_id": "aoo_fen_69962ff23275af70",
+    "term": "Saydam Madde",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Işığı tamamen geçiren ve üzerinden net görüntü alınabilen maddelerdir.\n💡 İpucu: Cam, hava ve su saydam; buzlu cam ve yağlı kâğıt yarı saydam; tahta ve metal saydam değildir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]aydam\\b",
+    "aliases": [
+      "saydam madde"
+    ]
+  },
+  {
+    "id": "aoo_fen_ae804049396ca142",
+    "base_id": "aoo_fen_ae804049396ca142",
+    "term": "Buharlaştırma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir çözeltideki sıvıyı ısıtarak buhar hâline dönüştürüp, geride kalan katı maddeyi elde etme yöntemidir.\n💡 İpucu: Çözünen katıyı toplamak istiyorsak buharlaştırma, sıvıyı toplamak istiyorsak damıtma kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]uharlaştırma\\b",
+    "aliases": [
+      "buharlaştırma yöntemi"
+    ]
+  },
+  {
+    "id": "aoo_fen_7b36db2acf6bbfcc",
+    "base_id": "aoo_fen_7b36db2acf6bbfcc",
+    "term": "Eleme",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İrice parçacıklı katıları, delikli bir araç (elek) yardımıyla tanecik boyutlarına göre ayırma yöntemidir.\n💡 İpucu: İki katının tane boyutları farklıysa eleme ile ayırılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]leme\\b",
+    "aliases": [
+      "elemek",
+      "elekle ayırma"
+    ]
+  },
+  {
+    "id": "aoo_fen_790676b10af3ce26",
+    "base_id": "aoo_fen_790676b10af3ce26",
+    "term": "Mitoz",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir hücrenin bölünüp kendisiyle aynı genetik yapıda ve aynı kromozom sayısında iki yeni hücre oluşturmasıdır.\n💡 İpucu: Mitozda kromozom sayısı korunur; sayıyı yarıya indiren bölünme mayozdur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]itoz\\b",
+    "aliases": [
+      "mitoz bölünme",
+      "mitozla"
+    ]
+  },
+  {
+    "id": "aoo_fen_ea37ba1679c77efd",
+    "base_id": "aoo_fen_ea37ba1679c77efd",
+    "term": "Başkalaşım",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bazı canlıların yumurtadan çıktıktan sonra, ergin hâle gelene kadar geçirdiği büyük ve belirgin şekil değişimidir (örneğin kurbağa ve kelebek).\n💡 İpucu: Yumurta → larva → pupa → ergin aşamalarını geçiren canlılar başkalaşım geçirir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]aşkalaşım\\b",
+    "aliases": [
+      "metamorfoz",
+      "başkalaşım geçirme"
+    ]
+  },
+  {
+    "id": "aoo_fen_8f8745ba1ce2daf9",
+    "base_id": "aoo_fen_8f8745ba1ce2daf9",
+    "term": "Yeni Ay Evresi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ay'ın Güneş'e bakan yüzünün Dünya'ya dönük olmaması nedeniyle Ay'ın gökyüzünde görünmediği evredir.\n💡 İpucu: Yeni ay evresinde Ay, Güneş ile Dünya arasındadır; güneş tutulması bu evrede olur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Yy]eni\\s+[Aa]y\\b",
+    "aliases": [
+      "yeni ay evresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_77d3142949865c6c",
+    "base_id": "aoo_fen_77d3142949865c6c",
+    "term": "Biyokütle Enerjisi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bitkisel ve hayvansal organik atıkların dönüştürülmesiyle (çürütülmesi veya yakılmasıyla) elde edilen enerjidir.\n💡 İpucu: Soruda 'organik atık' ve 'dönüştürme' kelimeleri geçiyorsa cevap biyokütle enerjisidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]iyokütle\\s+[Ee]nerjisi\\b",
+    "aliases": [
+      "biyokütle enerjisi",
+      "biyogaz"
+    ]
+  },
+  {
+    "id": "aoo_fen_cdeb7e505656a25d",
+    "base_id": "aoo_fen_cdeb7e505656a25d",
+    "term": "Rüzgâr Enerjisi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Havanın hareket enerjisinin rüzgâr türbinleriyle elektrik enerjisine dönüştürülmesidir.\n💡 İpucu: Rüzgâr enerjisi, hareket eden hava kütlelerinden yararlanır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Rr]üzgâr\\s+[Ee]nerjisi\\b",
+    "aliases": [
+      "rüzgar enerjisi"
+    ]
+  },
+  {
+    "id": "aoo_fen_f6e1287c106c3813",
+    "base_id": "aoo_fen_f6e1287c106c3813",
+    "term": "Hidroelektrik Enerji",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yüksekte tutulan suyun potansiyel enerjisinin, barajlardan düşerken türbinleri döndürmesiyle elektrik üretilmesidir.\n💡 İpucu: 'Baraj' ve 'akan su' kelimeleri hidroelektrik enerjinin işaretidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]idroelektrik\\s+[Ee]nerji\\b",
+    "aliases": [
+      "hidroelektrik enerjisi",
+      "hidroelektrik santral"
+    ]
+  },
+  {
+    "id": "aoo_fen_c2b9507607f8347d",
+    "base_id": "aoo_fen_c2b9507607f8347d",
+    "term": "Jeotermal Enerji",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yer altındaki sıcak su ve buharın ısıtma ve elektrik üretiminde kullanılmasıyla elde edilen enerjidir.\n💡 İpucu: Jeotermal enerji, Dünya'nın iç ısısından yararlanır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Jj]eotermal\\s+[Ee]nerji\\b",
+    "aliases": [
+      "jeotermal enerjisi",
+      "yer ısısı"
+    ]
+  },
+  {
+    "id": "aoo_fen_214a99d3f94a3907",
+    "base_id": "aoo_fen_214a99d3f94a3907",
+    "term": "Nötron yıldızı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Büyük kütleli yıldızların süpernova patlaması sonrası çöken çekirdeğinden oluşan, çok yoğun ve küçük yıldız kalıntısıdır.\n💡 İpucu: Güneş gibi küçük kütleli yıldızlar beyaz cüceye dönüşür; nötron yıldızı oluşturmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bnötron\\s+yıldız[ıi]\\b",
+    "aliases": [
+      "nötron yıldızları"
+    ]
+  },
+  {
+    "id": "aoo_fen_93420ef1cbeebed6",
+    "base_id": "aoo_fen_93420ef1cbeebed6",
+    "term": "Gezegenimsi bulutsu",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Küçük kütleli bir yıldızın dış katmanlarını uzaya atmasıyla oluşan, parlayan gaz ve toz bulutudur.\n💡 İpucu: Adında 'gezegen' geçse de gezegenlerle ilgisi yoktur; yıldız kalıntısıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bgezegenimsi\\s+bulutsu\\b",
+    "aliases": [
+      "gezegenimsi bulutsular"
+    ]
+  },
+  {
+    "id": "aoo_fen_eaefce72155c4fce",
+    "base_id": "aoo_fen_eaefce72155c4fce",
+    "term": "Karbondioksit",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir karbon ve iki oksijen atomundan oluşan, formülü CO₂ olan bileşiktir.\n💡 İpucu: Solunum ve yanma sonucu açığa çıkar; formülü CO₂'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bkarbondioksit\\b",
+    "aliases": [
+      "CO2",
+      "CO₂"
+    ]
+  },
+  {
+    "id": "aoo_fen_113af74aa5f22a92",
+    "base_id": "aoo_fen_113af74aa5f22a92",
+    "term": "Sıcaklık",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir maddenin taneciklerinin ortalama hareket enerjisini gösteren, termometreyle ölçülen büyüklüktür.\n💡 İpucu: Birimi derece Celsius (°C)'tur; enerji değil, enerji düzeyini gösteren bir ölçüdür.",
+    "baglam_farki": null,
+    "pattern": "\\bsıcaklık\\b",
+    "aliases": [
+      "sıcaklığın",
+      "sıcaklığı"
+    ]
+  },
+  {
+    "id": "aoo_fen_f49d2e44ee8577d2",
+    "base_id": "aoo_fen_f49d2e44ee8577d2",
+    "term": "Ay'ın Evreleri",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ay'ın Güneş ışığında görünen kısmının Dünya'dan izlenen biçimidir; Yeni Ay, İlk Dördün, Dolunay ve Son Dördün ana evreleridir. Bu evreler yaklaşık birer hafta arayla birbirini izler.\n💡 İpucu: Soruda evre görseli verildiyse sıralamayı Yeni Ay → İlk Dördün → Dolunay → Son Dördün şeklinde takip et.",
+    "baglam_farki": null,
+    "pattern": "\\bAy'?ın? evreleri\\b|\\bAy'?ın? bu evresi\\b|\\bana evresi\\b",
+    "aliases": [
+      "Ay Evreleri",
+      "Ay'ın Fazları",
+      "Ay Evresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_a32ea1b4d4161d0c",
+    "base_id": "aoo_fen_a32ea1b4d4161d0c",
+    "term": "Hilal",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yeni Ay ile İlk Dördün arasında görülen, Ay'ın ince kavisli bir parça şeklinde göründüğü evredir.\n💡 İpucu: Hilal evresinde aydınlık kısım çok azdır.",
+    "baglam_farki": null,
+    "pattern": "\\bHilal\\b",
+    "aliases": [
+      "Hilal Evresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_ec7d0d9e43a53ab5",
+    "base_id": "aoo_fen_ec7d0d9e43a53ab5",
+    "term": "Opak Madde",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üzerine düşen ışığın tamamını geçirmeyip engelleyen maddedir; arkasındaki cisimler görülmez.\n💡 İpucu: Kitap, tahta gibi maddeler opaktır; cam ve su ise saydamdır.",
+    "baglam_farki": null,
+    "pattern": "\\bopak\\b|\\bsaydam olmayan\\b",
+    "aliases": [
+      "Saydam Olmayan Madde"
+    ]
+  },
+  {
+    "id": "aoo_fen_9e3f2343b840ae06",
+    "base_id": "aoo_fen_9e3f2343b840ae06",
+    "term": "Öteleme Hareketi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Taneciğin yer değiştirerek ileri-geri hareket etmesidir; sıvı ve gaz tanecikleri bu hareketi yapar.\n💡 İpucu: Katı tanecikler yalnızca titreşim yapar, öteleme yapamaz.",
+    "baglam_farki": null,
+    "pattern": "\\böteleme hareketi\\b",
+    "aliases": [
+      "Öteleme"
+    ]
+  },
+  {
+    "id": "aoo_fen_d5efcf3b0094bd62",
+    "base_id": "aoo_fen_d5efcf3b0094bd62",
+    "term": "Kalorimetre",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Isı alışverişini ölçmek için kullanılan, ısı kaybını önleyen özel kaptır; ısı miktarı hesaplamalarında kullanılır.\n💡 İpucu: Kalorimetre kabı ısıyı ölçer ama ısı birimi derece Celsius değil kalori (cal) veya joule (J)'dur.",
+    "baglam_farki": null,
+    "pattern": "\\bKalorimetre kabı\\b|\\bkalorimetre\\b",
+    "aliases": [
+      "Kalorimetre Kabı"
+    ]
+  },
+  {
+    "id": "aoo_fen_66a6570350a462bf",
+    "base_id": "aoo_fen_66a6570350a462bf",
+    "term": "Derece Celsius",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sıcaklığı ölçmek için kullanılan sıcaklık birimidir; termometreyle ölçülür.\n💡 İpucu: Sıcaklık derece Celsius ile, ısı ise kalori veya joule ile ölçülür; ikisi karıştırılmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bderece Celsius\\b|\\b°C\\b",
+    "aliases": [
+      "Santigrat Derece"
+    ]
+  },
+  {
+    "id": "aoo_fen_18bcc9ae5972d4db",
+    "base_id": "aoo_fen_18bcc9ae5972d4db",
+    "term": "Kısa Kemik",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Boyutları üç yönde de birbirine yakın, küp biçimli kemiklerdir; el ve ayak bilek kemikleri örnek verilebilir.\n💡 İpucu: Kısa kemikler vücudun ağırlığını taşımaya ve şok emmeye yarar.",
+    "baglam_farki": null,
+    "pattern": "\\bkısa kemik\\b",
+    "aliases": [
+      "Kısa Kemikler"
+    ]
+  },
+  {
+    "id": "aoo_fen_c97297dbd76ecdea",
+    "base_id": "aoo_fen_c97297dbd76ecdea",
+    "term": "Kaburga Kemikleri",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Göğüs kafesini oluşturan, kalp ve akciğerleri koruyan uzun ve eğri kemiklerdir.\n💡 İpucu: Kaburgalar yassı kemik grubunda incelenir.",
+    "baglam_farki": null,
+    "pattern": "\\bKaburga kemikleri\\b",
+    "aliases": [
+      "Kaburgalar",
+      "Costa"
+    ]
+  },
+  {
+    "id": "aoo_fen_04cbabce84ca5372",
+    "base_id": "aoo_fen_04cbabce84ca5372",
+    "term": "Leğen Kemiği",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Omurganın alt ucuna bağlanan, bacaklara bağlanan ve iç organları barındıran düz kemiktir.\n💡 İpucu: Leğen kemiği düzensiz (yassı) kemik sınıfındadır.",
+    "baglam_farki": null,
+    "pattern": "\\bLeğen kemiği\\b",
+    "aliases": [
+      "Pelvis",
+      "Kalça Kemiği"
+    ]
+  },
+  {
+    "id": "aoo_fen_38dc9779fc2ae2fb",
+    "base_id": "aoo_fen_38dc9779fc2ae2fb",
+    "term": "Takım Yıldızı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünya'dan bakıldığında gökyüzünde belirli bir şekil oluşturan yıldız topluluğudur; Boğa, Avcı (Orion) gibi isimler alır.\n💡 İpucu: Takım yıldızlarındaki yıldızlar gerçekte birbirine yakın olmak zorunda değildir.",
+    "baglam_farki": null,
+    "pattern": "\\btakım yıldızı\\b",
+    "aliases": [
+      "Takımyıldız",
+      "Constellation"
+    ]
+  },
+  {
+    "id": "aoo_fen_c1d431140ba7e930",
+    "base_id": "aoo_fen_c1d431140ba7e930",
+    "term": "Karadelik",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çok büyük kütleli yıldızların çökmesiyle oluşan, ışığı bile yakalayan ve hiçbir şeyin kaçamadığı gök cismidir.\n💡 İpucu: Karadelik bir takım yıldızı değil, gök cismidir.",
+    "baglam_farki": null,
+    "pattern": "\\bKaradelik\\b",
+    "aliases": [
+      "Kara Delik",
+      "Black Hole"
+    ]
+  },
+  {
+    "id": "aoo_fen_87294273df7d2473",
+    "base_id": "aoo_fen_87294273df7d2473",
+    "term": "Omurilik soğanı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Solunum, yutkunma, hapşırma gibi hayati refleksleri kontrol eden beyin sapı bölümüdür.\n💡 İpucu: Nefes alma ve yutkunma gibi istemsiz hayati olaylar omurilik soğanına bağlıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bOmurilik soğanı\\b",
+    "aliases": [
+      "soğanilik"
+    ]
+  },
+  {
+    "id": "aoo_fen_a20dccd8072422a5",
+    "base_id": "aoo_fen_a20dccd8072422a5",
+    "term": "22 Aralık",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş ışınlarının Oğlak dönencesine dik geldiği, güney yarım kürede yazın yaşandığı tarihtir.\n💡 İpucu: 22 Aralık'ta güney yarım kürede yaz, kuzeyde kış başlar.",
+    "baglam_farki": null,
+    "pattern": "\\b22 Aralık\\b",
+    "aliases": [
+      "22 Aralık tarihi"
+    ]
+  },
+  {
+    "id": "aoo_fen_a68ae7b4d558942c",
+    "base_id": "aoo_fen_a68ae7b4d558942c",
+    "term": "hidroelektrik santrali",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yüksekten akan suyun türbini döndürmesiyle elektrik üreten güç santralidir.\n💡 İpucu: Su gücüyle elektrik üretimi denince hidroelektrik santrali akla gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bhidroelektrik santrali\\b",
+    "aliases": [
+      "hidroelektrik santral",
+      "HES"
+    ]
+  },
+  {
+    "id": "aoo_fen_42906afbf9f3f89f",
+    "base_id": "aoo_fen_42906afbf9f3f89f",
+    "term": "bazik",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "pH değeri 7'den büyük olan, baz özelliği gösteren çözeltileri tanımlar.\n💡 İpucu: pH cetvelinde 7'nin sağındaki değerler bazik özellik gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bbazik\\b",
+    "aliases": [
+      "bazik özellik"
+    ]
+  },
+  {
+    "id": "aoo_fen_bb84d37b6af591da",
+    "base_id": "aoo_fen_bb84d37b6af591da",
+    "term": "Kalın kenarlı mercek",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Orta kısmı kenarlarına göre ince olan, ışığı kırıp dağıtan mercek türüdür. Görüntüleri her zaman küçük, dik ve sanal oluşturur.\n💡 İpucu: İnce ortası nedeniyle ışınları odak noktasında toplamaz, dağıtır.",
+    "baglam_farki": null,
+    "pattern": "\\bkalın\\s+kenarlı\\s+mercek(?:in|te|ten|çe)?\\b",
+    "aliases": [
+      "ıraksak mercek",
+      "ince kenarlı olmayan mercek"
+    ]
+  },
+  {
+    "id": "aoo_fen_16f93a19fde4dfd5",
+    "base_id": "aoo_fen_16f93a19fde4dfd5",
+    "term": "Odak noktası",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Asal eksene paralel gelen ışınların mercek veya aynada kırılıp/yansıyıp kesiştiği noktadır. Kalın kenarlı mercekte bu nokta sanaldır.\n💡 İpucu: Odak uzaklığı harfi F ile gösterilir.",
+    "baglam_farki": null,
+    "pattern": "\\bodak\\s*noktası\\b",
+    "aliases": [
+      "fokus"
+    ]
+  },
+  {
+    "id": "aoo_fen_5932bcf4d97ab5a9",
+    "base_id": "aoo_fen_5932bcf4d97ab5a9",
+    "term": "Vejetatif üreme",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bitkinin kök, gövde, dal ve yaprak gibi kısımlarından yeni bitki oluşmasını sağlayan eşeysiz üreme türüdür. Çilek, patates ve soğan bunun örnekleridir.\n💡 İpucu: Oluşan yeni bitki ana bitkinin genetik kopyasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bvejetatif\\s+üreme\\b",
+    "aliases": [
+      "vejetatif çoğalma",
+      "gövde kök ve yaprakla üreme"
+    ]
+  },
+  {
+    "id": "aoo_fen_c2f98154ba9716dc",
+    "base_id": "aoo_fen_c2f98154ba9716dc",
+    "term": "Dengelenmiş kuvvet",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cisme etki eden net kuvvetin sıfır olduğu durumda, kuvvetlerin birbirini dengelemesidir. Cisim durgunsa durgun, hareketliyse sabit hızla hareket etmeye devam eder.\n💡 İpucu: Zıt yönlü kuvvetlerin büyüklükleri eşitse net kuvvet sıfırdır.",
+    "baglam_farki": null,
+    "pattern": "\\bdengelenmiş\\s+kuvvetler\\b",
+    "aliases": [
+      "dengeli kuvvet",
+      "denge kuvveti"
+    ]
+  },
+  {
+    "id": "aoo_fen_0a3e4f9ffc397b96",
+    "base_id": "aoo_fen_0a3e4f9ffc397b96",
+    "term": "Sürat",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cismin birim zamanda aldığı yoldur. Sürat = Alınan yol / Geçen zaman formülüyle hesaplanır.\n💡 İpucu: Süratin birimi m/s veya km/saattir.",
+    "baglam_farki": null,
+    "pattern": "\\bsürati?\\b",
+    "aliases": [
+      "hız"
+    ]
+  },
+  {
+    "id": "aoo_fen_5b31041bffe6e4ed",
+    "base_id": "aoo_fen_5b31041bffe6e4ed",
+    "term": "kırmızı turnusol kâğıdı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Asidik ortamda kırmızı kalan, bazik ortamda maviye dönen ayıraç kâğıdıdır.\n💡 İpucu: Maviye dönüyorsa ortam baziktir, yani pH 7'den büyüktür.",
+    "baglam_farki": null,
+    "pattern": "\\bkırmızı\\s+turnusol\\s+kâğıd\\w*\\b",
+    "aliases": [
+      "kırmızı turnusol kağıdı"
+    ]
+  },
+  {
+    "id": "aoo_fen_333e6ee232ed0efe",
+    "base_id": "aoo_fen_333e6ee232ed0efe",
+    "term": "ilk dördün",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ay'ın sağ yarısının aydınlık göründüğü, yeni aydan sonra gelen ana evresidir.\n💡 İpucu: Yeni ay ile dolunay arasındaki evredir.",
+    "baglam_farki": null,
+    "pattern": "\\bilk\\s+dördün\\b",
+    "aliases": [
+      "ilk dördün evresi"
+    ]
+  },
+  {
+    "id": "aoo_fen_52955b12553ba203",
+    "base_id": "aoo_fen_52955b12553ba203",
+    "term": "gölge boyu",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Saydam olmayan cismin perde üzerinde oluşturduğu karanlık bölgenin büyüklüğüdür.\n💡 İpucu: Cisim ışık kaynağına yaklaştıkça gölge büyür, perdeye yaklaştıkça küçülür.",
+    "baglam_farki": null,
+    "pattern": "\\bgölge\\w*\\s+(?:en\\s+)?küçük\\b",
+    "aliases": [
+      "gölge"
+    ]
+  },
+  {
+    "id": "aoo_fen_f2ad0d27782b5653",
+    "base_id": "aoo_fen_f2ad0d27782b5653",
+    "term": "ısı alışverişi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sıcaklıkları farklı iki madde arasında sıcaklıklar eşitlenene kadar ısının akmasıdır.\n💡 İpucu: Isı her zaman sıcaktan soğuğa doğru akar.",
+    "baglam_farki": null,
+    "pattern": "\\bısı\\s+alışveriş\\w*\\b",
+    "aliases": [
+      "ısı alış verişi"
+    ]
+  },
+  {
+    "id": "aoo_fen_5b901c9e96949de3",
+    "base_id": "aoo_fen_5b901c9e96949de3",
+    "term": "Kıkırdak",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kemiklerden daha yumuşak, esnek ve destek görevi olan doku. Uzun kemiklerin uç kısımlarında ile burun ve kulak kepçesinde bulunur.\n💡 İpucu: Burun ve kulak kepçesinin şeklini koruyan yapı kıkırdaktır.",
+    "baglam_farki": null,
+    "pattern": "\\bKıkırdak\\w*",
+    "aliases": [
+      "kıkırdak doku"
+    ]
+  },
+  {
+    "id": "aoo_fen_f143885956d12a6c",
+    "base_id": "aoo_fen_f143885956d12a6c",
+    "term": "Eklem",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki ya da daha fazla kemiğin birbirine bağlandığı bölge. Kemiklerin hareket etmesini sağlar.\n💡 İpucu: Eklemler kemikler arasındaki bağlantı noktalarıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bEklem\\w*",
+    "aliases": [
+      "eklem"
+    ]
+  },
+  {
+    "id": "aoo_fen_68e33766c036a43c",
+    "base_id": "aoo_fen_68e33766c036a43c",
+    "term": "Yassı kemik",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnce ve geniş yapılı kemik türü. Kafatası kemikleri, kaburga ve göğüs kemiği gibi örnekleri vardır.\n💡 İpucu: Yassı kemikler genellikle iç organları koruma görevi yapar.",
+    "baglam_farki": null,
+    "pattern": "\\bYassı kemik\\w*",
+    "aliases": [
+      "yassı kemikler"
+    ]
+  },
+  {
+    "id": "aoo_fen_04ead045b10c1a7f",
+    "base_id": "aoo_fen_04ead045b10c1a7f",
+    "term": "Kas",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bedenin hareketini sağlayan, kasılma özelliği taşıyan doku. Vücudun hareket sistemi kas-iskelet sistemi ile sağlanır.\n💡 İpucu: Kaslar kasılıp gevşeyerek hareketi sağlar.",
+    "baglam_farki": null,
+    "pattern": "\\bKas\\w*",
+    "aliases": [
+      "kas dokusu"
+    ]
+  },
+  {
+    "id": "aoo_fen_a248bf7a0db7b174",
+    "base_id": "aoo_fen_a248bf7a0db7b174",
+    "term": "Süpernova",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çok büyük kütleli yıldızların ömrünün sonunda yaşadığı dev patlama. Bu patlamadan sonra nötron yıldızı ya da kara delik oluşabilir.\n💡 İpucu: Süpernova, Güneş'ten büyük yıldızların ölüm patlamasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bSüpernova\\w*",
+    "aliases": [
+      "süpernova patlaması"
+    ]
+  },
+  {
+    "id": "aoo_fen_e62ad297d94e9e2e",
+    "base_id": "aoo_fen_e62ad297d94e9e2e",
+    "term": "Direnç",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Maddelerin elektrik akımına karşı gösterdikleri zorluk. Birimi ohm (Ω)'dur.\n💡 İpucu: Direncin birimi ohm'dur; akım şiddetinin değil.",
+    "baglam_farki": null,
+    "pattern": "\\bDirenç\\w*",
+    "aliases": [
+      "elektriksel direnç"
+    ]
+  },
+  {
+    "id": "aoo_fen_14fb49b71fb8283f",
+    "base_id": "aoo_fen_14fb49b71fb8283f",
+    "term": "Nitrik asit",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Azot, hidrojen ve oksijen atomlarından oluşan güçlü bir asit. Formülü HNO₃'tür.\n💡 İpucu: Nitrik asidin formülü HNO₃'tür.",
+    "baglam_farki": null,
+    "pattern": "\\bNitrik asit\\w*",
+    "aliases": [
+      "kezzab"
+    ]
+  },
+  {
+    "id": "aoo_fen_b36befe27b299696",
+    "base_id": "aoo_fen_b36befe27b299696",
+    "term": "Saf madde",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Belirli bir erime ve kaynama noktası olan, tek tür atom ya da molekülden oluşan madde. Elementler ve bileşikler saf maddedir.\n💡 İpucu: Altın saf maddedir; şekerli su ise karışımdır.",
+    "baglam_farki": null,
+    "pattern": "\\bSaf madde\\w*",
+    "aliases": [
+      "saf maddeler"
+    ]
+  },
+  {
+    "id": "aoo_fen_b16a488cf2e1b777",
+    "base_id": "aoo_fen_b16a488cf2e1b777",
+    "term": "Tomurcuk",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bitkide henüz açmamış, gelişme hâlindeki genç yaprak, çiçek ya da sürgün. Tomurcuk hâlindeki yapılar dış etkenlerden korur.\n💡 İpucu: Tomurcuk, açmamış genç yaprak ya da çiçektir.",
+    "baglam_farki": null,
+    "pattern": "\\bTomurcuk\\w*",
+    "aliases": [
+      "çiçek tomurcuğu"
+    ]
+  },
+  {
+    "id": "aoo_fen_6aa2504303a6c1ef",
+    "base_id": "aoo_fen_6aa2504303a6c1ef",
+    "term": "Tozlaşma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Polenin çiçeğin erkek organından dişicik tepesine taşınması olayıdır.\n💡 İpucu: Arı ve rüzgâr bu taşımada görev alır.",
+    "baglam_farki": null,
+    "pattern": "\\bTozlaşma\\b",
+    "aliases": [
+      "tozlaşma"
+    ]
+  },
+  {
+    "id": "aoo_fen_412e603aecba8d76",
+    "base_id": "aoo_fen_412e603aecba8d76",
+    "term": "Çimlenme",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tohumun uygun su ve sıcaklıkta filiz verip yeni bitkiye dönüşmeye başlamasıdır.\n💡 İpucu: Tohum önce su alıp şişer, sonra kökçük çıkar.",
+    "baglam_farki": null,
+    "pattern": "\\bÇimlenme\\b",
+    "aliases": [
+      "çimlenme"
+    ]
+  },
+  {
+    "id": "aoo_fen_b8fd99b5b759f399",
+    "base_id": "aoo_fen_b8fd99b5b759f399",
+    "term": "Beyincik",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Beynin arkasında yer alan, denge ve hareketlerin uyumunu sağlayan merkezdir.\n💡 İpucu: Sarhoşlukta yalpalama beyinciğin işinin bozulmasındandır.",
+    "baglam_farki": null,
+    "pattern": "\\bBeyincik\\b",
+    "aliases": [
+      "beyincik"
+    ]
+  },
+  {
+    "id": "aoo_fen_502b6ee17f061f36",
+    "base_id": "aoo_fen_502b6ee17f061f36",
+    "term": "Elektrik enerjisinin hareket enerjisine dönüşümü",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Elektrikle çalışan motorun elektrik enerjisini dönme veya hareket enerjisine çevirmesidir.\n💡 İpucu: Çamaşır makinesi ve matkap bu dönüşümü yapar; ütü ise ısıya çevirir.",
+    "baglam_farki": null,
+    "pattern": "\\belektrik\\s+enerjisini\\s+hareket\\s+enerjisine\\b",
+    "aliases": [
+      "elektrik enerjisini hareket enerjisine dönüştürmek"
+    ]
+  },
+  {
+    "id": "aoo_fen_46741b5f77d500c5",
+    "base_id": "aoo_fen_46741b5f77d500c5",
+    "term": "Dış Gezegenler",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş sisteminde asteroit kuşağının dışında yer alan, büyük ve gazlardan oluşan gezegenlerdir: Jüpiter, Satürn, Uranüs ve Neptün.\n💡 İpucu: Dış gezegenler denince aklına 'JUSN' (Jüpiter, Uranüs, Satürn, Neptün) gelsin.",
+    "baglam_farki": null,
+    "pattern": "\\bDış [Gg]ezegenler\\b|\\b[Gg]azsal\\b",
+    "aliases": [
+      "gazsal gezegenler",
+      "jovian gezegenler"
+    ]
+  },
+  {
+    "id": "aoo_fen_6b44543048a395cd",
+    "base_id": "aoo_fen_6b44543048a395cd",
+    "term": "Bölünme ile Üreme",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir canlının ikiye bölünerek iki yeni canlı oluşturduğu eşeysiz üreme çeşididir; bakteriler ve öglena gibi tek hücrelilerde görülür.\n💡 İpucu: Bölünme ile üreme tek hücreli canlılara özgüdür; çok hücrelilerde görülmez.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]ölünme ile üreme\\b",
+    "aliases": [
+      "bölünerek üreme",
+      "binary fission"
+    ]
+  },
+  {
+    "id": "aoo_fen_f8c90d18a59a2a8c",
+    "base_id": "aoo_fen_f8c90d18a59a2a8c",
+    "term": "Rejenerasyon ile Üreme",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Canlının kopan bir parçasının kendini tamamlayarak yeni bir canlı oluşturmasıdır; denizyıldızı, yassı solucan ve hidrada görülür.\n💡 İpucu: Kopan parçanın yeni canlı oluşturması şarttır; sadece yarayı onarma rejenerasyonla üreme sayılmaz.",
+    "baglam_farki": null,
+    "pattern": "\\b[Rr]ejenerasyon ile üreme\\b",
+    "aliases": [
+      "yenilenme ile üreme",
+      "rejenerasyonla üreme"
+    ]
+  },
+  {
+    "id": "aoo_fen_aa141aabf1657a75",
+    "base_id": "aoo_fen_aa141aabf1657a75",
+    "term": "Tomurcuklanma ile Üreme",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Canlının vücudunda oluşan tomurcuğun büyüyüp ana canlıdan ayrılarak yeni canlıyı oluşturduğu eşeysiz üreme çeşididir; hidra ve maya mantarında görülür.\n💡 İpucu: Tomurcuklanmada yeni canlı önce ana canlıya bağlı kalır, sonra kopar.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]omurcuklanma ile üreme\\b",
+    "aliases": [
+      "tomurcuklanma",
+      "budding"
+    ]
+  },
+  {
+    "id": "aoo_fen_4b9d7a17ce4f1d1c",
+    "base_id": "aoo_fen_4b9d7a17ce4f1d1c",
+    "term": "Taç Yaprak",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çiçeğin renkli ve kokulu kısmıdır; arı, kelebek ve kuşları çekerek tozlaşmaya yardımcı olur.\n💡 İpucu: Taç yaprak çiçeğin en gösterişli kısmıdır; tozlaşmayı sağlayan canlıları kendine çeker.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]aç yaprak\\b",
+    "aliases": [
+      "taçyaprak",
+      "korolla"
+    ]
+  },
+  {
+    "id": "aoo_fen_d12237231498c3fc",
+    "base_id": "aoo_fen_d12237231498c3fc",
+    "term": "Çanak Yaprak",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çiçeğin en dışında bulunan, genellikle yeşil renkli yapraklardır; tomurcuk hâlindeki çiçeği dış etkenlerden korur.\n💡 İpucu: Çanak yaprak koruyucudur, taç yaprak ise renk ve kokusuyla tozlaşmayı çeker.",
+    "baglam_farki": null,
+    "pattern": "\\bÇanak yaprak\\b",
+    "aliases": [
+      "çanakyaprak",
+      "kaliks"
+    ]
+  },
+  {
+    "id": "aoo_fen_540389f2f2cb3f69",
+    "base_id": "aoo_fen_540389f2f2cb3f69",
+    "term": "Makara",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Üzerinden geçen halat veya kablo sayesinde yükleri daha kolay kaldırmaya yarayan, merkezinde dönme eksenine sahip tekerlek biçiminde bir araçtır. Sabit ve hareketli olmak üzere iki temel türü vardır.\n💡 İpucu: Hareketli makara kuvvetten kazanç sağlar ama enerjiden kazanç yoktur; sabit makara sadece yön değiştirir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]akara(?:sı|nın|da|de|dan|ları|larından)?\\b",
+    "aliases": [
+      "palanga"
+    ]
+  },
+  {
+    "id": "aoo_fen_b9db003e6f8f9023",
+    "base_id": "aoo_fen_b9db003e6f8f9023",
+    "term": "Enerji Dönüşümü",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir enerji türünün başka bir enerji türüne çevrilmesidir; örneğin elektrikli battaniye elektrik enerjisini ısı enerjisine dönüştürür.\n💡 İpucu: Her cihazın çalışma amacına bakarak hangi enerjiye dönüştürdüğü bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]lektrik enerjisini\\b|\\b[Iı]sı enerjisine\\b|\\benerji(?:den|si)?\\s+kazanç\\b",
+    "aliases": [
+      "enerji kazancı",
+      "enerji dönüşümü"
+    ]
+  },
+  {
+    "id": "aoo_fen_7b6bbc5abd3ab90d",
+    "base_id": "aoo_fen_7b6bbc5abd3ab90d",
+    "term": "Turnusol Kâğıdı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Asit ve bazları ayırt etmek için kullanılan, mavi ve kırmızı renkli bir göstergeçtir (indikatördür).\n💡 İpucu: Mavi turnusol kırmızıya dönerse ortam asittir; kırmızı turnusol maviye dönerse ortam bazdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]urnusol\\s*k[âa]ğıdı\\b",
+    "aliases": [
+      "turnusol kâğıdı"
+    ]
+  },
+  {
+    "id": "aoo_fen_4ef2274a1e7ec992",
+    "base_id": "aoo_fen_4ef2274a1e7ec992",
+    "term": "Baskın Alel",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Heterozigot durumda (farklı aleller bir arada olduğunda) kendini gösteren, diğer aleli bastıran aleldir; büyük harfle gösterilir.\n💡 İpucu: Baskın alel varsa fenotipte o görünür; çekinik özellük sadece iki çekinik alel bir arada olursa ortaya çıkar.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]askındır\\b|\\b[Bb]askın\\b",
+    "aliases": [
+      "baskın gen",
+      "dominant"
+    ]
+  },
+  {
+    "id": "aoo_fen_0d3b8e01eed84b53",
+    "base_id": "aoo_fen_0d3b8e01eed84b53",
+    "term": "Mutasyon",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "DNA'daki gen yapısında meydana gelen ve kalıtsal olabilen ani değişikliklerdir; örneğin bazı keçilerin dört boynuzlu doğması.\n💡 İpucu: Mutasyon doğuştan ve kalıtsaldır; çevre etkisiyle sonradan kazanılan özellikler mutasyon değildir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]utasyona?\\b",
+    "aliases": [
+      "mutasyon"
+    ]
+  },
+  {
+    "id": "aoo_fen_80844722b4763033",
+    "base_id": "aoo_fen_80844722b4763033",
+    "term": "Organeller",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hücre içinde yaşamsal olayları yürüten küçük yapılardır. Mitokondri, ribozom ve çekirdek birer organeldir.\n💡 İpucu: Her organelin hücrede ayrı bir görevi vardır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Oo]rganeller\\b",
+    "aliases": [
+      "organel"
+    ]
+  },
+  {
+    "id": "aoo_fen_8fe04044ad617533",
+    "base_id": "aoo_fen_8fe04044ad617533",
+    "term": "Uzun Kemik",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bacak ve kol gibi uzunluğu en fazla olan kemiklerdir. İçinde sarı ilik bulunur.\n💡 İpucu: Pazu ve uyluk kemiği uzun kemiktir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Uu]zun kemik\\b",
+    "aliases": [
+      "uzun kemikler"
+    ]
+  },
+  {
+    "id": "aoo_fen_0674f5f7fd880406",
+    "base_id": "aoo_fen_0674f5f7fd880406",
+    "term": "İnce Kenarlı Mercek",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ortası kenarlarına göre kalın, ışığı odak noktasında toplayan mercektir. Inşı mercek olarak da bilinir.\n💡 İpucu: İnce kenarlı mercek, paralel ışıkları odak noktasında toplar.",
+    "baglam_farki": null,
+    "pattern": "\\bİnce kenarlı mercek\\b",
+    "aliases": [
+      "ince kenarlı mercek",
+      "yakınsak mercek"
+    ]
+  },
+  {
+    "id": "aoo_fen_f8c358620732a2ec",
+    "base_id": "aoo_fen_f8c358620732a2ec",
+    "term": "Potansiyel Fark",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Elektrik devresinde iki nokta arasındaki elektrik enerjisi farkıdır. Voltmetre ile ölçülür, birimi volttur.\n💡 İpucu: Potansiyel fark, devrede elektrik akımını hareket ettiren güçtür.",
+    "baglam_farki": null,
+    "pattern": "\\bPotansiyel fark\\b",
+    "aliases": [
+      "potansiyel fark",
+      "gerilim"
+    ]
+  },
+  {
+    "id": "aoo_fen_445929267209c034",
+    "base_id": "aoo_fen_445929267209c034",
+    "term": "Element",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Aynı cins atomlardan oluşan, kimyasal yollarla daha basit maddelere ayrılamayan saf maddedir.\n💡 İpucu: Elementler periyodik sistemde tek harfli veya iki harfli sembollerle gösterilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]lement\\b",
+    "aliases": [
+      "elementler"
+    ]
+  },
+  {
+    "id": "aoo_fen_01dfdccd2f4af53f",
+    "base_id": "aoo_fen_01dfdccd2f4af53f",
+    "term": "Hava Olayı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yerde kısa süre içinde (saatlik veya günlük) değişebilen atmosfer koşullarıdır; yağmur, rüzgâr, fırtına gibi günlük durumları kapsar.\n💡 İpucu: Hava olayı 'bugünlük' bir durumdur; hava tahminleri hava olayı hakkındadır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]ava\\s+olay(lar|ları|sı|ları)?\\b",
+    "aliases": [
+      "hava olayı",
+      "hava olayları",
+      "hava durumu",
+      "meteoroloji olayları"
+    ]
+  },
+  {
+    "id": "aoo_fen_46403157dc7db906",
+    "base_id": "aoo_fen_46403157dc7db906",
+    "term": "Desteğin Yük ve Kuvvet Arasında Olduğu Kaldıraç",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dönme noktasının (desteğin) bir uçta, yük ile kuvvetin aynı tarafta ve destek ile arasında kaldığı kaldıraç türüdür; maşa ve pense buna örnektir.\n💡 İpucu: Destek aradaysa kuvvet koldan tasarruf sağlamaz ama hareket hızı ve genişliği artar.",
+    "baglam_farki": null,
+    "pattern": "\\b[Dd]este[ğg]in\\s+yük\\s+ve\\s+kuvvet\\s+arasında\\s+oldu[ğg]u\\s+kaldıra[çc]\\b",
+    "aliases": [
+      "3. tip kaldıraç",
+      "üçüncü tip kaldıraç",
+      "destek arada kaldıraç"
+    ]
+  },
+  {
+    "id": "aoo_fen_7dec7d5a06081e79",
+    "base_id": "aoo_fen_7dec7d5a06081e79",
+    "term": "Asidik Özellik",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "pH değeri 7'nin altında olan maddelerin gösterdiği özelliktir; ekşi tat, turnusolü kırmızıya çevirme gibi belirtilerle anlaşılır.\n💡 İpucu: pH 7'den küçükse asit, 7'den büyükse baz; limon suyu asidiktir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]sidik\\s+(özellik|özellikler|maddeler)\\b",
+    "aliases": [
+      "asidik özellik",
+      "asit özelliği",
+      "asidik maddeler"
+    ]
+  },
+  {
+    "id": "aoo_fen_f4dd8106db65a1be",
+    "base_id": "aoo_fen_f4dd8106db65a1be",
+    "term": "Sürdürülebilir Kalkınma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bugünkü ihtiyaçları karşılarken gelecek nesillerin ihtiyaçlarını tehlikeye atmadan, çevreyi koruyarak gelişme göstermektir.\n💡 İpucu: Geri dönüşüm, yenilenebilir enerji ve toplu taşıma sürdürülebilir kalkınmayı destekler.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]ürdürülebilir\\s+[Kk]alkınma(yı)?\\b",
+    "aliases": [
+      "sürdürülebilir kalkınma",
+      "sürdürülebilir kalkınmayı",
+      "sürdürülebilirlik"
+    ]
+  },
+  {
+    "id": "aoo_fen_9e2472af014a0305",
+    "base_id": "aoo_fen_9e2472af014a0305",
+    "term": "Fosil Yakıtlar",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Milyonlarca yıl önce yaşamış canlıların kalıntılarından oluşan, yenilenemeyen enerji kaynaklarıdır; kömür, petrol ve doğalgaz buna örnektir.\n💡 İpucu: Fosil yakıtlar tükenir ve atmosfere karbondioksit vererek kirliliğe yol açar.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ff]osil\\s+yakıt(lar|ları|ların)?\\b",
+    "aliases": [
+      "fosil yakıtlar",
+      "fosil yakıt",
+      "kömür petrol doğalgaz"
+    ]
+  },
+  {
+    "id": "aoo_fen_8932b847a3691473",
+    "base_id": "aoo_fen_8932b847a3691473",
+    "term": "Yenilenebilir Enerji Kaynakları",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğada sürekli kendini yenilediği için tükenmeyen enerji kaynaklarıdır; güneş, rüzgâr, su ve jeotermal enerji buna örnektir.\n💡 İpucu: Güneş ve rüzgâr bitmez; bu yüzden 'yenilenebilir' denir ve çevre dostudur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Yy]enilenebilir\\s+enerji\\s+[Kk]aynak(lar|ları|larının)?\\b",
+    "aliases": [
+      "yenilenebilir enerji kaynakları",
+      "yenilenebilir enerji",
+      "güneş rüzgar enerjisi"
+    ]
+  },
+  {
+    "id": "aoo_fen_c1e66bd07a2a59fc",
+    "base_id": "aoo_fen_c1e66bd07a2a59fc",
+    "term": "Geri Dönüşüm",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kullanılmış maddelerin toplanıp işlenerek tekrar hammadde hâline getirilmesi ve yeniden üretimde kullanılmasıdır.\n💡 İpucu: Cam, kâğıt, metal ve plastik atıklar geri dönüştürülebilir; doğaya atık azalır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Gg]eri\\s+dönüşüm(ü| faaliyetleri)?\\b",
+    "aliases": [
+      "geri dönüşüm",
+      "geri dönüşümü",
+      "recycling"
+    ]
+  },
+  {
+    "id": "aoo_fen_2ed686ce20c6d3fc",
+    "base_id": "aoo_fen_2ed686ce20c6d3fc",
+    "term": "Toplu Taşıma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Otobüs, metro, tren gibi çok kişinin birlikte yolculuk ettiği ulaşım biçimidir.\n💡 İpucu: Kişi başına düşen yakıt ve kirlilik azaldığı için çevre dostudur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]oplu\\s+taşıma(yı)?\\b",
+    "aliases": [
+      "toplu taşıma",
+      "toplu taşımayı",
+      "public transport"
+    ]
+  },
+  {
+    "id": "aoo_fen_09dc220ac9e90051",
+    "base_id": "aoo_fen_09dc220ac9e90051",
+    "term": "Tüketici",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Besinini hazır olarak başka canlılardan alan organizmalardır; otçul, etçil ve hem otçul hem etçil olarak ayrılır.\n💡 İpucu: Ot yiyen tavşan birinci, tavşanı yiyen yılan ikinci dereceden tüketicidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]üketici\\b",
+    "aliases": [
+      "tüketici",
+      "consumer"
+    ]
+  },
+  {
+    "id": "aoo_fen_7587b41a373a2787",
+    "base_id": "aoo_fen_7587b41a373a2787",
+    "term": "Ayrıştırıcı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ölü bitki ve hayvan kalıntılarını parçalayarak doğaya geri kazandıran bakteri ve mantar gibi canlılardır.\n💡 İpucu: Ayrıştırıcılar doğanın 'temizlik görevlileridir'; besin zincirinde ayrı bir yer tutar.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]yrıştırıcı(lar|ları)?\\b",
+    "aliases": [
+      "ayrıştırıcı",
+      "ayrıştırıcılar",
+      "decomposer"
+    ]
+  },
+  {
+    "id": "aoo_fen_a202ad5f884a16f4",
+    "base_id": "aoo_fen_a202ad5f884a16f4",
+    "term": "Molekül",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki ya da daha fazla atomun kimyasal bağlarla birleşmesiyle oluşan, maddenin en küçük yapı taşıdır. Aynı cins atomlardan oluşabileceği gibi farklı cins atomlardan da oluşabilir.\n💡 İpucu: Moleküldeki atom sayısını bulmak için toplam atomları, atom çeşidi sayısını bulmak için farklı element türlerini say.",
+    "baglam_farki": null,
+    "pattern": "\\bmo[lL]ek[üu]l\\w*",
+    "aliases": [
+      "molekül modeli"
+    ]
+  },
+  {
+    "id": "aoo_fen_6c089ad301682995",
+    "base_id": "aoo_fen_6c089ad301682995",
+    "term": "Çiçek Sapı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çiçeği gövdeye bağlayan ve ona su ile besin taşıyan kısımdır.\n💡 İpucu: Çiçeği bitkiye bağlayan kısım çiçek sapıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[çÇ]içek sapı\\b",
+    "aliases": [
+      "sap"
+    ]
+  },
+  {
+    "id": "aoo_fen_f1f6ed34387d0597",
+    "base_id": "aoo_fen_f1f6ed34387d0597",
+    "term": "Başçık",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çiçeğin merkezinde bulunan, erkek ve dişi organları içeren kısımdır. Tozlaşma ve döllenmenin gerçekleştiği yerdir.\n💡 İpucu: Çiçeğin en iç kısmında üreme organlarını taşıyan bölge başçıktır.",
+    "baglam_farki": null,
+    "pattern": "\\bBaşçık\\w*",
+    "aliases": [
+      "başçık"
+    ]
+  },
+  {
+    "id": "aoo_fen_04cbe8a979102f41",
+    "base_id": "aoo_fen_04cbe8a979102f41",
+    "term": "Golgi Aygıtı",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hücrede salgı maddelerini oluşturan, paketleyen ve gönderen organeldir.\n💡 İpucu: Fotosentez yapan organel kloroplasttır; Golgi aygıtı salgı işiyle ilgilenir.",
+    "baglam_farki": null,
+    "pattern": "\\bGolgi aygıtı\\w*|\\bGolgi\\b",
+    "aliases": [
+      "golgi aygıtı"
+    ]
+  },
+  {
+    "id": "aoo_fen_593dfdb5acc90abd",
+    "base_id": "aoo_fen_593dfdb5acc90abd",
+    "term": "İç Gezegen",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş'e en yakın dört gezegen olan Merkür, Venüs, Dünya ve Mars'a verilen isimdir. Yüzeyleri kayalık ve katıdır.\n💡 İpucu: \"MVBÜM\" sırasıyla Merkür, Venüs, Dünya, Mars iç gezegenleri hatırlamanı sağlar.",
+    "baglam_farki": null,
+    "pattern": "\\biç gezegen\\w*",
+    "aliases": [
+      "iç gezegenler",
+      "kara gezegenler"
+    ]
+  },
+  {
+    "id": "aoo_fen_5d37cea94e976ca1",
+    "base_id": "aoo_fen_5d37cea94e976ca1",
+    "term": "Düzgün Yansıma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Işığın pürüzsüz yüzeylere çarparak, paralel ışınların paralel biçimde geri dönmesidir. Ayna gibi düz yüzeylerde görülür.\n💡 İpucu: Pürüzsüz yüzeylerde (ayna, durgun su) düzgün yansıma, pürüzlü yüzeylerde (çim, halı) dağınık yansıma olur.",
+    "baglam_farki": null,
+    "pattern": "\\bd[üu]zg[üu]n yansıma\\w*",
+    "aliases": [
+      "düzenli yansıma",
+      "specular yansıma"
+    ]
+  },
+  {
+    "id": "aoo_fen_9cfcdfb381990029",
+    "base_id": "aoo_fen_9cfcdfb381990029",
+    "term": "Pankreas Bezi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Karında yer alan, insülin ve glukagon hormonlarını salgılayan iç salgı bezidir. Kandaki şeker miktarını düzenler.\n💡 İpucu: Pankreas kan şekerini insülin ve glukagonla dengeler; bozulursa şeker hastalığı görülür.",
+    "baglam_farki": null,
+    "pattern": "\\bPankreas bezi\\w*",
+    "aliases": [
+      "pankreas"
+    ]
+  },
+  {
+    "id": "aoo_fen_415fe2f211633e3a",
+    "base_id": "aoo_fen_415fe2f211633e3a",
+    "term": "Koful",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hücrede fazla besinleri, atık maddeleri ve suyu depolayan tek zarlı organeldir. Bitki hücrelerinde daha büyüktür.\n💡 İpucu: Koful hücrenin deposudur; atık ve fazla maddeleri biriktirir.",
+    "baglam_farki": null,
+    "pattern": "\\bKoful\\w*",
+    "aliases": [
+      "vakuol"
+    ]
+  },
+  {
+    "id": "aoo_fen_1b0522b1551a4f2a",
+    "base_id": "aoo_fen_1b0522b1551a4f2a",
+    "term": "Mitokondri",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hücrenin enerji üretimini gerçekleştiren çift zarlı organeldir. Besinlerden enerji elde edilmesini sağlar.\n💡 İpucu: Mitokondri hücrenin enerji santralidir; enerjiye en çok ihtiyaç duyulan kas hücrelerinde bol bulunur.",
+    "baglam_farki": null,
+    "pattern": "\\bMitokondri\\w*",
+    "aliases": [
+      "mitokondrium"
+    ]
+  },
+  {
+    "id": "aoo_fen_55f4a63fad1838b6",
+    "base_id": "aoo_fen_55f4a63fad1838b6",
+    "term": "Ribozom",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hücrede protein sentezini gerçekleştiren zarsız organeldir.\n💡 İpucu: Ribozom protein fabrikasıdır; hücrede protein üretiminden sorumludur.",
+    "baglam_farki": null,
+    "pattern": "\\bRibozom\\w*",
+    "aliases": [
+      "ribosom"
+    ]
+  },
+  {
+    "id": "aoo_fen_6d5dc75b1d095159",
+    "base_id": "aoo_fen_6d5dc75b1d095159",
+    "term": "Güneş Sistemi",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş ve onun çekim etkisinde bulunan gezegenler, uydular ve diğer gök cisimlerinden oluşan yapıdır.\n💡 İpucu: Güneş sistemi 8 gezegenden oluşur; iç gezegenler kayalık, dış gezegenler gaz yapılıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bG[üu]ne[şs] sistemi\\w*",
+    "aliases": [
+      "güneş sistemi"
+    ]
+  },
+  {
+    "id": "aoo_fen_5e4362e57ddb41b3",
+    "base_id": "aoo_fen_5e4362e57ddb41b3",
+    "term": "Kalıtsal Çeşitlilik",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yeni bireylerin ebeveynlerinden farklı genetik özellikler taşımasıdır. Mayoz bölünme ve döllenme sonucu oluşur.\n💡 İpucu: Kalıtsal çeşitlilik mayoz bölünmeyle sağlanır; mitoz bölünmede oluşmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bKalıtsal çeşitlilik\\w*",
+    "aliases": [
+      "genetik çeşitlilik"
+    ]
+  },
+  {
+    "id": "aoo_fen_fc7803f9d8c3aa02",
+    "base_id": "aoo_fen_fc7803f9d8c3aa02",
+    "term": "Tek Hücreliler",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Vücutları tek bir hücreden oluşan canlılardır. Çoğu mitoz bölünmeyle çoğalır.\n💡 İpucu: Amip, paramesyum ve öglena tek hücreli canlılara örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bTek h[üu]creliler\\w*",
+    "aliases": [
+      "tek hücreli canlılar",
+      "protistler"
+    ]
+  },
+  {
+    "id": "aoo_fen_c28fbf91579aadfc",
+    "base_id": "aoo_fen_c28fbf91579aadfc",
+    "term": "Yansıma",
+    "subject": "AOO_FEN",
+    "ders": "AOO_FEN",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Işığın bir yüzeye çarptıktan sonra aynı ortama geri dönmesidir. Düzgün yüzeylerde düzgün yansıma, pürüzlü yüzeylerde dağınık yansıma görülür.\n💡 İpucu: Yansıma kanununa göre gelme açısı, yansıma açısına eşittir.",
+    "baglam_farki": null,
+    "pattern": "\\bYansıma\\w*",
+    "aliases": [
+      "yansıma"
+    ]
+  }
+]

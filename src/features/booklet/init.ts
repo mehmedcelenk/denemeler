@@ -10,7 +10,7 @@ import {
 } from './features-bar.ts';
 import { setBookletFilter, setUnifiedMode, toggleUnifiedDropdown } from './filter.ts';
 import { setContentViewMode } from './view-mode.ts';
-import { dismissResumeBanner, resumeLastSession, saveSessionSnapshot } from './resume.ts';
+import { saveSessionSnapshot } from './resume.ts';
 
 let initialized = false;
 
@@ -46,8 +46,6 @@ export function initBooklet(): void {
       }
     },
     'toggle-unified-dropdown': () => toggleUnifiedDropdown(),
-    'resume-last-session': () => resumeLastSession(),
-    'dismiss-resume-banner': () => dismissResumeBanner(),
     'toggle-features-bar': () => toggleFeaturesBar(),
     'toggle-question-features': el => {
       if (el.dataset.qid) toggleQuestionFeatures(Number(el.dataset.qid));

@@ -1,6 +1,8 @@
 import { updateTeacherFeed, updateTeacherStats } from './teacher-view.ts';
 import { registerActions } from '../../app/actions.ts';
-import { store, notifyStateChange } from '../../app/state.ts';
+import { state as appState, store, notifyStateChange, onStateChange } from '../../app/state.ts';
+import { canUseInstitutionalFeature } from '../../shared/entitlements.ts';
+import { showInstitutionalUpgradeNotice } from '../../app/institutional-notice.ts';
 import { roomService } from './room-service.ts';
 import type { RoomState } from './types.ts';
 import { initFocusTracker } from './focus-tracker.ts';
@@ -11,6 +13,10 @@ let initialized = false;
 let lastMetrics = '';
 let actionError = '';
 
+function canManageRoom(room: RoomState): boolean {
+  return room.isHost && canUseInstitutionalFeature(appState.organization, 'classroom_manage');
+}
+
 export function initRoomFeature(): void {
   initRoomAnswerEvents();
   initClassroomCardHook();
@@ -18,13 +24,15 @@ export function initRoomFeature(): void {
   initialized = true;
   initFocusTracker();
   setupRoomEvents();
+  onStateChange('organization:changed', () => renderRoom(roomService.getState()));
   roomService.subscribe(renderRoom);
 }
 
 function renderRoom(state: RoomState): void {
   document.body.classList.toggle('in-room', Boolean(state.roomId));
+  const managed = canManageRoom(state);
   const roomStats: Record<number, { correct: number; wrong: number }> = {};
-  if (state.roomId && state.isHost) {
+  if (state.roomId && managed) {
     for (const student of Object.values(state.studentStats)) {
       for (const [questionId, correct] of Object.entries(student.answers)) {
         const id = Number(questionId);
@@ -42,8 +50,8 @@ function renderRoom(state: RoomState): void {
     store.setRoomQuestionStats(roomStats);
     notifyStateChange('filter:updated');
   }
-  if (!state.roomId || !state.isHost) closeTeacherDrawer();
-  if (!state.roomId || state.isHost) closeStudentDrawer();
+  if (!state.roomId || !managed) closeTeacherDrawer();
+  if (!state.roomId || managed) closeStudentDrawer();
   updateTopRoomPill(state);
   renderStatus(state);
   updateStudentDrawer(state);
@@ -120,7 +128,7 @@ export function toggleRoomDrawer(): void {
   if (!state.roomId) return;
   document.getElementById('consoleMenuPopup')?.classList.remove('open');
   document.getElementById('btnMasterConsole')?.setAttribute('aria-expanded', 'false');
-  const drawer = document.getElementById(state.isHost ? 'teacherDrawerOverlay' : 'studentDrawerOverlay');
+  const drawer = document.getElementById(canManageRoom(state) ? 'teacherDrawerOverlay' : 'studentDrawerOverlay');
   if (drawer) drawer.style.display = drawer.style.display === 'flex' ? 'none' : 'flex';
 }
 
@@ -162,9 +170,13 @@ async function runRoomAction(element: HTMLElement | null, action: () => Promise<
 }
 
 async function sendAnnouncement(button: HTMLElement | null): Promise<void> {
+  if (!canManageRoom(roomService.getState())) {
+    if (roomService.isHost()) showInstitutionalUpgradeNotice('classroom_manage');
+    return;
+  }
   const input = document.getElementById('inputBroadcastMsg') as HTMLInputElement | null;
   const text = input?.value.trim();
-  if (!input || !text || !roomService.isHost()) return;
+  if (!input || !text) return;
   await runRoomAction(button, async () => {
     await roomService.broadcastAnnouncement(text);
     input.value = '';

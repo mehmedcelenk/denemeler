@@ -1,0 +1,183 @@
+/* Giriş kapısı: alanlar ve eylemler */
+
+.welcome-auth-section {
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px 22px;
+  border: 1px solid var(--paper-border);
+  border-radius: 20px;
+  background: var(--paper-bg);
+  box-shadow: var(--paper-shadow);
+  --success-accent: #087a50;
+}
+
+body.dark-mode .welcome-auth-section {
+  --success-accent: #34d399;
+}
+
+.welcome-auth-section[hidden] { display: none !important; }
+
+#authRecoveryTitle {
+  margin: 0;
+  color: var(--paper-text);
+  font-size: 19px;
+  font-weight: 800;
+  text-align: center;
+}
+
+#authRecoveryTitle[hidden] { display: none; }
+
+.welcome-auth-lead {
+  text-align: center;
+  color: var(--paper-text-muted);
+  font-size: 13.5px;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.welcome-auth-lead.is-success { color: var(--success-accent); }
+
+.welcome-auth-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.welcome-auth-fields,
+.welcome-auth-fields input,
+#btnAuthSubmit,
+.welcome-auth-links,
+.welcome-auth-divider,
+#welcomeAuthSection #btnGuestContinue,
+.welcome-org-card {
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+  box-sizing: border-box;
+}
+
+.welcome-auth-fields[hidden] { display: none; }
+
+.welcome-auth-fields input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--paper-border);
+  border-radius: 12px;
+  background: var(--ambient-bg);
+  color: var(--paper-text);
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.welcome-auth-fields input::placeholder {
+  color: var(--paper-text-muted);
+  opacity: 1;
+}
+
+.welcome-auth-fields input:focus-visible {
+  outline: 2px solid transparent;
+  border-color: var(--brand-accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand-accent) 20%, transparent);
+}
+
+#btnAuthSubmit {
+  height: 48px;
+  border-radius: 12px;
+  background: var(--user-accent, var(--brand-accent));
+  color: #fff;
+  font-size: 14.5px;
+  font-weight: 800;
+  transition: transform 0.15s ease;
+}
+
+#btnAuthSubmit:hover:not(:disabled) { transform: translateY(-1px); }
+#btnAuthSubmit:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* İkincil yollar: görsel olarak ince, dokunma alanı yeterli */
+
+.welcome-auth-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.welcome-auth-links:has(> :nth-child(2)[hidden]) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.welcome-auth-switch,
+.welcome-auth-link {
+  min-width: 0;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2px 4px;
+  padding: 6px 12px;
+  border: 1px solid color-mix(in srgb, var(--paper-border) 85%, transparent);
+  border-radius: 9px;
+  background: transparent;
+  color: var(--paper-text-muted);
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.3;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.welcome-auth-switch-cta {
+  color: var(--brand-accent);
+  font-weight: 800;
+}
+
+.welcome-auth-switch:hover,
+.welcome-auth-link:hover {
+  color: var(--paper-text);
+  border-color: var(--paper-text-muted);
+  background: color-mix(in srgb, var(--paper-text) 4%, transparent);
+}
+
+.welcome-auth-switch[hidden],
+.welcome-auth-link[hidden] { display: none !important; }
+
+.welcome-auth-divider {
+  height: 1px;
+  margin: 0;
+  background: var(--paper-border);
+}
+
+.welcome-auth-divider:has(+ #btnGuestContinue[hidden]) { display: none; }
+
+#welcomeAuthSection #btnGuestContinue {
+  min-height: 44px;
+  border: 1px solid var(--paper-border);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--paper-text) 4%, transparent);
+  color: var(--paper-text);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+#welcomeAuthSection #btnGuestContinue:hover {
+  border-color: var(--paper-text-muted);
+  background: color-mix(in srgb, var(--paper-text) 8%, transparent);
+}
+
+#welcomeAuthSection button:focus-visible {
+  outline: 2px solid var(--brand-accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #btnAuthSubmit { transition: none; }
+  #btnAuthSubmit:hover:not(:disabled) { transform: none; }
+}

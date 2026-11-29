@@ -238,10 +238,10 @@ test('Kırmızı Alarm 5: KaTeX XSS koruması, satır sonları (\n -> <br>) ve F
 test('Rozet Sayacı: selectedCourses henüz boşken getFilterCounts sıfırlanmaz', () => {
   store.setCurrentSubject('MAT');
   store.setSelectedCourses(new Set());
-  state.allData = [
+  store.setAllData([
     { id: 1001, ders: 'MATEMATİK – 1', soru: 'S1', secenekler: { A: '1', B: '2', C: '3', D: '4' }, dogru_cevap: 'A' },
     { id: 1002, ders: 'MATEMATİK – 1', soru: 'S2', secenekler: { A: '1', B: '2', C: '3', D: '4' }, dogru_cevap: 'B' },
-  ];
+  ]);
   store.setStarredQuestionIds([1001, 1002], false);
   store.setRematchQuestionIds([1001], false);
 

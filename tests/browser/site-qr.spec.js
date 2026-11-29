@@ -10,9 +10,11 @@ test('menüdeki karekod açılır, site bağlantısını gösterir ve kapatılı
   })), StorageKeys.AUTH_SESSION);
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question').first()).toBeVisible();
   await page.locator('#btnMasterConsole').click();
+  if (!await page.locator('#consoleMenuPopup details').filter({ hasText: 'Diğer' }).evaluate(el => el.open)) await page.locator('#consoleMenuPopup details').filter({ hasText: 'Diğer' }).locator('summary').click();
   await page.getByRole('button', { name: 'Karekod Göster' }).click();
   const dialog = page.getByRole('dialog', { name: 'Karekod ile aç' });
   await expect(dialog).toBeVisible();
@@ -23,6 +25,7 @@ test('menüdeki karekod açılır, site bağlantısını gösterir ve kapatılı
   await page.keyboard.press('Escape');
   await expect(dialog).not.toBeVisible();
   await page.locator('#btnMasterConsole').click();
+  if (!await page.locator('#consoleMenuPopup details').filter({ hasText: 'Diğer' }).evaluate(el => el.open)) await page.locator('#consoleMenuPopup details').filter({ hasText: 'Diğer' }).locator('summary').click();
   await page.getByRole('button', { name: 'Karekod Göster' }).click();
   await dialog.getByRole('button', { name: 'Karekodu kapat' }).click();
   await expect(dialog).not.toBeVisible();

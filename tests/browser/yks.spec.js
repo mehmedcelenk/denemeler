@@ -42,6 +42,7 @@ test('Welcome portal 5 program butonunu içerir ve TYT/AYT/YDT akışını doğr
   await page.locator('#profileProgramSelector [data-program="TYT"]').click();
   await expect(page.locator('#profileProgramSelector [data-program="TYT"]')).toHaveClass(/active/);
   await saveSelectedProgram(page);
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await page.locator('#topCenterBadge').click();
   await expect(page.locator('#drawerOverlay')).toHaveClass(/open/);
@@ -67,6 +68,7 @@ test('Welcome portal 5 program butonunu içerir ve TYT/AYT/YDT akışını doğr
   await page.locator('#profileProgramSelector [data-program="AYT"]').click();
   await expect(page.locator('#profileProgramSelector [data-program="AYT"]')).toHaveClass(/active/);
   await saveSelectedProgram(page);
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await page.locator('#topCenterBadge').click();
   await expect(page.locator('#drawerOverlay')).toHaveClass(/open/);

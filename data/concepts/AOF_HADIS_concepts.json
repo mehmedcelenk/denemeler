@@ -2158,5 +2158,2119 @@
     "sinav_ipucu": "💡 Hile: Hadisleri sonradan uydurulmuş sayan ve Arap örfüne indirgeyen şarkiyatçılar = **Caetani, Lammens, Margoliouth, Goldziher**.",
     "pattern": "\\bcaetani\\b|\\blammens\\b|\\bmargoliouth\\b|\\bgoldziher\\b",
     "aliases": []
+  },
+  {
+    "id": "aof_hadis_5567d2a0163b5fbf",
+    "base_id": "aof_hadis_5567d2a0163b5fbf",
+    "term": "Müstahreç",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir hadis kitabındaki hadislerin, o kitabın sahibinin senedi dışında kendi bulduğu ayrı senedlerle yeniden rivayet edildiği eserlerdir. Böylece hadisin başka yollardan da geldiği gösterilmiş olur.\n💡 İpucu: 'Başka senedle yeniden rivayet' ifadesini görürsen müstahreç/müstahrec akıllına gelsin.",
+    "baglam_farki": null,
+    "pattern": "\\bM[üu]stahrec\\b|\\bM[üu]stahre[çc]\\b",
+    "aliases": [
+      "Müstahrec",
+      "Müstahreç",
+      "mustahrec"
+    ]
+  },
+  {
+    "id": "aof_hadis_4c0808784014f0d7",
+    "base_id": "aof_hadis_4c0808784014f0d7",
+    "term": "Nevevî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sahih-i Müslim'e yazdığı şerhle tanınan, 13. yüzyılda yaşamış önemli Şafiî âlim ve hadisçidir. Müslim'e şerhinde esere bab başlıkları da eklemiştir.\n💡 İpucu: 'Müslim şerhi + bab başlıkları' denince Nevevî'yi hatırla.",
+    "baglam_farki": null,
+    "pattern": "\\bNevev[îi]\\b",
+    "aliases": [
+      "Nevevî",
+      "Nevevi",
+      "İmam Nevevî"
+    ]
+  },
+  {
+    "id": "aof_hadis_61361036afc0b343",
+    "base_id": "aof_hadis_61361036afc0b343",
+    "term": "Sahih-i Müslim",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Buhârî'nin Sahih'iyle birlikte 'Sahihayn' diye anılan, İmam Müslim'in derlediği güvenilir hadis külliyatıdır. Üzerine en fazla şerh yazılan eserdir.\n💡 İpucu: 'Üzerine en çok şerh yazılan hadis kitabı' sorusu genelde Sahih-i Müslim'e işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\bSahih[-\\s]?i\\s*M[üu]slim\\b|\\bM[üu]slim(?!\\w)[^.]{0,40}Sah[îi]h\\b",
+    "aliases": [
+      "Sahih-i Müslim",
+      "Müslim",
+      "el-Camiu's-Sahih"
+    ]
+  },
+  {
+    "id": "aof_hadis_7db91a4010240fb2",
+    "base_id": "aof_hadis_7db91a4010240fb2",
+    "term": "Râmûzü'l-ehâdîs",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahmed Ziyâeddîn Gümüşhânevî'nin derlediği, çok sayıda hadisi alfabetik olarak bir araya getiren Osmanlı dönemi hadis eseridir.\n💡 İpucu: 'Râmûz' denince Gümüşhânevî eşleşmesini yap; Osmanlı dönemi hadisçiliğinin simge eseridir.",
+    "baglam_farki": null,
+    "pattern": "\\bR[âa]m[ûu]z[üu]['’]?l[-\\s]?eh[âa]d[îi]s\\b",
+    "aliases": [
+      "Râmûzü'l-ehâdîs",
+      "Ramuzü'l-Ehadis",
+      "Ramuz el-Ehadis"
+    ]
+  },
+  {
+    "id": "aof_hadis_aaee10869e09f97a",
+    "base_id": "aof_hadis_aaee10869e09f97a",
+    "term": "İmam Birgivî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "16. yüzyılda Birgi'de yaşamış, eserleri Osmanlı medrese eğitiminde temel kaynak olmuş âlim ve hadisçidir.\n💡 İpucu: Osmanlı dönemi hadis âlimi sorularında Birgivî adını seçeneklerde arayabilirsin.",
+    "baglam_farki": null,
+    "pattern": "\\b[İi]mam\\s*Birgiv[îi]\\b|\\bBirgiv[îi]\\b",
+    "aliases": [
+      "İmam Birgivî",
+      "Birgivî",
+      "Birgivi"
+    ]
+  },
+  {
+    "id": "aof_hadis_3a426a685386d1cf",
+    "base_id": "aof_hadis_3a426a685386d1cf",
+    "term": "İbn Melek",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı döneminde yaşamış, fıkıh ve hadis alanında eserler vermiş bir âlimdir.\n💡 İpucu: Osmanlı hadis âlimleri listesinde İbn Melek'i de hatırla.",
+    "baglam_farki": null,
+    "pattern": "\\b[İI]bn\\s*Melek\\b",
+    "aliases": [
+      "İbn Melek",
+      "İbnü'l-Melek"
+    ]
+  },
+  {
+    "id": "aof_hadis_b5986bffdb2bf697",
+    "base_id": "aof_hadis_b5986bffdb2bf697",
+    "term": "Yusufefendizâde",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı döneminde yaşamış, hadis alanında eser vermiş bir âlimdir.\n💡 İpucu: Osmanlı hadis âlimleri arasında geçen bir isim olarak bil.",
+    "baglam_farki": null,
+    "pattern": "\\bYusufefendiz[âa]de\\b",
+    "aliases": [
+      "Yusufefendizâde",
+      "Yusuf Efendizade"
+    ]
+  },
+  {
+    "id": "aof_hadis_a197dc06c5970d87",
+    "base_id": "aof_hadis_a197dc06c5970d87",
+    "term": "Molla Gürânî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı döneminde yaşamış, Sahih-i Buhârî üzerine şerh yazmış âlim ve devlet adamıdır.\n💡 İpucu: 'Buhârî şerhi yazan Osmanlı âlimi' denince Molla Gürânî akıllına gelsin.",
+    "baglam_farki": null,
+    "pattern": "\\bMolla\\s*G[üu]r[âa]n[îi]\\b",
+    "aliases": [
+      "Molla Gürânî",
+      "Molla Gürani"
+    ]
+  },
+  {
+    "id": "aof_hadis_fedad5b2d3fd7761",
+    "base_id": "aof_hadis_fedad5b2d3fd7761",
+    "term": "Murtaza ez-Zebîdî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "18. yüzyılda yaşamış, Sahih-i Buhârî üzerine yazdığı şerhle tanınan hadis ve dil âlimidir.\n💡 İpucu: Buhârî şerhi yazan âlimler arasında ez-Zebîdî'yi de an.",
+    "baglam_farki": null,
+    "pattern": "\\bMurtaz[âa]\\s*ez[-\\s]?Zeb[îi]d[îi]\\b|\\bez[-\\s]?Zeb[îi]d[îi]\\b",
+    "aliases": [
+      "Murtaza ez-Zebîdî",
+      "ez-Zebîdî",
+      "Zebîdî"
+    ]
+  },
+  {
+    "id": "aof_hadis_d6ef1028cc0eadd8",
+    "base_id": "aof_hadis_d6ef1028cc0eadd8",
+    "term": "Muksirûn",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çok sayıda hadis rivayet etmesiyle tanınan güvenilir sahabe ve râvilerdir. İlk dönemlerde hadis güvenilirliği için bunlardan hadis almak bir yöntemdi.\n💡 İpucu: 'Çok hadis rivayet eden râvi' ifadesi muksirûn kavramını gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bMuksir[ûu]n\\b|\\bM[üu]ksir[ûu]n\\b",
+    "aliases": [
+      "Muksirûn",
+      "müksirûn",
+      "çok hadis rivayet eden raviler"
+    ]
+  },
+  {
+    "id": "aof_hadis_89a85f6adb6336ee",
+    "base_id": "aof_hadis_89a85f6adb6336ee",
+    "term": "Vasfi sünnet",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in fiziksel görünümü ve ahlakî niteliklerini anlatan sünnet türüdür.\n💡 İpucu: 'Vasıf' kelimesi, Peygamber'in nasıl göründüğünü ve hangi özelliklere sahip olduğunu tarif eder.",
+    "baglam_farki": null,
+    "pattern": "\\bVasf[iİ]\\s*[sS][üu]nnet\\b",
+    "aliases": [
+      "Vasfi sünnet"
+    ]
+  },
+  {
+    "id": "aof_hadis_b2374be7af96f4c7",
+    "base_id": "aof_hadis_b2374be7af96f4c7",
+    "term": "İhtilâfu'l-hadis",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Anlamları çelişen gibi görünen hadisleri inceleyip aralarını bağdaştırma yollarını gösteren ilim dalıdır.\n💡 İpucu: 'İhtilaf' anlaşmazlık demektir; çelişki gibi görünen hadisler nasıl birleştirilir, bunu inceler.",
+    "baglam_farki": null,
+    "pattern": "\\b[iİ]htil[aâ]fu'?l[-–]?had[iİ]s\\b",
+    "aliases": [
+      "İhtilafu'l-hadis",
+      "İhtilâfü'l-hadis"
+    ]
+  },
+  {
+    "id": "aof_hadis_e3a7c4dd2d655054",
+    "base_id": "aof_hadis_e3a7c4dd2d655054",
+    "term": "Fıkhu'l-hadis",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis metinlerinden dinî hüküm ve anlamları çıkarma, hadisleri doğru anlayıp yorumlama ilmidir.\n💡 İpucu: 'Fıkıh' anlama demektir; hadisin lafzı değil, taşıdığı hüküm ve mana ile ilgilenir.",
+    "baglam_farki": null,
+    "pattern": "\\bF[iİ]khu'?l[-–]?had[iİ]s\\b",
+    "aliases": [
+      "Fikhu'l-hadis",
+      "Fıkhu'l-hadîs"
+    ]
+  },
+  {
+    "id": "aof_hadis_4d5d2428373ea76d",
+    "base_id": "aof_hadis_4d5d2428373ea76d",
+    "term": "Esbâbu vurûdi'l-hadis",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadislerin hangi olay, soru veya durum karşısında söylendiğini inceleyen ilim dalıdır.\n💡 İpucu: 'Sebeb-i vürud' mantığıyla çalışır; hadisin söylenme bağlamını ve sebebini araştırır.",
+    "baglam_farki": null,
+    "pattern": "\\bEsb[aâ]bu\\s*vur[uû]di'?l[-–]?had[iİ]s\\b",
+    "aliases": [
+      "Esbabu vürudü'l-hadis",
+      "Esbâbü vürûdi'l-hadis"
+    ]
+  },
+  {
+    "id": "aof_hadis_6bff1c6b6ee09ae9",
+    "base_id": "aof_hadis_6bff1c6b6ee09ae9",
+    "term": "Nuhbetü'l-fiker",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbn Hacer Askalânî'nin kaleme aldığı, müteahhirûn dönemine ait hadis usûlü eseridir.\n💡 İpucu: Üzerine yazılan Nüzhetü'n-nazar şerhiyle birlikte anılır; mütekaddimûn eseri değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bNuhbet[uü]'l[-–]?fiker\\b",
+    "aliases": [
+      "Nuhbetü'l-fiker",
+      "Nuhbetul-fiker"
+    ]
+  },
+  {
+    "id": "aof_hadis_f9a7b0704507093a",
+    "base_id": "aof_hadis_f9a7b0704507093a",
+    "term": "Nüzhetü'n-nazar",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbn Hacer Askalânî'nin, Nuhbetü'l-fiker adlı eserine kendisinin yazdığı şerh niteliğindeki hadis usûlü eseridir.\n💡 İpucu: Nuhbetü'l-fiker'in şerhidir; ikisi birlikte İbn Hacer'e aittir.",
+    "baglam_farki": null,
+    "pattern": "\\bN[uü]zhet[uü]'n[-–]?nazar\\b",
+    "aliases": [
+      "Nüzhetü'n-nazar",
+      "Nüzhetun-nazar"
+    ]
+  },
+  {
+    "id": "aof_hadis_0b141eb7cdf3689a",
+    "base_id": "aof_hadis_0b141eb7cdf3689a",
+    "term": "İmtiyâz belgeleri",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Peygamber döneminde bazı kişilere veya gruplara verilen ayrıcalıkları gösteren yazılı belgelerdir.\n💡 İpucu: 'İmtiyaz' ayrıcalık demektir; dönemin yazılı kültürünün delillerindendir.",
+    "baglam_farki": null,
+    "pattern": "\\b[iİ]mtiy[aâ]z\\s*belgeleri\\b",
+    "aliases": [
+      "imtiyaz belgeleri"
+    ]
+  },
+  {
+    "id": "aof_hadis_76d40551a051c752",
+    "base_id": "aof_hadis_76d40551a051c752",
+    "term": "Şâhit isteme",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sahâbenin, hadis rivâyet eden kişiden rivâyetin doğruluğuna dair tanık göstermesini istemesidir.\n💡 İpucu: Sahâbenin rivâyet güvenilirliğini sağlamak için başvurduğu yöntemlerden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Şş][aâ]hit\\s*isteme\\b",
+    "aliases": [
+      "şahit isteme",
+      "şahitlik isteme"
+    ]
+  },
+  {
+    "id": "aof_hadis_beab155b0a1d5288",
+    "base_id": "aof_hadis_beab155b0a1d5288",
+    "term": "İshak b. Râhûye",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sahih-i Buhârî'nin yazılması fikrini Buhârî'ye telkin eden meşhur hadis âlimidir.\n💡 İpucu: Buhârî'nin eserini onun isteğiyle yazmaya başladığı rivâyet edilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[iİ]shak\\s*b\\.?\\s*R[aâ]h[uû]ye\\b",
+    "aliases": [
+      "İshak b. Rahuye",
+      "İshak İbn Rahaveyh"
+    ]
+  },
+  {
+    "id": "aof_hadis_7bddc742b33fb7d8",
+    "base_id": "aof_hadis_7bddc742b33fb7d8",
+    "term": "Kitâbu'z-zühd",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber ve sahâbenin dünyaya fazla bağlanmama, ahireti tercih etme konusundaki rivâyetlerini derleyen eser türüdür.\n💡 İpucu: 'Zühd' dünyaya değer vermeme demektir; tasavvufî konuların hadis kaynağıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bKit[aâ]bu'?z[-–]?z[uü]hd\\b",
+    "aliases": [
+      "Kitabu'z-zühd",
+      "Kitâbü'z-zühd"
+    ]
+  },
+  {
+    "id": "aof_hadis_3c8ccc5b47d17e1c",
+    "base_id": "aof_hadis_3c8ccc5b47d17e1c",
+    "term": "Kitâbu'l-fedâil",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in, sahâbenin ve İslam'ın üstün yönlerini anlatan rivâyetleri derleyen eser türüdür.\n💡 İpucu: 'Fedâil' fazilet/üstünlük demektir; Peygamber ve sahâbe faziletleri burada toplanır.",
+    "baglam_farki": null,
+    "pattern": "\\bKit[aâ]bu'?l[-–]?fed[aâ]il\\b",
+    "aliases": [
+      "Kitabu'l-fedail",
+      "Kitâbü'l-fedâil"
+    ]
+  },
+  {
+    "id": "aof_hadis_41b164b6e5730b54",
+    "base_id": "aof_hadis_41b164b6e5730b54",
+    "term": "Kitâbu'l-âdâb",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Günlük yaşam, davranış ve ahlakla ilgili hadisleri derleyen eser türüdür.\n💡 İpucu: 'Edeb' iyi davranış demektir; sofra, selam, komşuluk gibi konuları içerir.",
+    "baglam_farki": null,
+    "pattern": "\\bKit[aâ]bu'?l[-–]?[aâ]d[aâ]b\\b",
+    "aliases": [
+      "Kitabu'l-edeb",
+      "Kitâbü'l-âdâb"
+    ]
+  },
+  {
+    "id": "aof_hadis_294ba58b211992ba",
+    "base_id": "aof_hadis_294ba58b211992ba",
+    "term": "Kitâbu'l-imân",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İman ve inanç esaslarıyla ilgili hadisleri derleyen eser türüdür.\n💡 İpucu: 'İman' inanç demektir; itikadî konulardaki hadislerin toplandığı bölümdür.",
+    "baglam_farki": null,
+    "pattern": "\\bKit[aâ]bu'?l[-–]?im[aâ]n\\b",
+    "aliases": [
+      "Kitabu'l-iman",
+      "Kitâbü'l-imân"
+    ]
+  },
+  {
+    "id": "aof_hadis_7c28a8dbe673f265",
+    "base_id": "aof_hadis_7c28a8dbe673f265",
+    "term": "Mu'cemü'ş-şüyûh",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis alınan hocalara (şüyûh) göre düzenlenen mu'cem türü eserlerdir.\n💡 İpucu: 'Şüyûh' hocalar demektir; hocanın adına göre alfabetik düzenlenir.",
+    "baglam_farki": null,
+    "pattern": "\\bMu'cem[uü]'[şs][-–]?[şs][uü]y[uû]h\\b",
+    "aliases": [
+      "Mu'cemu'ş-şüyuh",
+      "Mu'cemü'ş-şuyuh"
+    ]
+  },
+  {
+    "id": "aof_hadis_cbec235c5c4daa5f",
+    "base_id": "aof_hadis_cbec235c5c4daa5f",
+    "term": "Tesbit",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadislerin yazıya geçirilerek kayıt altına alınması aşamasıdır.\n💡 İpucu: Hadisin yazıyla sabit hale getirilmesi, yani kayda geçmesidir.",
+    "baglam_farki": null,
+    "pattern": "\\bTesb[iİ]t\\b",
+    "aliases": [
+      "Tespit",
+      "tespit etme"
+    ]
+  },
+  {
+    "id": "aof_hadis_b1331f460eb46539",
+    "base_id": "aof_hadis_b1331f460eb46539",
+    "term": "Cem",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dağınık haldeki hadislerin bir araya toplanması aşamasıdır.\n💡 İpucu: 'Cem' toplama demektir; hadislerin kitap hâlinde biriktirilmesidir.",
+    "baglam_farki": null,
+    "pattern": "\\bCem\\b",
+    "aliases": [
+      "cem etme",
+      "toplama"
+    ]
+  },
+  {
+    "id": "aof_hadis_372fb41298889bc4",
+    "base_id": "aof_hadis_372fb41298889bc4",
+    "term": "Ravi",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadisi Peygamber'den duyup başkasına aktaran kişidir. Hadisin güvenilirliği büyük ölçüde ravinin dürüstlüğüne bağlıdır.\n💡 İpucu: Soruda 'hadisi rivayet eden kimse' deniyorsa ravi kastediliyordur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Rr]avi\\w*|\\b[Rr]âvi\\w*",
+    "aliases": [
+      "ravi",
+      "râvi",
+      "hadis aktaran"
+    ]
+  },
+  {
+    "id": "aof_hadis_f56cb9b89dd8d2a8",
+    "base_id": "aof_hadis_f56cb9b89dd8d2a8",
+    "term": "Rivayet",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sözü veya haberi duyduğu kişiden başkasına aktarmaktır. Hadis alanında Peygamber'e ait sözlerin kuşaktan kuşağa iletilmesidir.\n💡 İpucu: 'Rivâyet' seçeneği görülünce hadisin aktarılması akla gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Rr]iv[âa]yet\\w*",
+    "aliases": [
+      "rivayet",
+      "nakletme"
+    ]
+  },
+  {
+    "id": "aof_hadis_fee8218c0a26b101",
+    "base_id": "aof_hadis_fee8218c0a26b101",
+    "term": "Kitâbet",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadislerin yazılarak kaydedilmesidir. Peygamber döneminde önce yasak, sonra izin verilen bir uygulamadır.\n💡 İpucu: 'Yazma' ile ilgili hadis sorularında kitâbet kavramı öne çıkar.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]it[âa]bet\\w*",
+    "aliases": [
+      "kitabet",
+      "hadis yazımı"
+    ]
+  },
+  {
+    "id": "aof_hadis_034c573221a6aac1",
+    "base_id": "aof_hadis_034c573221a6aac1",
+    "term": "Câmi",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Akaid, ahkâm ve siyer gibi birçok konudaki hadisleri bir araya toplayan hadis kitabı türüdür.\n💡 İpucu: 'Her konudan hadis toplayan eser' denince câmi tipi kitap anlaşılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Cc][âa]mi'?\\b",
+    "aliases": [
+      "cami",
+      "câmi"
+    ]
+  },
+  {
+    "id": "aof_hadis_d759c371de1a4f70",
+    "base_id": "aof_hadis_d759c371de1a4f70",
+    "term": "Muvatta",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İmam Mâlik'in, fıkhî konulara göre düzenlediği erken dönem hadis ve fıkır eseridir.\n💡 İpucu: Muvatta denilince İmam Mâlik ve fıkhî düzen akla gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]uvatta'?\\w*",
+    "aliases": [
+      "muvatta",
+      "Muvatta'"
+    ]
+  },
+  {
+    "id": "aof_hadis_65e3bb25e6032126",
+    "base_id": "aof_hadis_65e3bb25e6032126",
+    "term": "Dârekutnî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis ilminde özellikle ilm-i ilel ve zevâid alanlarında eser veren büyük bir hadis âlimidir. Kütüb-i Sitte yazarlarından değildir.\n💡 İpucu: 'Dört Sünen yazarı' sorularında Dârekutnî tuzak seçenek olarak kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Dd][âa]rekutn[îi]\\w*",
+    "aliases": [
+      "Dârekutnî",
+      "Darekutni"
+    ]
+  },
+  {
+    "id": "aof_hadis_1b31706d8be44976",
+    "base_id": "aof_hadis_1b31706d8be44976",
+    "term": "Mihne",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Abbasi halifesi Mutasım döneminde 'Kur'an yaratılmıştır' görüşünün devlet gücüyle kabul ettirilmeye çalışılmasıdır. Hadis âlimlerine baskı yapılmıştır.\n💡 İpucu: 'Hicrî 3. yüzyıldaki baskı dönemi' denince mihne kastedilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]ihne\\w*",
+    "aliases": [
+      "mihne",
+      "mihne olayı"
+    ]
+  },
+  {
+    "id": "aof_hadis_40d18a046cece55d",
+    "base_id": "aof_hadis_40d18a046cece55d",
+    "term": "Zevâid",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir hadis kaynağında olup başka bir kaynakta bulunmayan hadisleri belirleyen eser türüdür. Örneğin Kütüb-i Sitte'de olmayıp başka kitaplarda olan hadisler derlenir.\n💡 İpucu: 'Bir eserde olup diğerinde olmayan hadisler' denince zevâid akla gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Zz]ev[âa]id\\w*",
+    "aliases": [
+      "zevaid",
+      "zevâid kitapları"
+    ]
+  },
+  {
+    "id": "aof_hadis_92173bf9af7ce1ff",
+    "base_id": "aof_hadis_92173bf9af7ce1ff",
+    "term": "Etrâf",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir hadis kitabındaki hadislerin sadece baş kısımlarını (senedin ilk kısmı ve metnin başı) alarak kaynak gösteren eser türüdür.\n💡 İpucu: 'Hadislerin baş taraflarını derleyen kitaplar' denince etrâf anlaşılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]tr[âa]f\\w*",
+    "aliases": [
+      "etrâf",
+      "etrâf kitapları"
+    ]
+  },
+  {
+    "id": "aof_hadis_901c21c7b3ebcaff",
+    "base_id": "aof_hadis_901c21c7b3ebcaff",
+    "term": "Hâkim en-Nîsâbûrî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "el-Müstedrek ale's-Sahîhayn adlı eseriyle tanınan hadis âlimidir. Buhârî ve Müslim'in şartlarına uyan hadisleri derlemiştir.\n💡 İpucu: 'el-Müstedrek' eseri denilince Hâkim en-Nîsâbûrî akla gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh][âa]kim en-N[îi]s[âa]b[ûu]r[îi]\\w*",
+    "aliases": [
+      "Hâkim en-Nîsâbûrî",
+      "Hakim en-Nisaburi"
+    ]
+  },
+  {
+    "id": "aof_hadis_d7590008cf64b6cd",
+    "base_id": "aof_hadis_d7590008cf64b6cd",
+    "term": "Rezîn b. Muâviye",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kütüb-i Sitte'deki hadisleri konularına göre birleştirip el-Câmi'u'l-Usûl adlı eseri meydana getiren âlimdir.\n💡 İpucu: 'Kütüb-i Sitte'yi konularına göre birleştiren' denince Rezîn b. Muâviye kastedilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Rr]ez[îi]n b\\.? [Mm]u[âa]viye\\w*",
+    "aliases": [
+      "Rezîn b. Muâviye",
+      "Rezin b. Muaviye"
+    ]
+  },
+  {
+    "id": "aof_hadis_08c33649509c6df7",
+    "base_id": "aof_hadis_08c33649509c6df7",
+    "term": "İbnü'l-Esîr",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Câmiu'l-Usûl adlı eseriyle Kütüb-i Sitte hadislerini konularına göre derleyen âlimdir. Rezîn b. Muâviye'nin eserini esas almıştır.\n💡 İpucu: 'Câmiu'l-Usûl' müellifi sorulunca İbnü'l-Esîr cevabı gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bİbnü'l-Es[îi]r\\b|\\bIbnü'l-Es[îi]r\\b",
+    "aliases": [
+      "İbnü'l-Esîr",
+      "İbnül-Esir"
+    ]
+  },
+  {
+    "id": "aof_hadis_a5ed594f913a1068",
+    "base_id": "aof_hadis_a5ed594f913a1068",
+    "term": "Ebû Nuaym",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hilyetü'l-Evliyâ adlı eseriyle tanınan hadis ve tarih âlimidir. Müstahrec türü eserler de yazmıştır.\n💡 İpucu: 'Hilye' ve müstahrec kitapları denilince Ebû Nuaym akla gelir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]b[ûu] [Nn]uaym\\w*",
+    "aliases": [
+      "Ebû Nuaym",
+      "Ebu Nuaym"
+    ]
+  },
+  {
+    "id": "aof_hadis_9a5a2d7950fb2a8b",
+    "base_id": "aof_hadis_9a5a2d7950fb2a8b",
+    "term": "Zebidî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sahih-i Buhârî'nin muhtasarını yazan âlimdir. Bu muhtasar Cumhuriyet döneminde tercüme ve şerh edilmiştir.\n💡 İpucu: 'Buhârî muhtasarı' denilince Zebidî'nin eseri kastedilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Zz]ebid[îi]\\w*",
+    "aliases": [
+      "Zebidî",
+      "Zebidi"
+    ]
+  },
+  {
+    "id": "aof_hadis_d1286ba76684756d",
+    "base_id": "aof_hadis_d1286ba76684756d",
+    "term": "Zâkir Kadiri Ugan",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cumhuriyet döneminde Sahih-i Müslim'i Türkçeye tercüme eden âlimdir. Hadis çalışmalarına önemli katkı sağlamıştır.\n💡 İpucu: 'Sahih-i Müslim tercümesi' denince Zâkir Kadiri Ugan akla gelmelidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Zz][âa]kir [Kk]adiri [Uu]gan\\w*",
+    "aliases": [
+      "Zâkir Kadiri Ugan",
+      "Zakir Kadiri Ugan"
+    ]
+  },
+  {
+    "id": "aof_hadis_52bf306d25df9dc7",
+    "base_id": "aof_hadis_52bf306d25df9dc7",
+    "term": "Tabakât",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis râvilerini yaşadıkları döneme ve seviyeye göre sınıflandıran biyografik eser türüdür.\n💡 İpucu: 'Râvilerin sınıflandırılması' denince tabakât kitapları anlaşılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]abak[âa]t\\w*",
+    "aliases": [
+      "tabakât",
+      "tabakat"
+    ]
+  },
+  {
+    "id": "aof_hadis_4b9da6cbc2b0b7c5",
+    "base_id": "aof_hadis_4b9da6cbc2b0b7c5",
+    "term": "Rical",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis râvilerinin, yani hadisi Peygamber'den aktaran kişilerin kimliklerini, güvenilirliklerini ve hayatlarını inceleyen hadis ilmidir.\n💡 İpucu: 'Rical' Arapça'da 'erkekler, kişiler' anlamına gelir; hadisi nakleden 'kişileri' tanıma ilmi diye hatırla.",
+    "baglam_farki": null,
+    "pattern": "\\bR[îi]c[âa]l\\b",
+    "aliases": [
+      "Ricâl",
+      "Rical ilmi"
+    ]
+  },
+  {
+    "id": "aof_hadis_9a0a6e0d499ed507",
+    "base_id": "aof_hadis_9a0a6e0d499ed507",
+    "term": "İlelü'l-Hadis",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadislerin sened ve metninde bulunan, sıhhatine engel olan gizli kusurları inceleyen hadis ilmidir.\n💡 İpucu: 'İlle' Arapça'da 'gizli kusur' demektir; hadisin dıştan sağlam görünüp içindeki gizli hatayı araştırır.",
+    "baglam_farki": null,
+    "pattern": "\\b[ÎI]lel[üu]'?[lû]([- ])?[hH]ad[îi]s\\b",
+    "aliases": [
+      "İlletü'l-Hadis",
+      "İlelül Hadis"
+    ]
+  },
+  {
+    "id": "aof_hadis_2b735cc47647e41a",
+    "base_id": "aof_hadis_2b735cc47647e41a",
+    "term": "İhtilafü'l-Hadis",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Anlamları çelişir gibi görünen hadisler arasındaki çelişkiyi gidermeye çalışan hadis ilmidir.\n💡 İpucu: 'İhtilaf' Arapça'da 'ayrılık, çelişki' demektir; birbirine zıt görünen hadisleri uzlaştırma ilmidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[ÎI]htil[âa]f[üu]'?[lû]([- ])?[hH]ad[îi]s\\b",
+    "aliases": [
+      "İhtilafül Hadis"
+    ]
+  },
+  {
+    "id": "aof_hadis_045e6c890f84f39f",
+    "base_id": "aof_hadis_045e6c890f84f39f",
+    "term": "Fetanet",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Peygamberlerin akıl ve zekâ bakımından en üstün seviyede olma sıfatıdır.\n💡 İpucu: 'Fetanet' zekâ ve uyanıklık demektir; peygamberlerin 'en akıllı ve zeki' olmalarıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bFet[âa]net\\b",
+    "aliases": [
+      "Fetanet peygamber sıfatı"
+    ]
+  },
+  {
+    "id": "aof_hadis_0f04c5225ebaed99",
+    "base_id": "aof_hadis_0f04c5225ebaed99",
+    "term": "Emanet",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Peygamberlerin güvenilir kişiler olma sıfatıdır; yalan söylemekten ve hainlikten uzak durmalarıdır.\n💡 İpucu: 'Emanet' kelimesinin günlük anlamı olan 'güvenilirlik' ile bağdaştırarak hatırla.",
+    "baglam_farki": null,
+    "pattern": "\\bEmanet\\b",
+    "aliases": [
+      "Emanet sıfatı"
+    ]
+  },
+  {
+    "id": "aof_hadis_78c9feff78be718e",
+    "base_id": "aof_hadis_78c9feff78be718e",
+    "term": "Cem'",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Farklı hadis kaynaklarındaki hadisleri bir araya toplayarak birleştiren kitap türüdür.\n💡 İpucu: 'Cem'' 'toplama, birleştirme' demektir; dağınık hadisleri tek kitapta toplar.",
+    "baglam_farki": null,
+    "pattern": "\\bCem'?\\b",
+    "aliases": [
+      "Cem' kitapları"
+    ]
+  },
+  {
+    "id": "aof_hadis_7edb8f669babc507",
+    "base_id": "aof_hadis_7edb8f669babc507",
+    "term": "Josef Horovitz",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis isnad sisteminin güvenilir olduğunu savunan akımı başlatan Yahudi asıllı Alman oryantalisttir.\n💡 İpucu: Oryantalistler genelde isnadı eleştirirken Horovitz, isnadın güvenilirliğini savunarak ayrışır.",
+    "baglam_farki": null,
+    "pattern": "\\bJosef Horovitz\\b",
+    "aliases": [
+      "Horovitz"
+    ]
+  },
+  {
+    "id": "aof_hadis_aaca4a35adf24394",
+    "base_id": "aof_hadis_aaca4a35adf24394",
+    "term": "Maxime Rodinson",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam ve Hz. Muhammed hakkında çalışmalar yapmış Fransız oryantalisttir.\n💡 İpucu: Rodinson, 'Mahomet' adlı Hz. Muhammed biyografisiyle tanınır.",
+    "baglam_farki": null,
+    "pattern": "\\bMaxime Rodinson\\b",
+    "aliases": [
+      "Rodinson"
+    ]
+  },
+  {
+    "id": "aof_hadis_dd9e2ae728a082eb",
+    "base_id": "aof_hadis_dd9e2ae728a082eb",
+    "term": "Gustave Le Bon",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kitle psikolojisi üzerine çalışmalarıyla tanınan Fransız sosyolog ve psikologdur.\n💡 İpucu: Le Bon, 'Kitleler Psikolojisi' adlı eseriyle meşhurdur; İslam medeniyetine dair olumlu görüşleri de vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bGustave Le Bon\\b",
+    "aliases": [
+      "Le Bon"
+    ]
+  },
+  {
+    "id": "aof_hadis_83a7ad39b9ef4e39",
+    "base_id": "aof_hadis_83a7ad39b9ef4e39",
+    "term": "Macdonald",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam dini ve hadis tarihi üzerine araştırmalar yapmış Amerikalı oryantalisttir.\n💡 İpucu: Macdonald, İslam inanç ve hadis kaynakları hakkındaki çalışmalarıyla bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bMacdonald\\b",
+    "aliases": [
+      "Duncan Black Macdonald"
+    ]
+  },
+  {
+    "id": "aof_hadis_86346be55bdada52",
+    "base_id": "aof_hadis_86346be55bdada52",
+    "term": "el-Kevserü'l-Cârî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gümüşhânevî'nin, hadis kaynaklarındaki hadisleri bir araya getirdiği hadis kitabıdır.\n💡 İpucu: Adı 'akan kevser' anlamına gelir; Gümüşhânevî'nin hadis toplama çalışmalarına aittir.",
+    "baglam_farki": null,
+    "pattern": "\\bel[- ]Kevser[üu]'?[lû]([- ])?[cC][âa]r[îi]\\b",
+    "aliases": [
+      "Kevserü'l-Cari"
+    ]
+  },
+  {
+    "id": "aof_hadis_874df992a7be7566",
+    "base_id": "aof_hadis_874df992a7be7566",
+    "term": "Te'nîbû'l-Hatîb",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gümüşhânevî'nin hadis alanında yazdığı eserlerden biridir.\n💡 İpucu: Adı 'hatibi azarlama' anlamına gelir; Gümüşhânevî'nin eleştiri içerikli eseridir.",
+    "baglam_farki": null,
+    "pattern": "\\bTe'n[îi]b[ûu]'?[lû]([- ])?[hH]at[îi]b\\b",
+    "aliases": [
+      "Tenibü'l-Hatib"
+    ]
+  },
+  {
+    "id": "aof_hadis_948fc85ced2fc798",
+    "base_id": "aof_hadis_948fc85ced2fc798",
+    "term": "es-Sünenü'l-erbea",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ebû Dâvûd, Tirmizî, Nesâî ve İbn Mâce'nin sünenlerinden oluşan dört hadis kitabına verilen addır.\n💡 İpucu: Kütüb-i sitte'nin sünen türündeki dört eserini ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\bes-Sünenü'l-erbea\\b",
+    "aliases": [
+      "Sünenü'l-erbea",
+      "es-Sünenü’l-erbea"
+    ]
+  },
+  {
+    "id": "aof_hadis_e27ce520d4aefed5",
+    "base_id": "aof_hadis_e27ce520d4aefed5",
+    "term": "Fedâil Kitapları",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namaz, oruç, Kur'an okuma gibi belirli ibadet ve amellerin sevabını anlatan hadisleri toplayan eserlerdir.\n💡 İpucu: \"Fazilet\" kökünden gelir; amellerin üstünlüklerini konu edinir.",
+    "baglam_farki": null,
+    "pattern": "\\bFedâil Kitapları\\b",
+    "aliases": [
+      "Fedâil",
+      "Fezâil"
+    ]
+  },
+  {
+    "id": "aof_hadis_e4c285bb026c2ff9",
+    "base_id": "aof_hadis_e4c285bb026c2ff9",
+    "term": "Zühd Kitapları",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünyanın geçiciliğini, dünya hırsının zararlarını ve nefis terbiyesini konu alan hadis ve rivayetleri bir araya getiren eserlerdir.\n💡 İpucu: \"Zühd\" dünyaya mesafeli durmayı ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\bZühd Kitapları\\b",
+    "aliases": [
+      "Zühd",
+      "Zühd kitabı"
+    ]
+  },
+  {
+    "id": "aof_hadis_5e05af139e0345ba",
+    "base_id": "aof_hadis_5e05af139e0345ba",
+    "term": "Tasnif",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Toplanan hadislerin râvîlerine veya konularına göre gruplandırılıp düzenlenmesidir.\n💡 İpucu: \"Sınıflandırma\" demektir; cem'den sonraki düzenleme aşamasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bTasnif\\b",
+    "aliases": [
+      "Tasnîf",
+      "Tasnif etme"
+    ]
+  },
+  {
+    "id": "aof_hadis_bb0a624809dcb478",
+    "base_id": "aof_hadis_bb0a624809dcb478",
+    "term": "Rivâyet",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir hadisi veya haberi senediyle birlikte başkasına aktarma işidir.\n💡 İpucu: \"Nakletme, aktarma\" anlamındadır.",
+    "baglam_farki": null,
+    "pattern": "\\bRivâyet\\b",
+    "aliases": [
+      "Rivayet",
+      "Rivâyet etme"
+    ]
+  },
+  {
+    "id": "aof_hadis_07b05f40006f8e35",
+    "base_id": "aof_hadis_07b05f40006f8e35",
+    "term": "Müşterek râvî teorisi",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Oryantalistlerin, bir isnad kümesinin merkezindeki ortak râvînin hadis uydurmanın kaynağı olduğunu öne süren tezidir.\n💡 İpucu: \"Müşterek\" ortak anlamındadır; isnadların birleştiği râvîyi işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\bMüşterek râvî teorisi\\b",
+    "aliases": [
+      "Müşterek ravi teorisi",
+      "Ortak râvî teorisi"
+    ]
+  },
+  {
+    "id": "aof_hadis_0664c20efc026fe1",
+    "base_id": "aof_hadis_0664c20efc026fe1",
+    "term": "Mesâbîhu's-sünne",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ferrâ el-Begavî'nin hadisleri konularına göre derlediği, medreselerde okutulan eseridir.\n💡 İpucu: \"Mesâbîh\" kandiller demektir; Osmanlı medreselerinde yaygın okutulmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bMesâbîhu's-sünne\\b",
+    "aliases": [
+      "Mesabihu's-sünne",
+      "Mesâbîhu’s-sünne"
+    ]
+  },
+  {
+    "id": "aof_hadis_2957558bd5df0111",
+    "base_id": "aof_hadis_2957558bd5df0111",
+    "term": "Meşâriku'l-envâr",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sagānî'nin hadisleri derlediği, Osmanlı medreselerinde okutulan eseridir.\n💡 İpucu: \"Meşârik\" doğuş yerleri anlamındadır; medreselerde okutulmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bMeşâriku'l-envâr\\b",
+    "aliases": [
+      "Mesâriku'l-envâr",
+      "Meşâriku’l-envâr"
+    ]
+  },
+  {
+    "id": "aof_hadis_554554fb03abc8bd",
+    "base_id": "aof_hadis_554554fb03abc8bd",
+    "term": "Mecmau'z-zevâid",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Heysemî'nin zevâid türünde derlediği, Kütüb-i sitte dışındaki hadisleri bir araya getiren eseridir.\n💡 İpucu: \"Mecma'\" toplama yeri demektir; zevâid türündendir.",
+    "baglam_farki": null,
+    "pattern": "\\bMecmau'z-zevâid\\b",
+    "aliases": [
+      "Mecmau'z-zevaid",
+      "Mecma’u’z-zevâid"
+    ]
+  },
+  {
+    "id": "aof_hadis_6fc824134e87df27",
+    "base_id": "aof_hadis_6fc824134e87df27",
+    "term": "Fetânet",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Peygamberlerin akıllı, zeki ve kavrayışlı olmaları özelliğidir.\n💡 İpucu: \"Fetânet\" zekâ ve anlayış üstünlüğünü ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\bFetânet\\b",
+    "aliases": [
+      "Fetanet"
+    ]
+  },
+  {
+    "id": "aof_hadis_2d5c6af81f7f0e5c",
+    "base_id": "aof_hadis_2d5c6af81f7f0e5c",
+    "term": "Sıdk",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Peygamberlerin doğru sözlü olmaları, söz ve davranışlarında yalan bulunmaması özelliğidir.\n💡 İpucu: \"Sıdk\" doğruluk demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bSıdk\\b",
+    "aliases": [
+      "Sidk"
+    ]
+  },
+  {
+    "id": "aof_hadis_f6e703ca18a5d770",
+    "base_id": "aof_hadis_f6e703ca18a5d770",
+    "term": "Teblîğ",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Peygamberlerin Allah'tan aldıkları vahyi eksiksiz olarak insanlara iletmeleri özelliğidir.\n💡 İpucu: \"Teblîğ\" bildirme, iletme anlamındadır.",
+    "baglam_farki": null,
+    "pattern": "\\bTeblîğ\\b",
+    "aliases": [
+      "Tebliğ"
+    ]
+  },
+  {
+    "id": "aof_hadis_e482272eba009d84",
+    "base_id": "aof_hadis_e482272eba009d84",
+    "term": "Emânet",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Peygamberlerin güvenilir olmaları, kendilerine bırakılan şeyleri korumaları özelliğidir.\n💡 İpucu: \"Emânet\" güvenilirlik demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bEmânet\\b",
+    "aliases": [
+      "Emanet"
+    ]
+  },
+  {
+    "id": "aof_hadis_1d07ef7a8f52727b",
+    "base_id": "aof_hadis_1d07ef7a8f52727b",
+    "term": "Esbâbü vürûdi'l-hadis",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadislerin hangi sebep ve olay üzerine söylendiğini inceleyen ilim dalıdır.\n💡 İpucu: \"Vürûd\" geliş anlamındadır; hadisin söylenme sebebini araştırır.",
+    "baglam_farki": null,
+    "pattern": "\\bEsbâbü vürûdi'l-hadis\\b",
+    "aliases": [
+      "Esbabü vürudi'l-hadis",
+      "Esbâbü vürûdi’l-hadîs"
+    ]
+  },
+  {
+    "id": "aof_hadis_c0a5427759390354",
+    "base_id": "aof_hadis_c0a5427759390354",
+    "term": "Garibu'l-hadis",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis metinlerinde geçen anlaşılması zor kelimeleri açıklayan ilim dalıdır.\n💡 İpucu: \"Garîb\" yabancı/anlaşılmaz anlamındadır; kelime açıklamasıyla ilgilenir.",
+    "baglam_farki": null,
+    "pattern": "\\bGaribu'l-hadis\\b",
+    "aliases": [
+      "Garibu'l-hadîs",
+      "Garîbu’l-hadîs"
+    ]
+  },
+  {
+    "id": "aof_hadis_97d3266d117b92e7",
+    "base_id": "aof_hadis_97d3266d117b92e7",
+    "term": "Mut'a Nikâhı",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Erkekle kadının belirli bir süre için anlaşarak kıydığı geçici nikâhtır. Süre bitince nikâh kendiliğinden sona erer.\n💡 İpucu: \"Mut'a\" kelimesi Arapçada \"geçici zevk\" anlamına gelir; süreli nikâh denince akla bu gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bMut['‘’]?a\\s+Nik[âa]h[ıi]\\b",
+    "aliases": [
+      "Mut'a Nikâhı",
+      "Mut‘a Nikâhı",
+      "Mut’a Nikâhı",
+      "Mut'a nikahı"
+    ]
+  },
+  {
+    "id": "aof_hadis_e350a6aa9afc54c1",
+    "base_id": "aof_hadis_e350a6aa9afc54c1",
+    "term": "Amel Defteri",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin yaptığı iyi ve kötü işlerin kaydedildiği manevi kayıttır. Ölümden sonra da faydalı ilim, sadaka ve hayırlı evlat gibi amellerin sevabı bu deftere yazılmaya devam eder.\n💡 İpucu: \"Defter kapanmaz\" ifadesi, ölümden sonra sevabı süren üç ameli hatırlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bamel\\s+defteri(nin)?\\b",
+    "aliases": [
+      "amel defteri",
+      "amel defterinin"
+    ]
+  },
+  {
+    "id": "aof_hadis_e90d326b557f4a07",
+    "base_id": "aof_hadis_e90d326b557f4a07",
+    "term": "Fezâil",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbadetlerin, davranışların veya kişilerin üstünlük ve sevap yönlerini anlatan hadis alanıdır. Özellikle amellerin faziletine dair rivayetleri toplar.\n💡 İpucu: \"Fazilet\" kelimesiyle aynı kökten gelir; üstünlük ve sevap anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bFez[âa]il\\b",
+    "aliases": [
+      "Fezâil",
+      "Fezail"
+    ]
+  },
+  {
+    "id": "aof_hadis_d37521e3a5113f35",
+    "base_id": "aof_hadis_d37521e3a5113f35",
+    "term": "Ta'dîl",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis râvîlerinin güvenilir ve adaletli olduğunu belirleme ilmidir. Râvînin doğru sözlü olup olmadığını değerlendirir.\n💡 İpucu: \"Adalet\" kökünden gelir; râvînin güvenilirliğini tespit eder.",
+    "baglam_farki": null,
+    "pattern": "\\bTa['‘’]?d[îi]l\\b",
+    "aliases": [
+      "Ta'dîl",
+      "Ta‘dîl",
+      "Ta’dîl",
+      "Tadil"
+    ]
+  },
+  {
+    "id": "aof_hadis_efe8cdb5838da01c",
+    "base_id": "aof_hadis_efe8cdb5838da01c",
+    "term": "Mecrûh",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis ilminde güvenilirliği zedelenmiş, rivayeti kabul edilmeyen râvîdir. \"Yaralı\" anlamına gelir; râvînin güvenilirliğinde kusur olduğunu gösterir.\n💡 İpucu: \"Cerh\" yaralama demektir; râvînin itibarı yaralanmışsa mecrûh denir.",
+    "baglam_farki": null,
+    "pattern": "\\bMecr[ûu]h\\b",
+    "aliases": [
+      "Mecrûh",
+      "Mecruh"
+    ]
+  },
+  {
+    "id": "aof_hadis_16ce7a46abc306d0",
+    "base_id": "aof_hadis_16ce7a46abc306d0",
+    "term": "Delâl",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğru yolu gösterme ve hidayet anlamına gelen kavramdır. Peygamberimizin yol göstericiliğini ifade eden ilimler arasında yer alır.\n💡 İpucu: \"Dalalet\"in zıddıdır; doğru yola iletme demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bDel[âa]l\\b",
+    "aliases": [
+      "Delâl",
+      "Delal"
+    ]
+  },
+  {
+    "id": "aof_hadis_9c9e592f19dbce91",
+    "base_id": "aof_hadis_9c9e592f19dbce91",
+    "term": "Sema",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis öğreniminde hocadan bizzat dinleyerek hadis alma yöntemidir. Râvînin hadisi hocasının ağzından işitmesi anlamına gelir.\n💡 İpucu: \"İşitme\" anlamındadır; hadisi kulakla dinleyerek öğrenme yoludur.",
+    "baglam_farki": null,
+    "pattern": "\\bSema\\b",
+    "aliases": [
+      "Sema",
+      "Semâ"
+    ]
+  },
+  {
+    "id": "aof_hadis_5951f52737f0e332",
+    "base_id": "aof_hadis_5951f52737f0e332",
+    "term": "Sille",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis usulünde yaygın bir terim değildir; genellikle \"senet\" veya \"silsile\" ile karıştırılan bir seçenektir. Doğru kavram râvî zinciri için \"sened\"dir.\n💡 İpucu: Bu şık genelde çeldirici olarak konur; râvî sırası denince \"sened\" doğru cevaptır.",
+    "baglam_farki": null,
+    "pattern": "\\bSille\\b",
+    "aliases": [
+      "Sille"
+    ]
+  },
+  {
+    "id": "aof_hadis_196292fbe3723d63",
+    "base_id": "aof_hadis_196292fbe3723d63",
+    "term": "Dârulhadîs",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis öğretimi için kurulan özel medrese/eğitim kurumudur.\n💡 İpucu: Osmanlı'da hadis dersleri buralarda okutulurdu; 'dar' ev, 'hadîs' ile birleşir.",
+    "baglam_farki": null,
+    "pattern": "\\bdârulhadîs(ler)?(i|inde|lerinde)?\\b",
+    "aliases": [
+      "darulhadis",
+      "dârülhadis",
+      "darülhadis"
+    ]
+  },
+  {
+    "id": "aof_hadis_e82e000a6c972496",
+    "base_id": "aof_hadis_e82e000a6c972496",
+    "term": "el-Makâsıdu'l-hasene",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Halk arasında yaygın hadisleri bir araya getiren önemli kaynaklardan biridir.\n💡 İpucu: 'Güzel maksatlar' anlamına gelir; meşhur haberleri derler.",
+    "baglam_farki": null,
+    "pattern": "\\bel[- ]Makâsıdu['’]l[- ]hasene\\b",
+    "aliases": [
+      "el-Makasidu'l-hasene",
+      "Makâsıdu’l-hasene"
+    ]
+  },
+  {
+    "id": "aof_hadis_4922d9f4950893f4",
+    "base_id": "aof_hadis_4922d9f4950893f4",
+    "term": "Tenvîrü'l-havâlik",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Süyûtî'nin meşhur hadisleri derlediği eseridir.\n💡 İpucu: 'Karanlıkları aydınlatma' anlamına gelir; halk arasında yaygın rivayetleri toplar.",
+    "baglam_farki": null,
+    "pattern": "\\bTenvîrü['’]l[- ]havâlik\\b",
+    "aliases": [
+      "Tenviru'l-havalik",
+      "Tenvîrü’l-havâlik"
+    ]
+  },
+  {
+    "id": "aof_hadis_0e46ae8c7ebf3b23",
+    "base_id": "aof_hadis_0e46ae8c7ebf3b23",
+    "term": "Fethu'l-bârî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbn Hacer'in Sahîh-i Buhârî üzerine yazdığı ünlü şerhtir.\n💡 İpucu: 'Yaratıcının fethi/açması' anlamına gelir; Buhârî şerhlerinin en meşhurudur.",
+    "baglam_farki": null,
+    "pattern": "\\bFethu['’]l[- ]bârî\\b",
+    "aliases": [
+      "Fethu'l-bari",
+      "Fethu’l-bârî"
+    ]
+  },
+  {
+    "id": "aof_hadis_bc6e5afd0f17bc15",
+    "base_id": "aof_hadis_bc6e5afd0f17bc15",
+    "term": "Hasâis",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'e mahsus özellikleri konu edinen ilim dalıdır.\n💡 İpucu: 'Has' kökünden gelir, sadece ona ait olanları anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bHasâis\\b",
+    "aliases": [
+      "Hasais",
+      "Hasâis"
+    ]
+  },
+  {
+    "id": "aof_hadis_e4e285d99cb55295",
+    "base_id": "aof_hadis_e4e285d99cb55295",
+    "term": "Fedâil",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişilerin, amellerin veya zamanların üstünlüklerini anlatan eser türüdür.\n💡 İpucu: 'Faziletler' demektir; bir şeyin değerini/üstünlüğünü konu eder.",
+    "baglam_farki": null,
+    "pattern": "\\bFedâil\\b",
+    "aliases": [
+      "Fedail",
+      "Fedâil"
+    ]
+  },
+  {
+    "id": "aof_hadis_0ed6ed2b13a85288",
+    "base_id": "aof_hadis_0ed6ed2b13a85288",
+    "term": "Menâkıb",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Önemli kişilerin erdemlerini ve hayat hikâyelerini anlatan eser türüdür.\n💡 İpucu: 'Nakb' kökünden gelir; bir kişinin güzel vasıflarını sıralar.",
+    "baglam_farki": null,
+    "pattern": "\\bMenâkıb\\b",
+    "aliases": [
+      "Menakıb",
+      "Menâkıb"
+    ]
+  },
+  {
+    "id": "aof_hadis_acdc12effa5dbc45",
+    "base_id": "aof_hadis_acdc12effa5dbc45",
+    "term": "İslami İlimler",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kur'an ve sünnet temelinde Müslümanların geliştirdiği dinî bilimler bütünüdür.\n💡 İpucu: İçeriden geliştirilir; dışarıdan tarafsız inceleme yapan 'dinler tarihi' ile karıştırılmamalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bİslami İlimler\\b",
+    "aliases": [
+      "İslâmî ilimler",
+      "Islami Ilimler"
+    ]
+  },
+  {
+    "id": "aof_hadis_af822d1b6f795c0b",
+    "base_id": "aof_hadis_af822d1b6f795c0b",
+    "term": "Mensûh",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hükmü daha sonra gelen bir delille kaldırılmış olan hükümdür.\n💡 İpucu: 'Nesh' ile aynı kökten gelir; kaldırılan tarafı ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\bMensûh\\b",
+    "aliases": [
+      "Mensuh",
+      "Mensûh"
+    ]
+  },
+  {
+    "id": "aof_hadis_9b5bdabc51728d5c",
+    "base_id": "aof_hadis_9b5bdabc51728d5c",
+    "term": "Tebyîn",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in vahyi insanlara açıklama görevidir.\n💡 İpucu: 'Beyân' ile aynı anlamdadır; tebliğ edilenin anlaşılır kılınmasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bTebyîn\\b",
+    "aliases": [
+      "Tebyin",
+      "Beyân",
+      "Beyan"
+    ]
+  },
+  {
+    "id": "aof_hadis_e21aee1478ac9c15",
+    "base_id": "aof_hadis_e21aee1478ac9c15",
+    "term": "Mütekaddimun",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis tarihinde erken dönem âlimlerini ifade eden kavramdır; genellikle ilk üç asırda yaşayan hadisçiler için kullanılır.\n💡 İpucu: 'Mütekaddimun' kelimesi 'önce gelenler' anlamına gelir; sonraki dönem âlimleri ise 'müteahhirun' olarak adlandırılır.",
+    "baglam_farki": null,
+    "pattern": "\\bMütekaddimun\\b",
+    "aliases": [
+      "Mütekaddimûn"
+    ]
+  },
+  {
+    "id": "aof_hadis_926608e782f3de30",
+    "base_id": "aof_hadis_926608e782f3de30",
+    "term": "İspat",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir şeyin doğruluğunu kanıtlama veya ortaya koyma anlamına gelen genel bir kavramdır.\n💡 İpucu: Hadis bağlamında 'ispat' terimi, bir rivayetin veya bilginin geçerliliğini kanıtlama çabasını ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\bİspat\\b",
+    "aliases": [
+      "ispat"
+    ]
+  },
+  {
+    "id": "aof_hadis_0d89478e2600df7e",
+    "base_id": "aof_hadis_0d89478e2600df7e",
+    "term": "Müsteşrik",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğu kültürleri ve İslam üzerine araştırma yapan Batılı bilim insanıdır.\n💡 İpucu: 'Şark' kelimesi 'doğu' demektir; müsteşrikler özellikle 19. ve 20. yüzyılda İslami ilimlerle ilgilenmiş Batılı araştırmacılardır.",
+    "baglam_farki": null,
+    "pattern": "\\bMüsteşrik\\b",
+    "aliases": [
+      "müsteşrik",
+      "müsteşrikler"
+    ]
+  },
+  {
+    "id": "aof_hadis_720ff549f5bc48a2",
+    "base_id": "aof_hadis_720ff549f5bc48a2",
+    "term": "Ricâl",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis râvîlerinin hayat hikâyelerini ve güvenilirlik durumlarını inceleyen ilim dalı ve bu alanda yazılan eserlerin adıdır.\n💡 İpucu: 'Ricâl' kelimesi 'adamlar' anlamına gelir; bu ilim dalı râvîlerin güvenilir olup olmadığını araştırır.",
+    "baglam_farki": null,
+    "pattern": "\\bRicâl\\b",
+    "aliases": [
+      "rical",
+      "ricâl"
+    ]
+  },
+  {
+    "id": "aof_hadis_950a5e80dced24d7",
+    "base_id": "aof_hadis_950a5e80dced24d7",
+    "term": "Zühd",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünyaya ve dünyalık şeylere karşı mesafeli durup ahirete yönelmeyi öğütleyen ahlaki tutumdur.\n💡 İpucu: 'Zühd' kelimesi 'rağbet etmeme' anlamına gelir; hadis literatüründe zühd kitapları bu konudaki rivayetleri toplar.",
+    "baglam_farki": null,
+    "pattern": "\\bZühd\\b",
+    "aliases": [
+      "zühd",
+      "zuhd"
+    ]
+  },
+  {
+    "id": "aof_hadis_1f7712b5241ff3f8",
+    "base_id": "aof_hadis_1f7712b5241ff3f8",
+    "term": "Muâmelât",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbadet dışında kalan günlük hayata dair hukuki ve sosyal işlemleri kapsayan fıkıh ve hadis konusudur.\n💡 İpucu: 'Muâmelât' kelimesi 'işlemler' anlamına gelir; alışveriş, nikâh, miras gibi konuları içerir.",
+    "baglam_farki": null,
+    "pattern": "\\bMuâmelât\\b",
+    "aliases": [
+      "Muamelat",
+      "muâmelât"
+    ]
+  },
+  {
+    "id": "aof_hadis_2fb25e43ffe397e0",
+    "base_id": "aof_hadis_2fb25e43ffe397e0",
+    "term": "Ukûbât",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam hukukunda suçlara karşılık verilen cezaları konu edinen alandır.\n💡 İpucu: 'Ukûbât' kelimesi 'cezalar' anlamına gelir; hadis kitaplarında cezalarla ilgili rivayetler bu başlık altında yer alır.",
+    "baglam_farki": null,
+    "pattern": "\\bUkûbât\\b",
+    "aliases": [
+      "Ukubat",
+      "ukûbât"
+    ]
+  },
+  {
+    "id": "aof_hadis_f5be31e8f945a518",
+    "base_id": "aof_hadis_f5be31e8f945a518",
+    "term": "Mebâriku'l-ezhâr",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Seydî Çelebi'nin, Sâgânî'nin Meşâriku'l-envâr adlı hadis kitabına yazdığı şerhtir. Osmanlı medreselerinde okutulan önemli hadis eserlerindendir.\n💡 İpucu: 'Mebârik' bereketli, 'ezhâr' çiçekler demektir; şerhin adı mecazi bir güzellik taşır.",
+    "baglam_farki": null,
+    "pattern": "\\bMeb[aâ]riku['’]?l-ezh[aâ]r\\b",
+    "aliases": [
+      "Mebariku'l-ezhar"
+    ]
+  },
+  {
+    "id": "aof_hadis_28490607ac58504e",
+    "base_id": "aof_hadis_28490607ac58504e",
+    "term": "Sâgânî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Meşâriku'l-envâr adlı hadis kitabının müellifi olan hadis âlimidir. Eseri Osmanlı medreselerinde yaygın olarak okutulmuştur.\n💡 İpucu: Adı 'Sâgânî' olarak geçer; Meşâriku'l-envâr ile birlikte hatırlanır.",
+    "baglam_farki": null,
+    "pattern": "\\bS[aâ]g[aâ]n[iî]\\b",
+    "aliases": [
+      "Saganî",
+      "Sağânî"
+    ]
+  },
+  {
+    "id": "aof_hadis_71b4de6e53dbad31",
+    "base_id": "aof_hadis_71b4de6e53dbad31",
+    "term": "Seydî Çelebi",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mebâriku'l-ezhâr adlı şerhin yazarı olan Osmanlı âlimidir. Meşâriku'l-envâr üzerine yazdığı şerhle tanınır.\n💡 İpucu: 'Çelebi' Osmanlı'da eğitimli kişilere verilen bir unvandır.",
+    "baglam_farki": null,
+    "pattern": "\\bSeyd[iî] Çelebi\\b",
+    "aliases": [
+      "Seydi Çelebi"
+    ]
+  },
+  {
+    "id": "aof_hadis_447b1bc0f3927edd",
+    "base_id": "aof_hadis_447b1bc0f3927edd",
+    "term": "Aloys Sprenger",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadislerin büyük kısmının uydurma olduğunu iddia eden oryantalistlerden biridir. Hadis tarihine yönelik eleştirel yaklaşımıyla bilinir.\n💡 İpucu: Oryantalist hadis eleştirilerinin erken temsilcilerindendir.",
+    "baglam_farki": null,
+    "pattern": "\\bAloys Sprenger\\b",
+    "aliases": [
+      "Sprenger"
+    ]
+  },
+  {
+    "id": "aof_hadis_3e30bf824a8642ca",
+    "base_id": "aof_hadis_3e30bf824a8642ca",
+    "term": "Reinhart Dozy",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam tarihi ve hadis konusunda eleştirel görüşler ileri süren oryantalistlerden biridir. Hadislerin güvenilirliğini sorgulayan iddialarıyla anılır.\n💡 İpucu: Hollandalı bir şarkiyatçıdır; hadis eleştirisi literatüründe adı geçer.",
+    "baglam_farki": null,
+    "pattern": "\\bReinhart Dozy\\b",
+    "aliases": [
+      "Dozy"
+    ]
+  },
+  {
+    "id": "aof_hadis_bca08923ef9cd265",
+    "base_id": "aof_hadis_bca08923ef9cd265",
+    "term": "William Muir",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam tarihi üzerine eserler veren ve hadis konusunda eleştirel değerlendirmeler yapan oryantalisttir. Oryantalist hadis iddiaları arasında adı geçer.\n💡 İpucu: İngiliz şarkiyatçıdır; siyer ve hadis eleştirisi alanında tanınır.",
+    "baglam_farki": null,
+    "pattern": "\\bWilliam Muir\\b",
+    "aliases": [
+      "Muir"
+    ]
+  },
+  {
+    "id": "aof_hadis_9da10abf5f3659e9",
+    "base_id": "aof_hadis_9da10abf5f3659e9",
+    "term": "Joseph Schacht",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadislerin büyük kısmının sonradan uydurulduğunu savunan oryantalisttir. İslam hukuku ve hadis tarihi üzerine eleştirel çalışmalarıyla bilinir.\n💡 İpucu: Oryantalist hadis eleştirisinin en bilinen isimlerinden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bJoseph Schacht\\b",
+    "aliases": [
+      "Schacht"
+    ]
+  },
+  {
+    "id": "aof_hadis_6adf626cc5851342",
+    "base_id": "aof_hadis_6adf626cc5851342",
+    "term": "Ali el-Muttakî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis alanında eserler vermiş İslam âlimlerinden biridir. Hind bölgesindeki hadis çalışmalarıyla ilişkilendirilir.\n💡 İpucu: 'Muttakî' takva sahibi anlamına gelir; hadis âlimi nisbesidir.",
+    "baglam_farki": null,
+    "pattern": "\\bAli el-Muttak[iî]\\b",
+    "aliases": [
+      "Ali el-Muttaki"
+    ]
+  },
+  {
+    "id": "aof_hadis_7928d2b484ddd3fc",
+    "base_id": "aof_hadis_7928d2b484ddd3fc",
+    "term": "Şeyh Muhammed Tahir el-Fettenî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis ilmiyle uğraşmış İslam âlimlerinden biridir. Hint bölgesi hadis geleneği içinde anılır.\n💡 İpucu: 'Fettenî' nisbesi Hindistan'daki Fetten bölgesine işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\bŞeyh Muhammed Tahir el-Fetten[iî]\\b",
+    "aliases": [
+      "Muhammed Tahir el-Fettenî"
+    ]
+  },
+  {
+    "id": "aof_hadis_18702a0f83d1cab7",
+    "base_id": "aof_hadis_18702a0f83d1cab7",
+    "term": "Seyyid Refîuddin es-Safevî eş-Şîrâzî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis alanında çalışmaları bulunan İslam âlimlerinden biridir. Hint bölgesi hadis geleneği bağlamında adı geçer.\n💡 İpucu: 'Şîrâzî' nisbesi İran'ın Şiraz şehrine nispettir.",
+    "baglam_farki": null,
+    "pattern": "\\bSeyyid Ref[iî]uddin es-Safev[iî] e[sş]-[ŞS][iî]r[aâ]z[iî]\\b",
+    "aliases": [
+      "Refîuddin es-Safevî"
+    ]
+  },
+  {
+    "id": "aof_hadis_7cfc5211fe680d5a",
+    "base_id": "aof_hadis_7cfc5211fe680d5a",
+    "term": "Şeyh Nureddin Ahmed eş-Şîrâzî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis ilmiyle ilgilenen İslam âlimlerinden biridir. Hint bölgesindeki hadis çalışmaları bağlamında anılır.\n💡 İpucu: 'Nureddin' dinin nuru anlamına gelen bir unvandır.",
+    "baglam_farki": null,
+    "pattern": "\\bŞeyh Nureddin Ahmed e[sş]-[ŞS][iî]r[aâ]z[iî]\\b",
+    "aliases": [
+      "Nureddin Ahmed eş-Şîrâzî"
+    ]
+  },
+  {
+    "id": "aof_hadis_1ac202d2016b5ac1",
+    "base_id": "aof_hadis_1ac202d2016b5ac1",
+    "term": "İzzeddin Abdüllatif",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hadis ve İslam ilimleri alanında eserler vermiş âlimlerden biridir. Osmanlı hadis geleneği bağlamında adı geçer.\n💡 İpucu: 'İzzeddin' dinin izzeti anlamına gelen bir unvandır.",
+    "baglam_farki": null,
+    "pattern": "\\bİzzeddin Abd[uü]llatif\\b",
+    "aliases": [
+      "İzzeddin Abdullatif"
+    ]
+  },
+  {
+    "id": "aof_hadis_addff407bee0cc47",
+    "base_id": "aof_hadis_addff407bee0cc47",
+    "term": "Molla Lütfi",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı döneminde yaşamış âlimlerden biridir. Hadis ve diğer İslam ilimleriyle ilişkilendirilir.\n💡 İpucu: 'Molla' unvanıyla anılan Osmanlı âlimlerindendir.",
+    "baglam_farki": null,
+    "pattern": "\\bMolla L[uü]tf[iî]\\b",
+    "aliases": [
+      "Molla Lutfi"
+    ]
+  },
+  {
+    "id": "aof_hadis_e76501fa6c0f180b",
+    "base_id": "aof_hadis_e76501fa6c0f180b",
+    "term": "Şerh",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir eseri kelime kelime veya konu konu açıklayıp yorumlama yöntemiyle yazılan açıklama çalışmasıdır.\n💡 İpucu: Hadis alanında ilk şerh çalışması Buhârî'nin Sahîh'i üzerine yapılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\b[şs]erh(ler|leri)?\\b",
+    "aliases": [
+      "şerhler",
+      "şerh çalışması"
+    ]
+  },
+  {
+    "id": "aof_hadis_89189b204618d5de",
+    "base_id": "aof_hadis_89189b204618d5de",
+    "term": "el-İstizkâr",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbn Abdilberr'in, Mâlikî fıkhı ve hadisleriyle ilgili yazdığı geniş kapsamlı eseridir.\n💡 İpucu: Râvi künyeleri kitabı değildir; fıkıh-hadis karşılaştırma eseridir.",
+    "baglam_farki": null,
+    "pattern": "\\bel-[İI]stizk[âa]r\\b",
+    "aliases": [
+      "el-Istizkâr"
+    ]
+  },
+  {
+    "id": "aof_hadis_b0e87fb171c84dee",
+    "base_id": "aof_hadis_b0e87fb171c84dee",
+    "term": "Vecîhuddin el-Mâlikî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hicri 322'de Mekke'de vefat eden, Hz. Peygamber'in mektuplarını ilk toplayan âlimdir.\n💡 İpucu: Peygamber mektuplarının ilk derleyicisi olarak hatırlanır.",
+    "baglam_farki": null,
+    "pattern": "\\bVec[îi]huddin el-M[âa]lik[îi]\\b",
+    "aliases": [
+      "Vecihuddin el-Maliki"
+    ]
+  },
+  {
+    "id": "aof_hadis_b0d0b91d320bdfbe",
+    "base_id": "aof_hadis_b0d0b91d320bdfbe",
+    "term": "Şeyh Ali el-Muttakî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in mektuplarını toplayan âlimlerden biridir.\n💡 İpucu: Mektup derleyicileri arasında sayılan Hintli bir âlimdir.",
+    "baglam_farki": null,
+    "pattern": "\\b[ŞS]eyh Ali el-Muttak[îi]\\b",
+    "aliases": [
+      "Ali el-Muttakî"
+    ]
+  },
+  {
+    "id": "aof_hadis_551b0a84000ad337",
+    "base_id": "aof_hadis_551b0a84000ad337",
+    "term": "Muhammed Habibullah eş-Şinkitî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arap dünyasında hadis ilmiyle ilgilenen çağdaş âlimlerden biridir.\n💡 İpucu: Modern Arap hadis âlimleri arasında anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bMuhammed Habibullah e[şs]-[ŞS]inkit[îi]\\b",
+    "aliases": [
+      "Habibullah eş-Şinkitî"
+    ]
+  },
+  {
+    "id": "aof_hadis_b377e6d496e77dc6",
+    "base_id": "aof_hadis_b377e6d496e77dc6",
+    "term": "Ebû Musa Necîh es-Sindî",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hint kökenli, hadis ilmiyle uğraşan âlimlerden biridir.\n💡 İpucu: Arap dünyası hadis âlimleri arasında sayılmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bEb[ûu] Musa Nec[îi]h es-Sind[îi]\\b",
+    "aliases": [
+      "Necîh es-Sindî"
+    ]
+  },
+  {
+    "id": "aof_hadis_f0fe36d85bca22ae",
+    "base_id": "aof_hadis_f0fe36d85bca22ae",
+    "term": "Süleymaniye Dârulhadîsi",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kânûnî devrinde 1557'de İstanbul'da yaptırılan hadis medresesidir.\n💡 İpucu: Adını Kanuni Sultan Süleyman'dan alır; Osmanlı'nın en ünlü darulhadisidir.",
+    "baglam_farki": null,
+    "pattern": "\\bS[üu]leymaniye D[âa]rulhad[îi]si\\b",
+    "aliases": [
+      "Süleymaniye Darulhadisi"
+    ]
+  },
+  {
+    "id": "aof_hadis_77a91b727e71433e",
+    "base_id": "aof_hadis_77a91b727e71433e",
+    "term": "Edirne Dârulhadîsi",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı döneminde Edirne'de kurulmuş hadis medresesidir.\n💡 İpucu: 1557'de değil, daha erken tarihte yapılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bEdirne D[âa]rulhad[îi]si\\b",
+    "aliases": [
+      "Edirne Darulhadisi"
+    ]
+  },
+  {
+    "id": "aof_hadis_7f08ace6431af6c2",
+    "base_id": "aof_hadis_7f08ace6431af6c2",
+    "term": "İstanbul Dârulhadîsi",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı döneminde İstanbul'da kurulmuş hadis medresesidir.\n💡 İpucu: Süleymaniye Dârulhadîsi ile karıştırılmamalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[İI]stanbul D[âa]rulhad[îi]si\\b",
+    "aliases": [
+      "İstanbul Darulhadisi"
+    ]
+  },
+  {
+    "id": "aof_hadis_ea3eb3d750f6043a",
+    "base_id": "aof_hadis_ea3eb3d750f6043a",
+    "term": "Beyazıt Dârulhadîsi",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı döneminde İstanbul Beyazıt'ta kurulmuş hadis medresesidir.\n💡 İpucu: Kanuni devrindeki 1557 tarihli yapı değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bBeyaz[ıi]t D[âa]rulhad[îi]si\\b",
+    "aliases": [
+      "Beyazıt Darulhadisi"
+    ]
+  },
+  {
+    "id": "aof_hadis_c9003040c84344f7",
+    "base_id": "aof_hadis_c9003040c84344f7",
+    "term": "Mısır Dârulhadîsi",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mısır'da kurulmuş hadis eğitim kurumudur.\n💡 İpucu: Osmanlı İstanbul'undaki darulhadislerle karıştırılmamalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bM[ıi]s[ıi]r D[âa]rulhad[îi]si\\b",
+    "aliases": [
+      "Mısır Darulhadisi"
+    ]
+  },
+  {
+    "id": "aof_hadis_fd1df4399572e12c",
+    "base_id": "aof_hadis_fd1df4399572e12c",
+    "term": "Dinî ve Gayrî Dinî Rivayetler",
+    "subject": "AOF_HADIS",
+    "ders": "AOF_HADIS",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türkiye Cumhuriyeti'nde yapılan hadis çalışmalarından biridir.\n💡 İpucu: Cumhuriyet dönemi Türkçe hadis çalışmaları arasında sayılır.",
+    "baglam_farki": null,
+    "pattern": "\\bDin[îi]ve Gayr[îi] Din[îi] Rivayetler\\b",
+    "aliases": [
+      "Dinî ve Gayrî Dinî Rivayetler"
+    ]
   }
 ]

@@ -81,6 +81,7 @@ test('giriş yapmış kullanıcı profilde maskot seçer, soru ekranında üst y
 
   // Mobil soru ekranında Robokuş soru numarasına konar
   await page.locator('#btnCloseProfileScreen').click();
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('[data-action="bottom-nav-questions"]').click();
   await expect(bird).toBeVisible();
   await expect(bird).toHaveAttribute('data-state', 'question');
@@ -133,6 +134,7 @@ test('mobil kaydırmada kuş gizlenir ve durunca tüneğine döner', async ({ br
   await page.fill('#authEmailInput', 'ali@example.com');
   await page.fill('#authPasswordInput', 'secret123');
   await page.locator('#btnAuthSubmit').click();
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('[data-action="bottom-nav-questions"]').click();
   const bird = page.locator('#mascotBird');
   await expect(bird).toHaveAttribute('data-state', 'question');
@@ -175,6 +177,7 @@ for (const [name, viewport, mobile] of [
     await page.fill('#authEmailInput', 'ali@example.com');
     await page.fill('#authPasswordInput', 'secret123');
     await page.locator('#btnAuthSubmit').click();
+    await page.locator('#btnUnifiedTrigger').click();
     await page.locator('[data-action="bottom-nav-questions"]').click();
     const bird = page.locator('#mascotBird');
     await expect(bird).toHaveAttribute('data-state', 'question');
@@ -200,9 +203,12 @@ test('maskot kapalıyken kayıtlı tercih korunur ve profil seçicisi gösterilm
   await page.fill('#authEmailInput', 'ali@example.com');
   await page.fill('#authPasswordInput', 'secret123');
   await page.locator('#btnAuthSubmit').click();
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('[data-action="bottom-nav-questions"]').click();
+  await expect(page.locator('.booklet-question').first()).toBeVisible();
   await expect(page.locator('#mascotBird, #mascotCompanion')).toHaveCount(0);
   await page.locator('#btnMasterConsole').click();
+  await expect(page.locator('#consoleMenuPopup')).toHaveClass(/open/);
   await page.locator('#btnOpenProfileScreen').click();
   await expect(page.locator('[data-role="profile-mascot-section"]')).toHaveCount(0);
   await page.locator('#btnProfileEditMode').click();

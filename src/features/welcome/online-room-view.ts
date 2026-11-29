@@ -15,40 +15,32 @@ export function ensureOnlineRoomModal(): HTMLElement | null {
   if (modal) return modal;
   modal = document.createElement('div');
   modal.id = 'onlineRoomModal';
-  modal.className = 'online-room-backdrop';
-  modal.dataset.action = 'online-close-modal';
-  modal.dataset.actionSelf = 'true';
-  modal.setAttribute('role', 'dialog');
-  modal.setAttribute('aria-modal', 'true');
+  modal.className = 'online-screen';
   modal.setAttribute('aria-labelledby', 'onlineRoomTitle');
   modal.hidden = true;
   modal.innerHTML = `
     <div class="online-room-dialog">
       <header class="online-room-header">
-        <div>
-          <h2 id="onlineRoomTitle">Çevrim İçi</h2>
-          <p class="online-room-subtitle">Açık odalardan birine katıl veya yeni oda kur.</p>
-        </div>
-        <div class="online-room-head-actions">
-          <button type="button" class="online-room-icon-btn" id="btnOnlineRefresh" data-action="online-refresh-rooms" title="Yenile">Yenile</button>
-          <button type="button" class="online-room-close-btn" id="btnOnlineClose" data-action="online-close-modal" aria-label="Kapat">×</button>
-        </div>
+        <button type="button" class="online-room-close-btn" id="btnOnlineClose" data-action="online-close-modal">← Geri</button>
+        <h1 id="onlineRoomTitle">Çevrim İçi</h1>
+        <button type="button" class="online-room-icon-btn" id="btnOnlineRefresh" data-action="online-refresh-rooms">Yenile</button>
       </header>
-      <div class="online-room-list-section">
-        <div class="online-room-section-label">AÇIK ODALAR</div>
-        <div class="online-room-list" id="onlineRoomList" aria-live="polite"></div>
-      </div>
-      <div class="online-room-footer">
-        <label class="online-room-input-label" for="onlineRoomNameInput">Oda adı</label>
-        <div class="online-room-controls">
-          <input id="onlineRoomNameInput" class="online-room-input" type="text" maxlength="24" autocomplete="off" placeholder="Örn: 12-A Matematik">
-          <div class="online-room-buttons">
-            <button type="button" class="online-room-btn is-secondary" id="btnOnlineCreateRoom" data-action="online-create-room">Kur</button>
-            <button type="button" class="online-room-btn is-primary" id="btnOnlineJoinRoom" data-action="online-join-room">Katıl</button>
+      <section class="online-room-list-section" aria-labelledby="onlineRoomsLabel">
+        <h2 class="online-room-section-label" id="onlineRoomsLabel">CANLI ODALAR</h2>
+        <div class="online-room-list" id="onlineOpenRoomsList" aria-live="polite"></div>
+        <div class="online-room-footer">
+          <label class="online-room-input-label" for="onlineRoomNameInput">Oda adı</label>
+          <div class="online-room-controls">
+            <input id="onlineRoomNameInput" class="online-room-input" type="text" maxlength="24" autocomplete="off" placeholder="Örn: 12-A Matematik">
+            <div class="online-room-buttons">
+              <button type="button" class="online-room-btn is-secondary" id="btnOnlineCreateRoom" data-action="online-create-room">Kur</button>
+              <button type="button" class="online-room-btn is-primary" id="btnOnlineJoinRoom" data-action="online-join-room">Katıl</button>
+            </div>
           </div>
+          <p class="online-room-error" id="onlineRoomError" role="alert" aria-live="polite"></p>
         </div>
-        <p class="online-room-error" id="onlineRoomError" role="alert" aria-live="polite"></p>
-      </div>
+      </section>
+      <div id="onlineOrgSection"></div>
     </div>
   `;
   document.body?.appendChild?.(modal);
@@ -57,7 +49,7 @@ export function ensureOnlineRoomModal(): HTMLElement | null {
 
 export function renderOnlineRoomModal(state: OnlineRoomRenderState): void {
   ensureOnlineRoomModal();
-  const listEl = document.getElementById('onlineRoomList');
+  const listEl = document.getElementById('onlineOpenRoomsList');
   const errorEl = document.getElementById('onlineRoomError');
   const refreshBtn = document.getElementById('btnOnlineRefresh') as HTMLButtonElement | null;
   const createBtn = document.getElementById('btnOnlineCreateRoom') as HTMLButtonElement | null;

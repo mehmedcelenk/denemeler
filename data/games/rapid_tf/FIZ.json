@@ -1,0 +1,222 @@
+[
+  {
+    "ifade": "Kütle, ışık şiddeti ve sıcaklık temel büyüklükler arasında yer alır.",
+    "dogru": true,
+    "gerekce": "Kütle, ışık şiddeti ve sıcaklık, SI birim sistemindeki yedi temel büyüklükten üçüdür.",
+    "zorluk": 1,
+    "id": "rtf_f428932184015195",
+    "subject": "FIZ",
+    "konu": "Temel Büyüklükler",
+    "source": "data/concepts/FIZ_concepts.json",
+    "concept_id": "fiz_temel_buyuklukler"
+  },
+  {
+    "ifade": "Canlıların hücre yapılarını incelemek fizik biliminin çalışma alanıdır.",
+    "dogru": false,
+    "gerekce": "Hücre yapılarını incelemek biyoloji biliminin çalışma alanıdır.",
+    "zorluk": 1,
+    "id": "rtf_64e62934bdf76ecb",
+    "subject": "FIZ",
+    "konu": "Fizik Bilimine Giriş / Fiziğin Tanımı ve Alt Dalları (Mekanik, Optik, Termodinamik)",
+    "source": "data/subjects/FIZ.json",
+    "parent_question_id": "199"
+  },
+  {
+    "ifade": "Hız ve kuvvet temel büyüklüklerin kombinasyonuyla elde edilen türetilmiş büyüklüklerdir.",
+    "dogru": true,
+    "gerekce": "Hız (uzunluk/zaman) ve kuvvet (kütle*uzunluk/zaman²) temel büyüklüklerden türetilmiştir.",
+    "zorluk": 1,
+    "id": "rtf_da58377d89e6d9eb",
+    "subject": "FIZ",
+    "konu": "Türetilmiş Büyüklükler",
+    "source": "data/concepts/FIZ_concepts.json",
+    "concept_id": "fiz_turetilmis_buyuklukler"
+  },
+  {
+    "ifade": "Basınç ve özkütle KISA MUZ kapsamında yer alan temel büyüklüklerdir.",
+    "dogru": false,
+    "gerekce": "Basınç ve özkütle türetilmiş büyüklüklerdir, temel büyüklükler değildir.",
+    "zorluk": 1,
+    "id": "rtf_94b2c5de99068c3f",
+    "subject": "FIZ",
+    "konu": "Türetilmiş Büyüklükler",
+    "source": "data/concepts/FIZ_concepts.json",
+    "concept_id": "fiz_turetilmis_buyuklukler"
+  },
+  {
+    "ifade": "Dünya'nın içinde bulunduğu tüm gök cisimleri ile madde ve enerjinin bütününe evren denir.",
+    "dogru": true,
+    "gerekce": "Evren, tüm madde, enerji ve uzay-zamanın bütünü olarak tanımlanır.",
+    "zorluk": 1,
+    "id": "rtf_fa4b87cfc8e85bdb",
+    "subject": "FIZ",
+    "konu": "Fizik Bilimine Giriş / Fiziksel Büyüklükler (Temel ve Türetilmiş, Skaler ve Vektörel)",
+    "source": "data/subjects/FIZ.json",
+    "parent_question_id": "200"
+  },
+  {
+    "ifade": "Sadece Dünya'nın yörüngesinde dönen gök cisimlerinin tamamına evren denir.",
+    "dogru": false,
+    "gerekce": "Evren, Dünya'nın yörüngesindeki cisimlerin ötesinde tüm uzayı, maddeyi ve enerjiyi kapsayan bütündür.",
+    "zorluk": 1,
+    "id": "rtf_925b924f2c536ffd",
+    "subject": "FIZ",
+    "konu": "Fizik Bilimine Giriş / Fiziksel Büyüklükler (Temel ve Türetilmiş, Skaler ve Vektörel)",
+    "source": "data/subjects/FIZ.json",
+    "parent_question_id": "200"
+  },
+  {
+    "ifade": "Kütle ve zaman yönü olmayan skaler büyüklüklerdir.",
+    "dogru": true,
+    "gerekce": "Kütle ve zaman, yönü olmayan skaler büyüklüklerdir.",
+    "zorluk": 1,
+    "id": "rtf_8d4edee4c523c5c3",
+    "subject": "FIZ",
+    "konu": "Skaler Büyüklük",
+    "source": "data/concepts/FIZ_concepts.json",
+    "concept_id": "fiz_skaler_buyukluk"
+  },
+  {
+    "ifade": "Skaler büyüklüklerin tam olarak anlaşılabilmesi için yön belirtilmesi gerekir.",
+    "dogru": false,
+    "gerekce": "Skaler büyüklükler yalnızca sayısal değer ve birimden oluşur, yön içermezler.",
+    "zorluk": 1,
+    "id": "rtf_a415c607c9da97e0",
+    "subject": "FIZ",
+    "konu": "Skaler Büyüklük",
+    "source": "data/concepts/FIZ_concepts.json",
+    "concept_id": "fiz_skaler_buyukluk"
+  },
+  {
+    "ifade": "Zaman, sıcaklık ve kütle temel büyüklüklerdir.",
+    "dogru": true,
+    "gerekce": "Zaman, sıcaklık ve kütle SI birim sisteminde kabul edilen yedi temel büyüklükten üçüdür.",
+    "zorluk": 1,
+    "id": "rtf_e66c5f78c4eb495e",
+    "subject": "FIZ",
+    "konu": "Fizik Bilimine Giriş / Fiziksel Büyüklükler (Temel ve Türetilmiş, Skaler ve Vektörel)",
+    "source": "data/subjects/FIZ.json",
+    "parent_question_id": "201"
+  },
+  {
+    "ifade": "Yer değiştirme, sadece sayı ve birimle ifade edilebildiği için skaler bir büyüklüktür.",
+    "dogru": false,
+    "gerekce": "Yer değiştirme hem büyüklük hem de yön içeren vektörel bir büyüklüktür.",
+    "zorluk": 1,
+    "id": "rtf_be49a5d5e5aba457",
+    "subject": "FIZ",
+    "konu": "Vektörel Büyüklük",
+    "source": "data/concepts/FIZ_concepts.json",
+    "concept_id": "fiz_vektorel_buyukluk"
+  },
+  {
+    "ifade": "Silindirin hacmi taban alanı ile yüksekliğinin çarpımına eşittir.",
+    "dogru": true,
+    "gerekce": "Silindirin hacmi, taban alanı ile yüksekliğinin çarpımı ile hesaplanır.",
+    "zorluk": 1,
+    "id": "rtf_def0875cb73643a3",
+    "subject": "FIZ",
+    "konu": "Fizik Bilimine Giriş / Fiziksel Büyüklükler (Temel ve Türetilmiş, Skaler ve Vektörel)",
+    "source": "data/subjects/FIZ.json",
+    "parent_question_id": "202"
+  },
+  {
+    "ifade": "Bir kabın yarıçapı sabitken yüksekliği azaldığında toplam hacmi artar.",
+    "dogru": false,
+    "gerekce": "Silindirik bir kabın hacmi yükseklikle doğru orantılı olduğundan, yarıçap sabitken yüksekliğin azalması hacmi azaltır.",
+    "zorluk": 1,
+    "id": "rtf_6eda9a5124d46bdf",
+    "subject": "FIZ",
+    "konu": "Fizik Bilimine Giriş / Fiziksel Büyüklükler (Temel ve Türetilmiş, Skaler ve Vektörel)",
+    "source": "data/subjects/FIZ.json",
+    "parent_question_id": "202"
+  },
+  {
+    "ifade": "Yarı iletkenlerin ve güneş panellerinin geliştirilmesi katıhâl fiziğinin çalışma alanına girer.",
+    "dogru": true,
+    "gerekce": "Katıhâl fiziği, yarı iletken malzemelerin elektronik özelliklerini inceleyerek güneş panelleri gibi cihazların geliştirilmesine temel oluşturur.",
+    "zorluk": 1,
+    "id": "rtf_b71082fa233f0338",
+    "subject": "FIZ",
+    "konu": "Katıhâl Fiziği",
+    "source": "data/concepts/FIZ_concepts.json",
+    "concept_id": "fiz_katihal_fizigi"
+  },
+  {
+    "ifade": "Süper iletkenlerin ve nano malzemelerin geliştirilmesinde atom altı parçacıkları inceleyen yüksek enerji fiziği kullanılır.",
+    "dogru": false,
+    "gerekce": "Süper iletkenler ve nano malzemeler katı hal fiziği ve kuantum mekaniği ile incelenir, yüksek enerji fiziği ise temel parçacıkları araştırır.",
+    "zorluk": 2,
+    "id": "rtf_ed5173a0c5322791",
+    "subject": "FIZ",
+    "konu": "Katıhâl Fiziği",
+    "source": "data/concepts/FIZ_concepts.json",
+    "concept_id": "fiz_katihal_fizigi"
+  },
+  {
+    "ifade": "Tam dolu bir kaba daldırılan cismin taşırdığı sıvının hacmi, cismin kendi hacmine eşittir.",
+    "dogru": true,
+    "gerekce": "Arşimet prensibine göre, tamamen batan bir cismin taşırdığı sıvı hacmi, cismin kendi hacmine eşittir.",
+    "zorluk": 1,
+    "id": "rtf_40d2e3104f0d118a",
+    "subject": "FIZ",
+    "konu": "Fizik Bilimine Giriş / Fiziksel Büyüklükler (Temel ve Türetilmiş, Skaler ve Vektörel)",
+    "source": "data/subjects/FIZ.json",
+    "parent_question_id": "203"
+  },
+  {
+    "ifade": "Taşırılan sıvının hacmi hesaplanırken kabın başlangıçtaki toplam sıvı miktarı hacme eklenmelidir.",
+    "dogru": false,
+    "gerekce": "Taşan sıvının hacmi, cismin batan kısmının hacmine eşittir ve kabın başlangıçtaki toplam sıvı miktarı bu hesaplamaya dahil edilmez.",
+    "zorluk": 1,
+    "id": "rtf_7b54d13c84d0cd21",
+    "subject": "FIZ",
+    "konu": "Fizik Bilimine Giriş / Fiziksel Büyüklükler (Temel ve Türetilmiş, Skaler ve Vektörel)",
+    "source": "data/subjects/FIZ.json",
+    "parent_question_id": "203"
+  },
+  {
+    "ifade": "Lazerler ve kuantum bilgisayarlar atom fiziğinin inceleme alanına girer.",
+    "dogru": true,
+    "gerekce": "Lazerler ve kuantum bilgisayarlar, atomların enerji seviyeleri ve kuantum durumları gibi atom fiziğinin temel prensiplerine dayanır.",
+    "zorluk": 1,
+    "id": "rtf_56c632defe3d893e",
+    "subject": "FIZ",
+    "konu": "Atom Fiziği ve Nükleer Fizik",
+    "source": "data/concepts/FIZ_concepts.json",
+    "concept_id": "fiz_atom_ve_nukleer_fizik"
+  },
+  {
+    "ifade": "Nükleer fizik atomun genel yapısını ve elektron kabuğundaki değişimleri inceler.",
+    "dogru": false,
+    "gerekce": "Nükleer fizik atom çekirdeğini incelerken, elektron kabuğundaki değişimler atom fiziğinin konusudur.",
+    "zorluk": 1,
+    "id": "rtf_3f68ef12dd92d05b",
+    "subject": "FIZ",
+    "konu": "Atom Fiziği ve Nükleer Fizik",
+    "source": "data/concepts/FIZ_concepts.json",
+    "concept_id": "fiz_atom_ve_nukleer_fizik"
+  },
+  {
+    "ifade": "Saf bir katının kütlesi artsa bile özkütlesi sabit kalır.",
+    "dogru": true,
+    "gerekce": "Özkütle, maddenin kütlesinden bağımsız olan yoğunluk tabanlı bir yoğunluk özelliğidir.",
+    "zorluk": 1,
+    "id": "rtf_a78d54800188ed55",
+    "subject": "FIZ",
+    "konu": "Madde ve Özellikleri / Kütle, Hacim ve Özkütle (d = m/V)",
+    "source": "data/subjects/FIZ.json",
+    "parent_question_id": "205"
+  },
+  {
+    "ifade": "Bir cismin hacmi arttıkça özkütlesi de aynı oranda artar.",
+    "dogru": false,
+    "gerekce": "Özkütle maddenin kütlesinin hacmine oranıdır ve madde miktarından bağımsız sabit bir özelliktir.",
+    "zorluk": 1,
+    "id": "rtf_4a90bf4d5580f5d5",
+    "subject": "FIZ",
+    "konu": "Madde ve Özellikleri / Kütle, Hacim ve Özkütle (d = m/V)",
+    "source": "data/subjects/FIZ.json",
+    "parent_question_id": "205"
+  }
+]

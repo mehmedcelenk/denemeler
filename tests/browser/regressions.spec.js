@@ -18,6 +18,7 @@ test.beforeEach(async ({ page }) => {
 
 async function openSinglePlayer(page) {
   await page.goto('/');
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.optical-choice-row').first()).toBeVisible();
 }
@@ -58,25 +59,32 @@ test('hamburger menüsü sade, etiketli ve welcome durumuna duyarlıdır', async
   await expect(page.locator('.welcome-bismillah')).toHaveText('بسم الله');
   await page.locator('#btnMasterConsole').click();
   await expect(page.locator('[data-action="welcome-home"]')).toBeVisible();
+  await page.locator('#consoleGroupAppearance > summary').click();
   await expect(page.locator('[data-action="cycle-column-count"]')).toBeHidden();
   await expect(page.locator('[data-action="cycle-zoom-level"]')).toBeHidden();
+  await expect(page.locator('#btnConsoleThemeCycle')).toBeVisible();
+  await page.locator('#consoleGroupAppearance > summary').click();
   await expect(page.locator('#topPrayerPill')).toHaveCount(0);
-  await expect(page.locator('#btnResumeLastSession')).toBeHidden();
+  await expect(page.locator('#btnResumeLastSession, #resumeSessionBanner, #btnWelcomeTeamToggle, [data-action="toggle-teacher-mode"]')).toHaveCount(0);
+  await expect(page.locator('.profile-menu-header #btnOpenProfileScreen')).toHaveAttribute('aria-label', 'Profil');
   for (const action of ['cycle-tts-gender', 'cycle-tts-engine', 'clear-all-marks', 'undo-clear-marks', 'toggle-fullscreen', 'open-room-modal']) {
     await expect(page.locator(`[data-action="${action}"]`)).toHaveCount(0);
   }
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question').first()).toBeVisible();
   await page.locator('#btnMasterConsole').click();
   await expect(page.locator('[data-action="welcome-home"]')).toBeVisible();
   await expect(page.locator('[data-action="welcome-home"] svg')).toHaveCount(1);
+  await page.locator('#consoleGroupAppearance > summary').click();
   await page.locator('[data-action="cycle-column-count"]').click();
   await page.locator('[data-action="cycle-zoom-level"]').click();
   await page.locator('[data-action="cycle-theme-mode"]').click();
   await page.locator('[data-action="cycle-accent-color"]').click();
   await expect(page.locator('#btnConsoleColorCycle svg')).toHaveCSS('color', 'rgb(5, 150, 105)');
   await expect(page.locator('#consoleMenuPopup #profileProgramSelector')).toHaveCount(0);
-  const labels = ['Profil', 'Ekip Ol', 'Sütun Düzeni: 3', 'Yazı Boyutu: 15px', 'Ses Olayları: Açık', 'Tema: Açık', 'Karakterinin Rengi', 'Menü Konumu: Alt', 'Karekod Göster', 'PDF / Yazdır', 'Hoca ModuKapalı', 'Çıkış Yap'];
+  await page.locator('#consoleMenuPopup details').filter({ hasText: 'Diğer' }).locator('summary').click();
+  const labels = ['Ses Olayları: Açık', 'Görünüm', 'Sütun Düzeni: 3', 'Yazı Boyutu: 15px', 'Tema: Açık', 'Karakterinin Rengi', 'Menü Konumu: Alt', 'Diğer', 'Karekod Göster', 'PDF / Yazdır'];
   await expect(page.locator('.console-nav-action:visible')).toHaveText(labels);
 });
 
@@ -93,11 +101,11 @@ test('mevcut rövanş, kaldığı yer ve seri kayıtları açılışta korunur',
 
   await page.goto('/');
 
-  await page.locator('#btnMasterConsole').click();
-  await expect(page.locator('#btnResumeLastSession')).toBeVisible();
-  await page.locator('#btnResumeLastSession').click();
+  await page.locator('#btnUnifiedTrigger').click();
+  await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question[data-qid="969"]')).toBeVisible();
   await page.locator('[data-action="welcome-home"]').click();
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnUnifiedRematch').click();

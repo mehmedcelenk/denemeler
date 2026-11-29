@@ -123,6 +123,7 @@ function renderMascotSection(activeMascot: MascotId): string {
 
 export function renderProfileReadOnlyHtml(input: ProfileViewRenderInput): string {
   const { mode, mascotId, subjects, selectedSet, selectedCount, selectedCredits } = input;
+  const isAccount = !isGuest() && Boolean(getActiveSession());
   const showCredits = mode === 'AOIHL' || mode === 'AOO' || mode === 'AOF';
   const allowedIds = new Set(subjects.map(s => s.id));
   const selectedEntries = resolveSelectedCourseEntries(Array.from(selectedSet), allowedIds);
@@ -160,6 +161,7 @@ export function renderProfileReadOnlyHtml(input: ProfileViewRenderInput): string
         </div>
         ${coursesContent}
       </div>
+      ${isAccount ? '<button type="button" class="ps-signout-btn" data-action="welcome-signout">Çıkış Yap</button>' : ''}
     </div>
   `;
 }

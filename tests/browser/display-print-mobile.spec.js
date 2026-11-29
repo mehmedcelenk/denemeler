@@ -12,11 +12,13 @@ test.beforeEach(async ({ page }) => {
 
 test('kitapçık ve yazdırma akışı cevap anahtarı sunmaz', async ({ page }) => {
   await page.goto('/');
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question').first()).toBeVisible();
   await expect(page.locator('.page-bottom-answer-strip, .btn-page-key-toggle')).toHaveCount(0);
   await page.evaluate(() => { window.print = () => { document.body.dataset.printCalled = 'yes'; }; });
   await page.locator('#btnMasterConsole').click();
+  await page.locator('#consoleMenuPopup details').filter({ hasText: 'Diğer' }).locator('summary').click();
   await page.locator('[data-action="open-pdf-dialog"]').click();
   await expect(page.locator('input[name="pdfKeyLocation"]')).toHaveCount(0);
   await page.locator('[data-action="execute-pdf-print"]').click();
@@ -27,6 +29,7 @@ test('kitapçık ve yazdırma akışı cevap anahtarı sunmaz', async ({ page })
 test('dar ekranda oda rozeti alt çubuğu taşırmaz', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 700 });
   await page.goto('/');
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question').first()).toBeVisible();
   await page.evaluate(() => {
@@ -55,9 +58,11 @@ test('hesabın görünen adı profil özetinde gösterilir', async ({ page }) =>
 test('dar pencerede sütunlar okunabilir kalırken tercih ve yazdırma korunur', async ({ page }) => {
   await page.setViewportSize({ width: 842, height: 943 });
   await page.goto('/');
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question').first()).toBeVisible();
   await page.locator('#btnMasterConsole').click();
+  await page.locator('#consoleGroupAppearance > summary').click();
   const cycle = page.locator('#btnConsoleColumnCycle');
   await cycle.click();
   await cycle.click();

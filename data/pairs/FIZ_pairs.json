@@ -1,0 +1,51 @@
+[
+  {
+    "id": "fiz_85480244d75dd323",
+    "relation_type": "confused",
+    "domain": "FIZ",
+    "term_a": "Skaler Büyüklük",
+    "term_b": "Vektörel Büyüklük",
+    "pattern_a": "(?<!\\w)skaler büyüklük(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)vektörel büyüklük(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Skaler büyüklükler yalnızca sayı ve birimle ifade edilirken, vektörel büyüklüklerin tam anlaşılması için yön bilgisi zorunludur.",
+    "concept_ids": [
+      "fiz_ivme",
+      "fiz_skaler_buyukluk",
+      "fiz_vektorel_buyukluk"
+    ],
+    "source": "data/subjects/FIZ.json#1719,6493,751,776,1719",
+    "ipucu": "Yön soruluyorsa vektörel, sorulmuyorsa skalerdir."
+  },
+  {
+    "id": "fiz_5307260768e7be3c",
+    "relation_type": "confused",
+    "domain": "FIZ",
+    "term_a": "Katıhâl Fiziği",
+    "term_b": "Atom Fiziği ve Nükleer Fizik",
+    "pattern_a": "(?<!\\w)katıhâl fiziği(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)atom fiziği ve nükleer fizik(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Katıhâl fiziği kristal yapı ve yarı iletkenleri; Atom fiziği elektron kabuğunu, Nükleer fizik ise çekirdek olaylarını inceler.",
+    "concept_ids": [
+      "fiz_atom_ve_nukleer_fizik",
+      "fiz_katihal_fizigi"
+    ],
+    "source": "data/subjects/FIZ.json#3218,3217,3218,4598",
+    "ipucu": "Çip/Güneş pili=Katıhâl, Lazer=Atom, Radyasyon=Nükleer."
+  },
+  {
+    "id": "fiz_d4a4e5aae14f83bb",
+    "relation_type": "confused",
+    "domain": "FIZ",
+    "term_a": "Yüzey Gerilimi",
+    "term_b": "Kılcallık Olayı",
+    "pattern_a": "(?<!\\w)yüzey gerilimi(?:['’]?\\w{0,5})(?!\\w)",
+    "pattern_b": "(?<!\\w)kılcallık olayı(?:['’]?\\w{0,5})(?!\\w)",
+    "fark": "Yüzey gerilimi sıvı yüzeyinin gergin zar gibi davranmasıdır; kılcallık ise adezyon-kohezyon farkıyla sıvının ince boruda yükselmesidir.",
+    "concept_ids": [
+      "fiz_kilcallik",
+      "fiz_yuzey_gerilimi"
+    ],
+    "source": "data/subjects/FIZ.json#1722,1723,1722",
+    "ipucu": "Böcek yürürse yüzey gerilimi, çay yükselirse kılcallık."
+  }
+]

@@ -1,16 +1,47 @@
 import { test, expect } from '@playwright/test';
 import { isolateRemoteData } from './fixtures/network.js';
 import { createClassroomServer } from './fixtures/classroom.js';
+import { StorageKeys } from '../../src/shared/storage-keys.ts';
 
 async function openGuestBooklet(page) {
   await isolateRemoteData(page);
   await page.goto('/');
   await page.locator('[data-action="welcome-enter-guest"]').click();
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question').first()).toBeVisible();
   await page.locator('#topCenterBadge').click();
   await expect(page.locator('#drawerOverlay')).toHaveClass(/open/);
   await page.locator('.btn-close-drawer[data-action="close-subject-drawer"]').click();
+}
+
+async function openInstitutionalBooklet(page) {
+  await isolateRemoteData(page);
+  await page.route('**/rest/v1/rpc/get_my_organization', route => route.fulfill({
+    json: {
+      id: 'org-e2e-1',
+      name: 'Test Kurumu',
+      invite_code: 'TEST1234',
+      plan: 'institutional',
+      plan_expires_at: null,
+      role: 'owner',
+      joined_at: '2026-11-01T00:00:00Z',
+    },
+  }));
+  await page.addInitScript(({ authKey }) => {
+    if (!localStorage.getItem(authKey)) {
+      localStorage.setItem(authKey, JSON.stringify({
+        accessToken: 'e2e-token',
+        refreshToken: 'e2e-refresh',
+        expiresAt: Math.floor(Date.now() / 1000) + 86400,
+        user: { id: 'e2e-user-1', username: 'hoca', displayName: 'Hoca' },
+      }));
+    }
+  }, { authKey: StorageKeys.AUTH_SESSION });
+  await page.goto('/');
+  await page.locator('#btnUnifiedTrigger').click();
+  await page.locator('#btnBottomQuestions').click();
+  await expect(page.locator('.booklet-question').first()).toBeVisible();
 }
 
 async function expectNavFits(page) {
@@ -33,7 +64,7 @@ test('alt çubuk dar ekranda mevcut ders, filtre ve menü akışlarını sunar',
 
   const nav = page.locator('.bottom-navigation');
   await expect(nav.locator('[data-action="welcome-home"]')).toBeVisible();
-  await expect(nav.locator('#btnBottomQuestions')).toBeVisible();
+  await expect(nav.locator('#unifiedDropdownMenu #btnBottomQuestions')).toHaveCount(1);
   await expect(page.locator('.top-center-badge-container #topCenterBadge')).toBeVisible();
   await expect(nav.locator('#btnUnifiedTrigger')).toBeVisible();
   await expect(nav.locator('#topRoomPill')).toBeVisible();
@@ -42,6 +73,7 @@ test('alt çubuk dar ekranda mevcut ders, filtre ve menü akışlarını sunar',
   await expect(page.locator('.top-center-badge-container #streakCountDisplay')).toBeVisible();
   await expectNavFits(page);
 
+  await nav.locator('#btnUnifiedTrigger').click();
   await nav.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question').first()).toBeVisible();
 
@@ -58,11 +90,15 @@ test('alt çubuk dar ekranda mevcut ders, filtre ve menü akışlarını sunar',
   await trigger.click();
   await expect(page.locator('#btnUnifiedRematch')).toHaveClass(/is-selected/);
   await page.locator('#btnUnifiedInstitution').click();
-  await expect(trigger).toHaveAttribute('data-mode', 'institution');
+  await expect(trigger).toHaveAttribute('data-mode', 'rematch');
+  await expect(page.locator('#institutionalUpgradeModal')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#institutionalUpgradeModal')).toHaveCount(0);
 
   const menu = page.locator('#btnMasterConsole');
   await menu.click();
   await expect(menu).toHaveAttribute('aria-expanded', 'true');
+  await page.locator('#consoleMenuPopup details').filter({ hasText: 'Diğer' }).locator('summary').click();
   await expect(page.locator('[data-action="open-pdf-dialog"]')).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(menu).toHaveAttribute('aria-expanded', 'false');
@@ -71,7 +107,13 @@ test('alt çubuk dar ekranda mevcut ders, filtre ve menü akışlarını sunar',
 });
 
 test('tahtadan ana sayfaya geçiş tahtayı kapatır', async ({ page }) => {
-  await openGuestBooklet(page);
+  await openInstitutionalBooklet(page);
+  const trigger = page.locator('#btnUnifiedTrigger');
+  await trigger.click();
+  await page.locator('#btnUnifiedInstitution').click();
+  await expect(trigger).toHaveAttribute('data-mode', 'institution');
+  await page.locator('#btnUnifiedTrigger').click();
+  await page.locator('#btnBottomQuestions').click();
   const card = page.locator('#bookletPagesContainer .booklet-question').first();
   await card.locator('[data-action="toggle-question-features"]').click();
   await card.locator('[data-action="open-board-focus"]').click();
@@ -104,6 +146,7 @@ test('ana sayfa açık odayı korur ve oturum butonu alt çubukta görünür', a
   await page.locator('.bottom-navigation [data-action="welcome-home"]').click();
   await expect(page.locator('#welcomePortal')).toBeVisible();
   await expect(roomButton).toBeVisible();
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('#welcomePortal')).toBeHidden();
   await expect(roomButton).toHaveAttribute('data-role', 'host');
@@ -132,16 +175,21 @@ test('katılımcı alt çubuktan oturum paneline erişir ve odasına döndüğü
     await openOnline(page);
     await page.locator('#onlineRoomNameInput').fill('12-A');
     await page.locator('[data-action="online-create-room"]').click();
+    await expect(page.locator('#onlineRoomModal')).toBeHidden();
     await expect(page.locator('#topRoomPill')).toBeVisible();
+    await expect(page.locator('#topRoomPill')).toContainText('12-A');
 
     await studentPage.goto('/');
     await openOnline(studentPage);
     await studentPage.locator('[data-action="online-join-listed-room"]').first().click();
+    await expect(studentPage.locator('#onlineRoomModal')).toBeHidden();
     await expect(studentPage.locator('#topRoomPill')).toBeVisible();
+    await expect(studentPage.locator('#topRoomPill')).toContainText('12-A');
     await expect(studentPage.locator('#topRoomPill')).toHaveAttribute('data-role', 'participant');
 
     await studentPage.locator('.bottom-navigation [data-action="welcome-home"]').click();
     await expect(studentPage.locator('#topRoomPill')).toBeVisible();
+    await studentPage.locator('#btnUnifiedTrigger').click();
     await studentPage.locator('#btnBottomQuestions').click();
     await expect(studentPage.locator('#welcomePortal')).toBeHidden();
     expect(server.requests.filter(request => request.userId === student.id && request.rpc === 'leave_room')).toHaveLength(0);
@@ -164,6 +212,7 @@ test('başarısız oda girişinden sonra oturum düğmesi görünmez', async ({ 
   await expect(page.locator('#onlineRoomError')).not.toBeEmpty();
   await page.locator('#onlineRoomNameInput').press('Escape');
   await expect(page.locator('#onlineRoomModal')).toBeHidden();
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question').first()).toBeVisible();
   await expect(page.locator('#topRoomPill')).toContainText('Çevrim İçi');

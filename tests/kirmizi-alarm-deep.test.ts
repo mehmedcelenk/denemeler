@@ -8,8 +8,6 @@ import {
   scheduleCloudSync,
 } from '../src/features/welcome/cloud-sync.ts';
 import {
-  renderWelcomePortal,
-  updateResumeAction,
 } from '../src/features/welcome/welcome-view.ts';
 import { renderMathWithXray } from '../src/shared/math-render.ts';
 import { setSupabaseConfigOverride } from '../src/data/supabase-client.ts';
@@ -77,48 +75,6 @@ test('Deep 1: syncCloudProgress bekleyen senkronizasyonu önce buluta flush eder
       setSupabaseConfigOverride(null);
     }
   });
-});
-
-test('Deep 2: renderWelcomePortal canResume=false ile render edilse dahi buton DOM da bulunur ve updateResumeAction ile görünür olur', () => {
-  const elements = new Map<string, HTMLElement>();
-  const dummyPortal = {
-    innerHTML: '',
-    hidden: false,
-    setAttribute: () => {},
-  } as unknown as HTMLElement;
-
-  const previousDoc = globalThis.document;
-  const previousRaf = globalThis.requestAnimationFrame;
-  (globalThis as unknown as { requestAnimationFrame: unknown }).requestAnimationFrame = (cb: () => void) => setTimeout(cb, 0);
-  (globalThis as unknown as { document: unknown }).document = {
-    getElementById: (id: string) => elements.get(id) ?? null,
-    querySelectorAll: () => [],
-    body: { classList: { add: () => {}, remove: () => {} } },
-  };
-
-  elements.set('welcomePortal', dummyPortal);
-
-  try {
-    // 1. canResume: false ile render et; ana sayfada artık tekrar eden buton yok, seçenekler menüsündeki btnResumeLastSession yönetilir
-    const resumeBtnMock = { hidden: false, title: '' } as unknown as HTMLElement;
-    elements.set('btnResumeLastSession', resumeBtnMock);
-
-    renderWelcomePortal({
-      programMode: 'AOIHL',
-      canResume: false,
-    });
-
-    assert.equal(resumeBtnMock.hidden, true, 'canResume false iken seçeneklerdeki devam butonu gizli olmalı');
-
-    updateResumeAction(true);
-    assert.equal(resumeBtnMock.hidden, false, 'updateResumeAction(true) butonu görünür yapmalı');
-
-    updateResumeAction(false);
-    assert.equal(resumeBtnMock.hidden, true, 'updateResumeAction(false) butonu gizlemeli');
-  } finally {
-    (globalThis as unknown as { document: unknown }).document = previousDoc;
-    (globalThis as unknown as { requestAnimationFrame: unknown }).requestAnimationFrame = previousRaf;
-  }
 });
 
 test('Deep 3: renderMathWithXray KaTeX HTML i applyCommonMathPatterns bozulmasından korur', () => {

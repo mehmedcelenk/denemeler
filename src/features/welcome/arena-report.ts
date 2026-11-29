@@ -13,7 +13,6 @@ import {
   type TermMetric,
 } from '../../shared/study-metrics.ts';
 import { isAuthenticated } from './study-session.ts';
-import { initAccountRole, renderTeacherArena } from './account-role.ts';
 import { renderGuestArena } from './guest-arena.ts';
 import { getSubjectsForProgram, initProfileScreen } from './profile-screen.ts';
 
@@ -24,7 +23,6 @@ export function initArenaReport(): void {
   if (arenaInitialized) return;
   arenaInitialized = true;
   initProfileScreen(() => renderArenaReport());
-  initAccountRole(() => renderArenaReport());
   onStateChange('answer:marked', () => renderArenaReport());
   onStateChange('progress:changed', () => renderArenaReport());
   onStateChange('booklet:refresh', () => {
@@ -237,7 +235,6 @@ function triggerBackgroundResolution(generation: number, targetSubjectIds: reado
 export function renderArenaReport(allowBackgroundLoad = true): void {
   const container = document.getElementById('welcomeArenaReport');
   if (!container || renderGuestArena(container)) return;
-  if (isAuthenticated() && state.accountRole === 'teacher') { renderTeacherArena(container); return; }
 
   const programSubjects = getSubjectsForProgram(state.programMode);
   const allowedIds = new Set(programSubjects.map(s => s.id));

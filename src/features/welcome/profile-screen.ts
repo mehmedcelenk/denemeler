@@ -72,7 +72,7 @@ export function hasActiveResponsibleCourses(): boolean {
 }
 
 export function requireResponsibleCourses(action?: () => void): boolean {
-  if (!isAuthenticated() || state.accountRole === 'teacher' || hasActiveResponsibleCourses()) return false;
+  if (!isAuthenticated() || hasActiveResponsibleCourses()) return false;
   pendingAction = action ?? null;
   required = true;
   openProfileScreen(true);
@@ -137,10 +137,11 @@ function renderProfileScreen(): void {
 export function openProfileScreen(edit = false): void {
   const screen = getScreenEl();
   if (!screen) return;
+  document.dispatchEvent?.(new Event('profile-screen:opening'));
   document.getElementById('consoleMenuPopup')?.classList.remove('open');
   document.getElementById('btnMasterConsole')?.setAttribute('aria-expanded', 'false');
   isEditMode = edit;
-  if (edit) required = isAuthenticated() && state.accountRole !== 'teacher' && (required || !hasActiveResponsibleCourses());
+  if (edit) required = isAuthenticated() && (required || !hasActiveResponsibleCourses());
   else required = false;
   setupStep = 'program';
   resetDraftFromState();
@@ -165,7 +166,7 @@ export function closeProfileScreen(): void {
 }
 
 export function reconcileRequiredSetup(): void {
-  if (!required || (isAuthenticated() && state.accountRole !== 'teacher' && !hasActiveResponsibleCourses())) return;
+  if (!required || (isAuthenticated() && !hasActiveResponsibleCourses())) return;
   const action = pendingAction;
   required = false;
   closeProfileScreen();
@@ -203,9 +204,7 @@ export function initProfileScreen(onSaved: () => void): void {
   });
 
   onStateChange('mascot:changed', () => {
-    if (typeof document !== 'undefined' && document.body.classList.contains('profile-active')) {
-      renderProfileScreen();
-    }
+    if (typeof document !== 'undefined' && document.body.classList.contains('profile-active')) renderProfileScreen();
   });
 
   registerActions({
@@ -213,7 +212,7 @@ export function initProfileScreen(onSaved: () => void): void {
     'close-profile-screen': () => closeProfileScreen(),
     'enter-profile-edit-mode': () => {
       isEditMode = true;
-      required = isAuthenticated() && state.accountRole !== 'teacher' && !hasActiveResponsibleCourses();
+      required = isAuthenticated() && !hasActiveResponsibleCourses();
       setupStep = 'program';
       resetDraftFromState();
       resetSubjects();

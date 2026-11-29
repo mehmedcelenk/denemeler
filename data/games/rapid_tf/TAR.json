@@ -1,0 +1,222 @@
+[
+  {
+    "ifade": "San Remo Konferansı, Osmanlı Devleti ile İtilaf Devletleri arasında imzalanan nihai bir barış antlaşmasıdır.",
+    "dogru": false,
+    "gerekce": "San Remo Konferansı bir barış antlaşması değil, Sevr Antlaşması'nın şartlarını belirleyen bir kararlar bütünüdür.",
+    "zorluk": 2,
+    "id": "rtf_994842adec41d65d",
+    "subject": "TAR",
+    "konu": "San Remo Konferansı",
+    "source": "data/concepts/TAR_concepts.json",
+    "concept_id": "tar_f4bdfcb7ab24b9e0"
+  },
+  {
+    "ifade": "Türklerin Orta Asya'dan göç etmelerinde Çin ve Moğol baskıları siyasi etkendir.",
+    "dogru": true,
+    "gerekce": "Türklerin Orta Asya'dan göç etmesinde Çin ve Moğol baskıları önemli siyasi nedenler arasında yer alır.",
+    "zorluk": 1,
+    "id": "rtf_80eafd06f3d8f688",
+    "subject": "TAR",
+    "konu": "İlk ve Orta Çağlarda Türk Dünyası / İlk Türk Devletleri ve Teşkilatı",
+    "source": "data/subjects/TAR.json",
+    "parent_question_id": "57"
+  },
+  {
+    "ifade": "Türklerin Orta Asya'dan göç etmelerindeki temel siyasi sebep hayvan hastalıklarıdır.",
+    "dogru": false,
+    "gerekce": "Hayvan hastalıkları ekonomik ve sosyal bir nedendir, temel siyasi sebep ise Çin baskısı ve iç karışıklıklardır.",
+    "zorluk": 1,
+    "id": "rtf_201b0a8abf92b173",
+    "subject": "TAR",
+    "konu": "İlk ve Orta Çağlarda Türk Dünyası / İlk Türk Devletleri ve Teşkilatı",
+    "source": "data/subjects/TAR.json",
+    "parent_question_id": "57"
+  },
+  {
+    "ifade": "Birleşmiş Milletler Antlaşması 1945 yılında San Francisco Konferansı'nda kabul edilmiştir.",
+    "dogru": true,
+    "gerekce": "Birleşmiş Milletler Antlaşması, 26 Haziran 1945'te San Francisco'da imzalanarak kabul edilmiştir.",
+    "zorluk": 1,
+    "id": "rtf_b8d971f4c6a67438",
+    "subject": "TAR",
+    "konu": "San Francisco Konferansı",
+    "source": "data/concepts/TAR_concepts.json",
+    "concept_id": "tar_a221862e96ea9420"
+  },
+  {
+    "ifade": "San Francisco Konferansı, Birleşmiş Milletler'in temel antlaşmasının reddedildiği uluslararası toplantıdır.",
+    "dogru": false,
+    "gerekce": "San Francisco Konferansı, Birleşmiş Milletler Antlaşması'nın kabul edildiği ve imzalandığı toplantıdır.",
+    "zorluk": 1,
+    "id": "rtf_8ed286a1eb40c33c",
+    "subject": "TAR",
+    "konu": "San Francisco Konferansı",
+    "source": "data/concepts/TAR_concepts.json",
+    "concept_id": "tar_a221862e96ea9420"
+  },
+  {
+    "ifade": "Ülüş sistemi, ülkenin hanedan üyeleri arasında paylaştırılmasıdır.",
+    "dogru": true,
+    "gerekce": "Ülüş sistemi, hükümdarın topraklarını ve yetkilerini oğulları veya hanedan üyeleri arasında paylaştırması esasına dayanır.",
+    "zorluk": 1,
+    "id": "rtf_1d9fd56b974abc52",
+    "subject": "TAR",
+    "konu": "İlk ve Orta Çağlarda Türk Dünyası / Türk Devlet Teşkilatı, Hukuk ve Toplum Yapısı",
+    "source": "data/subjects/TAR.json",
+    "parent_question_id": "58"
+  },
+  {
+    "ifade": "Pearl Harbor Baskını, Japonya'nın 1941 yılında ABD'nin Hawaii'deki deniz üssüne düzenlediği ani saldırıdır.",
+    "dogru": true,
+    "gerekce": "Pearl Harbor Baskını, 7 Aralık 1941'de Japonya'nın ABD'nin Hawaii'deki deniz üssüne düzenlediği ani saldırıdır.",
+    "zorluk": 1,
+    "id": "rtf_505076375241dec3",
+    "subject": "TAR",
+    "konu": "Pearl Harbor Baskını",
+    "source": "data/concepts/TAR_concepts.json",
+    "concept_id": "tar_4648923d4c4a344a"
+  },
+  {
+    "ifade": "Bumin Kağan, Kök Türk boylarını kurtarmak amacıyla Çin sarayına baskın düzenleyen kahramandır.",
+    "dogru": false,
+    "gerekce": "Bumin Kağan, Çin'e karşı isyan edip bağımsız Kök Türk Devleti'ni kurmuş olup, Çin sarayına baskın düzenleyen kişi değildir.",
+    "zorluk": 1,
+    "id": "rtf_8e5e737da5bd101b",
+    "subject": "TAR",
+    "konu": "İlk ve Orta Çağlarda Türk Dünyası / Kök Türkler, Uygurlar ve Orhun Kitabeleri",
+    "source": "data/subjects/TAR.json",
+    "parent_question_id": "59"
+  },
+  {
+    "ifade": "Barbarossa Harekâtı, Almanya'nın 1941 yılında Sovyet Sosyalist Cumhuriyetler Birliği'ne karşı başlattığı işgal girişimidir.",
+    "dogru": true,
+    "gerekce": "Barbarossa Harekâtı, 22 Haziran 1941'de Nazi Almanyası'nın Sovyetler Birliği'ne karşı başlattığı geniş çaplı işgal operasyonudur.",
+    "zorluk": 1,
+    "id": "rtf_062e94d0930e8ca5",
+    "subject": "TAR",
+    "konu": "Barbarossa Harekâtı",
+    "source": "data/concepts/TAR_concepts.json",
+    "concept_id": "tar_11800e522c1bad2d"
+  },
+  {
+    "ifade": "Barbarossa Harekâtı ile Almanya, Batı cephesini kapatarak müttefik devletlerle barış anlaşması imzalamıştır.",
+    "dogru": false,
+    "gerekce": "Barbarossa Harekâtı, Almanya'nın 1941'de Sovyetler Birliği'ne karşı başlattığı Doğu Cephesi saldırısıdır ve Batı cephesinin kapanmasıyla veya barış anlaşmasıyla ilgisi yoktur.",
+    "zorluk": 2,
+    "id": "rtf_01ab40dfd5e0d0f2",
+    "subject": "TAR",
+    "konu": "Barbarossa Harekâtı",
+    "source": "data/concepts/TAR_concepts.json",
+    "concept_id": "tar_11800e522c1bad2d"
+  },
+  {
+    "ifade": "İslamiyet öncesi Hicaz bölgesi panayırlarında şiir yarışmaları gibi kültürel etkinlikler düzenlenmiştir.",
+    "dogru": true,
+    "gerekce": "İslamiyet öncesi Hicaz bölgesindeki Ukaz, Mecenne ve Zülmecaz gibi panayırlarda şiir yarışmaları düzenlenmiştir.",
+    "zorluk": 1,
+    "id": "rtf_b509a0461d12813f",
+    "subject": "TAR",
+    "konu": "İlk ve Orta Çağlarda Türk Dünyası / İlk Türk Devletleri ve Teşkilatı",
+    "source": "data/subjects/TAR.json",
+    "parent_question_id": "60"
+  },
+  {
+    "ifade": "İslamiyet öncesi Hicaz bölgesi panayırlarındaki temel etkinlikler askerî niteliktedir.",
+    "dogru": false,
+    "gerekce": "Hicaz panayırlarındaki temel etkinlikler ticari, kültürel ve edebi nitelikte olup askerî değildir.",
+    "zorluk": 1,
+    "id": "rtf_96dda79593508b13",
+    "subject": "TAR",
+    "konu": "İlk ve Orta Çağlarda Türk Dünyası / İlk Türk Devletleri ve Teşkilatı",
+    "source": "data/subjects/TAR.json",
+    "parent_question_id": "60"
+  },
+  {
+    "ifade": "İslamiyet Orta Asya bölgesinde ortaya çıkmıştır.",
+    "dogru": false,
+    "gerekce": "İslamiyet Arap Yarımadası'nda ortaya çıkmıştır.",
+    "zorluk": 1,
+    "id": "rtf_a096e626d45926a9",
+    "subject": "TAR",
+    "konu": "İlk ve Orta Çağlarda Türk Dünyası / İlk Türk Devletleri ve Teşkilatı",
+    "source": "data/subjects/TAR.json",
+    "parent_question_id": "61"
+  },
+  {
+    "ifade": "Memlûkler, Ayncalut Savaşı'nı Moğollara karşı yapmıştır.",
+    "dogru": true,
+    "gerekce": "Memlûk Sultanı Kutuz, 1260'ta Ayn Calut'ta Moğol ordusunu yenilgiye uğratmıştır.",
+    "zorluk": 1,
+    "id": "rtf_10db22761920df4b",
+    "subject": "TAR",
+    "konu": "İslam Medeniyeti / Emeviler, Abbasiler ve İslam Kültür Medeniyeti",
+    "source": "data/subjects/TAR.json",
+    "parent_question_id": "63"
+  },
+  {
+    "ifade": "Truman Doktrini, ABD tarafından komünizmin yayılmasını önlemek amacıyla açıklanmıştır.",
+    "dogru": true,
+    "gerekce": "Truman Doktrini, 1947'de ABD'nin komünizmin yayılmasını engellemek amacıyla Yunanistan ve Türkiye'ye yardım etme politikası olarak ilan edilmiştir.",
+    "zorluk": 1,
+    "id": "rtf_0a8579b2ebb0f730",
+    "subject": "TAR",
+    "konu": "Truman Doktrini",
+    "source": "data/concepts/TAR_concepts.json",
+    "concept_id": "tar_319d91abba35e800"
+  },
+  {
+    "ifade": "Truman Doktrini, Doğu Bloku ülkelerinin savunma stratejilerini belirleyen bir politikadır.",
+    "dogru": false,
+    "gerekce": "Truman Doktrini, Sovyet yayılmacılığına karşı Batı Bloku ülkelerini desteklemeyi amaçlayan bir dış politika stratejisidir.",
+    "zorluk": 1,
+    "id": "rtf_03bee82f8c48d25c",
+    "subject": "TAR",
+    "konu": "Truman Doktrini",
+    "source": "data/concepts/TAR_concepts.json",
+    "concept_id": "tar_319d91abba35e800"
+  },
+  {
+    "ifade": "Millî Kalkınma Partisi, 1945 yılında Nuri Demirağ tarafından kurulmuştur.",
+    "dogru": true,
+    "gerekce": "Millî Kalkınma Partisi, 1945 yılında Nuri Demirağ tarafından kurulmuştur.",
+    "zorluk": 1,
+    "id": "rtf_cbb2f20959d14e18",
+    "subject": "TAR",
+    "konu": "Millî Kalkınma Partisi",
+    "source": "data/concepts/TAR_concepts.json",
+    "concept_id": "tar_429d5b4570bde860"
+  },
+  {
+    "ifade": "Millî Kalkınma Partisi, Türkiye Cumhuriyeti'nin kurucu tek parti döneminde kurulmuştur.",
+    "dogru": false,
+    "gerekce": "Millî Kalkınma Partisi 1945'te, çok partili hayata geçiş sürecinde kurulmuştur.",
+    "zorluk": 2,
+    "id": "rtf_185f37133f119204",
+    "subject": "TAR",
+    "konu": "Millî Kalkınma Partisi",
+    "source": "data/concepts/TAR_concepts.json",
+    "concept_id": "tar_429d5b4570bde860"
+  },
+  {
+    "ifade": "Büyük Selçuklu Devleti'nde Divan-ı Arz devletin askerî işlerinden sorumludur.",
+    "dogru": true,
+    "gerekce": "Büyük Selçuklu Devleti'nde Divan-ı Arz, ordu ve askerî işlerden sorumlu olan divandır.",
+    "zorluk": 1,
+    "id": "rtf_1b065b743d3735b0",
+    "subject": "TAR",
+    "konu": "Türk-İslam Tarihi / Büyük Selçuklu Devleti ve Teşkilatı",
+    "source": "data/subjects/TAR.json",
+    "parent_question_id": "65"
+  },
+  {
+    "ifade": "Devlet Tiyatroları, Türkiye'nin ekonomik kalkınmasını sağlamak amacıyla kurulmuş bir kurumdur.",
+    "dogru": false,
+    "gerekce": "Devlet Tiyatroları, sanatı yaygınlaştırmak ve kültürel gelişimi desteklemek amacıyla kurulmuştur, ekonomik kalkınma için değil.",
+    "zorluk": 1,
+    "id": "rtf_5d79643b9318e6e0",
+    "subject": "TAR",
+    "konu": "Devlet Tiyatroları",
+    "source": "data/concepts/TAR_concepts.json",
+    "concept_id": "tar_4539f73a989fc44c"
+  }
+]

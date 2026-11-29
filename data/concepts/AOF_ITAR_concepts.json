@@ -1694,5 +1694,1856 @@
     "sinav_ipucu": null,
     "pattern": "\\bfedek\\b|\\bfedek arazisi\\b|\\bfey geliri\\b",
     "aliases": []
+  },
+  {
+    "id": "aof_itar_538f135d71c079fc",
+    "base_id": "aof_itar_538f135d71c079fc",
+    "term": "Ramazan",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hicrî takvimin dokuzuncu ayıdır; Müslümanların oruç tuttuğu, Kuran'ın indirilmeye başlandığı mübarek aydır. Haram aylardan (Zilkâde, Zilhicce, Muharrem, Receb) biri değildir.\n💡 İpucu: Haram ayların dördünü 'Zi-Zi-Mu-Re' şeklinde ezberle; Ramazan bu listede yoktur.",
+    "baglam_farki": null,
+    "pattern": "\\bRamazan\\b",
+    "aliases": [
+      "Ramazan Ayı"
+    ]
+  },
+  {
+    "id": "aof_itar_3b2afc707b5ffb44",
+    "base_id": "aof_itar_3b2afc707b5ffb44",
+    "term": "Harem",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mekke'nin kutsal sayılan ve içinde savaş, avlanma ile bitki koparmanın yasak olduğu güvenli bölgesidir. Şehrin 'güvenli belde' özelliğini vurgular.\n💡 İpucu: 'Harem' kelimesi 'yasak/korunmuş' demektir; Mekke'nin kutsallığı ve güvenliğiyle ilişkilendir.",
+    "baglam_farki": null,
+    "pattern": "\\bHarem\\b",
+    "aliases": [
+      "Harem Bölgesi"
+    ]
+  },
+  {
+    "id": "aof_itar_5f55d9f242e8e4fe",
+    "base_id": "aof_itar_5f55d9f242e8e4fe",
+    "term": "Âmine",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Peygamberimizin annesidir; Kureyş'in Benî Zühre koluna mensup Vehb b. Abdümenâf'ın kızıdır.\n💡 İpucu: Hz. Muhammed'in soyu babası Abdullah üzerinden Benî Hâşim'e, annesi Âmine üzerinden Benî Zühre'ye dayanır.",
+    "baglam_farki": null,
+    "pattern": "\\bÂmine\\b",
+    "aliases": [
+      "Amine",
+      "Hz. Âmine"
+    ]
+  },
+  {
+    "id": "aof_itar_6dc25ef990144205",
+    "base_id": "aof_itar_6dc25ef990144205",
+    "term": "Hilfü'l-fudûl",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Câhiliye döneminde Mekke'de, mazlumların haklarını savunmak ve şehrin güvenli belde özelliğini korumak amacıyla kurulan erdemliler ittifakıdır. Abdullah b. Cüd'ân'ın evinde yapılmış, Peygamberimiz de gençliğinde katılmıştır.\n💡 İpucu: 'Erdemli insanların yemini' anlamına gelir; İslam döneminde de Peygamberimiz bu ittifaktan övgüyle bahsetmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bHilfü['’]?l[-– ]?fudûl\\b|\\bHilfü['’]?l[-– ]?Fudûl\\b",
+    "aliases": [
+      "Hilfü'l-Fudûl",
+      "Hilfülfudûl",
+      "Erdemliler İttifakı"
+    ]
+  },
+  {
+    "id": "aof_itar_ee5f316587f19547",
+    "base_id": "aof_itar_ee5f316587f19547",
+    "term": "Birinci Akabe Biatı",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "621 yılında Medineli (Yesribli) Müslümanların Hz. Peygamber'e, Allah'a ortak koşmamak, hırsızlık ve zina yapmamak gibi konularda söz vermeleridir. Bu biattan sonra Mus'ab b. Umeyr öğretmen olarak Medine'ye gönderilmiştir.\n💡 İpucu: Akabe Biatları Medine'li Müslümanlarla yapılmıştır; 1. Akabe'de iman ve ahlak, 2. Akabe'de hicret ve koruma sözü esas alınmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bBirinci Akabe\\b|\\b1\\.\\s*Akabe\\b|\\bAkabe Biatı\\b",
+    "aliases": [
+      "1. Akabe Biatı",
+      "Akabe Biatları",
+      "Birinci Akabe Biati"
+    ]
+  },
+  {
+    "id": "aof_itar_65b13ba85bfa110c",
+    "base_id": "aof_itar_65b13ba85bfa110c",
+    "term": "Mus'ab b. Umeyr",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birinci Akabe Biatı'ndan sonra Medineli Müslümanlara İslam'ı öğretmek ve imamlık yapmak üzere Medine'ye gönderilen sahâbîdir. 'İslam'ın ilk muallimi (öğretmeni)' olarak bilinir.\n💡 İpucu: Medine'ye ilk öğretmen olarak giden kişi Mus'ab b. Umeyr'dir; Bedir Savaşı'nda şehit olmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bMus['’‘]?ab\\s+b\\.?\\s*Umeyr\\b|\\bMusab\\s+b\\.?\\s*Umeyr\\b",
+    "aliases": [
+      "Mus‘ab b. Umeyr",
+      "Musab bin Umeyr",
+      "Musaab b. Umeyr"
+    ]
+  },
+  {
+    "id": "aof_itar_47d376376e632d6c",
+    "base_id": "aof_itar_47d376376e632d6c",
+    "term": "Mut'im b. Adî",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Peygamberimizin Tâif yolculuğu dönüşünde Mekke'ye girme ve orada kalma güvencesi (himaye) veren Kureyşli müşriktir. Uhud Savaşı'nda şehit düşen müşriklerin gömülmesine izin vermesiyle de anılır.\n💡 İpucu: Tâif dönüşü himaye = Mut'im b. Adî; bu kişi Bedir'de ölmüş, Peygamberimiz onun bu iyiliğini hep hatırlamıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bMut['’‘]?im\\s+b\\.?\\s*['’‘]?Adî\\b|\\bMutim\\s+b\\.?\\s*Adi\\b",
+    "aliases": [
+      "Mut‘im b. ‘Adî",
+      "Mutim b. Adi",
+      "Mut'im ibn Adi"
+    ]
+  },
+  {
+    "id": "aof_itar_132a70f409b83233",
+    "base_id": "aof_itar_132a70f409b83233",
+    "term": "Tâif Yolculuğu",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Peygamberimizin, Mekke'de İslam'ı tebliğde zorlanınca 619 yılında destek aramak için Tâif'e gidip Sakif kabilesini dine davet etmesidir. Reddedilip taşlanmış, dönüşte Hıristiyan köle Addâs ile konuşmuştur.\n💡 İpucu: 'Hüzün Yılı'nda (Hz. Hatice ve Ebû Tâlib'in ölümü) yapılan bu yolculukta Tâif'te kabul görmemiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bTâif\\s+[Yy]olculuğu\\b|\\bTaif\\s+[Yy]olculuğu\\b",
+    "aliases": [
+      "Tâif Seyahati",
+      "Taif Yolculuğu",
+      "Hz. Peygamber'in Tâif Yolculuğu"
+    ]
+  },
+  {
+    "id": "aof_itar_becafac21f3f97c2",
+    "base_id": "aof_itar_becafac21f3f97c2",
+    "term": "Kinâne",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam öncesi dönemde Arabistan'da yaşayan bir Arap kabilesidir. Soru metninde Medine'de bulunduğu söylenen bu kabile aslında Medine'de değil, Mekke çevresinde yaşamıştır; Medine'de Evs ve Hazrec kabileleri bulunuyordu.\n💡 İpucu: Medine'nin yerli Arap kabileleri Evs ve Hazrec'tir; Kinâne bunlardan biri değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bKinâne\\b",
+    "aliases": [
+      "Kinane"
+    ]
+  },
+  {
+    "id": "aof_itar_e2210db53676d1dd",
+    "base_id": "aof_itar_e2210db53676d1dd",
+    "term": "Kan davası",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kabilenin üyesi öldürüldüğünde, ölenin yakınlarının intikam almak için katilin kabilesinden birini öldürmesiyle başlayan ve nesiller boyu süren düşmanlıktır. Cahiliye dönemi Arap toplumunda kabileler arası çatışmaların en önemli nedenlerinden biriydi.\n💡 İpucu: Kan davaları, merkezi otoritenin olmadığı toplumlarda yaygındır; Medine'de de bu sorun vardı.",
+    "baglam_farki": null,
+    "pattern": "\\bkan davaları\\b|\\bkan davasın\\w*\\b|\\bkan davası\\b",
+    "aliases": [
+      "kan davaları"
+    ]
+  },
+  {
+    "id": "aof_itar_f49a4b0e28f020f6",
+    "base_id": "aof_itar_f49a4b0e28f020f6",
+    "term": "Hicaz Bölgesi",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arabistan Yarımadası'nın batısında, Kızıldeniz kıyısındaki bölgedir. Mekke ve Medine gibi İslam tarihinde çok önemli şehirler bu bölgede yer alır.\n💡 İpucu: Hicaz, İslam'ın doğduğu ve yayıldığı ilk coğrafyadır.",
+    "baglam_farki": null,
+    "pattern": "\\bHicaz Bölgesi\\b",
+    "aliases": [
+      "Hicaz"
+    ]
+  },
+  {
+    "id": "aof_itar_0b152896d0060b4c",
+    "base_id": "aof_itar_0b152896d0060b4c",
+    "term": "Elçiler Sütunu",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mescid-i Nebevî'de, Hz. Peygamber'in farklı toplulukların elçilerini kabul ettiği direğin adıdır. Elçiler bu direğin önünde Peygamber tarafından karşılanırdı.\n💡 İpucu: 'Vüfûd' elçiler anlamına gelir; sütun adını buradan alır.",
+    "baglam_farki": null,
+    "pattern": "\\bElçiler Sütunu\\b|\\bÜstüvânetü'l-Vüfûd\\b|\\bÜstüvânetü’l-Vüfûd\\b",
+    "aliases": [
+      "Üstüvânetü'l-Vüfûd",
+      "Üstüvânetü'l-Vufud"
+    ]
+  },
+  {
+    "id": "aof_itar_6dadf71fc72a23f8",
+    "base_id": "aof_itar_6dadf71fc72a23f8",
+    "term": "Cafer b. Ebû Tâlib",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Muhammed'in amcası Ebû Tâlib'in oğlu ve Hz. Ali'nin kardeşidir. Habeşistan'a göç eden Müslümanların sözcülüğünü yapmış, Mûte Savaşı'nda İslâm ordusunun ilk komutanı olarak şehit olmuştur.\n💡 İpucu: Mûte'de iki sancağı elinden kaybettiği için 'Tayyar' (uçan) lakabıyla anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bCafer b\\. Ebû Tâlib\\b|\\bCafer bin Ebû Tâlib\\b",
+    "aliases": [
+      "Cafer bin Ebu Talib",
+      "Cafer-i Tayyar"
+    ]
+  },
+  {
+    "id": "aof_itar_6b1cc74f7956132a",
+    "base_id": "aof_itar_6b1cc74f7956132a",
+    "term": "Hâris b. Umeyr el-Ezdî",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Muhammed'in Busrâ emirine elçi olarak gönderdiği kişidir. Mûte'ye giderken Gassanî valisi Şurahbîl tarafından öldürülmesi, Mûte Savaşı'nın nedeni olmuştur.\n💡 İpucu: İslam tarihinde elçilik dokunulmazlığına ilk açık ihlal örneklerinden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bHâris b\\. Umeyr el-Ezdî\\b|\\bHâris b\\. Umeyr\\b",
+    "aliases": [
+      "Haris b. Umeyr",
+      "Hâris bin Umeyr el-Ezdî"
+    ]
+  },
+  {
+    "id": "aof_itar_c3765c147adf1dc2",
+    "base_id": "aof_itar_c3765c147adf1dc2",
+    "term": "Busrâ",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Suriye'de, Şam yakınlarında bulunan tarihi bir şehirdir. Bizans İmparatorluğu'nun bölgedeki önemli merkezlerinden biriydi; Hz. Muhammed'in elçisinin gönderildiği Busrâ emiri burada hüküm sürüyordu.\n💡 İpucu: Mûte Savaşı, Busrâ emirine gönderilen elçinin öldürülmesi üzerine yapılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bBusrâ\\b",
+    "aliases": [
+      "Busra",
+      "Bostra"
+    ]
+  },
+  {
+    "id": "aof_itar_b3d9b2d3a572134b",
+    "base_id": "aof_itar_b3d9b2d3a572134b",
+    "term": "Rumlar",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam kaynaklarında Bizans İmparatorluğu halkına verilen isimdir. Mûte Savaşı, Müslümanlarla Rumlar (Bizans) arasında yapılan ilk savaştır.\n💡 İpucu: 'Rum' kelimesi İslam öncesi ve erken İslam kaynaklarında Doğu Roma/Bizans anlamında kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bRumlar\\b|\\bRum\\b",
+    "aliases": [
+      "Rum",
+      "Bizanslılar"
+    ]
+  },
+  {
+    "id": "aof_itar_33f394326c159c69",
+    "base_id": "aof_itar_33f394326c159c69",
+    "term": "Umre",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İhram giyerek Kâbe'yi tavaf etmek ve sa'y yapmak suretiyle yerine getirilen, hac mevsimi dışında da yapılabilen ibadettir. Hacdan farkı, Arefe'de vakfe ve şeytan taşlama gibi farzların bulunmamasıdır.\n💡 İpucu: Hudeybiye Anlaşması'yla Müslümanlar o yıl umre yapamayıp ertesi yıl umre yapma hakkı kazanmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bumre yap\\w*\\b|\\bumre\\b",
+    "aliases": [
+      "umre yapmak",
+      "ömrü umresi"
+    ]
+  },
+  {
+    "id": "aof_itar_dd5231ad2a1a26c6",
+    "base_id": "aof_itar_dd5231ad2a1a26c6",
+    "term": "Riyâset",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam öncesi Mekke'de dinî ve siyasî yönetimi, yani şehrin liderliğini ifade eden görevdir. Kusay b. Kilâb bu görevi üstlenerek Mekke ve Kâbe yönetimini düzenlemiştir.\n💡 İpucu: 'Riyâset' bugünkü 'başkanlık, liderlik' anlamına gelir; Mekke'de en yetkili makamdı.",
+    "baglam_farki": null,
+    "pattern": "\\briyâset\\b|\\briyaset\\b",
+    "aliases": [
+      "riyaset görevi"
+    ]
+  },
+  {
+    "id": "aof_itar_38c1b09ad8badf35",
+    "base_id": "aof_itar_38c1b09ad8badf35",
+    "term": "Cariye",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kadın köledir; sahibinin malı sayılır, alınıp satılabilirdi. Cahiliye döneminde toplumun en alt sınıfını kölelerle birlikte oluştururdu.\n💡 İpucu: Erkek köleye 'abd', kadın köleye 'cariye' denir.",
+    "baglam_farki": null,
+    "pattern": "\\bcariyeler\\b|\\bcariye\\b",
+    "aliases": [
+      "cariyeler"
+    ]
+  },
+  {
+    "id": "aof_itar_e21019b5be0d917b",
+    "base_id": "aof_itar_e21019b5be0d917b",
+    "term": "Parya",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cahiliye dönemi Arap toplumunda hürlerin altında, mevâlî ve kölelerden oluşan sınıfların üzerinde yer aldığı kabul edilen, toplumsal statüsü düşük insanları ifade eden sınıftır.\n💡 İpucu: Arap toplumu katmanları: hürler (eşrâf-avam), paryalar, mevâlî, köleler şeklinde sıralanabilir.",
+    "baglam_farki": null,
+    "pattern": "\\bparyalar\\b|\\bparya\\b",
+    "aliases": [
+      "paryalar"
+    ]
+  },
+  {
+    "id": "aof_itar_ae3bdfcee8e96088",
+    "base_id": "aof_itar_ae3bdfcee8e96088",
+    "term": "Eşrâf",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cahiliye döneminde hür insanların içinde yer alan, soylu ve saygın ailelere mensup üst sınıftır. Kabile reisleri ve ileri gelenler bu sınıftandı.\n💡 İpucu: Hürler iki katmana ayrılırdı: soylular (eşrâf/asiller) ve halk (avam).",
+    "baglam_farki": null,
+    "pattern": "\\beşrâf\\b|\\basiller\\b",
+    "aliases": [
+      "eşraf",
+      "asiller"
+    ]
+  },
+  {
+    "id": "aof_itar_5966e85bd7006f18",
+    "base_id": "aof_itar_5966e85bd7006f18",
+    "term": "Avam",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cahiliye dönemi Arap toplumunda hür insanların içinde soylu olmayan, sıradan halktan oluşan alt katmandır.\n💡 İpucu: 'Avam' bugün de 'halk, kalabalık' anlamında kullanılır; eşrâfın karşıtıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bavam\\b",
+    "aliases": [
+      "halk",
+      "sıradan insanlar"
+    ]
+  },
+  {
+    "id": "aof_itar_e4ecf19f8bce2084",
+    "base_id": "aof_itar_e4ecf19f8bce2084",
+    "term": "Hevâzin",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam öncesi dönemde Arabistan'ın Necid bölgesinde yaşayan büyük bir Arap kabilesidir. Hz. Muhammed'in süt annesi Halîme, bu kabilenin Sa'd b. Bekir koluna mensuptu.\n💡 İpucu: Huneyn Savaşı, Müslümanlarla Hevâzin kabilesi arasında yapılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bHevâzin\\b",
+    "aliases": [
+      "Hevazin kabilesi"
+    ]
+  },
+  {
+    "id": "aof_itar_0bdd96b077ff28d0",
+    "base_id": "aof_itar_0bdd96b077ff28d0",
+    "term": "Sa'd b. Bekir",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hevâzin kabilesinin bir kolu olan ve çölde yaşayan Arap topluluklarından biridir. Hz. Muhammed'in süt annesi Halîme bu kola mensuptu; kabile cömertliği ve şerefli oluşuyla tanınırdı.\n💡 İpucu: Süt annelik, çocukların çölde sağlıklı büyümesi ve fasih Arapça öğrenmesi için yapılırdı.",
+    "baglam_farki": null,
+    "pattern": "\\bSa‘d b\\. Bekir\\b|\\bSa'd b\\. Bekir\\b",
+    "aliases": [
+      "Sa'd b. Bekir kolu",
+      "Benî Sa'd"
+    ]
+  },
+  {
+    "id": "aof_itar_b9cc1f5252b27677",
+    "base_id": "aof_itar_b9cc1f5252b27677",
+    "term": "Şam ticaret kervanı",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gençliğinde Hz. Muhammed'in amcası ve sonraları Hz. Hatice adına katıldığı, Mekke ile Şam (Suriye) arasında mal taşıyan ticaret yolculuğudur.\n💡 İpucu: Hz. Muhammed'in Şam kervanına katılımı, Kâbe hakemliğinden sonra ve Hz. Hatice ile evliliğinden önce gerçekleşmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bŞam\\s+ticaret\\s+kervan\\w*",
+    "aliases": [
+      "Şam kervanı"
+    ]
+  },
+  {
+    "id": "aof_itar_7af4f116e374d0c5",
+    "base_id": "aof_itar_7af4f116e374d0c5",
+    "term": "nübüvvet",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah tarafından insanlara elçi seçilerek vahiy alma görevi, yani peygamberliktir.\n💡 İpucu: Mekkeliler, kabilecilik anlayışları yüzünden Hz. Muhammed'in nübüvvetini Hâşimoğullarına üstünlük olarak gördükleri için reddetmişlerdir.",
+    "baglam_farki": null,
+    "pattern": "\\bnübüvvet\\w*",
+    "aliases": [
+      "peygamberlik"
+    ]
+  },
+  {
+    "id": "aof_itar_dc2c56851be0543b",
+    "base_id": "aof_itar_dc2c56851be0543b",
+    "term": "Hâşimoğulları",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Muhammed'in mensup olduğu, Abdümenâf oğlu Hâşim'in soyundan gelen Mekkeli kabilenin adıdır.\n💡 İpucu: Mekkeliler, Hz. Peygamber'in peygamberliğini kabul etmeyi Hâşimoğullarının üstünlüğü olarak değerlendirdikleri için buna karşı çıkmışlardır.",
+    "baglam_farki": null,
+    "pattern": "\\bHâşimoğullar\\w*",
+    "aliases": [
+      "Haşimoğulları",
+      "Benî Hâşim"
+    ]
+  },
+  {
+    "id": "aof_itar_e8626121b07f1994",
+    "base_id": "aof_itar_e8626121b07f1994",
+    "term": "İkinci Akabe Biatı",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Medineli (Hazrec kabilesinden) Müslümanların, Hz. Peygamber'i ve Müslümanları koruyup destekleyeceklerine dair Akabe denilen yerde verdikleri ikinci sözleşmedir.\n💡 İpucu: İkinci Akabe Biatı, Müslümanların Medine'ye hicretinin başlangıç noktası olmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bİkinci\\s+Akabe\\s+[Bb]iat\\w*",
+    "aliases": [
+      "2. Akabe Biatı",
+      "Akabe Biatları"
+    ]
+  },
+  {
+    "id": "aof_itar_735023a343a5cf75",
+    "base_id": "aof_itar_735023a343a5cf75",
+    "term": "Ebû Seleme",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mahzûmoğulları kabilesinden, Medine'ye ilk hicret eden sahâbîdir.\n💡 İpucu: Hicrette sırası sorulduğunda Medine'ye ilk göçen kişinin Ebû Seleme olduğu hatırlanmalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bEbû\\s+Seleme\\w*",
+    "aliases": [
+      "Ebu Seleme",
+      "Abdullah b. Abdulesed"
+    ]
+  },
+  {
+    "id": "aof_itar_e169b26dd405d137",
+    "base_id": "aof_itar_e169b26dd405d137",
+    "term": "sıhriyet bağı",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Evlenme yoluyla kurulan akrabalık bağıdır.\n💡 İpucu: Hz. Peygamber'in Medine'yi hicret yurdu seçmesinin sebeplerinden biri, annesi tarafından sıhriyet bağı bulunan Hazrec kabilesinin orada yaşamasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bsıhriyet\\s+bağı\\b",
+    "aliases": [
+      "sıhriyet",
+      "akrabalık bağı"
+    ]
+  },
+  {
+    "id": "aof_itar_f68338ae00c815fe",
+    "base_id": "aof_itar_f68338ae00c815fe",
+    "term": "Hac Suresi 39-41",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Medine döneminin başında Müslümanlara, zulme uğramaları ve yurtlarından çıkarılmaları üzerine savaş (cihad) izni veren ayetlerdir.\n💡 İpucu: Bu ayetlerle \"savaşanlara, zulme uğratıldıkları için izin verildi\" denilerek Müslümanlar ilk kez silahlanma izni kazanmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bHac\\s+22/39-41\\b",
+    "aliases": [
+      "Hac 22/39-41",
+      "savaş izni ayetleri"
+    ]
+  },
+  {
+    "id": "aof_itar_86d29cd5316a8ae7",
+    "base_id": "aof_itar_86d29cd5316a8ae7",
+    "term": "Benî Kurayza",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Medine'de yaşayan üç büyük Yahudi kabilesinden biri olup Hendek Savaşı'nda Mekkeli müşriklerle işbirliği yaparak Medine Sözleşmesi'ne ihanet ettiği için cezalandırılan kabilenin adıdır.\n💡 İpucu: Hendek Savaşı'ndan hemen sonra kuşatılan ve teslim olarak cezalandırılan Yahudi kabilesi Benî Kurayza'dır.",
+    "baglam_farki": null,
+    "pattern": "\\bBenî\\s+Kurayza\\w*",
+    "aliases": [
+      "Beni Kurayza",
+      "Kaynuka"
+    ]
+  },
+  {
+    "id": "aof_itar_01ba111eef6a0b5f",
+    "base_id": "aof_itar_01ba111eef6a0b5f",
+    "term": "Medine Sözleşmesi",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hicretten sonra Hz. Peygamber'in Medine'deki Müslümanlar, Yahudiler ve putperest Arap kabileleriyle yaptığı, şehri ortak savunmayı ve barışı öngören ilk yazılı anlaşmadır.\n💡 İpucu: Medine Sözleşmesi'ni imzaladığı hâlde Hendek Savaşı'nda müşriklerle işbirliği yapan Benî Kurayza kabilesi cezalandırılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bMedine\\s+Sözleşmesi\\w*|\\bMedine\\s+Vesikas\\w*",
+    "aliases": [
+      "Medine Vesikası"
+    ]
+  },
+  {
+    "id": "aof_itar_e75cdfab7cab93fc",
+    "base_id": "aof_itar_e75cdfab7cab93fc",
+    "term": "fidye",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Savaşta esir düşen kişinin serbest bırakılması için ödediği bedeldir.\n💡 İpucu: Bedir Gazvesi'nde esirler 4.000 dirhem fidye ödeyerek veya okuma yazma öğreterek serbest bırakılmışlardır.",
+    "baglam_farki": null,
+    "pattern": "\\bfidye\\w*",
+    "aliases": [
+      "esir fidyesi"
+    ]
+  },
+  {
+    "id": "aof_itar_f342e074b622db69",
+    "base_id": "aof_itar_f342e074b622db69",
+    "term": "dirhem",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam döneminde kullanılan gümüş paradır.\n💡 İpucu: Bedir Gazvesi'nde esirlerin kurtuluş fidyesi 4.000 dirhem olarak belirlenmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bdirhem\\w*",
+    "aliases": [
+      "dirhem"
+    ]
+  },
+  {
+    "id": "aof_itar_c5d751a45b33909c",
+    "base_id": "aof_itar_c5d751a45b33909c",
+    "term": "Huneyn Gazvesi",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mekke'nin fethinden sonra (630) Sakîf ve Hevâzin kabilelerine karşı yapılan, başta pusuya düşen İslâm ordusunun toparlanarak kazandığı gazvedir.\n💡 İpucu: Huneyn Gazvesi, Mekke'nin fethinden hemen sonra 11 Şevval 8'de (1 Şubat 630) gerçekleşmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bHuneyn\\s+[Gg]azvesi\\b",
+    "aliases": [
+      "Huneyn Savaşı",
+      "Evtâs Savaşı"
+    ]
+  },
+  {
+    "id": "aof_itar_768db7a74f973b0c",
+    "base_id": "aof_itar_768db7a74f973b0c",
+    "term": "Sakîf Kabilesi",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Taif merkezli, Huneyn Gazvesi'nde İslâm ordusuna karşı savaşan ve düşman ordusunun kumandanlığını liderinin yaptığı Arap kabilesidir.\n💡 İpucu: Huneyn Gazvesi'nin sebebi, Sakîf ve Hevâzin kabilelerinin Müslümanlara karşı savaş hazırlığı yapmasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bSakîf\\s+kabiles\\w*",
+    "aliases": [
+      "Sakîf",
+      "Taifliler"
+    ]
+  },
+  {
+    "id": "aof_itar_6e0c1f4866c76107",
+    "base_id": "aof_itar_6e0c1f4866c76107",
+    "term": "Hevâzin Kabilesi",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Huneyn Gazvesi'nde Sakîf kabilesiyle birlikte Müslümanlara karşı savaş hazırlığı yapan Arap kabilesidir.\n💡 İpucu: Huneyn Gazvesi'nde İslâm ordusunu pusuya düşüren kabileler Sakîf ve Hevâzin'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bHevâzin\\s+kabileleri\\b|\\bHevâzin\\b",
+    "aliases": [
+      "Hevazin"
+    ]
+  },
+  {
+    "id": "aof_itar_8795115c9d5e6966",
+    "base_id": "aof_itar_8795115c9d5e6966",
+    "term": "Mûte Savaşı",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bizans İmparatorluğu'na bağlı güçlere karşı, üç komutanın peş peşe şehit olduğu ve komutanlığı Hâlid b. Velid'in devraldığı savaştır (629).\n💡 İpucu: Mûte'de ordunun başına geçen Hâlid b. Velid, az zayiatla orduyu kurtardığı için \"Seyfullah\" (Allah'ın kılıcı) lakabını almıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bM[uû]te\\s+[Ss]avaşı\\b",
+    "aliases": [
+      "Mute Savaşı",
+      "Mute Seferi"
+    ]
+  },
+  {
+    "id": "aof_itar_28f67904dae8caa3",
+    "base_id": "aof_itar_28f67904dae8caa3",
+    "term": "Hâlid b. Velid",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mûte Savaşı'nda üç komutanın şehit olmasından sonra ordunun komutanlığını üstlenip az kayıpla geri çekilmeyi başaran, \"Seyfullah\" (Allah'ın kılıcı) lakaplı ünlü İslâm komutanıdır.\n💡 İpucu: \"Seyfullah\" lakabı, Hâlid b. Velid'e Mûte Savaşı'ndaki başarısından dolayı verilmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bHâlid\\s+b\\.?\\s*Velid\\b",
+    "aliases": [
+      "Halid bin Velid",
+      "Seyfullah"
+    ]
+  },
+  {
+    "id": "aof_itar_9b7941226919fa26",
+    "base_id": "aof_itar_9b7941226919fa26",
+    "term": "Hudeybiye Barış Antlaşması",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hicretin 6. yılında (628) Müslümanlarla Mekkeliler arasında yapılan, on yıllık barışı öngören ve iade maddesiyle dikkat çeken antlaşmadır.\n💡 İpucu: Antlaşmaya göre Mekke'den Medine'ye sığınanlar velilerinin istemediği takdirde iade edilmeyecek, Medine'den Mekke'ye sığınanlar ise iade edilecekti.",
+    "baglam_farki": null,
+    "pattern": "\\bHudeybiye\\s+(anlaşmas\\w+|[Bb]arış\\s+[Aa]ntlaşmas\\w+|[Aa]ntlaşmas\\w+)",
+    "aliases": [
+      "Hudeybiye Antlaşması",
+      "Hudeybiye Anlaşması"
+    ]
+  },
+  {
+    "id": "aof_itar_97f485b4152d2c91",
+    "base_id": "aof_itar_97f485b4152d2c91",
+    "term": "Hz. Osman",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hudeybiye'de Müslümanların yalnızca umre için geldiklerini Mekkelilere anlatmak üzere elçi olarak gönderilen, sonradan üçüncü halife olan sahâbîdir.\n💡 İpucu: Hudeybiye görüşmeleri sırasında Hz. Osman'ın Mekke'ye elçi gönderilmesi, Müslümanların barışçıl niyetini gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bHz\\.?\\s*Osman\\b",
+    "aliases": [
+      "Osman b. Affan"
+    ]
+  },
+  {
+    "id": "aof_itar_b671c9173d01d664",
+    "base_id": "aof_itar_b671c9173d01d664",
+    "term": "Ebu Cehil",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mekkelilerin önde gelen müşrik liderlerinden biri olup Bedir Savaşı'nda ölen, İslâm'ın en sert muhaliflerinden olan kişidir.\n💡 İpucu: Ebu Cehil, Mekke'nin fethinden çok önce Bedir Savaşı'nda öldürüldüğü için fetih sırasında onunla anlaşma yapılmış olması mümkün değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bEbu\\s+Cehil\\b|\\bEbû\\s+Cehil\\b",
+    "aliases": [
+      "Ebû Cehil",
+      "Amr b. Hişâm"
+    ]
+  },
+  {
+    "id": "aof_itar_21aa2d3233733fd7",
+    "base_id": "aof_itar_21aa2d3233733fd7",
+    "term": "takvim başlangıcı",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir takvimin yıl sayımına başladığı kabul edilen olay veya tarihtir.\n💡 İpucu: İslâm tarihinde takvim başlangıcı Mekke'nin fethi değil, hicret olayıdır.",
+    "baglam_farki": null,
+    "pattern": "\\btakvim\\s+başlangıcı\\b",
+    "aliases": [
+      "hicri takvim"
+    ]
+  },
+  {
+    "id": "aof_itar_e1a9044fb459a85c",
+    "base_id": "aof_itar_e1a9044fb459a85c",
+    "term": "Sidâne",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam öncesinde Kâbe'nin bakımı, anahtarının korunması ve ziyarete açılması görevidir.\n💡 İpucu: 'Hicâbe' ile aynı anlamdadır; Kâbe muhafızlığı denince Sidâne/Hicâbe düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bSidâne\\b",
+    "aliases": [
+      "Sidane"
+    ]
+  },
+  {
+    "id": "aof_itar_008dabd5b7bebb7c",
+    "base_id": "aof_itar_008dabd5b7bebb7c",
+    "term": "Ukâz",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cahiliye döneminde Mekke yakınlarında kurulan, şiir ve edebî yarışmalarla ünlü panayırdır.\n💡 İpucu: 'Edebi konuşmalar, şiir okunan panayır' ifadesi Ukâz'ı işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\bUkâz\\b",
+    "aliases": [
+      "Ukaz"
+    ]
+  },
+  {
+    "id": "aof_itar_df5741e994087afb",
+    "base_id": "aof_itar_df5741e994087afb",
+    "term": "Hilfü’l-fudûl",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mekke'de haksızlığa uğrayanların hakkını savunmak için kurulan erdemliler ittifakıdır.\n💡 İpucu: Hz. Peygamber'in gençlikte katıldığı, adalet temelli topluluk olarak hatırla.",
+    "baglam_farki": null,
+    "pattern": "\\bHilfü[’']l-fudûl\\b",
+    "aliases": [
+      "Hilfu'l-fudul",
+      "Hilfü'l-Fudûl"
+    ]
+  },
+  {
+    "id": "aof_itar_73a94311fbccad5c",
+    "base_id": "aof_itar_73a94311fbccad5c",
+    "term": "Dâru’n-Nedve",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mekke'de Kureyş'in ileri gelenlerinin toplanıp şehir işlerini görüştüğü meclis binasıdır.\n💡 İpucu: 'Şehir meclisi' veya 'Kureyş toplantı yeri' ifadesi Dâru'n-Nedve'yi gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bDâru[’']n-Nedve\\b",
+    "aliases": [
+      "Daru'n-Nedve",
+      "Dârünnedve"
+    ]
+  },
+  {
+    "id": "aof_itar_6734fc13ea08b616",
+    "base_id": "aof_itar_6734fc13ea08b616",
+    "term": "Hacerülesved",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kâbe'nin bir köşesinde bulunan ve tavafın başlangıç noktası sayılan kutsal taştır.\n💡 İpucu: 'Kâbe'de selamlanan taş' ifadesi Hacerülesved'i gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bHacerülesved\\b",
+    "aliases": [
+      "Hacer-i Esved"
+    ]
+  },
+  {
+    "id": "aof_itar_28984917f7289499",
+    "base_id": "aof_itar_28984917f7289499",
+    "term": "Mescidü'n-Nebi",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in hicretten sonra Medine'de inşa ettirdiği, aynı zamanda ibadet, eğitim ve devlet işlerinin yürütüldüğü ilk camidir.\n💡 İpucu: Medine Devleti'nin hem mescidi hem yönetim merkezidir.",
+    "baglam_farki": null,
+    "pattern": "\\bMescid[üu]'?[nN]\\-?[nN]ebi\\b|\\bMescid\\-i\\s+Nebi\\b",
+    "aliases": [
+      "Mescid-i Nebi",
+      "Peygamber Camii"
+    ]
+  },
+  {
+    "id": "aof_itar_7042a97a0416e5a6",
+    "base_id": "aof_itar_7042a97a0416e5a6",
+    "term": "Muhacirler ve Ensar Kardeşliği",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in hicretten sonra Medine'de Mekke'den gelen muhacirlerle yerli ensarı akraba gibi eşleştirip birbirine bağlamasıdır.\n💡 İpucu: Toplumsal kaynaşmayı ve ekonomik dayanışmayı sağlamıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bkardeş (?:yapılması|ilan edilmesi|yapılmaları)\\b|\\bMuhacirlerle\\s+ensar\\w*\\s+kardeş\\w*\\b",
+    "aliases": [
+      "Muhacir-Ensar kardeşliği",
+      "Kardeşlik Akdi"
+    ]
+  },
+  {
+    "id": "aof_itar_df770fe6ce1f27f1",
+    "base_id": "aof_itar_df770fe6ce1f27f1",
+    "term": "Nüfus Sayımı",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ülkede veya toplulukta yaşayan insanların sayısını, özelliklerini belirlemek için yapılan resmî sayımdır.\n💡 İpucu: İlk İslam devrinde Medine'de nüfus sayımı yapılmamıştır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]üfus sayımı\\b",
+    "aliases": [
+      "sayım"
+    ]
+  },
+  {
+    "id": "aof_itar_9cc06cca40718735",
+    "base_id": "aof_itar_9cc06cca40718735",
+    "term": "Nabatîler",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam öncesi dönemde Kuzey Arabistan'da, başkentleri Petra olan ve ticaretle zenginleşen Arap devletini kuran topluluktur.\n💡 İpucu: Petra'daki kaya oyma mimarisiyle ünlüdürler.",
+    "baglam_farki": null,
+    "pattern": "\\bNabat[îi]ler\\w*\\b",
+    "aliases": [
+      "Nebatîler",
+      "Nabatean"
+    ]
+  },
+  {
+    "id": "aof_itar_144523af5406c7c7",
+    "base_id": "aof_itar_144523af5406c7c7",
+    "term": "Câhiliye Dönemi",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam'ın gelişinden önceki, cehalet ve göreneklerin hâkim olduğu döneme verilen addır.\n💡 İpucu: 'Cahillik' değil, İslam öncesi anlamında kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bC[âa]hiliye\\b",
+    "aliases": [
+      "Cahiliye"
+    ]
+  },
+  {
+    "id": "aof_itar_b7691774615b7f7b",
+    "base_id": "aof_itar_b7691774615b7f7b",
+    "term": "Hicret",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber ve Müslümanların 622 yılında Mekke'den Medine'ye göç etmesidir.\n💡 İpucu: Hicri takvimin başlangıcı kabul edilir.",
+    "baglam_farki": null,
+    "pattern": "\\bhicret\\w*\\b",
+    "aliases": [
+      "Hicret olayı",
+      "Göç"
+    ]
+  },
+  {
+    "id": "aof_itar_6a7bae71ab4d0c3b",
+    "base_id": "aof_itar_6a7bae71ab4d0c3b",
+    "term": "Hudeybiye Antlaşması",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "628 yılında Hz. Peygamber ile Kureyşliler arasında imzalanan, on yıllık barış ve Müslümanların ertesi yıl umre yapmasını öngören antlaşmadır.\n💡 İpucu: İslam'ın barış içinde yayılmasına zemin hazırlamıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bHudeybiye\\s+Antla[şs]mas[ıi](?:'?[nN]?[ıi]?)?\\b|\\bHudeybiye\\b",
+    "aliases": [
+      "Hudeybiye Barışı"
+    ]
+  },
+  {
+    "id": "aof_itar_88c96971892ec945",
+    "base_id": "aof_itar_88c96971892ec945",
+    "term": "Hayber'in Fethi",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "628 yılında Hz. Peygamber'in Medine yakınlarındaki Hayber kalesini ve çevresini ele geçirmesidir.\n💡 İpucu: Medine'nin kuzeyindeki Yahudi yerleşimlerinin güvenliği sağlanmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bHayber\\b",
+    "aliases": [
+      "Hayber Seferi"
+    ]
+  },
+  {
+    "id": "aof_itar_6cf9307e922e9bf2",
+    "base_id": "aof_itar_6cf9307e922e9bf2",
+    "term": "Medine İslâm Devleti",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hicretten sonra Hz. Peygamber'in Medine'de kurduğu, Müslümanların ilk devletidir.\n💡 İpucu: Din ve devlet işlerinin birlikte yürütüldüğü ilk İslam devletidir.",
+    "baglam_farki": null,
+    "pattern": "\\bMedine\\s+İsl[âa]m?\\s+Devleti\\b",
+    "aliases": [
+      "Medine Devleti"
+    ]
+  },
+  {
+    "id": "aof_itar_ae359d49a162102a",
+    "base_id": "aof_itar_ae359d49a162102a",
+    "term": "Hz. Ali",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in amcasının oğlu ve damadı, sonradan dördüncü halife olan sahabedir.\n💡 İpucu: Hudeybiye Antlaşması'nı yazan kişidir.",
+    "baglam_farki": null,
+    "pattern": "\\bHz\\.?\\s*Ali\\b",
+    "aliases": [
+      "Ali b. Ebû Tâlib",
+      "Dördüncü Halife"
+    ]
+  },
+  {
+    "id": "aof_itar_6ed7fd227571befe",
+    "base_id": "aof_itar_6ed7fd227571befe",
+    "term": "Zilkâde",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hicri takvimin on birinci ayı olup dört haram aydan biridir.\n💡 İpucu: Savaşın haram sayıldığı aylardandır.",
+    "baglam_farki": null,
+    "pattern": "\\bZilk[âa]de\\b",
+    "aliases": [
+      "Zilkaade"
+    ]
+  },
+  {
+    "id": "aof_itar_282d6135b6e60a25",
+    "base_id": "aof_itar_282d6135b6e60a25",
+    "term": "Sûk ve Esvâk",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Câhiliye dönemi Mekke'sinde kurulan çarşı ve pazar yerleridir.\n💡 İpucu: Ukâz, Mecenne ve Zülmecâz en meşhur panayırlardandır.",
+    "baglam_farki": null,
+    "pattern": "\\bs[ûu]k\\b|\\besv[âa]k\\b",
+    "aliases": [
+      "Sûk",
+      "Pazar"
+    ]
+  },
+  {
+    "id": "aof_itar_fd99457f79dcab74",
+    "base_id": "aof_itar_fd99457f79dcab74",
+    "term": "Hz. Peygamber'in Çocukluğu ve Gençliği",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in doğumundan peygamberlik öncesine kadar geçen, sütannelerde ve Mekke'de geçen yaşam evresidir.\n💡 İpucu: Bu dönemde dedesi ve amcası onun himayesini üstlenmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bçocukluk d[öo]nemi\\b",
+    "aliases": [
+      "Çocukluk yılları"
+    ]
+  },
+  {
+    "id": "aof_itar_cef10fcad3857ccd",
+    "base_id": "aof_itar_cef10fcad3857ccd",
+    "term": "Sütanne",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bebekliği sırasında çocuğu emzirip büyüten, biyolojik annesi olmayan kadındır.\n💡 İpucu: Hz. Peygamber'in sütannesi Halîme'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bs[üu]tann?e\\w*\\b",
+    "aliases": [
+      "Süt anne",
+      "Sütannesi"
+    ]
+  },
+  {
+    "id": "aof_itar_c5115a7089cbf1f6",
+    "base_id": "aof_itar_c5115a7089cbf1f6",
+    "term": "Kureyş Kabilesi",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mekke'de yaşayan, Kâbe'nin hizmetlerini yürüten ve Hz. Peygamber'in mensup olduğu Arap kabilesidir.\n💡 İpucu: Hicaz'ın en güçlü ve saygın kabilesidir.",
+    "baglam_farki": null,
+    "pattern": "\\bKureyş\\w*\\b",
+    "aliases": [
+      "Kureyşliler",
+      "Kureyş kabilesi"
+    ]
+  },
+  {
+    "id": "aof_itar_6029f25ec2c2d503",
+    "base_id": "aof_itar_6029f25ec2c2d503",
+    "term": "Akabe Biatları",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Medinelilerin Hz. Peygamber'e biat ederek onu şehirlerine davet etmeleriyle sonuçlanan iki ayrı andlaşmadır.\n💡 İpucu: İkinci Akabe Biatı hicretin önünü açmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bAkabe\\s+[Bb]iat\\w*\\b|\\bİkinci Akabe\\b",
+    "aliases": [
+      "Birinci Akabe",
+      "İkinci Akabe Biatı"
+    ]
+  },
+  {
+    "id": "aof_itar_0a82375bdb4c06b1",
+    "base_id": "aof_itar_0a82375bdb4c06b1",
+    "term": "Şi'b-i Ebî Tâlib",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Müşriklerin Hz. Peygamber'i yalnızlaştırmak amacıyla Hâşimoğulları ile tüm ilişkileri kesip alışverişi yasaklamasıdır.\n💡 İpucu: Amaç, Hz. Peygamber'i himayesinden vazgeçirmek ve yalnız bırakmaktır.",
+    "baglam_farki": null,
+    "pattern": "\\bŞi'b\\-i\\s+Eb[îi]\\s+T[âa]lib\\b|\\bboykot\\w*\\b",
+    "aliases": [
+      "Boykot",
+      "Ambargo",
+      "Şib-i Ebi Talib"
+    ]
+  },
+  {
+    "id": "aof_itar_27ef8da0499818a8",
+    "base_id": "aof_itar_27ef8da0499818a8",
+    "term": "Ebû Eyyûb el-Ensârî",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'i hicretten sonra kendi evinde ağırlayan Medineli sahabedir.\n💡 İpucu: Mescid-i Nebi bitişik ev yapılıncaya kadar misafir etmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bEb[ûu]\\s+Eyy[ûu]b\\s+el\\-?Ens[âa]r[îi]\\b",
+    "aliases": [
+      "Ebu Eyyub",
+      "Halid b. Zeyd"
+    ]
+  },
+  {
+    "id": "aof_itar_cfdc941f29778609",
+    "base_id": "aof_itar_cfdc941f29778609",
+    "term": "Kudaa",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam öncesi dönemde Arabistan'da yaşayan, Medine Sözleşmesi'ne taraf olmayan büyük Arap kabilelerinden biridir.\n💡 İpucu: Medine'de Evs ve Hazrec ile Yahudi kabileleri sözleşmeye tarafken, Kudaa dışarıda tutulmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bKudaa\\b",
+    "aliases": [
+      "Kudâa",
+      "Kudâ'a"
+    ]
+  },
+  {
+    "id": "aof_itar_823806f2ec06e74a",
+    "base_id": "aof_itar_823806f2ec06e74a",
+    "term": "Benî Temîm",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam'ın doğuşu sırasında Necid bölgesinde (Medine dışında) yaşayan büyük Arap kabilelerinden biridir.\n💡 İpucu: Medine'de bulunmadığı için Hicret dönemindeki Medine kabileleri arasında sayılmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bBenî Temîm\\b|\\bBenî Temim\\b",
+    "aliases": [
+      "Beni Temim",
+      "Benu Temim"
+    ]
+  },
+  {
+    "id": "aof_itar_be7be2438b1f2b5b",
+    "base_id": "aof_itar_be7be2438b1f2b5b",
+    "term": "kardeşlik akdi",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hicretten sonra Hz. Peygamber'in Mekke'den gelen muhacirlerle Medineli ensarı kardeş ilan ederek eşleştirdiği uygulamadır.\n💡 İpucu: Bu akitle muhacirlerin barınma ve geçim sorunu çözülmüş, toplumsal kaynaşma sağlanmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bkardeşlik akdi\\b|\\bkardeşlik akdinin\\b|\\bmuâhât\\b|\\bmuaahat\\b",
+    "aliases": [
+      "muâhât",
+      "kardeşlik",
+      "muahat"
+    ]
+  },
+  {
+    "id": "aof_itar_dc219ee035a62bea",
+    "base_id": "aof_itar_dc219ee035a62bea",
+    "term": "Huleys",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hudeybiye görüşmeleri sırasında Müslümanların kurbanlıklarını kesmesine izin veren, Kureyş'in ileri gelenlerinden yaşlı bir kişidir.\n💡 İpucu: Hudeybiye'de Müslümanların ihramlı ve kurbanlıklarını görünce onların geri dönmeye kararlı olduğunu anlayıp Kureyş'i ikna etmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bHuleys\\b",
+    "aliases": [
+      "Huleys b. Ebu İkrime"
+    ]
+  },
+  {
+    "id": "aof_itar_9652cd9dd586ba46",
+    "base_id": "aof_itar_9652cd9dd586ba46",
+    "term": "Umretü's-Sena",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hudeybiye Antlaşması'ndan sonra hicri 7. yılda yapılan umrelerden birine verilen addır; ancak doğru terim Umretü'l-Kazâ'dır.\n💡 İpucu: Hudeybiye'de yapılamayan umrenin sonradan kazası anlamına gelen Umretü'l-Kazâ doğru cevaptır.",
+    "baglam_farki": null,
+    "pattern": "\\bUmretü's-Sena\\b|\\bUmretü's-Senâ\\b",
+    "aliases": [
+      "Umretul Sena"
+    ]
+  },
+  {
+    "id": "aof_itar_2ad83daa5216a746",
+    "base_id": "aof_itar_2ad83daa5216a746",
+    "term": "Umretü'l-Vefa",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hudeybiye sonrası umreler için kullanılan terimlerden biridir; ancak Hicri 7. yıl Zilkade ayında yapılan umrenin doğru adı Umretü'l-Kazâ'dır.\n💡 İpucu: \"Kaza\" kelimesi, Hudeybiye'de gerçekleştirilemeyen umrenin sonradan tamamlanması anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bUmretü'l-Vefa\\b|\\bUmretü'l-Vefâ\\b",
+    "aliases": [
+      "Umretul Vefa"
+    ]
+  },
+  {
+    "id": "aof_itar_b689e95b66c7aede",
+    "base_id": "aof_itar_b689e95b66c7aede",
+    "term": "Arab-ı Gatafân",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam öncesi Arabistan'da Necid bölgesinde yaşayan güçlü bir Arap kabilesinin adıdır; kabile tasnif kategorisi değildir.\n💡 İpucu: Arab-ı Âribe, Müsta'ribe (Mütearribe), Bâide ve Bâkıye tasnif kategorileridir; Gatafân bunlardan biri değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bArab-ı Gatafân\\b|\\bArab-ı Gatafan\\b",
+    "aliases": [
+      "Gatafan",
+      "Arab-ı Gatâfân"
+    ]
+  },
+  {
+    "id": "aof_itar_ac22c2e51f79a349",
+    "base_id": "aof_itar_ac22c2e51f79a349",
+    "term": "Amr b. Asr",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Soru şıkkında geçen, Kureyş tarihiyle ilişkilendirilen ancak Kâbe'yi tamir edip Hacerülesved'i yerine koyan kişi olmayan isimdir.\n💡 İpucu: Kureyş kollarını birleştirip Mekke'yi kuran kişi Kusay b. Kilâb'tır.",
+    "baglam_farki": null,
+    "pattern": "\\bAmr b\\. Asr\\b",
+    "aliases": [
+      "Amr ibn Asr",
+      "Amr bin Asr"
+    ]
+  },
+  {
+    "id": "aof_itar_15abbd8a043ab3c6",
+    "base_id": "aof_itar_15abbd8a043ab3c6",
+    "term": "Hâris b. Fihr",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kureyş'in atası Fihr'in oğlu olup Kusay b. Kilâb'ın dedesinin babası kabul edilen tarihi kişiliktir.\n💡 İpucu: Mekke'yi kurup Kureyş'i birleştiren kişi Kusay b. Kilâb'tır; Hâris b. Fihr soy ağacında yer alır.",
+    "baglam_farki": null,
+    "pattern": "\\bHâris b\\. Fihr\\b|\\bHaris b\\. Fihr\\b",
+    "aliases": [
+      "Haris ibn Fihr",
+      "Hâris ibn Fihr"
+    ]
+  },
+  {
+    "id": "aof_itar_51ce9091e05d1585",
+    "base_id": "aof_itar_51ce9091e05d1585",
+    "term": "Meaddîler",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Soyları Hz. İsmail'in oğlu Adnân'ın oğlu Meadd'a dayanan, Kuzey (Müsta'ribe) Araplarının bir kolunu oluşturan kabilelerdir.\n💡 İpucu: Adnânîler, Meaddîler ve Nizârîler adları Müsta'ribe (Kuzey) Arapları için kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bMeaddîler\\b|\\bMeaddiler\\b",
+    "aliases": [
+      "Meaddî",
+      "Meaddi"
+    ]
+  },
+  {
+    "id": "aof_itar_1cab96e2f779775a",
+    "base_id": "aof_itar_1cab96e2f779775a",
+    "term": "Nizârîler",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Soyları Hz. İsmail'e dayanan Kuzey Araplarının, Meadd'ın oğlu Nizâr soyundan gelen kollarına verilen addır.\n💡 İpucu: Adnânîler, Meaddîler ve Nizârîler adları Müsta'ribe (Kuzey) Arapları için kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bNizârîler\\b|\\bNizariler\\b",
+    "aliases": [
+      "Nizârî",
+      "Nizari"
+    ]
+  },
+  {
+    "id": "aof_itar_f38e4123063fc1a3",
+    "base_id": "aof_itar_f38e4123063fc1a3",
+    "term": "Hac",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam'ın beş şartından biri olup, Kâbe'yi ziyaret ve belirli ibadetleri yerine getirmek demektir; ilk olarak Hz. İbrahim insanları hacca davet etmiştir.\n💡 İpucu: Kâbe'yi inşa eden ve insanları hacca çağıran peygamber Hz. İbrahim'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bHacca\\b|\\bHac\\b",
+    "aliases": [
+      "Hacc",
+      "hacca davet"
+    ]
+  },
+  {
+    "id": "aof_itar_a27885afbb2263b7",
+    "base_id": "aof_itar_a27885afbb2263b7",
+    "term": "Hicaz",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arabistan'ın batısında, Kızıldeniz kıyısında yer alan ve İslam tarihi bakımından en önemli bölge. Mekke, Medine ve Tâif gibi şehirler buradadır.\n💡 İpucu: İslam'ın doğduğu topraklar Hicaz'dır; Mekke ve Medine bu bölgededir.",
+    "baglam_farki": null,
+    "pattern": "\\bHicaz\\b",
+    "aliases": [
+      "Hicaz bölgesi"
+    ]
+  },
+  {
+    "id": "aof_itar_37c1a26175516e7b",
+    "base_id": "aof_itar_37c1a26175516e7b",
+    "term": "Necran",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arabistan'ın güneyinde, Hıristiyanların yoğun yaşadığı bir şehir. Zû Nüvâs buradaki Hıristiyanları yakarak katletmiştir.\n💡 İpucu: Kur'an'daki \"Ashâb-ı Uhdûd\" olayı Necran'da gerçekleşmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bNecran\\b",
+    "aliases": [
+      "Necranlı"
+    ]
+  },
+  {
+    "id": "aof_itar_9dee8a2bd76c0310",
+    "base_id": "aof_itar_9dee8a2bd76c0310",
+    "term": "Ebrehe",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yemen'deki Hıristiyan Habeş valisi. Ordusuyla Kâbe'yi yıkmaya kalkışmış, Fil Vak'ası'nda ordusu kuşlar tarafından gönderilen taşlarla helâk edilmiştir.\n💡 İpucu: Fil Sûresi, Ebrehe'nin Kâbe'yi yıkma teşebbüsünü anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bEbrehe\\b",
+    "aliases": [
+      "Ebrehe'nin"
+    ]
+  },
+  {
+    "id": "aof_itar_d522f9e19bc9eb64",
+    "base_id": "aof_itar_d522f9e19bc9eb64",
+    "term": "Cebrail",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah ile peygamberler arasında vahiy getiren büyük melek. Kâbe inşasından sonra Hz. İbrahim'e hac ibadetinin nasıl yapılacağını o öğretmiştir.\n💡 İpucu: Kur'an'daki vahiy meleği Cebrail'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bCebrail\\b",
+    "aliases": [
+      "Cebrâil",
+      "Hz. Cebrail"
+    ]
+  },
+  {
+    "id": "aof_itar_f4d9a62f1ff23488",
+    "base_id": "aof_itar_f4d9a62f1ff23488",
+    "term": "Mikail",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tabiat olaylarından ve rızıktan sorumlu olduğuna inanılan büyük melek.\n💡 İpucu: Dört büyük melek: Cebrail, Mikail, İsrafil ve Azrail'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bMikail\\b",
+    "aliases": [
+      "Mikâil",
+      "Hz. Mikail"
+    ]
+  },
+  {
+    "id": "aof_itar_8afaece74f7e2172",
+    "base_id": "aof_itar_8afaece74f7e2172",
+    "term": "Azrail",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ölüm meleği olarak bilinen, canları aldığına inanılan büyük melek.\n💡 İpucu: Dört büyük melekten biri olan Azrail, ölüm meleğidir.",
+    "baglam_farki": null,
+    "pattern": "\\bAzrail\\b",
+    "aliases": [
+      "Azrâil",
+      "Hz. Azrail"
+    ]
+  },
+  {
+    "id": "aof_itar_dd50386c232ca5ed",
+    "base_id": "aof_itar_dd50386c232ca5ed",
+    "term": "Kiramen Katibin",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanların iyi ve kötü tüm davranışlarını yazdığına inanılan melekler.\n💡 İpucu: Kiramen Katibin, insanın sağında ve solunda bulunan yazıcı meleklerdir.",
+    "baglam_farki": null,
+    "pattern": "\\bKiramen Katibin\\b|\\bKirâmen Kâtibîn\\b",
+    "aliases": [
+      "Kiramen Kâtibin",
+      "Kiramân Kâtibîn"
+    ]
+  },
+  {
+    "id": "aof_itar_119da5ac8122101a",
+    "base_id": "aof_itar_119da5ac8122101a",
+    "term": "Vehb",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Muhammed'in anne tarafından dedesi. Kızı Âmine, Abdullah ile evlenmiş ve Hz. Muhammed'in annesi olmuştur.\n💡 İpucu: Peygamberimizin anne tarafı: Vehb → Âmine → Hz. Muhammed.",
+    "baglam_farki": null,
+    "pattern": "\\bVehb\\b",
+    "aliases": [
+      "Vehb b. Abdümenâf"
+    ]
+  },
+  {
+    "id": "aof_itar_cba4a6cd76df5986",
+    "base_id": "aof_itar_cba4a6cd76df5986",
+    "term": "Huzeyme",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Muhammed'in anne tarafından büyük dedesidir. Kızı Hilâl'in oğlu Vehb, Âmine'nin babasıdır.\n💡 İpucu: Anne tarafı soy zinciri: Huzeyme → Vehb → Âmine → Hz. Muhammed.",
+    "baglam_farki": null,
+    "pattern": "\\bHuzeyme\\b",
+    "aliases": [
+      "Huzeyme b. Abdümenâf"
+    ]
+  },
+  {
+    "id": "aof_itar_f41ae53f57d15b5a",
+    "base_id": "aof_itar_f41ae53f57d15b5a",
+    "term": "Kudüs",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Filistin'de yer alan, üç semavi din için de kutsal sayılan şehirdir. İçinde Mescid-i Aksâ bulunur.\n💡 İpucu: Hz. Peygamber'in doğum yeri değildir; İsrâ mucizesinde gidilen yerdir.",
+    "baglam_farki": null,
+    "pattern": "\\bKudüs\\b",
+    "aliases": [
+      "Kudüs Şehri"
+    ]
+  },
+  {
+    "id": "aof_itar_afe8313a1e09a010",
+    "base_id": "aof_itar_afe8313a1e09a010",
+    "term": "Medine",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hicaz Bölgesi'nde, Hz. Peygamber'in hicret ederek gittiği şehirdir. Eskiden Yesrib diye anılırdı.\n💡 İpucu: Hz. Peygamber burada değil Mekke'de doğmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bMedine\\b",
+    "aliases": [
+      "Medine Şehri",
+      "Yesrib"
+    ]
+  },
+  {
+    "id": "aof_itar_cc3d6b2176eba4a5",
+    "base_id": "aof_itar_cc3d6b2176eba4a5",
+    "term": "Yemen",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arabistan Yarımadası'nın güneyinde yer alan ülkedir. Fil Vak'ası'ndaki Ebrehe buranın valisiydi.\n💡 İpucu: Hz. Peygamber'in doğum yeri Mekke'dir, Yemen değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bYemen\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_itar_be38a873c2e46b32",
+    "base_id": "aof_itar_be38a873c2e46b32",
+    "term": "Haşimoğulları",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in mensup olduğu Kureyş kabilesinin koludur. Adını Hz. Peygamber'in dedesi Haşim'den alır.\n💡 İpucu: Müşrikler, Hz. Peygamber'i korudukları için Haşimoğullarıyla ilişkileri kesti.",
+    "baglam_farki": null,
+    "pattern": "\\bHaşimoğullar\\w*\\b",
+    "aliases": [
+      "Haşimoğluları",
+      "Benî Hâşim",
+      "Beni Haşim"
+    ]
+  },
+  {
+    "id": "aof_itar_5473c8eb0b0eb681",
+    "base_id": "aof_itar_5473c8eb0b0eb681",
+    "term": "Ebu Talib",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in amcası ve koruyucusudur. Onu küçüklüğünden itibaren himaye etmiş, İslam'a geçmese de desteğini esirgememiştir.\n💡 İpucu: Hüzün Yılı'nda Hz. Hatice ile aynı yıl vefat etmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bEbu\\s+T[aâ]lib\\b",
+    "aliases": [
+      "Ebû Tâlib",
+      "Ebû Tâlib",
+      "Ebu Tâlip"
+    ]
+  },
+  {
+    "id": "aof_itar_924b260eb8f5b554",
+    "base_id": "aof_itar_924b260eb8f5b554",
+    "term": "Hz. Hamza",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in amcası ve sahâbesidir. Müslüman olduktan sonra müşriklere karşı cesaretiyle öne çıkmıştır.\n💡 İpucu: Hüzün Yılı'nda değil, daha sonra Uhud Savaşı'nda şehit edilmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bHz\\.?\\s*Hamza\\b",
+    "aliases": [
+      "Hamza",
+      "Hz. Hamza b. Abdülmuttalib"
+    ]
+  },
+  {
+    "id": "aof_itar_271a3420371fbef7",
+    "base_id": "aof_itar_271a3420371fbef7",
+    "term": "Safa Tepesi",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mekke'de, Hz. Peygamber'in İslam'ı ilk kez açıkça davet ettiği tepe. Buradan Kureyşlileri toplayıp tebliğ yapmıştır.\n💡 İpucu: Açık davetin başladığı yer olarak bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bSafa\\s+Tepesi\\b",
+    "aliases": [
+      "Safâ Tepesi",
+      "Safa Hill"
+    ]
+  },
+  {
+    "id": "aof_itar_f9df6d40b555e7d9",
+    "base_id": "aof_itar_f9df6d40b555e7d9",
+    "term": "Muhacir",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hicret ederek Mekke'den Medine'ye göçen Müslümanlara verilen isimdir.\n💡 İpucu: Medine'de onları karşılayıp ev sahipliği yapanlara Ensar denir.",
+    "baglam_farki": null,
+    "pattern": "\\bMuhacir\\w*\\b",
+    "aliases": [
+      "Muhacirler",
+      "Muhâcir"
+    ]
+  },
+  {
+    "id": "aof_itar_b0f7ac4c39c3ceee",
+    "base_id": "aof_itar_b0f7ac4c39c3ceee",
+    "term": "Mescid-i Aksâ",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kudüs'te bulunan, İslam inancına göre ilk kıblemiz olan mescittir. İsrâ mucizesinde Hz. Peygamber'in götürüldüğü yerdir.\n💡 İpucu: İsrâ ve Mi'râc olayıyla bağlantılıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bMescid[-\\s]?i\\s+Aks[aâ]\\b",
+    "aliases": [
+      "Mescid-i Aksa",
+      "Mescid-i Aksâ"
+    ]
+  },
+  {
+    "id": "aof_itar_e829870df4a785e7",
+    "base_id": "aof_itar_e829870df4a785e7",
+    "term": "Hüzün Yılı",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in eşi Hz. Hatice ve amcası Ebu Talib'i aynı yıl kaybettiği yıldır. Bu kayıplar nedeniyle bu adı almıştır.\n💡 İpucu: Hüzün Yılı, hicretten önceki dönemde yaşanmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bHüzün\\s+Yıl\\w*\\b",
+    "aliases": [
+      "Senetü'l-Hüzn",
+      "Senetü'l-hüzn",
+      "Hüzün Senesi"
+    ]
+  },
+  {
+    "id": "aof_itar_a4162082fe406a47",
+    "base_id": "aof_itar_a4162082fe406a47",
+    "term": "Bizanslılar",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğu Roma İmparatorluğu'nun halkı ve devletidir; başkenti İstanbul (Konstantinopolis)'dur ve Hz. Peygamber döneminde Suriye bölgesinde hâkim güçtü.\n💡 İpucu: Tebük Gazvesi, Müslümanlarla Bizanslılar arasında gerçekleşmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bBizans(lı|lılar|İmparatorluğu)?\\b",
+    "aliases": [
+      "Bizans",
+      "Bizanslı",
+      "Bizanslılar"
+    ]
+  },
+  {
+    "id": "aof_itar_8288580f8abef1fc",
+    "base_id": "aof_itar_8288580f8abef1fc",
+    "term": "Vedâ Hutbesi",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in Vedâ Haccı sırasında 632 yılında Arafat'ta okuduğu, insan hayatı ve malının dokunulmazlığı, faizin kaldırılması, kadın hakları ve ırk üstünlüğü olmadığı gibi temel ilkeleri özetleyen hutbedir.\n💡 İpucu: Hutbede beslenme konusuna değinilmemiştir; ırkçılık reddedilir.",
+    "baglam_farki": null,
+    "pattern": "\\bVedâ?\\s*Hutbesi\\b|\\bveda\\s*hutbesinde\\b",
+    "aliases": [
+      "Veda Hutbesi",
+      "Vedâ Hutbesi",
+      "veda hutbesinde"
+    ]
+  },
+  {
+    "id": "aof_itar_65834a47e7643a34",
+    "base_id": "aof_itar_65834a47e7643a34",
+    "term": "Tevbe Sûresi",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kur'an'ın dokuzuncu sûresidir; müşriklerle ilişkilerin kesilmesini ve cizye gibi hükümleri bildiren âyetleri içerir.\n💡 İpucu: İlk âyetleri Hz. Ali tarafından Minâ'da okunarak müşriklere ültimatom olarak açıklanmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bTevbe\\s*[sS]ûresi(nin)?\\b",
+    "aliases": [
+      "Tevbe sûresi",
+      "Tevbe Suresi",
+      "Tevbe sûresinin"
+    ]
+  },
+  {
+    "id": "aof_itar_f2e4159fa5239d66",
+    "base_id": "aof_itar_f2e4159fa5239d66",
+    "term": "Minâ",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mekke yakınlarında, hac ibadetinin önemli ritüellerinin (şeytan taşlama ve kurban) yapıldığı kutsal bölgedir.\n💡 İpucu: Hz. Ali, Tevbe Sûresi'nin ilk âyetlerini bayramın birinci günü Minâ'da okumuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bMinâ'?da?\\b",
+    "aliases": [
+      "Mina",
+      "Minâ",
+      "Minâ'da",
+      "Mina'da"
+    ]
+  },
+  {
+    "id": "aof_itar_d0648312eb1c0c57",
+    "base_id": "aof_itar_d0648312eb1c0c57",
+    "term": "Hz. Muhammed'in Vefatı",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Muhammed 632 yılında Medine'de vefat etmiş ve Ravza-i Mutahhara'ya defnedilmiştir.\n💡 İpucu: Vefat tarihi 632 (H. 11) yılıdır; bu tarihten sonra halifeler dönemi başlar.",
+    "baglam_farki": null,
+    "pattern": "\\bvefat\\s*etmiştir\\b|\\bvefatı\\b",
+    "aliases": [
+      "vefat etmiştir",
+      "vefatı",
+      "Hz. Muhammed'in vefatı"
+    ]
+  },
+  {
+    "id": "aof_itar_91fd7f018550aefb",
+    "base_id": "aof_itar_91fd7f018550aefb",
+    "term": "Haccetü'l-Vedâ",
+    "subject": "AOF_ITAR",
+    "ders": "AOF_ITAR",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in 632 yılında yaptığı haccın farklı isimleridir: Haccetü'l-İslâm (İslam'ı tamamlaması), Haccetü'l-Belâğ (tebliği tamamlaması), Haccetü'l-kemal ve't-tamam (olgunluk ve eksiksizlik) anlamlarına gelir.\n💡 İpucu: \"Haccetü'l-mukaddes\" bu haccın sıfatlarından biri değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bHaccetü'l[- ]?(İslâm|Belâğ|kemal|mukaddes|tamam)\\b",
+    "aliases": [
+      "Haccetü'l-İslâm",
+      "Haccetü'l-Belâğ",
+      "Haccetü'l-kemal ve't-tamam",
+      "Haccetü'l mukaddes"
+    ]
   }
 ]

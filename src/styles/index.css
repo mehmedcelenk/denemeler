@@ -2,11 +2,14 @@
 @import './base.css';
 @import './welcome.css';
 @import './welcome-dialog.css';
+@import './welcome-auth.css';
 @import './welcome-arena.css';
 @import './welcome-arena-subjects.css';
-@import './welcome-team-modal.css';
 @import './welcome-online-room.css';
+@import './profile-setup.css';
 @import './profile-screen.css';
+@import './welcome-organization.css';
+@import './welcome-organization-upgrade.css';
 @import './profile-courses.css';
 @import './header.css';
 @import './booklet.css';
@@ -18,6 +21,7 @@
 @import './answer-explanation.css';
 @import './console.css';
 @import './console-nav.css';
+@import './console-groups.css';
 @import './site-qr.css';
 @import './drawer.css';
 @import './topics.css';

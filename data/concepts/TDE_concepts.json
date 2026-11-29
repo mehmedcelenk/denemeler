@@ -1,0 +1,5546 @@
+[
+  {
+    "id": "tde_826e7599642bacb2",
+    "base_id": "tde_826e7599642bacb2",
+    "term": "Paragrafın Konusu",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazara göre paragrafta üzerinde durulan, işlenen temel kavram veya olaydır. Konu \"Paragrafta ne anlatılmış?\" sorusunun cevabıdır.\n💡 İpucu: Paragrafın tamamında tekrar edilen ana düşünce konuyu verir.",
+    "baglam_farki": null,
+    "pattern": "\\b(konusu|parçanın konusu)\\b",
+    "aliases": [
+      "konu"
+    ]
+  },
+  {
+    "id": "tde_1fedafb603ec2c3e",
+    "base_id": "tde_1fedafb603ec2c3e",
+    "term": "Anlam Akışı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Paragraftaki cümlelerin konu ve anlam bakımından düzenli bir sıra izlemesidir. Konu dışına çıkan cümle bu akışı bozar.\n💡 İpucu: Diğer cümlelerden farklı bir konu anlatan cümle akışı bozandır.",
+    "baglam_farki": null,
+    "pattern": "\\b(anlam akışını|anlam akışı)\\b",
+    "aliases": [
+      "anlam bütünlüğü",
+      "akış bozukluğu"
+    ]
+  },
+  {
+    "id": "tde_8a8fe5e659c4df11",
+    "base_id": "tde_8a8fe5e659c4df11",
+    "term": "Sayı Adlarının Yazımı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tarih ve saatler rakamla, sayı sıfatları ve üleştirme sayıları yazıyla belirtilir. Örneğin \"beşer katlı\" yazıyla yazılır.\n💡 İpucu: Kesin olmayan sayılar ve üleştirme sayıları yazıyla yazılır.",
+    "baglam_farki": null,
+    "pattern": "\\b(sayı adlarından|sayı adlarının yazımı|sayıların yazımı)\\b",
+    "aliases": [
+      "sayı adı yazımı",
+      "rakam yazımı"
+    ]
+  },
+  {
+    "id": "tde_06862f28842fceee",
+    "base_id": "tde_06862f28842fceee",
+    "term": "Anlam Değiştiren Ek",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sözcüğün yapısına girerek onun anlamını değiştiren ektir. Örneğin \"acı\" sözcüğüne farklı ekler gelirse anlamı değişir.\n💡 İpucu: Ek sözcüğün anlamını değiştiriyorsa yapım ekidir; sadece görev yapan ekler anlamı değiştirmez.",
+    "baglam_farki": null,
+    "pattern": "\\b(anlam değiştiren bir ek|anlam değiştiren ek)\\b",
+    "aliases": [
+      "anlam değişmesi",
+      "ek anlamı"
+    ]
+  },
+  {
+    "id": "tde_f05a84833468c764",
+    "base_id": "tde_f05a84833468c764",
+    "term": "Sözcükte Anlam (Çok Anlamlılık)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sözcüğün farklı bağlamlarda birden çok anlam taşımasıdır. Aynı sözcük cümleden cümleye anlam değiştirebilir.\n💡 İpucu: Sözcüğün cümledeki yerine göre anlamı değişiyorsa çok anlamlıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b(sözünün anlamı)\\b",
+    "aliases": [
+      "sözcükte anlam",
+      "çok anlamlılık"
+    ]
+  },
+  {
+    "id": "tde_615b2af489d6af27",
+    "base_id": "tde_615b2af489d6af27",
+    "term": "Neden-Sonuç Anlamı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir olay ya da durumu, onu ortaya çıkaran sebeple birlikte anlatan cümle anlamıdır. Genellikle \"-dığından, -dığı için, -ince\" gibi eklerle kurulur.\n💡 İpucu: Cümlede \"neden oldum, o yüzden oldu\" sorusuna cevap varsa neden-sonuç vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bneden[\\s\\-–]?sonuç\\b|\\bsonuç\\s+anlamı\\b",
+    "aliases": [
+      "neden sonuç ilişkisi",
+      "neden-sonuç cümlesi"
+    ]
+  },
+  {
+    "id": "tde_388150f382bba2ed",
+    "base_id": "tde_388150f382bba2ed",
+    "term": "Sayısal Verilerden Yararlanma",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Düşünceyi desteklemek için yüzde, oran, istatistik gibi sayılarla konuşma yöntemidir. Bu yolla anlatım daha inandırıcı hâle gelir.\n💡 İpucu: Parçada yüzde, oran veya sayı veriliyorsa sayısal verilerden yararlanılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bsayısal\\s+verilerden\\s+yararlanma\\b",
+    "aliases": [
+      "sayısal verilerden yararlanmak",
+      "istatistikî veriler"
+    ]
+  },
+  {
+    "id": "tde_58f702946d6f5fb2",
+    "base_id": "tde_58f702946d6f5fb2",
+    "term": "Mecaz Anlam",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sözcüğün gerçek anlamından tamamen uzaklaşarak kazandığı yeni anlamdır. Sözcük, benzetme amacı gütmeden başka bir kavram için kullanılır.\n💡 İpucu: Sözcüğün sözlükteki gerçek anlamı cümlede olmuyorsa mecaz anlam vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bmecaz\\s+anlam(ıyla)?\\b",
+    "aliases": [
+      "mecaz anlamıyla kullanım",
+      "değişmece anlam"
+    ]
+  },
+  {
+    "id": "tde_99d3402d53b47b31",
+    "base_id": "tde_99d3402d53b47b31",
+    "term": "Ek Fiil",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İsim soylu sözcüklerin sonuna gelerek onlara yüklem olma özelliği kazandıran \"i-\" fiilidir. Ek hâlinde bulunur: \"öğrenci-ydi, güzel-dir, okul-da-ydı\" gibi.\n💡 İpucu: İsim cümlelerinde yüklemi yapan ve \"idi, imiş, ise\" anlamlı ekler ek fiildir.",
+    "baglam_farki": null,
+    "pattern": "\\bek\\s+fiil\\b",
+    "aliases": [
+      "ek eylem",
+      "i- fiili"
+    ]
+  },
+  {
+    "id": "tde_bad75512180ef1da",
+    "base_id": "tde_bad75512180ef1da",
+    "term": "Noktalama İşareti",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cümledeki durakları, ses tonunu ve anlamı göstermek için kullanılan işaretlerdir. Nokta, virgül, soru işareti, ünlem işareti gibi çeşitleri vardır.\n💡 İpucu: Soru anlamı taşıyan cümlenin sonuna soru işareti (?) konur.",
+    "baglam_farki": null,
+    "pattern": "\\bnoktalama\\s+işareti\\b",
+    "aliases": [
+      "noktalama işaretleri",
+      "puntuasyon"
+    ]
+  },
+  {
+    "id": "tde_4f9fa7717da0eaa7",
+    "base_id": "tde_4f9fa7717da0eaa7",
+    "term": "Zarfların Türleri",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Zarflar anlamına göre türlere ayrılır: durum, zaman, miktar (azlık-çokluk), yer-yön ve soru zarfları. Örneğin \"hızlıca\" durum, \"yarın\" zaman zarfıdır.\n💡 İpucu: Zarfın sorusuna bakın: \"nasıl\" durum, \"ne zaman\" zaman, \"ne kadar\" miktar zarfıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bzarflardan\\s+hangisi\\s+türü\\b|\\bzarf(ın)?\\s+tür(ü|leri)\\b",
+    "aliases": [
+      "zarf türleri",
+      "belirteç türleri"
+    ]
+  },
+  {
+    "id": "tde_daf8baa9f4ea1fd8",
+    "base_id": "tde_daf8baa9f4ea1fd8",
+    "term": "Vurdumduymazlık",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hiçbir şeye aldırmama, olup bitenlere kayıtsız kalma hâlidir. Çevresindekileri umursamayan kişiye vurdumduymaz denir.\n💡 İpucu: \"Umurunda değil\" diyen kişi, hiçbir şeyi umursamayan vurdumduymaz kişidir.",
+    "baglam_farki": null,
+    "pattern": "\\bvurdumduymazlığından\\b|\\bvurdumduymaz\\b",
+    "aliases": [
+      "vurdumduymaz olma",
+      "kayıtsızlık"
+    ]
+  },
+  {
+    "id": "tde_2f9b08a25c2a4421",
+    "base_id": "tde_2f9b08a25c2a4421",
+    "term": "Söyleşi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Günlük konuşma diliyle, herkesi ilgilendiren konuların samimi bir üslupla işlendiği yazı türüdür. Okuyucuyla konuşuyormuş gibi bir hava taşır.\n💡 İpucu: Söyleşide konu serbestçe değişebilir; anlatım samimi ve konuşma diliyledir.",
+    "baglam_farki": null,
+    "pattern": "\\bSöyleşi\\b",
+    "aliases": [
+      "sohbet türü"
+    ]
+  },
+  {
+    "id": "tde_aa9871f75e1fb374",
+    "base_id": "tde_aa9871f75e1fb374",
+    "term": "Anı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yaşanmış olayların, yazarın kendi gözünden ve duygularıyla kaleme alınmış biçimidir. Geçmişte yaşananlar hatırlanarak yazılır.\n💡 İpucu: Anıda yazar kendi yaşadıklarını anlatır; \"ben\" ağırıklı bir anlatım vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bAnı\\b",
+    "aliases": [
+      "hatıra"
+    ]
+  },
+  {
+    "id": "tde_3db9750f5f8969b0",
+    "base_id": "tde_3db9750f5f8969b0",
+    "term": "Biyografi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kişinin yaşamının, o kişinin dışındaki biri tarafından araştırılarak yazılmış öyküsüdür. Doğumu, eğitimi, mesleği ve ölümü gibi bilgiler nesnel biçimde verilir.\n💡 İpucu: Parçada bir başkasının doğum ve ölüm tarihleri, yaptığı işler anlatılıyorsa biyografidir.",
+    "baglam_farki": null,
+    "pattern": "\\bBiyografi\\b",
+    "aliases": [
+      "yaşam öyküsü",
+      "hayat hikâyesi"
+    ]
+  },
+  {
+    "id": "tde_89cec96d9a47ffe5",
+    "base_id": "tde_89cec96d9a47ffe5",
+    "term": "Otobiyografi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin kendi yaşam öyküsünü kendisinin yazdığı metin türüdür. Yazar doğrudan kendi hayatını anlatır.\n💡 İpucu: Anlatıcı ile yazar aynı kişiyse metin otobiyografidir.",
+    "baglam_farki": null,
+    "pattern": "\\bOtobiyografi\\b",
+    "aliases": [
+      "öz yaşam öyküsü"
+    ]
+  },
+  {
+    "id": "tde_d1ae191579fe69fe",
+    "base_id": "tde_d1ae191579fe69fe",
+    "term": "Kişileştirme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsan dışındaki varlıklara insan özellikleri vermektir. Konuşan, düşünen, şarkı söyleyen bir doğa, kişileştirilmiştir.\n💡 İpucu: Ağaç, rüzgâr, kuş gibi varlıklar insan gibi davranıyorsa kişileştirme vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bkişileştirmeye\\b|\\bkişileştirme(ye)?\\s+başvurulmuştur\\b",
+    "aliases": [
+      "teşhis",
+      "kişileştirme sanatı"
+    ]
+  },
+  {
+    "id": "tde_e0d47a226fa1c372",
+    "base_id": "tde_e0d47a226fa1c372",
+    "term": "Barkod",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ürünlerin üzerinde bulunan, farklı kalınlıktaki çizgi ve boşluklardan oluşan, ürün bilgisini taşıyan makine tarafından okunabilen semboldür.\n💡 İpucu: Markette kasiyerin okuttuğu çizgili etiket bir barkoddur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]arkod(?:u|un|da|daki|dan|u)?\\b",
+    "aliases": [
+      "barkod"
+    ]
+  },
+  {
+    "id": "tde_d4e7d7f354e8fad2",
+    "base_id": "tde_d4e7d7f354e8fad2",
+    "term": "Barkod Okuyucu",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Barkodun üzerine lazer ışını göndererek çizgileri okuyan ve bu bilgiyi bilgisayara aktaran cihazdır.\n💡 İpucu: Market kasesindeki ışıklı okuma aleti bir barkod okuyucudur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]arkod\\s*[Oo]kuyucu\\b",
+    "aliases": [
+      "barkod okuyucu",
+      "barkod tarayıcı"
+    ]
+  },
+  {
+    "id": "tde_c0343f2b0172a501",
+    "base_id": "tde_c0343f2b0172a501",
+    "term": "Lazer Işını",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çok ince, tek renkli ve güçlü bir ışık hüzmesidir; barkod okuyucular gibi cihazlarda okuma yapmak için kullanılır.\n💡 İpucu: Sunum yapan hocanın elindeki kırmızı ışık noktası lazer ışınına örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ll]azer\\s*[Iı]şını\\b",
+    "aliases": [
+      "lazer ışını"
+    ]
+  },
+  {
+    "id": "tde_cabceea5694837bf",
+    "base_id": "tde_cabceea5694837bf",
+    "term": "Nesne",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yüklemde bildirilen işten doğrudan etkilenen ögedir; \"kimi, neyi\" sorularına cevap verir.\n💡 İpucu: \"Kitabı okudum.\" cümlesinde \"kitabı\" sözcüğü nesnedir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]esne\\b",
+    "aliases": [
+      "nesne"
+    ]
+  },
+  {
+    "id": "tde_b0de80ec031a4f5d",
+    "base_id": "tde_b0de80ec031a4f5d",
+    "term": "Biçimce Olumlu Anlamca Olumsuz Cümle",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yapısında olumsuzluk eki (-ma/-me) bulunmadığı hâlde anlamı olumsuz olan cümledir.\n💡 İpucu: \"Bu işi beceremez.\" cümlesi olumsuz eki yokken olumsuz anlam taşır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]içimce\\s*olumlu\\b",
+    "aliases": [
+      "biçimce olumlu anlamca olumsuz cümle"
+    ]
+  },
+  {
+    "id": "tde_08ce7e524393befe",
+    "base_id": "tde_08ce7e524393befe",
+    "term": "Yakın Anlamlılık",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Anlamları aynı olmayan ama aralarında anlam yakınlığı bulunan sözcükler arasındaki ilişkidir.\n💡 İpucu: \"öğrenci - talebe\" gibi sözcükler yakın anlamlıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Yy]akın\\s*[Aa]nlaml(ı|ılık|ılığı)\\b",
+    "aliases": [
+      "yakın anlamlılık",
+      "yakın anlamlı"
+    ]
+  },
+  {
+    "id": "tde_51049020856541e6",
+    "base_id": "tde_51049020856541e6",
+    "term": "Eş Anlamlılık",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazılışları farklı, anlamları aynı olan sözcükler arasındaki ilişkidir.\n💡 İpucu: \"kitap - kitapçılık\" değil, \"cevap - yanıt\" gibi sözcükler eş anlamlıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]ş\\s*[Aa]nlaml(ı|ılık|ılığı)\\b",
+    "aliases": [
+      "eş anlamlılık",
+      "eş anlamlı"
+    ]
+  },
+  {
+    "id": "tde_b9f600264be87bd9",
+    "base_id": "tde_b9f600264be87bd9",
+    "term": "Zıt Anlamlılık",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Anlamları birbirinin tersi olan sözcükler arasındaki ilişkidir.\n💡 İpucu: \"siyah - beyaz\", \"uzun - kısa\" gibi sözcükler zıt anlamlıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Zz]ıt\\s*[Aa]nlaml(ı|ılık|ılığı)\\b",
+    "aliases": [
+      "zıt anlamlılık",
+      "zıt anlamlı"
+    ]
+  },
+  {
+    "id": "tde_5457104194e6dac8",
+    "base_id": "tde_5457104194e6dac8",
+    "term": "Eş Seslilik",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazılışları ve okunuşları aynı, anlamları farklı olan sözcükler arasındaki ilişkidir.\n💡 İpucu: \"Yüz\" (sayı) ile \"yüz\" (organ) eş sesli sözcüklerdir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]ş\\s*[Ss]eslilik\\b|\\b[Ss]esteş\\b",
+    "aliases": [
+      "eş seslilik",
+      "sesteşlik"
+    ]
+  },
+  {
+    "id": "tde_7dec753c2385d39f",
+    "base_id": "tde_7dec753c2385d39f",
+    "term": "Amaç-Sonuç İlişkisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir işin hangi amaca yönelik yapıldığını ve bu amacın doğurduğu durumu birlikte bildiren cümle ilişkisidir.\n💡 İpucu: \"Sınavı kazanmak için çalıştı.\" cümlesinde amaç-sonuç ilişkisi vardır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]maç\\s*[-–]?\\s*[Ss]onuç\\s*(?:[İi]lişkisi)?\\b",
+    "aliases": [
+      "amaç-sonuç ilişkisi",
+      "amaç-sonuç"
+    ]
+  },
+  {
+    "id": "tde_e714ef13d61c0e04",
+    "base_id": "tde_e714ef13d61c0e04",
+    "term": "Anlam Bütünlüğü",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir parçadaki cümlelerin aynı konu çevresinde, bozulmadan ve kopmadan birbirini tamamlayarak akmasıdır.\n💡 İpucu: Parçaya eklenecek cümle, önceki ve sonraki cümlelerle konu ve anlam yönünden uyuşmalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]nlam\\s*[Bb]ütünlüğü\\b",
+    "aliases": [
+      "anlam bütünlüğü"
+    ]
+  },
+  {
+    "id": "tde_0897b0f06117d61b",
+    "base_id": "tde_0897b0f06117d61b",
+    "term": "koşul (şart) anlamı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir eylemin ya da durumun gerçekleşmesinin başka bir şeye bağlı olduğunu bildiren anlam; genellikle '-sa/-se', 'ancak', 'eğer' gibi ifadelerle kurulur.\n💡 İpucu: Cümlede '…-sa/-se' veya 'eğer' varsa koşul aranır.",
+    "baglam_farki": null,
+    "pattern": "\\bkoşul\\b",
+    "aliases": [
+      "şart anlamı",
+      "koşul anlamı"
+    ]
+  },
+  {
+    "id": "tde_8385ad509a60e4ea",
+    "base_id": "tde_8385ad509a60e4ea",
+    "term": "amaç-sonuç anlamı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir eylemin hangi amaçla yapıldığını ve bunun sonucunu birlikte bildiren anlam; 'için', '-mek üzere' gibi ifadelerle kurulur.\n💡 İpucu: 'için' veya '-mek üzere' varsa amaç-sonuç düşünülür.",
+    "baglam_farki": null,
+    "pattern": "\\bamaç[- ]sonuç\\b",
+    "aliases": [
+      "maksat-sonuç",
+      "amaç sonuç"
+    ]
+  },
+  {
+    "id": "tde_d2d40563c6df11db",
+    "base_id": "tde_d2d40563c6df11db",
+    "term": "karşıtlık (tezat)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birbirine karşıt kavramların bir arada kullanılarak anlam gücünün artırıldığı söz sanatı.\n💡 İpucu: 'güzel-çirkin', 'var-yok' gibi zıt sözcükler bir aradaysa karşıtlık vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bkarşıtlık\\b",
+    "aliases": [
+      "tezat",
+      "karşıt anlamlılık"
+    ]
+  },
+  {
+    "id": "tde_9a02bbc1b23637fb",
+    "base_id": "tde_9a02bbc1b23637fb",
+    "term": "konuşturma (intak)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsan dışındaki varlıkları veya kavramları konuşturma sanatı.\n💡 İpucu: Cansız bir varlık konuşuyorsa konuşturma sanatı aranır.",
+    "baglam_farki": null,
+    "pattern": "\\bkonuşturma\\b",
+    "aliases": [
+      "intak"
+    ]
+  },
+  {
+    "id": "tde_e53cf9f5c99cd201",
+    "base_id": "tde_e53cf9f5c99cd201",
+    "term": "büyük harflerin yazımı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Özel adların, cümle başlarının ve belirli unvanların ilk harfinin büyük yazılması kuralı.\n💡 İpucu: Özel ad ve cümle başı dışında büyük harf varsa yazım hatası aranır.",
+    "baglam_farki": null,
+    "pattern": "\\bbüyük harf\\w*\\b",
+    "aliases": [
+      "büyük harf kuralı"
+    ]
+  },
+  {
+    "id": "tde_e4d7e5b0bbc399ce",
+    "base_id": "tde_e4d7e5b0bbc399ce",
+    "term": "Ünsüz yumuşaması",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sert ünsüzle biten bir sözcüğe ünlüyle başlayan ek gelince p, ç, t, k seslerinin b, c, d, g/ğ'ye dönüşmesidir.\n💡 İpucu: 'kitap' + 'ı' → 'kitabı' örneğinde görülür.",
+    "baglam_farki": null,
+    "pattern": "\\b[üu]nsüz yumuşaması\\b",
+    "aliases": [
+      "ünsüz yumuşaması"
+    ]
+  },
+  {
+    "id": "tde_d2d27b941196fdb7",
+    "base_id": "tde_d2d27b941196fdb7",
+    "term": "Üç nokta",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tamamlanmamış cümlelerin sonuna, sözün bitmediğini veya devamının olduğunu göstermek için konan noktalama işaretidir.\n💡 İpucu: Tamamlanmış yargı bildiren cümlelerin sonuna getirilemez.",
+    "baglam_farki": null,
+    "pattern": "\\b[üu]ç\\s*nokta\\b",
+    "aliases": [
+      "üç nokta"
+    ]
+  },
+  {
+    "id": "tde_84ac0bfb585c4086",
+    "base_id": "tde_84ac0bfb585c4086",
+    "term": "Duygu içeren ifade",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cümlede sevgi, beğeni, heyecan gibi öznel duyguları yansıtan sözlerdir.\n💡 İpucu: 'Sevimli kediler' gibi sıfatlar duygu bildirir.",
+    "baglam_farki": null,
+    "pattern": "\\bduygu içeren\\b",
+    "aliases": [
+      "duygu içeren ifade"
+    ]
+  },
+  {
+    "id": "tde_bb8a5021e5ea72b7",
+    "base_id": "tde_bb8a5021e5ea72b7",
+    "term": "Düşüncenin akışını bozma",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir paragrafta konu bütünlüğünü zedeleyen, konuyla ilgisiz kalan cümledir.\n💡 İpucu: Konu dışına çıkan cümle genellikle farklı bir konudan söz eder.",
+    "baglam_farki": null,
+    "pattern": "\\bdüşüncenin akışını boz\\w*\\b",
+    "aliases": [
+      "düşüncenin akışını bozmaktadır"
+    ]
+  },
+  {
+    "id": "tde_1d896b98b576bbf9",
+    "base_id": "tde_1d896b98b576bbf9",
+    "term": "Seyahatname",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir gezginin gezip gördüğü yerleri anlattığı gezi türündeki eserdir.\n💡 İpucu: Evliya Çelebi'nin 10 ciltlik eseri bu türün ünlü örneğidir.",
+    "baglam_farki": null,
+    "pattern": "\\bSeyahatname\\b",
+    "aliases": [
+      "Seyahatname'sinden",
+      "Seyahatname'si"
+    ]
+  },
+  {
+    "id": "tde_2c060b310de65461",
+    "base_id": "tde_2c060b310de65461",
+    "term": "Evliya Çelebi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "17. yüzyılda yaşamış, Seyahatname adlı eseriyle tanınan ünlü Osmanlı seyyahıdır.\n💡 İpucu: 1611'de İstanbul'da doğmuş; gezdiği yerleri 10 ciltte toplamıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bEvliya Çelebi\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_98beab166af224c5",
+    "base_id": "tde_98beab166af224c5",
+    "term": "Yazım yanlışı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sözcüğün veya ifadenin yazım kurallarına aykırı yazılmasıdır.\n💡 İpucu: Özel adların büyük harfle, bayram ve tarihlerin doğru yazılıp yazılmadığına bak.",
+    "baglam_farki": null,
+    "pattern": "\\byazım yanlışı\\b",
+    "aliases": [
+      "imla hatası"
+    ]
+  },
+  {
+    "id": "tde_1b58da6de3060eaa",
+    "base_id": "tde_1b58da6de3060eaa",
+    "term": "Durum zarfı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fiilin nasıl yapıldığını belirten zarftır.\n💡 İpucu: \"Hızlı hızlı çözdü\" gibi fiile \"nasıl?\" sorusunun cevabı olan sözcüğü bul.",
+    "baglam_farki": null,
+    "pattern": "\\bdurum zarfı\\b",
+    "aliases": [
+      "hal zarfı",
+      "nasıllık zarfı"
+    ]
+  },
+  {
+    "id": "tde_26cc5070a6fb4fe6",
+    "base_id": "tde_26cc5070a6fb4fe6",
+    "term": "Birleşik zamanlı fiil",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fiilin birden fazla zaman veya kip ekiyle çekimlenmesidir.\n💡 İpucu: \"Parlarmış\", \"diner gibi olmuş\" gibi iki kip eki üst üste gelen fiillere bak.",
+    "baglam_farki": null,
+    "pattern": "\\bbirleşik zamanlı\\b",
+    "aliases": [
+      "birleşik çekimli fiil"
+    ]
+  },
+  {
+    "id": "tde_773dc529fe658492",
+    "base_id": "tde_773dc529fe658492",
+    "term": "Paragraf sıralama",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dağınık cümlelerin anlam akışına göre düzenlenmesidir.\n💡 İpucu: Giriş cümlesini ve \"çünkü, sonra\" gibi bağlayıcıları izleyerek sırayı kur.",
+    "baglam_farki": null,
+    "pattern": "\\bparagraf\\b",
+    "aliases": [
+      "anlamlı paragraf"
+    ]
+  },
+  {
+    "id": "tde_a727b8f4cdc06038",
+    "base_id": "tde_a727b8f4cdc06038",
+    "term": "Karşıtlık",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Birbirine zıt kavramların bir arada kullanılması sanatıdır.\n💡 İpucu: \"Çeliğe karşı tahta\" gibi zıt iki öğenin yan yana gelmesini ara.",
+    "baglam_farki": null,
+    "pattern": "\\bkarşıtlık\\b",
+    "aliases": [
+      "tezat",
+      "karşıt"
+    ]
+  },
+  {
+    "id": "tde_88f34abb623b15d4",
+    "base_id": "tde_88f34abb623b15d4",
+    "term": "Konuşturma",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsan dışındaki varlıkların konuşturulması sanatıdır.\n💡 İpucu: Cansız veya hayvan bir varlığın ağzından söz söylenmesini ara.",
+    "baglam_farki": null,
+    "pattern": "\\bkonuşturma\\b",
+    "aliases": [
+      "intak"
+    ]
+  },
+  {
+    "id": "tde_e87ac7cfef129f85",
+    "base_id": "tde_e87ac7cfef129f85",
+    "term": "İsim-Fiil (Ad-Eylem)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fiil kök veya gövdesine -ma, -me, -ış, -iş, -mak, -mek ekleri getirilerek yapılan, isim soylu sözcüklerdir. Cümlede isim gibi kullanılırlar; özne, nesne veya tamlayıcı olabilirler.\n💡 İpucu: \"Uyanış\" gibi fiilden türeyen ama isim gibi kullanılan sözcükler isim-fildir.",
+    "baglam_farki": null,
+    "pattern": "\\bisim[-\\s]?fiil\\b|\\bad[-\\s]?eylem\\b",
+    "aliases": [
+      "isim-fiil",
+      "ad-eylem",
+      "isimfiil"
+    ]
+  },
+  {
+    "id": "tde_4dae0d06b158fe4d",
+    "base_id": "tde_4dae0d06b158fe4d",
+    "term": "Çatı (Fiilde Çatı)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fiilin nesne alıp almamasına veya özneye göre gösterdiği anlam özelliğine göre aldığı biçimdir. Etken, edilgen, dönüşlü ve işteş çatı olmak üzere çeşitleri vardır.\n💡 İpucu: Emir kipiyle çekimlenmiş fiillerde ve fiilimsi olarak kullanılan sözcüklerde çatı aranmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bçatı\\b",
+    "aliases": [
+      "fiilde çatı",
+      "çatı özelliği"
+    ]
+  },
+  {
+    "id": "tde_5a2967717d6f7849",
+    "base_id": "tde_5a2967717d6f7849",
+    "term": "Öznel Yargı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişiden kişiye değişen, kanıtlanamayan, kişinin duygularına ve düşüncelerine dayanan yargılardır. \"Bence, sanırım, güzel, iyi\" gibi ifadeler öznel yargı belirtir.\n💡 İpucu: \"Sanırım\", \"bence\" gibi sözcükler cümleye katıldığında yargı öznel olur.",
+    "baglam_farki": null,
+    "pattern": "\\böznel yargı\\b|\\böznel\\b",
+    "aliases": [
+      "öznel",
+      "öznel anlatım",
+      "subjektif yargı"
+    ]
+  },
+  {
+    "id": "tde_0dc52dd76e652415",
+    "base_id": "tde_0dc52dd76e652415",
+    "term": "Parçanın Konusu",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir metinde üzerinde durulan, işlenen temel düşünce veya olaydır. Konu genellikle \"Bu metinde neden söz ediliyor?\" sorusunun cevabıdır.\n💡 İpucu: Metnin konusu, parçada en çok tekrar edilen ve üzerinde durulan ana düşüncedir.",
+    "baglam_farki": null,
+    "pattern": "\\bparçanın konusu\\b|\\bkonu\\b",
+    "aliases": [
+      "parçanın konusu",
+      "metnin konusu"
+    ]
+  },
+  {
+    "id": "tde_f568bc8e40738ee5",
+    "base_id": "tde_f568bc8e40738ee5",
+    "term": "Yay Ayraç",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sözün cümleden ayrılması veya açıklama yapılması için kullanılan ( ) biçimindeki işarettir.\n💡 İpucu: Yay ayraçla verilen boşluklar, asıl cümledeki eksik noktalama işaretlerinin yerini gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\byay ayraç\\w*",
+    "aliases": [
+      "parantez"
+    ]
+  },
+  {
+    "id": "tde_702d80facedd6f1a",
+    "base_id": "tde_702d80facedd6f1a",
+    "term": "Kişi Zamiri",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişilerin adı yerine kullanılan zamirlerdir: ben, sen, o, biz, siz, onlar.\n💡 İpucu: \"O\" sözcüğü bir kişinin adının yerine geçiyorsa kişi zamiridir; hayvan veya nesneyi gösteriyorsa değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bkişi zamir\\w*",
+    "aliases": [
+      "şahıs zamiri"
+    ]
+  },
+  {
+    "id": "tde_7e896d3becaa75ad",
+    "base_id": "tde_7e896d3becaa75ad",
+    "term": "Sözcükte Anlam",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sözcüğün cümle içinde gerçek, mecaz, terim veya yan anlamıyla kullanılmasıdır. Aynı sözcük farklı cümlelerde farklı anlamlar kazanabilir.\n💡 İpucu: Sorudaki açıklamayı okuyup sözcüğün hangi cümlede o anlamla kullanıldığını bul; sözlük anlamı soruluyorsa gerçek anlamı ara.",
+    "baglam_farki": null,
+    "pattern": "\\bsözcükte anlam\\b|\\banlamında kullanılmıştır\\b",
+    "aliases": [
+      "sözcüğün anlamı",
+      "kelimede anlam"
+    ]
+  },
+  {
+    "id": "tde_01d9e33410c2f9a9",
+    "base_id": "tde_01d9e33410c2f9a9",
+    "term": "Anlam İlişkisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cümledeki sözcükler veya bölümler arasındaki neden-sonuç, amaç-sonuç, koşul-sonuç, karşılaştırma gibi anlam bağlantılarıdır.\n💡 İpucu: \"için\" sözcüğü hem amaç hem neden bildirebilir; cümlenin mantığını çözerek hangisi olduğunu belirle.",
+    "baglam_farki": null,
+    "pattern": "\\banlam ilişkilerinden\\b|\\banlam ilişkileri\\b",
+    "aliases": [
+      "cümlede anlam ilişkisi"
+    ]
+  },
+  {
+    "id": "tde_412be5c247544e6d",
+    "base_id": "tde_412be5c247544e6d",
+    "term": "Neden-Sonuç İlişkisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir olayın hangi sebepten dolayı meydana geldiğini gösteren anlam ilişkisidir. \"için, -dığından, -dığı için\" gibi kalıplarla kurulur.\n💡 İpucu: \"...dığı için ...\" kalıbı cümleye neden-sonuç ilişkisi katar.",
+    "baglam_farki": null,
+    "pattern": "\\bneden[- ]sonuç\\w*",
+    "aliases": [
+      "neden-sonuç ilişkisi",
+      "sebep-sonuç"
+    ]
+  },
+  {
+    "id": "tde_9731d5a11f9ca2cd",
+    "base_id": "tde_9731d5a11f9ca2cd",
+    "term": "Koşul-Sonuç İlişkisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir olayın gerçekleşmesinin başka bir olaya bağlı olduğunu gösteren anlam ilişkisidir. \"-sa, -ırsa, eğer\" gibi kalıplarla kurulur.\n💡 İpucu: \"-sa/-rsa\" eki veya \"eğer\" sözcüğü cümleye koşul anlamı katar.",
+    "baglam_farki": null,
+    "pattern": "\\bkoşul[- ]sonuç\\w*",
+    "aliases": [
+      "koşul-sonuç ilişkisi",
+      "şart-sonuç"
+    ]
+  },
+  {
+    "id": "tde_f42b3c260fabc9bf",
+    "base_id": "tde_f42b3c260fabc9bf",
+    "term": "Paragraf",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir konuyu ele alan, ilk satırı içeriden başlayan ve tek bir ana düşünce etrafında kurulan yazı bölümüdür.\n💡 İpucu: Paragrafı bölerken konu değişimine dikkat et; yeni bir alt konuya geçilen cümle yeni paragrafın başıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bparagraf\\w*",
+    "aliases": [
+      "paragrafa bölme"
+    ]
+  },
+  {
+    "id": "tde_e14ec6f1e27f21dd",
+    "base_id": "tde_e14ec6f1e27f21dd",
+    "term": "Metin Türü",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir metnin içeriğine, amacına ve anlatım biçimine göre girdiği kategoridir; makale, deneme, fıkra, eleştiri gibi türleri vardır.\n💡 İpucu: Metin türü sorularında metnin amacına ve anlatım biçimine bak: Bilgilendirme amaçlı ve objektif metinler makaleye, öznel ve serbest anlatımlı metinler denemeye yakındır.",
+    "baglam_farki": null,
+    "pattern": "\\bmetin türlerinden\\b|\\bmetin türü\\b",
+    "aliases": [
+      "yazı türü",
+      "metin türleri"
+    ]
+  },
+  {
+    "id": "tde_d109223b42b375ff",
+    "base_id": "tde_d109223b42b375ff",
+    "term": "Söz Sanatı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Söze güzellik, etkileyicilik ve anlam zenginliği katmak için başvurulan edebî sanatlardır; benzetme, kişileştirme, konuşturma gibi türleri vardır.\n💡 İpucu: Söz sanatı sorularında insana ait özelliklerin cansız varlıklara verilip verilmediğine, benzetme yönü olup olmadığına dikkat et.",
+    "baglam_farki": null,
+    "pattern": "\\bsöz sanatlarından\\b|\\bsöz sanat\\w*",
+    "aliases": [
+      "edebi sanatlar",
+      "söz sanatları"
+    ]
+  },
+  {
+    "id": "tde_e38b6752bacb2069",
+    "base_id": "tde_e38b6752bacb2069",
+    "term": "İşbölümü",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir işin daha verimli yapılması için kişiler arasında görevlere ayrılmasıdır. Bitişik yazılır: \"işbölümü\".\n💡 İpucu: \"İşbölümü\" sözcüğü TDK'ya göre bitişik yazılır; ayrı yazımı yazım yanlışıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bişbölümü\\b",
+    "aliases": [
+      "iş bölümü"
+    ]
+  },
+  {
+    "id": "tde_88022882dd6bf7da",
+    "base_id": "tde_88022882dd6bf7da",
+    "term": "Odacıklı Notilus",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Büyük Okyanus ve Hint Okyanusu'nun derinliklerinde yaşayan, tüp şeklindeki yapısıyla basınçlı su püskürterek hızlı hareket eden bir yumuşakça türüdür.\n💡 İpucu: Odacıklı notilus, deniz canlılarını tanıtan bilgilendirici metinlerde sıkça örnek verilen bir yumuşakçadır.",
+    "baglam_farki": null,
+    "pattern": "\\bodacıklı notilus\\b|\\bnotilus\\b",
+    "aliases": [
+      "nautilus"
+    ]
+  },
+  {
+    "id": "tde_f37afa1b9fb7aa0b",
+    "base_id": "tde_f37afa1b9fb7aa0b",
+    "term": "Basit Fiil",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Herhangi bir ek almamış, kök hâlinde duran fiildir; örneğin \"açılmıştı\" değil, \"aç\" gibi.\n💡 İpucu: Fiilde kökten başka ek yoksa fiil basittir.",
+    "baglam_farki": null,
+    "pattern": "\\bbasit\\s+fiil(?:ler|in|in)?\\b|\\bbasit\\b",
+    "aliases": [
+      "basit fiil",
+      "basit"
+    ]
+  },
+  {
+    "id": "tde_d3b9817c668882ec",
+    "base_id": "tde_d3b9817c668882ec",
+    "term": "Birleşik Fiil",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki sözcüğün birleşmesiyle oluşan veya yardımcı fiille kurulan fiildir; örneğin \"dalgalanıyordu\" değil, \"alım vermek\", \"yapabilmek\" gibi.\n💡 İpucu: \"-ebilmek, -evermek, -mek istemek\" veya deyimleşmiş ikili yapılar birleşik fiildir.",
+    "baglam_farki": null,
+    "pattern": "\\bbirleşik\\s+fiil(?:ler|in)?\\b|\\bbirleşik\\b",
+    "aliases": [
+      "birleşik fiil",
+      "birleşik"
+    ]
+  },
+  {
+    "id": "tde_0bf372f600d838d9",
+    "base_id": "tde_0bf372f600d838d9",
+    "term": "Türemiş Fiil",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Köküne yapım eki eklenerek oluşturulmuş fiildir; örneğin \"dalgalanmak\" (dalga + la + n + mak).\n💡 İpucu: Fiil kökünde yapım eki görüyorsan fiil türemiştir.",
+    "baglam_farki": null,
+    "pattern": "\\btüremiş\\s+fiil(?:ler|in)?\\b|\\btüremiş\\b",
+    "aliases": [
+      "türemiş fiil",
+      "türemiş"
+    ]
+  },
+  {
+    "id": "tde_bed0686ad1e23f21",
+    "base_id": "tde_bed0686ad1e23f21",
+    "term": "Gerçek Anlam",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sözcüğün sözlükteki ilk ve temel anlamıdır; \"renkli tabaklar\" örneğinde olduğu gibi sözcüğün bildiğimiz karşılığıdır.\n💡 İpucu: Sözcük mecaz ya da yan anlam kazanmamışsa gerçek anlamdadır.",
+    "baglam_farki": null,
+    "pattern": "\\bgerçek\\s+anlamda\\b|\\bgerçek\\s+anlam\\b",
+    "aliases": [
+      "gerçek anlam",
+      "temel anlam",
+      "gerçek anlamda kullanım"
+    ]
+  },
+  {
+    "id": "tde_5a736c7c41312900",
+    "base_id": "tde_5a736c7c41312900",
+    "term": "Anlam Akışını Bozma",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir paragrafın konusu veya anlam bütünlüğüyle ilgisi olmayan, konu dışına çıkan cümledir.\n💡 İpucu: Paragraftaki diğer cümlelerin ortak konusunu bul; onun dışında kalan cümle akışı bozar.",
+    "baglam_farki": null,
+    "pattern": "\\banlam\\s+akışını\\s+bozmaktadır\\b",
+    "aliases": [
+      "anlam akışını bozma",
+      "anlam akışını bozmaktadır",
+      "akışı bozan cümle"
+    ]
+  },
+  {
+    "id": "tde_41e028cc6e0a02f5",
+    "base_id": "tde_41e028cc6e0a02f5",
+    "term": "Metroloji",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ölçüm bilimi olarak bilinen, ölçü birimlerini tanımlayan ve ölçüm aletlerinin doğruluğunu denetleyen bilim dalıdır.\n💡 İpucu: \"Metroloji\" sözcüğünü gördüğünde ölçme ve ölçü birimlerini düşün.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]etroloji\\b",
+    "aliases": [
+      "metroloji",
+      "ölçüm bilimi"
+    ]
+  },
+  {
+    "id": "tde_5af7e62ca65d0f23",
+    "base_id": "tde_5af7e62ca65d0f23",
+    "term": "Uluslararası Birimler Sistemi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünyanın ortak kullanımına sunulan, metre, kilogram, saniye gibi temel ölçü birimlerini içeren sistemdir.\n💡 İpucu: SI kısaltması Fransızca \"Système International\"dan gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bUluslararası\\s+Birimler\\s+Sistemi\\b|\\b\\(SI\\)\\b",
+    "aliases": [
+      "Uluslararası Birimler Sistemi",
+      "SI",
+      "SI sistemi"
+    ]
+  },
+  {
+    "id": "tde_713a6d5cee2429f2",
+    "base_id": "tde_713a6d5cee2429f2",
+    "term": "Abartma",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir özelliği olduğundan çok daha büyük veya küçük gösterme sanatıdır; örneğin \"gözlerinden yaş sel gibi aktı\".\n💡 İpucu: Gerçekte mümkün olmayan aşırı büyütme veya küçültme varsa abartma sanatı vardır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]bartma\\b",
+    "aliases": [
+      "abartma",
+      "mübalağa",
+      "hiperbol"
+    ]
+  },
+  {
+    "id": "tde_4914a2a0dffa6651",
+    "base_id": "tde_4914a2a0dffa6651",
+    "term": "Taşhan",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı dönemine ait, yolcuların konakladığı ve tüccarların mal sakladığı taş yapılı handır.\n💡 İpucu: \"Han\" sözcüğü konaklama ve ticaret yapılarını adlandırır.",
+    "baglam_farki": null,
+    "pattern": "\\bTaşhan\\b",
+    "aliases": [
+      "Taşhan",
+      "Taş Han"
+    ]
+  },
+  {
+    "id": "tde_9cad6d15152b3d32",
+    "base_id": "tde_9cad6d15152b3d32",
+    "term": "Konak",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Zengin ve soylu ailelerin oturduğu, genellikle iki katlı büyük geleneksel evdir.\n💡 İpucu: Konaklar Osmanlı sivil mimarisinin önemli örneklerindendir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]onak\\b",
+    "aliases": [
+      "konak"
+    ]
+  },
+  {
+    "id": "tde_7bc5083a5bf4bd8f",
+    "base_id": "tde_7bc5083a5bf4bd8f",
+    "term": "Uçurtma",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Rüzgâr yardımıyla havada uçurulan, çerçeveye gerilmiş kâğıt veya bezden yapılmış oyuncaktır.\n💡 İpucu: Uçurtmanın Çinliler tarafından bulunduğu ve geliştirildiği söylenir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Uu]çurtma\\b",
+    "aliases": [
+      "uçurtma"
+    ]
+  },
+  {
+    "id": "tde_97a75dedd6d7b939",
+    "base_id": "tde_97a75dedd6d7b939",
+    "term": "Haber Metni",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güncel bir olayı okuyucuya 5N1K (ne, nerede, ne zaman, nasıl, neden, kim) yöntemiyle aktaran metin türüdür.\n💡 İpucu: Haber metninde yazar yorum yapmaz, yalnızca olayı nesnel biçimde aktarır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]aber\\s+[Mm]etni\\b",
+    "aliases": [
+      "haber metni",
+      "haber yazısı"
+    ]
+  },
+  {
+    "id": "tde_4a0d47c71c517728",
+    "base_id": "tde_4a0d47c71c517728",
+    "term": "Ünlü Düşmesi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki heceli bazı sözcüklerin ünlüyle başlayan ek aldığında ikinci hecedeki ünlüsünü düşürmesidir (ağız → ağzı, göbek → göbeği değil göbri değil, burun → burnu).\n💡 İpucu: 'Ağız → ağzı' örneğindeki 'ı' ünlüsünün kaybolması ünlü düşmesidir.",
+    "baglam_farki": null,
+    "pattern": "\\bÜnlü [Dd]üşmesi\\b",
+    "aliases": [
+      "ünlü kısalması"
+    ]
+  },
+  {
+    "id": "tde_7a5b4f43195a1041",
+    "base_id": "tde_7a5b4f43195a1041",
+    "term": "Ünlü Daralması",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sözcük sonundaki geniş ünlülerin (a, e) ünlüyle başlayan ek alınca 'ı, i, u, ü'ye daralmasıdır (başla → başlıyor, öde → ödüyor).\n💡 İpucu: '-yor' eki alan 'a, e' bitimli fiillerde görülür: 'göğsünü germek' değil, 'göğsünü germek' örneğinde 'ger-' fiilinin daralması yoktur ama 'başla → başlıyor'da vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bÜnlü [Dd]aralması\\b",
+    "aliases": [
+      "daralma"
+    ]
+  },
+  {
+    "id": "tde_e1ea521ab4bad9b1",
+    "base_id": "tde_e1ea521ab4bad9b1",
+    "term": "Ünsüz Düşmesi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bazı sözcüklerin ek aldığında içindeki bir ünsüzün düşmesidir (küçük → küçümsedi değil, küçülmenin 'k'si düşmez; örn. 'küçük → küçültmek' değil, 'göğüs → göğsünü' örneğinde 's' düşer).\n💡 İpucu: 'Göğüs → göğsünü' örneğinde 's' ünsüzünün kaybolması ünsüz düşmesidir.",
+    "baglam_farki": null,
+    "pattern": "\\bÜnsüz [Dd]üşmesi\\b",
+    "aliases": [
+      "ünsüz yutumu"
+    ]
+  },
+  {
+    "id": "tde_72e7da5b5abfef40",
+    "base_id": "tde_72e7da5b5abfef40",
+    "term": "Konuşturma (İntak)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsan dışındaki varlıkları konuşturarak anlatma sanatıdır; kişileştirmenin bir adım ilerisidir.\n💡 İpucu: Hayvan, bitki ya da eşyalar ağzından konuşma varsa konuşturma sanatı vardır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]onuşturma\\b",
+    "aliases": [
+      "İntak",
+      "intak sanatı"
+    ]
+  },
+  {
+    "id": "tde_8ce24b3aaa43aa9a",
+    "base_id": "tde_8ce24b3aaa43aa9a",
+    "term": "Abartma (Mübalağa)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir özelliği olduğundan çok daha büyük veya küçük göstermek için yapılan söz sanatıdır (Dünyalar kadar su içtim).\n💡 İpucu: Gerçekle bağdaşmayan aşırı ifadeler abartmaya işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]bartma\\b",
+    "aliases": [
+      "Mübalağa",
+      "mübalağa sanatı"
+    ]
+  },
+  {
+    "id": "tde_33fdbc0d663df619",
+    "base_id": "tde_33fdbc0d663df619",
+    "term": "zıt anlamlı sözcük",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Anlamca birbirinin karşıtı olan sözcüklerdir; örneğin 'genç' ile 'yaşlı', 'iyi' ile 'kötü'.\n💡 İpucu: Aynı cümlede karşıtlık kurmak için kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bzıt anlamlı sözcükler\\b",
+    "aliases": [
+      "karşıt anlamlı sözcük",
+      "zıt anlamlı kelime"
+    ]
+  },
+  {
+    "id": "tde_be9684d0daea8a2c",
+    "base_id": "tde_be9684d0daea8a2c",
+    "term": "hayal unsuru",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gerçek hayatta olamayacak, doğa yasalarına aykırı olay ve durumlardır.\n💡 İpucu: Konuşan bitki, haberleşen çiçek gibi canlandırmalar hayal ürünüdür.",
+    "baglam_farki": null,
+    "pattern": "\\bhayal unsuru\\b",
+    "aliases": [
+      "olağanüstülük",
+      "fantastik öge"
+    ]
+  },
+  {
+    "id": "tde_622a17130c3f99bb",
+    "base_id": "tde_622a17130c3f99bb",
+    "term": "Rorschach Testi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişiliği ve duygu durumunu ölçmek için mürekkep lekelerinin yorumlanmasına dayanan psikolojik testtir.\n💡 İpucu: Adını geliştiren psikolog Hermann Rorschach'tan alır.",
+    "baglam_farki": null,
+    "pattern": "\\bRorschach Testi\\b",
+    "aliases": [
+      "Rorschach",
+      "mürekkep lekesi testi"
+    ]
+  },
+  {
+    "id": "tde_063f1e436fa79ff3",
+    "base_id": "tde_063f1e436fa79ff3",
+    "term": "başlık",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir metnin konusunu en kısa biçimde yansıtan söz ya da söz öbeğidir.\n💡 İpucu: Başlık metnin tamamını kapsamalı, yalnız bir ayrıntıya odaklanmamalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bbaşlık\\b",
+    "aliases": [
+      "başlık"
+    ]
+  },
+  {
+    "id": "tde_9c6bf9db20c459f8",
+    "base_id": "tde_9c6bf9db20c459f8",
+    "term": "soru işareti",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Soru bildiren cümlelerin sonuna konan noktalama işaretidir.\n💡 İpucu: İçinde soru sözcüğü geçse de soru anlamı taşımayan cümlelere konmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bsoru işareti\\b",
+    "aliases": [
+      "soru işareti"
+    ]
+  },
+  {
+    "id": "tde_d2dab656b78ef39a",
+    "base_id": "tde_d2dab656b78ef39a",
+    "term": "koşul-sonuç ilişkisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir eylemin gerçekleşmesinin başka bir eyleme bağlı olduğunu anlatan anlam ilişkisidir; genellikle '-sa/-se', 'ise', 'ancak' gibi ifadelerle kurulur.\n💡 İpucu: 'Yağmur yağarsa ekinler suya doyar' cümlesinde sonuç, koşula bağlanmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bkoşul\\s*-\\s*sonuç\\s+ilişkisi\\b",
+    "aliases": [
+      "koşul sonuç ilişkisi",
+      "şart-sonuç ilişkisi"
+    ]
+  },
+  {
+    "id": "tde_a86e42f05a3e1537",
+    "base_id": "tde_a86e42f05a3e1537",
+    "term": "noktalama işareti",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazıda anlamın açık ve doğru anlaşılması için kullanılan nokta, virgül, iki nokta gibi işaretlerdir.\n💡 İpucu: Açıklama veya örnek verilecekse iki nokta, sıralı ifadeler arasında virgül kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bnoktalama\\s+işaret(?:i|leri)\\b",
+    "aliases": [
+      "noktalama"
+    ]
+  },
+  {
+    "id": "tde_6c0b7b51efde56ef",
+    "base_id": "tde_6c0b7b51efde56ef",
+    "term": "günlük",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kişinin yaşadıklarını, duygu ve düşüncelerini günü gününe tarih atarak anlattığı yazı türüdür.\n💡 İpucu: Metnin başında tarih ve 'bugün' gibi ifadeler varsa bu bir günlüktür.",
+    "baglam_farki": null,
+    "pattern": "\\bgünlük\\b",
+    "aliases": [
+      "günce"
+    ]
+  },
+  {
+    "id": "tde_6c35f5c7a58ba62d",
+    "base_id": "tde_6c35f5c7a58ba62d",
+    "term": "Soyadı Kanunu",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türklerin soyadı almasını zorunlu kılan, 1934 yılında çıkarılan kanundur. Bu kanunla her Türk vatandaşı bir soyadı edinmiştir.\n💡 İpucu: Kanun adları ve tarihler büyük harfle ve doğru biçimde yazılmalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bSoyadı\\s+Kanunu\\b",
+    "aliases": [
+      "Soyadı Kanunu (1934)"
+    ]
+  },
+  {
+    "id": "tde_6ad331d3b3928b2f",
+    "base_id": "tde_6ad331d3b3928b2f",
+    "term": "Nobel Ödülü",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bilim, edebiyat ve barış alanlarında dünyaya önemli katkı sunanlara verilen uluslararası ödüldür. Aziz Sancar, 2015'te Nobel Kimya Ödülü alan ilk Türk bilim insanıdır.\n💡 İpucu: Ödül adları özel addır ve büyük harfle yazılır.",
+    "baglam_farki": null,
+    "pattern": "\\bNobel(\\s+[Öö]dülü)?\\b",
+    "aliases": [
+      "Nobel Kimya Ödülü",
+      "Nobel Ödülü"
+    ]
+  },
+  {
+    "id": "tde_a6413d066f1c6e40",
+    "base_id": "tde_a6413d066f1c6e40",
+    "term": "Noktalama yanlışı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazıda nokta, virgül, soru işareti gibi işaretlerin yanlış kullanılmasıdır.\n💡 İpucu: Cümleyi yüksek sesle okuyup duraklama yerlerine dikkat et.",
+    "baglam_farki": null,
+    "pattern": "\\bnoktalama yanlışı\\b",
+    "aliases": [
+      "noktalama hatası"
+    ]
+  },
+  {
+    "id": "tde_6d04dd1337fb22e2",
+    "base_id": "tde_6d04dd1337fb22e2",
+    "term": "Koşul anlamı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir eylemin gerçekleşmesinin başka bir duruma bağlı olduğunu bildiren anlamdır.\n💡 İpucu: \"-sa/-se\", \"ancak\", \"eğer\" gibi ifadeler koşul anlamı taşır.",
+    "baglam_farki": null,
+    "pattern": "\\bkoşul anlamı\\b",
+    "aliases": [
+      "şart anlamı"
+    ]
+  },
+  {
+    "id": "tde_d9d3d422511c4f68",
+    "base_id": "tde_d9d3d422511c4f68",
+    "term": "Öge dizilişi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cümledeki ögelerin hangi sırayla geldiğini gösteren düzendir.\n💡 İpucu: Önce yüklemi bul, sonra diğer ögelere soru sor.",
+    "baglam_farki": null,
+    "pattern": "\\böge dizilişi\\b",
+    "aliases": [
+      "öğe dizilişi"
+    ]
+  },
+  {
+    "id": "tde_3a96f67c229aa2bd",
+    "base_id": "tde_3a96f67c229aa2bd",
+    "term": "Paragraf bölme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir metnin anlam bütünlüğüne göre yeni paragraflara ayrılmasıdır.\n💡 İpucu: Konunun değiştiği ya da yeni bir düşüncenin başladığı cümleye bak.",
+    "baglam_farki": null,
+    "pattern": "\\bparagrafa bölünmek\\b",
+    "aliases": [
+      "paragraf bölme"
+    ]
+  },
+  {
+    "id": "tde_a3dbc662eaa12ae6",
+    "base_id": "tde_a3dbc662eaa12ae6",
+    "term": "3B yazıcı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dijital bir modeli katman katman malzeme ekleyerek somut nesneye dönüştüren cihazdır.\n💡 İpucu: \"3B\" üç boyutlu anlamına gelir, baskı katmanlar hâlinde yapılır.",
+    "baglam_farki": null,
+    "pattern": "\\b3B yazıcı\\b",
+    "aliases": [
+      "üç boyutlu yazıcı"
+    ]
+  },
+  {
+    "id": "tde_7cf3bffde779ffbf",
+    "base_id": "tde_7cf3bffde779ffbf",
+    "term": "yanıltıcı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanı yanlış yola sürükleyen, gerçeği olduğundan farklı gösteren şey.\n💡 İpucu: 'Yanıltıcı geziler' ifadesinde amaçtan uzaklaştıran yolları anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\byanıltıcı\\b",
+    "aliases": [
+      "yanıltıcı"
+    ]
+  },
+  {
+    "id": "tde_f815011d6e671b10",
+    "base_id": "tde_f815011d6e671b10",
+    "term": "konu",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir metinde üzerinde durulan temel düşünce ya da durum.\n💡 İpucu: 'Ne anlatılıyor?' sorusunun yanıtı konuyu verir.",
+    "baglam_farki": null,
+    "pattern": "\\bkonu(su)?\\b",
+    "aliases": [
+      "konu",
+      "parçanın konusu"
+    ]
+  },
+  {
+    "id": "tde_e35d62468f95253b",
+    "base_id": "tde_e35d62468f95253b",
+    "term": "Düşüncenin Akışını Bozan Cümle",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Paragrafın genel konusundan ve anlatım yönünden koparak bütünlüğü bozan cümledir. Paragrafta çıkarılması, anlamı bozmadan akışı düzeltir.\n💡 İpucu: Her cümlenin konu ve anlatım yönünden paragrafa uyup uymadığını kontrol et.",
+    "baglam_farki": null,
+    "pattern": "\\bdüşüncenin akışını boz\\w*\\b",
+    "aliases": [
+      "akışı bozan cümle",
+      "paragraf bütünlüğünü bozan cümle"
+    ]
+  },
+  {
+    "id": "tde_5b05904c9fad3654",
+    "base_id": "tde_5b05904c9fad3654",
+    "term": "Anlam Bilimi (Semantik)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sözcüğün cümle içindeki gerçek veya mecazi anlamını inceleyen dil bilimidir. Sözcükler cümlede temel, yan veya mecaz anlamda kullanılabilir.\n💡 İpucu: Verilen tanımı sözcüğün cümledeki kullanımıyla karşılaştır.",
+    "baglam_farki": null,
+    "pattern": "\\banlamı yay ayraç içinde\\b",
+    "aliases": [
+      "sözcüğün anlamı",
+      "sözcükte anlam"
+    ]
+  },
+  {
+    "id": "tde_06686b77af462775",
+    "base_id": "tde_06686b77af462775",
+    "term": "Ek-Fiil",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İsim soylu sözcükleri yüklem yapmak veya yüklemdeki kip ve kişiyi bildirmek için kullanılan '-imek' fiilidir; 'iyi-ydi', 'güzel-miş' gibi eklerle görünür.\n💡 İpucu: İsim soylu bir sözcüğün sonunda -dır, -ydı, -mış, -sa görürsen ek-fiil olabilir.",
+    "baglam_farki": null,
+    "pattern": "\\bek-fii(l|li)\\b",
+    "aliases": [
+      "ek fiil",
+      "ekfiil"
+    ]
+  },
+  {
+    "id": "tde_b289c34dcefebcef",
+    "base_id": "tde_b289c34dcefebcef",
+    "term": "Amaç-Sonuç İlgisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir işin hangi amaca yönelik yapıldığını anlatan cümle türüdür; \"... diye\", \"...mak için\" gibi kalıplarla kurulur.\n💡 İpucu: \"Niçin, neden yapıldı?\" sorusunun cevabı cümlede amaçsa bu ilgi vardır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]maç[\\s\\-]?[Ss]onuç\\b",
+    "aliases": [
+      "amaç-sonuç cümlesi",
+      "amaç sonuç ilişkisi"
+    ]
+  },
+  {
+    "id": "tde_9e4d9f825ce1b17a",
+    "base_id": "tde_9e4d9f825ce1b17a",
+    "term": "Eş Anlamlı Sözcük",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazılışları farklı ama anlamları aynı olan sözcüklerdir; örneğin \"palto\" ile \"manto\" gibi.\n💡 İpucu: Sözcüğün yerine aynı anlamda başka bir sözcük koyabiliyorsanız eş anlamlısı vardır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]ş\\s*[Aa]nlamlı\\w*\\b",
+    "aliases": [
+      "eş anlamlı kelime",
+      "anlamdaş sözcük"
+    ]
+  },
+  {
+    "id": "tde_6df68381802c7c6a",
+    "base_id": "tde_6df68381802c7c6a",
+    "term": "Benzetme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir varlığı ya da durumu, benzediği başka bir varlıkla karşılaştırarak anlatmadır; \"gibi, kadar, sanki\" gibi sözcüklerle kurulur.\n💡 İpucu: Cümlede \"... gibi\" kalıbı varsa genellikle benzetme vardır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]enzetme\\b",
+    "aliases": [
+      "benzetme sanatı",
+      "teşbih"
+    ]
+  },
+  {
+    "id": "tde_7cf681556bb36729",
+    "base_id": "tde_7cf681556bb36729",
+    "term": "Sanayi Devrimi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "18. yüzyılda İngiltere'de başlayıp Avrupa'ya yayılan, üretimin el tezgâhlarından makineli fabrikalara geçmesidir.\n💡 İpucu: Bu dönemde kırsaldan kentlere göç artmış, işçi sınıfı ve okuryazarlık yükselmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]anayi\\s+[Dd]evrimi\\b",
+    "aliases": [
+      "Sanayi İnkılâbı",
+      "Endüstri Devrimi"
+    ]
+  },
+  {
+    "id": "tde_17efd0f5eb8470a4",
+    "base_id": "tde_17efd0f5eb8470a4",
+    "term": "Duygu Bildiren İfade",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sevinme, korkma, üzülme gibi hisleri yansıtan sözlerdir; \"acı, mutlu, huzur\" gibi sözcükler duygu bildirir.\n💡 İpucu: Cümlede his bildiren bir sözcük yoksa o cümlede duygu ifadesi yoktur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Dd]uygu\\s+[Bb]ildiren\\b",
+    "aliases": [
+      "dugu bildirme",
+      "duygu ifadesi"
+    ]
+  },
+  {
+    "id": "tde_490959d74078ecf3",
+    "base_id": "tde_490959d74078ecf3",
+    "term": "Büyükayı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yedi parlak yıldızdan oluşan, kepçe şeklinde görülen ve gökyüzünde kolayca fark edilen bir takımyıldızdır. Kutup Yıldızı'na yakın olduğu için tüm gece gözlemlenebilir.\n💡 İpucu: Soruda 'kepçeye benzer' ifadesi bu takımyıldızı işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\bBüyükayı\\b",
+    "aliases": [
+      "Büyük Ayı Takımyıldızı"
+    ]
+  },
+  {
+    "id": "tde_c1c2f3fb6285a4ac",
+    "base_id": "tde_c1c2f3fb6285a4ac",
+    "term": "Kutup Yıldızı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gökyüzünde neredeyse sabit duran, Kuzey Kutbu'nu gösterdiği için yön bulmada kullanılan parlak bir yıldızdır. Diğer yıldızlar gece boyunca onun etrafında döner gibi görünür.\n💡 İpucu: 'Etrafında dolandığını görürüz' ifadesi bu yıldızla ilgilidir.",
+    "baglam_farki": null,
+    "pattern": "\\bKutup Yıldızı\\b",
+    "aliases": [
+      "Kutup Yıldızı'nın",
+      "kutup yıldızı"
+    ]
+  },
+  {
+    "id": "tde_1aa2d272e498fdff",
+    "base_id": "tde_1aa2d272e498fdff",
+    "term": "Farabi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "870'te Türkistan'da doğan, İslam felsefesinin kurucusu sayılan Türk filozof, bilgin ve sanatçıdır. Eski Yunan filozoflarının eserlerini Arapçaya çevirmiş, tıp ve musikiyle de ilgilenmiştir.\n💡 İpucu: 'İslam felsefesinin kurucusu' ifadesi onu tanıtan en önemli ipucudur.",
+    "baglam_farki": null,
+    "pattern": "\\bFarabi\\b",
+    "aliases": [
+      "Farabi'nin"
+    ]
+  },
+  {
+    "id": "tde_f76f618648525c04",
+    "base_id": "tde_f76f618648525c04",
+    "term": "Kurtuluş Savaşı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Türk milletinin 1919-1922 yılları arasında ülkeyi işgalcilerden kurtarmak için verdiği savaştır. Bu yıllarda yaşayan sanatçıların eserlerinde kahramanlık ve direniş temaları sık işlenir.\n💡 İpucu: Edebiyat sorularında 'o yıllarda yaşayan sanatçı' denince bu dönem kastedilir.",
+    "baglam_farki": null,
+    "pattern": "\\bKurtuluş Savaşı\\b",
+    "aliases": [
+      "Milli Mücadele",
+      "İstiklal Harbi"
+    ]
+  },
+  {
+    "id": "tde_5c5b75be4331c8b2",
+    "base_id": "tde_5c5b75be4331c8b2",
+    "term": "Maveraünnehir",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ceyhun ve Seyhun ırmakları arasında kalan, Semerkant ve Buhara gibi şehirleri içine alan bölgenin eski adıdır. Türk-İslam tarihinin önemli kültür merkezlerinden biridir.\n💡 İpucu: Gezi yazılarında Semerkant, Buhara gibi şehirler geçince bu bölge adı karşınıza çıkar.",
+    "baglam_farki": null,
+    "pattern": "\\bMaveraünnehir\\b",
+    "aliases": [
+      "Maveraünnehir'in",
+      "Ceyhun ile Seyhun arası"
+    ]
+  },
+  {
+    "id": "tde_c19ffe382157bb38",
+    "base_id": "tde_c19ffe382157bb38",
+    "term": "asit yağmuru",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fabrika bacaları ve egzozlardan çıkan sülfür oksit ile azot oksit gazlarının havadaki su buharıyla birleşip asit oluşturmasıyla meydana gelen çevre felaketidir. Yağmur, kar, dolu ve sis şeklinde yeryüzüne ulaşır.\n💡 İpucu: Sülfürik asit ve nitrik asit geçen paragraflar bu olayı anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\basit yağmuru\\b|\\basitli su buharı\\b",
+    "aliases": [
+      "asitli yağış"
+    ]
+  },
+  {
+    "id": "tde_892ac9685e924dfc",
+    "base_id": "tde_892ac9685e924dfc",
+    "term": "neden-sonuç ilgisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cümlede bir eylemin hangi nedenden kaynaklandığının veya neye yol açtığının belirtilmesidir. 'İçin, -dığından, -dığı için' gibi ifadeler bu ilgiyi kurar.\n💡 İpucu: 'Yakın olduğu için gözlemlenir' ifadesi klasik bir neden-sonuç cümlesidir.",
+    "baglam_farki": null,
+    "pattern": "\\bneden[- ]sonuç ilgisi\\b",
+    "aliases": [
+      "neden-sonuç ilişkisi"
+    ]
+  },
+  {
+    "id": "tde_c4353639ea1107d1",
+    "base_id": "tde_c4353639ea1107d1",
+    "term": "koşul-sonuç ilgisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir eylemin gerçekleşmesinin başka bir eylemin gerçekleşmesine bağlı olmasıdır. '-sa/-se, -dıkça, eğer' gibi ifadeler koşul bildirir.\n💡 İpucu: 'Gözlemlersek görürüz' ifadesinde koşul-sonuç ilgisini görürsünüz.",
+    "baglam_farki": null,
+    "pattern": "\\bkoşul[- ]sonuç ilgisi\\b",
+    "aliases": [
+      "koşul-sonuç ilişkisi",
+      "şart-sonuç"
+    ]
+  },
+  {
+    "id": "tde_247c7dcd78d48bc0",
+    "base_id": "tde_247c7dcd78d48bc0",
+    "term": "amaç-sonuç ilgisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir eylemin hangi amaca yönelik yapıldığının belirtildiği cümle yapısıdır. 'İçin, amacıyla, -mek üzere' gibi ifadeler amaç bildirir.\n💡 İpucu: 'Verileri toplamak için geliştirilmiş' ifadesi amaç-sonuç ilgisine örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bamaç[- ]sonuç ilgisi\\b",
+    "aliases": [
+      "amaç-sonuç ilişkisi"
+    ]
+  },
+  {
+    "id": "tde_db06f9aa4241bda1",
+    "base_id": "tde_db06f9aa4241bda1",
+    "term": "tıbbi atık",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hastane, laboratuvar ve tıp merkezleri gibi sağlık kuruluşlarında kullanılan malzemelerin oluşturduğu atıklardır. Enfeksiyon riski taşıdığı için özel şekilde toplanıp imha edilir.\n💡 İpucu: Soruda sağlık kuruluşları sıralandıktan sonra gelen 'gibi' ifadesi virgül gerektirir.",
+    "baglam_farki": null,
+    "pattern": "\\btıbbi atık\\b",
+    "aliases": [
+      "sağlık kuruluşu atığı"
+    ]
+  },
+  {
+    "id": "tde_2ce45e3ae61f2ec1",
+    "base_id": "tde_2ce45e3ae61f2ec1",
+    "term": "satranç",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki oyuncunun 64 kareli bir tahtada oynadığı zekâ oyunudur. Amaç, rakibin şahını mat ederek oyunu kazanmaktır.\n💡 İpucu: 'Rakibin şahını alarak mat etmek' ifadesi oyunun kazanma koşulunu belirtir.",
+    "baglam_farki": null,
+    "pattern": "\\bsatranç\\b",
+    "aliases": [
+      "satranç tahtası",
+      "satranç taşı"
+    ]
+  },
+  {
+    "id": "tde_380943eacea6b7dd",
+    "base_id": "tde_380943eacea6b7dd",
+    "term": "bardağı taşır­mak",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kimsenin sabrının tükenmesi, tahammülünün kalmaması anlamındaki deyimdir. Genellikle olumsuz davranışların birikerek artması bu deyimle anlatılır.\n💡 İpucu: 'Kaba davranışlar' birikince bu deyim kullanılır; cevap 'sabrını tüketmek'tir.",
+    "baglam_farki": null,
+    "pattern": "\\bbardağı taşır\\w*\\b",
+    "aliases": [
+      "bardağı taşırması",
+      "sabrını tüketmek"
+    ]
+  },
+  {
+    "id": "tde_10954a3ce6e1c927",
+    "base_id": "tde_10954a3ce6e1c927",
+    "term": "akıllı ulaşım sistemleri",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Trafikle ilgili verileri toplayıp analiz ederek yoğunluğu azaltmayı ve kazaları önlemeyi amaçlayan teknolojik sistemlerdir. Kavşaklara yerleştirilen kameralarla araç sayımı yapılır.\n💡 İpucu: Paragrafta 'kamera' ve 'yeşil ışık süresi' geçince bu sistemden söz ediliyor demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bakıllı ulaşım sistemleri\\b",
+    "aliases": [
+      "akıllı trafik sistemi"
+    ]
+  },
+  {
+    "id": "tde_ce8223fc763fdc35",
+    "base_id": "tde_ce8223fc763fdc35",
+    "term": "Eş anlamlılık (Anlamdaşlık)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazılışları farklı ama anlamları aynı olan sözcükler arasındaki ilişkidir; örneğin \"kitap\" ve \"eser\" gibi. Bu sözcüklere anlamdaş (eş anlamlı) sözcükler denir.\n💡 İpucu: İki sözcük birbirinin yerine kullanılabiliyorsa anlamdaştırlar.",
+    "baglam_farki": null,
+    "pattern": "\\bEş anlamlılık\\b|\\bAnlamdaşlık\\b|\\bEş anlamlı\\b|\\bAnlamdaş\\b",
+    "aliases": [
+      "Anlamdaşlık",
+      "Eş Anlamlılık",
+      "Anlamdaş Sözcükler"
+    ]
+  },
+  {
+    "id": "tde_38ff43e5d51b2787",
+    "base_id": "tde_38ff43e5d51b2787",
+    "term": "Eş seslilik (Sesteşlik)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazılışları ve okunuşları aynı olduğu hâlde anlamları farklı olan sözcükler arasındaki ilişkidir; örneğin \"yüz\" (sayı), \"yüz\" (organ) ve \"yüz\" (yüzmek fiili) gibi.\n💡 İpucu: Aynı sözcüğün cümlede tamamen farklı iki anlamda kullanılması sesteşliğe işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\bEş seslilik\\b|\\bSesteşlik\\b|\\bSesteş\\b",
+    "aliases": [
+      "Sesteşlik",
+      "Eş Sesli Sözcükler",
+      "Sesteş Sözcükler"
+    ]
+  },
+  {
+    "id": "tde_6c8688542c75b7ae",
+    "base_id": "tde_6c8688542c75b7ae",
+    "term": "Kişisel Görüş",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kişinin kendi duygu, düşünce ve beğenisine dayalı, kanıtlanamayan yargılardır; \"bence\", \"çok acayip\", \"en güzel\" gibi ifadelerle belirir.\n💡 İpucu: Cümlede beğeni, tahmin veya yorum bildiren sözcükler varsa anlatım özneldir.",
+    "baglam_farki": null,
+    "pattern": "\\bkişisel bir görüşe\\b|\\bkişisel görüş\\b|\\böznel\\b",
+    "aliases": [
+      "Öznel Anlatım",
+      "Kişisel Görüş",
+      "Öznellik"
+    ]
+  },
+  {
+    "id": "tde_b556eb4ee620f1ed",
+    "base_id": "tde_b556eb4ee620f1ed",
+    "term": "Anlamlı Metin Oluşturma (Cümle Sıralama)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dağınık verilen cümleleri konu, anlam ve mantık akışına göre doğru sıraya dizerek bütünleşik bir paragraf oluşturmaktır.\n💡 İpucu: Genelden özele veya tanımdan örneğe giden akışı izle; bağlaç ve zamirler sırayı verir.",
+    "baglam_farki": null,
+    "pattern": "\\banlamlı bir metin\\b|\\bcümle sıralama\\b|\\bparagraf sıralama\\b",
+    "aliases": [
+      "Cümle Sıralama",
+      "Paragraf Oluşturma",
+      "Anlamlı Metin Oluşturma"
+    ]
+  },
+  {
+    "id": "tde_f0eb5c345ecaad83",
+    "base_id": "tde_f0eb5c345ecaad83",
+    "term": "Ana Fikir (Ana Düşünce)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir parçanın yazılış amacını ve bütününden çıkan temel yargısını gösteren ana düşüncedir; yazarın okura iletmek istediği asıl iletidir.\n💡 İpucu: \"Bu parça hangi soruya yanıt vermek amacıyla yazılmıştır?\" sorusunda parçanın açıkladığı temel merak konusunu araştır.",
+    "baglam_farki": null,
+    "pattern": "\\bana fikri\\b|\\bana düşünceyi\\b|\\bana fikir\\b|\\bana düşünce\\b|\\bparçanın amacı\\b|\\byanıt vermek amacıyla\\b",
+    "aliases": [
+      "Ana Fikir",
+      "Ana Düşünce",
+      "Ana Düşünce (Ana Fikir)"
+    ]
+  },
+  {
+    "id": "tde_594c9465ab30dd23",
+    "base_id": "tde_594c9465ab30dd23",
+    "term": "Noktalı Virgül",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Virgülden güçlü, noktadan zayıf olan noktalama işaretidir. Ögeleri virgülle ayrılmış grupları birbirinden ayırmada kullanılır.\n💡 İpucu: Cümle içinde virgüllü gruplar varsa araya noktalı virgül konur.",
+    "baglam_farki": null,
+    "pattern": "\\bNoktalı Virgül\\b|\\bnoktalı virgül\\b",
+    "aliases": [
+      "noktalı virgül işareti",
+      "semicolon"
+    ]
+  },
+  {
+    "id": "tde_00fc5eea47035d04",
+    "base_id": "tde_00fc5eea47035d04",
+    "term": "Noktalama Eksikliği",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cümlede bulunması gereken noktalama işaretinin konulmamasıdır. Sıralı ögeleri veya virgülle ayrılması gereken sözcükleri ayırmayan cümlelerde görülür.\n💡 İpucu: Uzun cümlelerde ögeleri ayıran işaretlerin eksik olup olmadığını kontrol et.",
+    "baglam_farki": null,
+    "pattern": "\\bNoktalama Eksikliği\\b|\\bnoktalama eksikliği\\b",
+    "aliases": [
+      "noktalama hatası"
+    ]
+  },
+  {
+    "id": "tde_e5bc365045a91c7a",
+    "base_id": "tde_e5bc365045a91c7a",
+    "term": "Düşüncenin Akışı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir konuşma ya da metinde düşüncelerin mantıklı bir sırayla ilerlemesidir. Boşluğa gelecek ifade, akıştaki konuyla uyumlu olmalıdır.\n💡 İpucu: Cevabın içeriğini özetleyen soru, akışa uygundur.",
+    "baglam_farki": null,
+    "pattern": "\\bDüşüncenin Akışı\\b|\\bdüşüncenin akışına göre\\b",
+    "aliases": [
+      "anlam akışı"
+    ]
+  },
+  {
+    "id": "tde_9777c12efcc7eb0d",
+    "base_id": "tde_9777c12efcc7eb0d",
+    "term": "Grafik Okuma",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir grafikteki verileri inceleyerek sonuçlar çıkarmadır. Grafikteki oranlar karşılaştırılarak sorulan yargının doğruluğu denetlenir.\n💡 İpucu: Grafikteki çubukların yüksekliklerini kıyaslayarak yorum yap.",
+    "baglam_farki": null,
+    "pattern": "\\bGrafik Okuma\\b|\\bgrafiğe göre\\b",
+    "aliases": [
+      "grafik yorumlama",
+      "veri okuma"
+    ]
+  },
+  {
+    "id": "tde_49e2e3b3b0c427b8",
+    "base_id": "tde_49e2e3b3b0c427b8",
+    "term": "Sergi Davetiyesi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanları bir sergiye çağırmak amacıyla yazılan kısa metindir. Davet edilen kişilere hitaben, ikna edici ve içten bir dille yazılır.\n💡 İpucu: Davetiyede hitap ve davet amacı gözetilir.",
+    "baglam_farki": null,
+    "pattern": "\\bSergi Davetiyesi\\b|\\bsergi davetiyesinden\\b",
+    "aliases": [
+      "davetiye"
+    ]
+  },
+  {
+    "id": "tde_24a5cc751915d6c5",
+    "base_id": "tde_24a5cc751915d6c5",
+    "term": "Amaç-Sonuç İligisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cümlede bir eylemin hangi amaca hizmet ettiğinin veya neyin hangi sonuca yol açtığının birlikte verilmesidir. Genellikle \"için, -mek için, diye, -dığından dolayı\" gibi ifadelerle kurulur.\n💡 İpucu: Cümlede \"neden yapıldı?\" sorusunun yanıtı varsa amaç-sonuç ilgisi vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bamaç[-\\s]sonuç(\\s+ilgisi)?\\b",
+    "aliases": [
+      "amaç sonuç ilişkisi",
+      "amaç-sonuç cümlesi"
+    ]
+  },
+  {
+    "id": "tde_029a5638dbb0f701",
+    "base_id": "tde_029a5638dbb0f701",
+    "term": "Sayısal Veri",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir metinde sayı, ölçüm, yüzde veya tarih gibi nicel bilgilerin kullanılmasıdır. Anlatımı somutlaştırır ve inandırıcılık kazandırır.\n💡 İpucu: Metinde \"130 metre, 200 milyon yıl\" gibi ifadeler varsa sayısal veri kullanılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]ayısal\\s+verilere\\b",
+    "aliases": [
+      "sayısal veri",
+      "istatistiksel veri"
+    ]
+  },
+  {
+    "id": "tde_c30025ced75dfdb3",
+    "base_id": "tde_c30025ced75dfdb3",
+    "term": "Metin Türleri",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İçerik, biçim ve amacına göre metinlerin sınıflandırılmasıdır; mektup, günlük, gezi yazısı, haber, öykü gibi türleri kapsar.\n💡 İpucu: Metnin kim tarafından, kime ve hangi amaçla yazıldığına bakarak türü bulabilirsin.",
+    "baglam_farki": null,
+    "pattern": "\\bmetin\\s+türlerinden\\b",
+    "aliases": [
+      "metin türü",
+      "yazı türleri"
+    ]
+  },
+  {
+    "id": "tde_bf35700e78c457e6",
+    "base_id": "tde_bf35700e78c457e6",
+    "term": "Anlam İlişkisi (Yükselmek)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sözcüğün temel ve yan anlamlarının cümle içindeki kullanımını gösterir. \"Yükselmek\"; yukarı çıkmak, artmak, güçlenmek ve yücelmek gibi farklı anlamlarda kullanılabilir.\n💡 İpucu: Sözcüğün cümlede hangi anlamıyla kullanıldığını bulmak için yerine eş anlamlı bir sözcük koy.",
+    "baglam_farki": null,
+    "pattern": "\\byükselmek\\b",
+    "aliases": [
+      "yükselmek sözcüğü",
+      "kelimenin anlamları"
+    ]
+  },
+  {
+    "id": "tde_9c415e2c972f9a1d",
+    "base_id": "tde_9c415e2c972f9a1d",
+    "term": "kanıtlanabilirlik",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cümledeki yargının gözlem, ölçüm veya belgeyle doğrulanıp doğrulanamaması durumudur.\n💡 İpucu: \"Bence, çok güzel\" gibi kişisel yargılar kanıtlanamaz; sayı, tarih ve olgular kanıtlanabilir.",
+    "baglam_farki": null,
+    "pattern": "\\bkanıtlanabilirlik\\b",
+    "aliases": [
+      "kanıtlanabilirlik açısından"
+    ]
+  },
+  {
+    "id": "tde_0fcf7edbf11062b0",
+    "base_id": "tde_0fcf7edbf11062b0",
+    "term": "çekimli fiil",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kip ve kişi eki alarak yargı bildiren, cümlede yüklem olabilen fiildir.\n💡 İpucu: \"gelmiştir, yüksektir\" gibi kip/kişi eki taşıyan sözcükler çekimli fiildir; \"yapılar, kavim\" isimdir.",
+    "baglam_farki": null,
+    "pattern": "\\bçekimli fiil\\b",
+    "aliases": [
+      "çekimli eylem"
+    ]
+  },
+  {
+    "id": "tde_a07aef1f1150ea30",
+    "base_id": "tde_a07aef1f1150ea30",
+    "term": "noktalama işaretleri",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazıda anlamı belirginleştirmek ve okumayı kolaylaştırmak için kullanılan virgül, nokta, soru işareti gibi işaretlerdir.\n💡 İpucu: Soru anlamı varsa \"?\", sıralama varsa \",\", kesinti varsa \"…\" düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bnoktalama işaretleri\\b",
+    "aliases": [
+      "noktalama"
+    ]
+  },
+  {
+    "id": "tde_b5dec5a861f54460",
+    "base_id": "tde_b5dec5a861f54460",
+    "term": "Çok Anlamlılık",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sözcüğün farklı cümlelerde farklı anlamlar kazanmasıdır. Örneğin \"bağlı\" sözcüğü bağlantı, şart, kurumsal bağlılık ve sadakat anlamlarında kullanılabilir.\n💡 İpucu: Aynı sözcük farklı cümlelerde farklı kavramlar anlatıyorsa çok anlamlıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bçok anlaml\\w*\\b|\\banlamlarından\\b",
+    "aliases": [
+      "çok anlamlılık",
+      "anlam çokluğu"
+    ]
+  },
+  {
+    "id": "tde_1357e3674940cc06",
+    "base_id": "tde_1357e3674940cc06",
+    "term": "Düşünceyi Geliştirme Yolları",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir düşünceyi açıklamak ve desteklemek için kullanılan yöntemlerdir. Tanımlama, örneklendirme, benzetme, karşılaştırma ve tanıklık gösterme başlıcalarıdır.\n💡 İpucu: Metinde \"ise\", \"gibi\", \"örneğin\" gibi ifadeler sırasıyla karşılaştırma, benzetme ve örneklendirmenin işaretçisidir.",
+    "baglam_farki": null,
+    "pattern": "\\bdüşünceyi geliştirme yollar\\w*\\b|\\bdüşünceyi geliştirme\\b",
+    "aliases": [
+      "anlatım teknikleri",
+      "düşünceyi geliştirme teknikleri"
+    ]
+  },
+  {
+    "id": "tde_5109372de7a947fe",
+    "base_id": "tde_5109372de7a947fe",
+    "term": "Anlamı Kapatmak (Deyim)",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Soru kökünde \"altı çizili\" ifadesi, o sözcük veya söz grubunun metindeki anlamının sorulduğunu gösterir. Genellikle deyim veya sözcüğün anlamı incelenir.\n💡 İpucu: Altı çizili ifadenin anlamını bulmak için cümleyi o ifade olmadan oku; boşlukta hangi anlam gerekiyorsa cevap odur.",
+    "baglam_farki": null,
+    "pattern": "\\baltı çizili\\b",
+    "aliases": [
+      "altı çizili söz"
+    ]
+  },
+  {
+    "id": "tde_58177a4371518ccc",
+    "base_id": "tde_58177a4371518ccc",
+    "term": "Paragraf – Soruya Yanıt Bulma",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir paragrafın hangi soruya yanıt olarak yazıldığını bulmayı gerektiren soru tipidir. Paragrafın ana konusu ve odak noktası belirlenir.\n💡 İpucu: Paragrafın ilk ve son cümlelerindeki vurgulanmış bilgi, hangi soruya yanıt verildiğini gösterir; şıklardaki soruları metinle eşleştir.",
+    "baglam_farki": null,
+    "pattern": "\\byanıt ver\\w*\\b|\\byanıt vermek amacıyla\\b",
+    "aliases": [
+      "paragrafın amacı",
+      "soruya yanıt"
+    ]
+  },
+  {
+    "id": "tde_43236913d156b660",
+    "base_id": "tde_43236913d156b660",
+    "term": "Anlatım Bozukluğu",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir cümlede anlamın veya dil bilgisi kurallarının bozulmasıdır; gereksiz sözcük kullanımı, öğe eksikliği veya yanlış bağlaç seçimi gibi nedenlerle ortaya çıkar.\n💡 İpucu: Boşluğa getirilecek bağlacın önceki cümleyle anlam ilişkisini (karşıtlık, neden-sonuç) kontrol et.",
+    "baglam_farki": null,
+    "pattern": "\\bAnlatım Bozukluğu\\b|\\banlatım bozulur\\b|\\banlatım\\s+bozukluğu\\b",
+    "aliases": [
+      "anlatım bozukluğu",
+      "dil yanlışı"
+    ]
+  },
+  {
+    "id": "tde_b066f05328338224",
+    "base_id": "tde_b066f05328338224",
+    "term": "Sıralama Mantığı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dağınık cümleleri olay, zaman ve neden-sonuç bağlantısına göre sıralayıp anlamlı bir metin oluşturmaktır.\n💡 İpucu: Önce olayı tanıtan cümleyi, sonra merakı uyandıranı, en son cevap veren cümleyi bul.",
+    "baglam_farki": null,
+    "pattern": "\\bSıralama Mantığı\\b|\\bmantık akışına\\s+göre\\b|\\bmantık\\s+akışına\\b",
+    "aliases": [
+      "cümle sıralama",
+      "paragraf oluşturma"
+    ]
+  },
+  {
+    "id": "tde_1c78cbd6eb43eef8",
+    "base_id": "tde_1c78cbd6eb43eef8",
+    "term": "Anlam Kayması",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sözcüğün cümle içindeki bağlama göre kazandığı anlamın yanlış yorumlanması veya değerlendirilmesidir.\n💡 İpucu: \"bağlıyor\" sözcüğü burada sevgi ve yakınlık anlamındadır; çaresizlik değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bAnlam Kayması\\b|\\bmetne kattığı\\s+anlam\\b|\\bmetne\\s+kattığı\\s+anlamla\\b",
+    "aliases": [
+      "sözcüğün metne kattığı anlam",
+      "anlam değişmesi"
+    ]
+  },
+  {
+    "id": "tde_f0613c7127838c61",
+    "base_id": "tde_f0613c7127838c61",
+    "term": "Ulaşılabilir Yargı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Metinde doğrudan yazılmasa bile verilen bilgilerden yola çıkarak ulaşılabilecek sonuçlardır.\n💡 İpucu: Metinde hiç değinilmeyen veya metinle çelişen yargılar ulaşılamaz sayılır.",
+    "baglam_farki": null,
+    "pattern": "\\bUlaşılabilir Yargı\\b|\\byargılarından hangilerine ulaşılabilir\\b|\\byargılarından\\s+hangilerine\\s+ulaşılabilir\\b",
+    "aliases": [
+      "çıkarım yapma",
+      "metinden çıkarım"
+    ]
+  },
+  {
+    "id": "tde_1fc3668eef8b2346",
+    "base_id": "tde_1fc3668eef8b2346",
+    "term": "mürdüm eriği",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mor kabuklu, tatlı ve sulu bir erik türüdür.\n💡 İpucu: 'Mürdüm' rengi koyu moru çağrıştırır; eriğin bir çeşididir.",
+    "baglam_farki": null,
+    "pattern": "\\bmürdüm\\s+eriği\\b",
+    "aliases": [
+      "mürdüm eriği"
+    ]
+  },
+  {
+    "id": "tde_43dd520a75fe18e7",
+    "base_id": "tde_43dd520a75fe18e7",
+    "term": "İskandinav Dağları",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İskandinav Yarımadası boyunca uzanan, Norveç ve İsveç'teki sıradağlardır.\n💡 İpucu: Yarımadanın omurgası gibi düşünülebilir.",
+    "baglam_farki": null,
+    "pattern": "\\bİskandinav\\s+Dağları\\b",
+    "aliases": [
+      "İskandinav Dağları"
+    ]
+  },
+  {
+    "id": "tde_b7f0b46b575eeae7",
+    "base_id": "tde_b7f0b46b575eeae7",
+    "term": "fosil yakıt",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kömür, petrol ve doğal gaz gibi, canlı kalıntılarının milyonlarca yılda dönüşmesiyle oluşan yakıtlardır.\n💡 İpucu: 'Fosil' kelimesi eski canlı kalıntılarını hatırlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bfosil\\s+yakıt(lar)?\\b",
+    "aliases": [
+      "fosil yakıt",
+      "fosil yakıtlar"
+    ]
+  },
+  {
+    "id": "tde_d5a4a861824aff72",
+    "base_id": "tde_d5a4a861824aff72",
+    "term": "sera gazı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atmosferde ısıyı tutarak dünyanın ısınmasına yol açan gazlardır; karbondioksit başlıcalarındandır.\n💡 İpucu: Sera gibi içeriyi sıcak tutar.",
+    "baglam_farki": null,
+    "pattern": "\\bsera\\s+gaz[ıi]\\b",
+    "aliases": [
+      "sera gazı"
+    ]
+  },
+  {
+    "id": "tde_450f48a2edfc6bac",
+    "base_id": "tde_450f48a2edfc6bac",
+    "term": "yenilenebilir enerji",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş, rüzgâr ve su gibi kendini sürekli yenileyen kaynaklardan elde edilen enerjidir.\n💡 İpucu: Tükenmeyen, doğada kendini yenileyen kaynaklar.",
+    "baglam_farki": null,
+    "pattern": "\\byenilenebilir\\s+enerji\\b",
+    "aliases": [
+      "yenilenebilir enerji"
+    ]
+  },
+  {
+    "id": "tde_c0e32f7de29731ce",
+    "base_id": "tde_c0e32f7de29731ce",
+    "term": "yapay zekâ",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bilgisayarların insan gibi öğrenme, düşünme ve karar verme yeteneği kazanmasını sağlayan teknolojidir.\n💡 İpucu: 'Yapay' olan, insan zekâsını taklit eden makinelerdir.",
+    "baglam_farki": null,
+    "pattern": "\\byapay\\s+zek[âa]\\b",
+    "aliases": [
+      "yapay zekâ",
+      "yapay zeka"
+    ]
+  },
+  {
+    "id": "tde_2bf62418983d8e03",
+    "base_id": "tde_2bf62418983d8e03",
+    "term": "Anlatım Biçimi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Anlatım biçimi, yazarın metinde düşüncelerini ve izlenimlerini aktarma yoludur. Öyküleyici, betimleyici, açıklayıcı ve tartışmacı gibi türleri vardır.\n💡 İpucu: Metinde olay zinciri varsa öyküleyici, ayrıntılı gözlem varsa betimleyici anlatım vardır.",
+    "baglam_farki": null,
+    "pattern": "\\banlatım\\s+biçim(?:leri|inin|i)?\\b",
+    "aliases": [
+      "Anlatım Türü"
+    ]
+  },
+  {
+    "id": "tde_64d9b6b97cd9d1f8",
+    "base_id": "tde_64d9b6b97cd9d1f8",
+    "term": "Düşünce Akışı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Düşünce akışı, metindeki cümlelerin mantıklı bir sıra ve bağlantı içinde ilerlemesidir. Konu dışı cümle bu akışı bozar.\n💡 İpucu: Cümleler arasındaki geçişi sağlayan bağlaç ve tekrarlanan kelimeleri takip ederek akışı bozan cümleyi bul.",
+    "baglam_farki": null,
+    "pattern": "\\bdüşünce\\s+akış(?:ını|ı)?\\b",
+    "aliases": [
+      "Düşünce Zinciri"
+    ]
+  },
+  {
+    "id": "tde_bdc1a92f556366fe",
+    "base_id": "tde_bdc1a92f556366fe",
+    "term": "Varsayım",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Varsayım, doğru olup olmadığı bilinmeyen bir durumu doğru kabul ederek konuşmaktır. 'Düşünün ki', 'olduğunu varsayalım' gibi ifadelerle kurulur.\n💡 İpucu: 'Olsaydı ne yapardınız?' gibi hayali durum bildiren cümleler varsayım anlamı taşır.",
+    "baglam_farki": null,
+    "pattern": "\\bvarsay(?:ım|arak|alım)\\b",
+    "aliases": [
+      "Faraziye",
+      "Hipotez"
+    ]
+  },
+  {
+    "id": "tde_98c24a9b9d47647e",
+    "base_id": "tde_98c24a9b9d47647e",
+    "term": "Olasılık",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Olasılık, bir şeyin gerçekleşme ihtimalinin bulunmasıdır. 'Belki', 'galiba', 'muhtemelen' gibi kelimeler olasılık anlamı katar.\n💡 İpucu: Kesinlik bildirmeyen, ihtimal içeren ifadeler olasılık anlamındadır.",
+    "baglam_farki": null,
+    "pattern": "\\bolasılık\\b",
+    "aliases": [
+      "İhtimal"
+    ]
+  },
+  {
+    "id": "tde_95bbb4ed6c0a6901",
+    "base_id": "tde_95bbb4ed6c0a6901",
+    "term": "Tahmin",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tahmin, eldeki bilgilere dayanarak bir şeyin ne olacağını kestirmeye çalışmaktır. 'Sanırım', 'zannederim' gibi ifadeler tahmin bildirir.\n💡 İpucu: Geleceğe dönük kestirimler tahmin; kanıta dayanmayan genel kabul varsayımdır.",
+    "baglam_farki": null,
+    "pattern": "\\btahmin(?:i|de|ini)?\\b",
+    "aliases": [
+      "Öngörü"
+    ]
+  },
+  {
+    "id": "tde_223c4f96c9881a36",
+    "base_id": "tde_223c4f96c9881a36",
+    "term": "Öneri",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Öneri, bir konuda yapılması gerekeni bildiren tekliftir. 'Bence', 'şöyle yapmalı' gibi ifadeler öneri anlamı taşır.\n💡 İpucu: Soruda 'yapın', 'etmeli' gibi yönlendirme varsa öneri; 'düşünün' varsa varsayım söz konusudur.",
+    "baglam_farki": null,
+    "pattern": "\\böneri\\b",
+    "aliases": [
+      "Teklif"
+    ]
+  },
+  {
+    "id": "tde_28d59f0aca5ffb54",
+    "base_id": "tde_28d59f0aca5ffb54",
+    "term": "Çini Soba",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çini soba, üzeri renkli çini kaplı, süslü eski tip ısıtma aracıdır. Metinde miras kalan eşyalar arasında geçer.\n💡 İpucu: 'Çini' kelimesi seramik kaplama tekniğidir; soba gibi eşya adlarıyla birlikte sıfat tamlaması oluşturur.",
+    "baglam_farki": null,
+    "pattern": "\\bçini\\s+soba\\b",
+    "aliases": [
+      "Seramik Soba"
+    ]
+  },
+  {
+    "id": "tde_384503d8799fc7b1",
+    "base_id": "tde_384503d8799fc7b1",
+    "term": "Halley Kuyruklu Yıldızı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Halley Kuyruklu Yıldızı, yaklaşık 76 yılda bir Dünya'nın yakınından geçen ünlü bir kuyruklu yıldızdır. Adını İngiliz astronom Edmond Halley'den alır.\n💡 İpucu: Özel ad olan 'Halley' büyük harfle başlar; kuyruklu yıldız adları bu şekilde yazılır.",
+    "baglam_farki": null,
+    "pattern": "\\bHalley\\s+[kK]uyruklu\\s+[yY]ıldızı?\\b",
+    "aliases": [
+      "Halley"
+    ]
+  },
+  {
+    "id": "tde_f979b6587ffc231f",
+    "base_id": "tde_f979b6587ffc231f",
+    "term": "James Webb Uzay Teleskobu",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "James Webb Uzay Teleskobu, uzayı gözlemlemek için geliştirilmiş en gelişmiş teleskoplardan biridir. Dünya'dan yaklaşık 1,5 milyon km uzakta görev yapar.\n💡 İpucu: Kurum ve araç adları olan 'James Webb Uzay Teleskobu' her kelimesi büyük harfle yazılır.",
+    "baglam_farki": null,
+    "pattern": "\\bJames\\s+Webb\\s+Uzay\\s+Teleskobu\\b",
+    "aliases": [
+      "JWST"
+    ]
+  },
+  {
+    "id": "tde_d6c38b7e8d1f5550",
+    "base_id": "tde_d6c38b7e8d1f5550",
+    "term": "Gökmen Uzay Havacılık Eğitim Merkezi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gökmen Uzay Havacılık Eğitim Merkezi, Bursa'da bulunan ve Avrupa'nın en büyük uzay eğitim merkezlerinden biridir.\n💡 İpucu: Kurum adları bitişik ve büyük harfle yazılır; kısaltması GUHEM'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bGökmen\\s+Uzay\\s+Havacılık\\s+Eğitim\\s+Merkezi\\b",
+    "aliases": [
+      "GUHEM"
+    ]
+  },
+  {
+    "id": "tde_8b34fbee673cdda3",
+    "base_id": "tde_8b34fbee673cdda3",
+    "term": "Hz. Muhammed",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Muhammed, İslam dininin peygamberidir. Evliya Çelebi'nin rüyasında görüp şefaat dilediği kişidir.\n💡 İpucu: 'Hz.' kısaltması 'Hazreti' anlamına gelir ve nokta ile kullanılır.",
+    "baglam_farki": null,
+    "pattern": "\\bHz\\.?\\s*Muhammed\\b",
+    "aliases": [
+      "Peygamber",
+      "Resulullah"
+    ]
+  },
+  {
+    "id": "tde_5381763cabb8cba9",
+    "base_id": "tde_5381763cabb8cba9",
+    "term": "Taksim",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Taksim, İstanbul'un Beyoğlu ilçesinde ünlü bir meydandır. Metinde otobüs duraklarının bulunduğu yer olarak geçer.\n💡 İpucu: 'Taksim' özel yer adı olduğu için büyük harfle başlar.",
+    "baglam_farki": null,
+    "pattern": "\\bTaksim\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_0dec0d01936ab212",
+    "base_id": "tde_0dec0d01936ab212",
+    "term": "Agent Hospital",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Agent Hospital, yapay zekâ destekli geliştirilen sanal hastanedir. Hastalar dijital sağlık çalışanları tarafından tedavi edilir.\n💡 İpucu: Yabancı kurum adları olduğu gibi yazılır; okunuşu 'Eycınt Haspitıl' şeklindedir.",
+    "baglam_farki": null,
+    "pattern": "\\bAgent\\s+Hospital\\b",
+    "aliases": [
+      "Eycınt Haspitıl"
+    ]
+  },
+  {
+    "id": "tde_c6a9517619666612",
+    "base_id": "tde_c6a9517619666612",
+    "term": "MedQA",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "MedQA, tıbbi soru-cevap verilerini içeren, yapay zekâ sistemlerinin başarısını ölçen bir veri setidir.\n💡 İpucu: Kısaltmalar nokta konmadan bitişik yazılır; 'MedQA' tıp alanındaki yapay zekâ test setidir.",
+    "baglam_farki": null,
+    "pattern": "\\bMedQA\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_ec983bb0b70bc748",
+    "base_id": "tde_ec983bb0b70bc748",
+    "term": "Henrik Nordbrandt",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Henrik Nordbrandt, Türkiye ve Yunanistan'da uzun süre kalan Danimarkalı şairdir. 'Çevre' adlı şiir kitabıyla tanınır.\n💡 İpucu: Şairin kitabında Ege Denizi'ndeki adalar ve Türkiye-Yunanistan motifleri önemlidir.",
+    "baglam_farki": null,
+    "pattern": "\\bHenrik\\s+Nordbrandt\\b",
+    "aliases": [
+      "Nordbrandt"
+    ]
+  },
+  {
+    "id": "tde_43b1b6c435b8d3ce",
+    "base_id": "tde_43b1b6c435b8d3ce",
+    "term": "Soğuk Savaş",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Soğuk Savaş, 1947-1991 yılları arasında ABD ile SSCB arasındaki silahlı çatışmaya dönüşmeyen gerilim dönemidir.\n💡 İpucu: Dönemin karamsarlığı birçok sanatçının eserine yansımıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bSoğuk\\s+Savaş\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_6d6435c56f050f13",
+    "base_id": "tde_6d6435c56f050f13",
+    "term": "Yozgat",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yozgat, tahıl üretimiyle ilgili grafikte adı geçen Anadolu ilidir.\n💡 İpucu: İller büyük harfle yazılır; grafik sorularında il bazında karşılaştırma yapılır.",
+    "baglam_farki": null,
+    "pattern": "\\bYozgat\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_58da981ebd3cf057",
+    "base_id": "tde_58da981ebd3cf057",
+    "term": "Konya",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Konya, tahıl üretimiyle ilgili grafikte adı geçen ve buğday üretiminde öne çıkan ilimizdir.\n💡 İpucu: Grafikte Konya'nın buğday üretimi 30 ton ile en yüksektir.",
+    "baglam_farki": null,
+    "pattern": "\\bKonya\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_a6fbe7eb1650e612",
+    "base_id": "tde_a6fbe7eb1650e612",
+    "term": "Tokat",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tokat, tahıl üretimiyle ilgili grafikte adı geçen Anadolu ilidir.\n💡 İpucu: Grafikte Tokat'ın en az ürettiği ürünle Yozgat'ın en az ürettiği ürün karşılaştırılabilir.",
+    "baglam_farki": null,
+    "pattern": "\\bTokat\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_fd3687344534372f",
+    "base_id": "tde_fd3687344534372f",
+    "term": "Arpa",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arpa, tahıl grubundan bir tarım ürünüdür. Grafikte illerin üretim miktarları karşılaştırılır.\n💡 İpucu: Arpa, buğday ve mısırla birlikte tahıl sayılır; grafikte toplamda en az üretilen üründür.",
+    "baglam_farki": null,
+    "pattern": "\\barpa\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_77350a97082dad19",
+    "base_id": "tde_77350a97082dad19",
+    "term": "Mısır",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mısır, tahıl grubundan sarı renkli taneleri olan bir tarım ürünüdür. Grafikte illerin üretim miktarları karşılaştırılır.\n💡 İpucu: 'Mısır' hem ülke hem tahıl anlamına gelir; grafikte tahıl olarak kullanılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bM[ıi]s[ıi]r\\b",
+    "aliases": [
+      "Mısır (Tahıl)"
+    ]
+  },
+  {
+    "id": "tde_32e4afa8e7e64919",
+    "base_id": "tde_32e4afa8e7e64919",
+    "term": "Buğday",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Buğday, un üretiminde kullanılan temel tahıl ürünüdür. Grafikte Konya'nın en çok ürettiği üründür.\n💡 İpucu: Buğday, ekmek yapımında kullanılan temel tahıldır; grafikte 30 tonla en yüksek üretimdir.",
+    "baglam_farki": null,
+    "pattern": "\\bbuğday\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_fbef04da3e527723",
+    "base_id": "tde_fbef04da3e527723",
+    "term": "Mercimek",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mercimek, baklagiller familyasından, çorbası çok sevilen bir tarım ürünüdür. Grafikte illerin üretim miktarları karşılaştırilarak sorulur.\n💡 İpucu: Mercimek teknik olarak tahıl değil baklagildir; grafikte tahıllar başlığı altında verilmiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bmercimek\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_be62813b700d2dfb",
+    "base_id": "tde_be62813b700d2dfb",
+    "term": "kelebek etkisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Küçük bir olayın, zincirleme tepkimelerle uzaklarda büyük ve öngörülemez sonuçlar doğurması fikri. Parçadaki Çernobil reaktörünün İzmir'deki birini etkilemesi buna örnektir.\n💡 İpucu: Seçeneklerdeki 'Kiev'deki reaktör – İzmir'deki çay tiryakisi' bağlantısını görünce bu kavramı düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bkelebek etkisi\\b",
+    "aliases": [
+      "kelebek etkisi"
+    ]
+  },
+  {
+    "id": "tde_7207c06317ee26fa",
+    "base_id": "tde_7207c06317ee26fa",
+    "term": "sera etkisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atmosferdeki bazı gazların güneş ısısını tutarak Dünya'nın ısınmasına yol açması. Küresel ısınmanın temel nedeni kabul edilir.\n💡 İpucu: Çevre sorunlarıyla birlikte 'ozon tabakasının incelmesi' gibi ifadelerle anılırsa bu kavramdır.",
+    "baglam_farki": null,
+    "pattern": "\\bsera etkisi\\b",
+    "aliases": [
+      "sera etkisi",
+      "sera gazı etkisi"
+    ]
+  },
+  {
+    "id": "tde_4649adf9e4bda01e",
+    "base_id": "tde_4649adf9e4bda01e",
+    "term": "ozon tabakası",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Atmosferde güneşin zararlı ultraviyole ışınlarını süzen, ozon gazından oluşan koruyucu katman. İncelmesi cilt kanseri gibi sağlık ve çevre sorunlarına yol açar.\n💡 İpucu: 'İncelmesi' ifadesiyle birlikte geçen çevre sorunlarından biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bozon tabakas(ı|ının|ının)\\b",
+    "aliases": [
+      "ozon tabakası",
+      "ozon tabakasının incelmesi"
+    ]
+  },
+  {
+    "id": "tde_312e3416dc9be030",
+    "base_id": "tde_312e3416dc9be030",
+    "term": "yeşil tasarım",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yapının insan ve çevreye zararını en aza indirmeyi hedefleyen, doğal ve geri dönüşümlü malzeme kullanımını öngören tasarım anlayışı.\n💡 İpucu: 'Çevreci mimarlık' anlamında kullanılır; enerji tasarrufu ve geri dönüşüm vurgusu tanıyıcı ipucudur.",
+    "baglam_farki": null,
+    "pattern": "\\byeşil tasarım\\b",
+    "aliases": [
+      "yeşil tasarım",
+      "ekolojik tasarım"
+    ]
+  },
+  {
+    "id": "tde_7cdd3e8608aab5cc",
+    "base_id": "tde_7cdd3e8608aab5cc",
+    "term": "usta çırak ilişkisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bilgisi ve deneyimi olan kişinin, genç ve acemi birine işi/yetişmeyi bizzat birlikte çalışarak öğretmesi. Parçada farklı yaşlardaki kardeşler arasındaki öğretici etkileşime benzetilmiştir.\n💡 İpucu: 'Kardeş avantajı' varsayımlarından biri olarak geçer; büyük kardeşin küçüğüne öğretmesi benzetmesine dikkat edin.",
+    "baglam_farki": null,
+    "pattern": "\\busta çırak ilişkisi\\b",
+    "aliases": [
+      "usta çırak ilişkisi",
+      "usta-çırak ilişkisi"
+    ]
+  },
+  {
+    "id": "tde_8a2192f078379aac",
+    "base_id": "tde_8a2192f078379aac",
+    "term": "kardeş avantajı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Zihinsel gelişim araştırmalarında, kendinden büyük veya küçük kardeşi olan çocukların bazı zihinsel etkinliklerde daha başarılı olmasına verilen ad.\n💡 İpucu: Tırnak içinde özel ad olarak geçer; kardeşlerle etkileşimin zihinsel gelişime katkısını anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bkardeş avantajı\\b",
+    "aliases": [
+      "kardeş avantajı"
+    ]
+  },
+  {
+    "id": "tde_551063078ecaa986",
+    "base_id": "tde_551063078ecaa986",
+    "term": "İkileme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Anlamı güçlendirmek için aynı sözcüğün, eş anlamlısının veya zıt anlamlısının yan yana tekrarlanmasıdır; \"çoluk çocuk\", \"upuzun\" gibi örneklerle kurulur.\n💡 İpucu: İkilemeler araya virgül veya \"ve\" girmeden, sözcükler bitişik ya da ayrı yazılarak kurulur.",
+    "baglam_farki": null,
+    "pattern": "\\bİkileme(?:lere|ler|si|sini|nin)?\\b",
+    "aliases": [
+      "ikileme"
+    ]
+  },
+  {
+    "id": "tde_ebf66551b6b6c37f",
+    "base_id": "tde_ebf66551b6b6c37f",
+    "term": "Nicel Veri",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir durumu sayılar, ölçümler ve istatistiklerle ifade eden bilgidir; örneğin \"15 milyon kilometrekare\" gibi ifadeler nicel veridir.\n💡 İpucu: Parçada geçen sayı, yüzde ve ölçü ifadeleri genellikle nicel veri kullanıldığının kanıtıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bNicel veriler(?:den|e)?\\b|\\bnicel veri\\b",
+    "aliases": [
+      "nicel veri",
+      "sayısal veri"
+    ]
+  },
+  {
+    "id": "tde_d4fa1280239be8ba",
+    "base_id": "tde_d4fa1280239be8ba",
+    "term": "Öznel İfade",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişiden kişiye değişebilen, kanıtlanamayan yorum ve değerlendirme içeren ifadedir; \"öve öve bitiremezler\" gibi beğeni bildiren sözler özneldir.\n💡 İpucu: Beğeni, hayranlık, eleştiri gibi duyguları yansıtan ifadeler öznel anlatımın işaretidir.",
+    "baglam_farki": null,
+    "pattern": "\\bÖznel ifadeler(?:e|in)?\\b|\\böznel ifade\\b",
+    "aliases": [
+      "öznel anlatım",
+      "öznel yargı"
+    ]
+  },
+  {
+    "id": "tde_61dc2702c192e9a2",
+    "base_id": "tde_61dc2702c192e9a2",
+    "term": "Örneklendirme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Anlatılanı somutlaştırmak için konuyla ilgili somut olay, kişi veya durumların verilmesidir; okuyucunun anlaması kolaylaşır.\n💡 İpucu: \"örneğin, mesela, söz gelimi\" gibi geçiş sözcükleri örneklendirmenin ipuçlarıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bÖrnekler(?:den|e)?\\b|\\börnekler(?:den|e)?\\b|\\börneklendirme\\b",
+    "aliases": [
+      "örnek verme",
+      "örneklerden yararlanma"
+    ]
+  },
+  {
+    "id": "tde_73dc7a44cef71816",
+    "base_id": "tde_73dc7a44cef71816",
+    "term": "Hayal Ögesi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gerçekte var olmayan, yazarın düş gücüyle oluşturduğu olay, varlık veya mekân gibi anlatım parçalarıdır; masal ve fantastik türlerde sık kullanılır.\n💡 İpucu: Gerçeklik dışı varlık, zaman ve mekânlar metnin hayal ögesi taşıdığını gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bHayal ögeler(?:inden|inden|inden)?\\b|\\bHayal ögesi\\b|\\bhayal ögeleri\\b",
+    "aliases": [
+      "hayal öğesi",
+      "fantastik öge"
+    ]
+  },
+  {
+    "id": "tde_77627061b0f2b648",
+    "base_id": "tde_77627061b0f2b648",
+    "term": "Anlam Derinliği",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir metnin yüzeysel anlamının ötesinde çok katmanlı, yorumlanabilir bir anlam taşımasıdır; okuyucuyu düşünmeye sevk eder.\n💡 İpucu: Çok anlamlı sözcükler, mecazlar ve simgeler metnin anlam derinliğini artırır.",
+    "baglam_farki": null,
+    "pattern": "\\bAnlam derinliğine\\b|\\banlam derinliği\\b",
+    "aliases": [
+      "derin anlam"
+    ]
+  },
+  {
+    "id": "tde_2402253dd5d128d7",
+    "base_id": "tde_2402253dd5d128d7",
+    "term": "Sözlü Kültür Ürünü",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazıya geçirilmeden ağızdan ağıza, kuşaktan kuşağa aktarılan masal, destan, türkü gibi ürünlerdir; anonimdir ve değişkendir.\n💡 İpucu: Anonimlik ve kuşaktan kuşağa aktarım, sözlü kültür ürünlerinin en belirgin özelliğidir.",
+    "baglam_farki": null,
+    "pattern": "\\bSözlü kültür ürünlerinin\\b|\\bsözlü kültür ürünleri\\b",
+    "aliases": [
+      "sözlü edebiyat ürünleri",
+      "sözlü gelenek"
+    ]
+  },
+  {
+    "id": "tde_6adb366b8cd3562a",
+    "base_id": "tde_6adb366b8cd3562a",
+    "term": "Kuşaklar Arası Aktarım",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bilgi, birikim ve kültür ürünlerinin büyüklerden küçüklere, eski kuşaktan yeni kuşağa iletilmesidir; kültürün sürekliliğini sağlar.\n💡 İpucu: \"Dedelerden torunlara\" gibi ifadeler kuşaklar arası aktarımın işaretidir.",
+    "baglam_farki": null,
+    "pattern": "\\bKuşaktan kuşağa aktarılması\\b|\\bkuşaktan kuşağa\\b",
+    "aliases": [
+      "kuşaklar arası aktarım",
+      "nesiller arası aktarım"
+    ]
+  },
+  {
+    "id": "tde_adb29d8ca26c86a5",
+    "base_id": "tde_adb29d8ca26c86a5",
+    "term": "Halk Anlatısı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Halkın ortak bilinciyle oluşturduğu, çoğunlukla sözlü gelenekte yaşayan masal, efsane, destan gibi anlatılardır; anonimdir.\n💡 İpucu: Anonimlik ve sözlü gelenekte yaşama, halk anlatılarının ayırt edici özelliklerindendir.",
+    "baglam_farki": null,
+    "pattern": "\\bHalk anlatılarından\\b|\\bhalk anlatıları\\b|\\bhalk anlatısı\\b",
+    "aliases": [
+      "halk hikâyesi",
+      "folklorik anlatı"
+    ]
+  },
+  {
+    "id": "tde_f5883e2f141c0c85",
+    "base_id": "tde_f5883e2f141c0c85",
+    "term": "Medeniyet Tartışması",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir toplumun maddi ve manevi gelişmişlik düzeyinin, kültür ve kurumlarının ele alınıp tartışıldığı düşünce alanıdır; Doğu-Batı karşılaştırması sık işlenen konusudur.\n💡 İpucu: Uygarlık, modernleşme ve kültür karşılaştırmaları bu tartışmanın temel eksenleridir.",
+    "baglam_farki": null,
+    "pattern": "\\bMedeniyet tartışmasında\\b|\\bmedeniyet tartışması\\b",
+    "aliases": [
+      "uygarlık tartışması"
+    ]
+  },
+  {
+    "id": "tde_48fca9f0631a1906",
+    "base_id": "tde_48fca9f0631a1906",
+    "term": "Görecellik",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yargı veya değerin kişiye, duruma ve bakış açısına göre değişebilmesi, mutlak olmamasıdır; \"güzel\" gibi yargılar görelidir.\n💡 İpucu: \"Bana göre, senin için\" gibi ifadeler yargının göreceli olduğunu gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bgöreceli olduğuna\\b|\\bgöreceli\\b",
+    "aliases": [
+      "izafiyet",
+      "göreli olma"
+    ]
+  },
+  {
+    "id": "tde_f43a096742f00dbe",
+    "base_id": "tde_f43a096742f00dbe",
+    "term": "Genelleme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Özel örneklerden yola çıkarak tümü kapsayan genel bir yargıya varmadır; \"herkes, hiçbir, tüm\" gibi sözcükler genelleme işaretidir.\n💡 İpucu: Tek bir örnekle herkesi kapsayan yargılara varılıyorsa genelleme yapılmış demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bgenelleme yapılmaktadır\\b|\\bgenelleme\\b",
+    "aliases": [
+      "umumileştirme",
+      "tümevarım"
+    ]
+  },
+  {
+    "id": "tde_7c87befa974474f2",
+    "base_id": "tde_7c87befa974474f2",
+    "term": "Öneride Bulunma",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir konuda okuyucuya veya muhataba yol göstermek amacıyla yapılması gerekeni bildiren ifadeler kullanmaktır; \"yapmalı, edilmeli\" gibi kalıplarla kurulur.\n💡 İpucu: \"-meli/-malı\" kipindeki ifadeler genellikle öneri anlamı taşır.",
+    "baglam_farki": null,
+    "pattern": "\\böneride bulunulmaktadır\\b|\\böneride bulunma\\b",
+    "aliases": [
+      "tavsiye etme",
+      "öneri sunma"
+    ]
+  },
+  {
+    "id": "tde_834283018224f33f",
+    "base_id": "tde_834283018224f33f",
+    "term": "Gerekçe",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir görüşün, kararın veya eylemin dayandığı neden ve mantıksal dayanaktır; \"çünkü, bu yüzden\" gibi bağlaçlarla belirtilir.\n💡 İpucu: Bir iddianın ardından \"çünkü\" ile neden sıralanıyorsa gerekçe verilmiş demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bgerekçesi\\b|\\bgerekçe\\b",
+    "aliases": [
+      "neden",
+      "dayanak"
+    ]
+  },
+  {
+    "id": "tde_cddf66078e2dcc33",
+    "base_id": "tde_cddf66078e2dcc33",
+    "term": "Anlatım Özelliği",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yazarın metnini oluştururken kullandığı dile, üsluba ve anlatım biçimine ait ayırt edici özelliklerdir; cümle yapısı, sözcük seçimi gibi öğelerle belirlenir.\n💡 İpucu: Yazarın sözcük seçimi ve cümle kuruluşu, anlatım özelliklerini ortaya koyar.",
+    "baglam_farki": null,
+    "pattern": "\\banlatım özelliğinden\\b|\\banlatım özelliği\\b",
+    "aliases": [
+      "anlatım tekniği",
+      "üslup özelliği"
+    ]
+  },
+  {
+    "id": "tde_90a59ae5d73b72f2",
+    "base_id": "tde_90a59ae5d73b72f2",
+    "term": "Buluş",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Daha önce var olmayan bir araç, yöntem veya ürünün ilk kez ortaya konmasıdır; teknolojik gelişmelerin temelini oluşturur.\n💡 İpucu: Yeni bir ürün veya yöntemin ilk kez ortaya konması buluş, var olanın bulunması ise keşiftir.",
+    "baglam_farki": null,
+    "pattern": "\\bbuluş ve\\b|\\bbuluşlarını\\b|\\bbuluş\\b",
+    "aliases": [
+      "icat",
+      "keşif"
+    ]
+  },
+  {
+    "id": "tde_1a9d7032de512c1c",
+    "base_id": "tde_1a9d7032de512c1c",
+    "term": "Motivasyon",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kişiyi bir davranışı gerçekleştirmeye iten iç veya dış nedenler bütünüdür; başarı ve üretkenliğin itici gücüdür.\n💡 İpucu: \"Neden yaptı?\" sorusunun cevabı kişinin motivasyonunu gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bMotivasyonla\\b|\\bmotivasyon\\b",
+    "aliases": [
+      "güdülenme",
+      "harekete geçirici neden"
+    ]
+  },
+  {
+    "id": "tde_b7c8d0b3efdb6279",
+    "base_id": "tde_b7c8d0b3efdb6279",
+    "term": "Hücresel Düzeyde Enerji Üretimi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Vücudun yaşamak için gerekli enerjiyi hücrelerin içinde besinlerden üretmesidir; temel yaşam işlevlerinin kaynağıdır.\n💡 İpucu: Besinlerin hücrede enerjiye dönüşmesi, yaşamsal faaliyetlerin devamını sağlar.",
+    "baglam_farki": null,
+    "pattern": "\\bhücresel düzeyde enerji\\b",
+    "aliases": [
+      "hücresel enerji üretimi",
+      "metabolizma"
+    ]
+  },
+  {
+    "id": "tde_88b954eafc00b99e",
+    "base_id": "tde_88b954eafc00b99e",
+    "term": "Yaşamsal İşlev",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir canlının yaşaması için zorunlu olan solunum, dolaşım, beslenme gibi temel vücut çalışmalarıdır.\n💡 İpucu: Canlının yaşamını sürdürmesi için mutlaka yerine getirilmesi gereken işlevler yaşamsaldır.",
+    "baglam_farki": null,
+    "pattern": "\\byaşamsal işlevlerini\\b|\\byaşamsal işlevler\\b|\\byaşamsal işlev\\b",
+    "aliases": [
+      "yaşamsal faaliyet",
+      "vital fonksiyon"
+    ]
+  },
+  {
+    "id": "tde_a5c943d6f38674a2",
+    "base_id": "tde_a5c943d6f38674a2",
+    "term": "Dolaşım Süreci",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kanın kalp ve damarlar aracılığıyla vücutta taşınması sürecidir; hücrelere oksijen ve besin ulaştırır.\n💡 İpucu: Kalp, damar ve kan üçlüsü dolaşım sürecinin temel öğeleridir.",
+    "baglam_farki": null,
+    "pattern": "\\bdolaşım süreci\\b",
+    "aliases": [
+      "dolaşım sistemi",
+      "kan dolaşımı"
+    ]
+  },
+  {
+    "id": "tde_f4ec57eb4a9bb0f1",
+    "base_id": "tde_f4ec57eb4a9bb0f1",
+    "term": "Bilimsel Gelişme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bilginin araştırma ve deneylerle ileriye taşınması, yeni bulguların ortaya çıkmasıdır; teknoloji ve yaşamı değiştirir.\n💡 İpucu: Yeni teoriler, deneyler ve buluşlar bilimsel gelişmenin göstergeleridir.",
+    "baglam_farki": null,
+    "pattern": "\\bBilimsel açıdan\\b|\\bbilimsel gelişmelerin\\b|\\bbilimsel gelişme\\b",
+    "aliases": [
+      "bilimsel ilerleme"
+    ]
+  },
+  {
+    "id": "tde_ac67ba775756a908",
+    "base_id": "tde_ac67ba775756a908",
+    "term": "Özgün Bakış Açısı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir yazarın konuyu başkalarından farklı, kendine has bir biçimde ele almasıdır; esere benzersiz bir değer katar.\n💡 İpucu: Alışılmadık kurgu, farklı kelimeler ve sıra dışı yorum özgün bakış açısının işaretidir.",
+    "baglam_farki": null,
+    "pattern": "\\bÖzgün bir bakış açısı\\b",
+    "aliases": [
+      "özgünlük",
+      "kendine özgü görüş"
+    ]
+  },
+  {
+    "id": "tde_a90b5d25415e3ba0",
+    "base_id": "tde_a90b5d25415e3ba0",
+    "term": "Toplumsal Sorun",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Toplumun büyük bölümünü etkileyen ve çözüm bekleyen ekonomik, kültürel veya sosyal sorunlardır; edebiyatta sık işlenir.\n💡 İpucu: Toplumun geneline yayılan, ortak çözüm aranan meseleler toplumsal sorundur.",
+    "baglam_farki": null,
+    "pattern": "\\bToplumsal sorunları\\b|\\btoplumsal sorun\\b",
+    "aliases": [
+      "sosyal problem",
+      "sosyal sorun"
+    ]
+  },
+  {
+    "id": "tde_df43def7cfb0ddc1",
+    "base_id": "tde_df43def7cfb0ddc1",
+    "term": "Özgül İnanç",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir uygarlığın veya topluluğun kendine has, diğerlerinden farklı inanç sistemidir; kültürünü ve anlatılarını şekillendirir.\n💡 İpucu: Her toplumun kendine özgü inançları, anlatılarını da farklılaştırır.",
+    "baglam_farki": null,
+    "pattern": "\\bözgül inançları\\b|\\bözgül inanç\\b",
+    "aliases": [
+      "özel inanç",
+      "kendi inancı"
+    ]
+  },
+  {
+    "id": "tde_0aba8ba106ca6794",
+    "base_id": "tde_0aba8ba106ca6794",
+    "term": "Karakteristik Nitelik",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir türü, türü veya kişiyi diğerlerinden ayıran belirgin ve tipik özelliklerdir; tanımlamada ölçüt olur.\n💡 İpucu: Bir türün ayırt edici özellikleri, o türde yazılan eserlerde aranır.",
+    "baglam_farki": null,
+    "pattern": "\\bkarakteristik niteliklerine\\b|\\bkarakteristik nitelikleri\\b",
+    "aliases": [
+      "tipik özellik",
+      "ayırt edici özellik"
+    ]
+  },
+  {
+    "id": "tde_b12c58719f577adb",
+    "base_id": "tde_b12c58719f577adb",
+    "term": "Görsellik İmkânı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir anlatının görüntü, sahne ve hareketlerle göz önüne serilebilme olanağıdır; sinemanın en güçlü yanıdır.\n💡 İpucu: Sinema, olayları sözcük yerine görüntüyle anlattığı için görsellik imkânı yüksektir.",
+    "baglam_farki": null,
+    "pattern": "\\bgörsellik imkânı\\b",
+    "aliases": [
+      "görsel olanak",
+      "görsel anlatım"
+    ]
+  },
+  {
+    "id": "tde_d9d52982cccadbef",
+    "base_id": "tde_d9d52982cccadbef",
+    "term": "Yazma Heveslisi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yazı yazmayı isteyen ancak henüz bu alanda deneyimi olmayan kişidir; yazarlık yolunda yeni başlamış kişilerdir.\n💡 İpucu: Yazma heveslileri, yazarlık tavsiyelerinin en çok muhatabı olan gruptur.",
+    "baglam_farki": null,
+    "pattern": "\\byazma heveslilerinde\\b|\\byazma heveslileri\\b",
+    "aliases": [
+      "yazma tutkunu",
+      "acemi yazar"
+    ]
+  },
+  {
+    "id": "tde_5983f5be13c59b05",
+    "base_id": "tde_5983f5be13c59b05",
+    "term": "Öncü Nitelik",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir eserin veya kişinin bir alanda ilk olma, yol açma ve öncü olma özelliğidir; sonrakilere örnek olur.\n💡 İpucu: Bir alanda ilk kez yapılan ve sonrakilere ilham veren çalışmalar öncü nitelik taşır.",
+    "baglam_farki": null,
+    "pattern": "\\böncü nitelik taşıdığına\\b|\\böncü nitelik\\b",
+    "aliases": [
+      "öncülük",
+      "öncü olma"
+    ]
+  },
+  {
+    "id": "tde_1e734fab1861b52f",
+    "base_id": "tde_1e734fab1861b52f",
+    "term": "Edebî Tür",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Edebî metinleri biçim, içerik ve anlatım özelliklerine göre gruplandıran kategorilerdir; roman, şiir, tiyatro gibi bölümlere ayrılır.\n💡 İpucu: Nazım, nesir ve sahne türleri edebî türlerin temel bölümleridir.",
+    "baglam_farki": null,
+    "pattern": "\\bTürün\\b|\\bTürün sinema\\b",
+    "aliases": [
+      "edebi tür",
+      "tür"
+    ]
+  },
+  {
+    "id": "tde_8c441f567bbd97d8",
+    "base_id": "tde_8c441f567bbd97d8",
+    "term": "klasikleşen",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Zamanla değer kazanıp kalıcı bir yer edinen, artık örnek sayılan eser veya kişi için kullanılır.\n💡 İpucu: 'Klasik' kelimesinden türediğini düşün; kalıcı ve örnek olan anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bklasikleşen\\b",
+    "aliases": [
+      "klasikleşme"
+    ]
+  },
+  {
+    "id": "tde_57a8bd236cd1a4fd",
+    "base_id": "tde_57a8bd236cd1a4fd",
+    "term": "bestekâr",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Müzik eseri yazan, beste yapan kişiye denir.\n💡 İpucu: 'Beste' yapan kişi anlamına gelir; 'kâr' eki meslek bildirir.",
+    "baglam_farki": null,
+    "pattern": "\\bbestekârları\\b|\\bbestekâr\\b",
+    "aliases": [
+      "besteci"
+    ]
+  },
+  {
+    "id": "tde_e4aac87637f4bc36",
+    "base_id": "tde_e4aac87637f4bc36",
+    "term": "icra",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir müzik eserini veya sanat yapıtını seslendirme, uygulama, ortaya koyma işi.\n💡 İpucu: 'İcra etmek' fiilini hatırla; bir eseri hayata geçirmek demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bicrasının\\b|\\bicra\\b",
+    "aliases": [
+      "icra etmek"
+    ]
+  },
+  {
+    "id": "tde_41df238cb89927d6",
+    "base_id": "tde_41df238cb89927d6",
+    "term": "mekân tasviri",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir metinde olayın geçtiği yerin ayrıntılı biçimde betimlenmesi.\n💡 İpucu: 'Tasvir' betimleme demektir; mekânın betimlenmesi anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bmekân tasvirlerini\\b|\\bmekân tasviri\\b",
+    "aliases": [
+      "mekan tasviri"
+    ]
+  },
+  {
+    "id": "tde_77da1c5b55283594",
+    "base_id": "tde_77da1c5b55283594",
+    "term": "kahraman",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir edebî eserde olayların merkezinde yer alan, eserin baş kişisi.\n💡 İpucu: Hikâye veya romanda olayları yaşayan ana kişiyi düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bkahramanın\\b|\\bkahramanların\\b|\\bkahraman\\b",
+    "aliases": [
+      "başkişi"
+    ]
+  },
+  {
+    "id": "tde_0e6a9c8a7ef32b69",
+    "base_id": "tde_0e6a9c8a7ef32b69",
+    "term": "kalem",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Edebiyat bağlamında yazarı veya yazarlık yeteneğini anlatan mecazlı sözcük.\n💡 İpucu: 'Güçlü bir kalem' deyimini hatırla; yazarlık becerisini anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bkalemden\\b|\\bkalem\\b",
+    "aliases": [
+      "yazar"
+    ]
+  },
+  {
+    "id": "tde_1119afdd67a003a5",
+    "base_id": "tde_1119afdd67a003a5",
+    "term": "üslup",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sanatçının eserlerinde kendine özgü anlatım biçimi, tarzı.\n💡 İpucu: Her yazarın kendine has anlatış biçimi vardır; buna üslup denir.",
+    "baglam_farki": null,
+    "pattern": "\\büslup\\b",
+    "aliases": [
+      "tarz"
+    ]
+  },
+  {
+    "id": "tde_b304c138818a2fbf",
+    "base_id": "tde_b304c138818a2fbf",
+    "term": "şöhret",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kişinin herkesçe tanınması, ün kazanması durumu.\n💡 İpucu: 'Ünlü olmak' anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bşöhretinin\\b|\\bşöhret\\b",
+    "aliases": [
+      "ün"
+    ]
+  },
+  {
+    "id": "tde_97458933dd2ff2a1",
+    "base_id": "tde_97458933dd2ff2a1",
+    "term": "heykeltıraş",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Heykel yapan sanatçıya denir.\n💡 İpucu: 'Heykel' yapan kişi anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bheykeltıraşlık\\b|\\bheykeltıraş\\b",
+    "aliases": [
+      "heykelci"
+    ]
+  },
+  {
+    "id": "tde_b88b9872c1ca6618",
+    "base_id": "tde_b88b9872c1ca6618",
+    "term": "akran",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Aynı yaşta veya aynı düzeyde olan kişilerden her biri.\n💡 İpucu: 'Yaşıt' kelimesini hatırla; aynı yaş grubundaki kişiler.",
+    "baglam_farki": null,
+    "pattern": "\\bakran\\b",
+    "aliases": [
+      "yaşıt"
+    ]
+  },
+  {
+    "id": "tde_738b8f6af7d2e47f",
+    "base_id": "tde_738b8f6af7d2e47f",
+    "term": "sosyolojik yaklaşım",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Edebiyat eserini toplum ve toplumsal ilişkiler açısından inceleyen yöntem.\n💡 İpucu: 'Sosyoloji' toplumbilim demektir; eseri toplum açısından ele alır.",
+    "baglam_farki": null,
+    "pattern": "\\bsosyolojik yaklaşım\\b",
+    "aliases": [
+      "toplumbilimsel yaklaşım"
+    ]
+  },
+  {
+    "id": "tde_42c07a76ac187e4a",
+    "base_id": "tde_42c07a76ac187e4a",
+    "term": "biçim",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir eserin dış yapısı, anlatım tarzı; içerikten farklı olarak nasıl anlatıldığı.\n💡 İpucu: 'İçerik' ne anlatıldığı, 'biçim' nasıl anlatıldığıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bbiçim\\b",
+    "aliases": [
+      "şekil",
+      "form"
+    ]
+  },
+  {
+    "id": "tde_1bca30b4bbf473ac",
+    "base_id": "tde_1bca30b4bbf473ac",
+    "term": "içerik",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir eserde anlatılan konu, eserin taşıdığı anlam ve düşünce bütünü.\n💡 İpucu: Eserin 'ne anlattığı' içeriktir.",
+    "baglam_farki": null,
+    "pattern": "\\biçeriğinin\\b|\\biçerik\\b",
+    "aliases": [
+      "muhteva"
+    ]
+  },
+  {
+    "id": "tde_95d5891d7f23cf9a",
+    "base_id": "tde_95d5891d7f23cf9a",
+    "term": "toplumsal gerçeklik",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Toplumda yaşanan olay ve ilişkilerin olduğu gibi yansıtılması.\n💡 İpucu: Toplumun gerçek hayatını anlatmayı düşün.",
+    "baglam_farki": null,
+    "pattern": "\\btoplumsal gerçekliği\\b|\\btoplumsal gerçeklik\\b",
+    "aliases": [
+      "toplumsal gerçek"
+    ]
+  },
+  {
+    "id": "tde_49dc92c5a4035d43",
+    "base_id": "tde_49dc92c5a4035d43",
+    "term": "doğum oranı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Belirli bir toplulukta belirli sürede gerçekleşen doğum sayısının ölçüsü.\n💡 İpucu: Nüfusla ilgili istatistikleri hatırla; doğum sayısını gösterir.",
+    "baglam_farki": null,
+    "pattern": "\\bdoğum oranlarının\\b|\\bdoğum oranı\\b",
+    "aliases": [
+      "doğum oranları"
+    ]
+  },
+  {
+    "id": "tde_bc10821c84b3dafc",
+    "base_id": "tde_bc10821c84b3dafc",
+    "term": "farkındalık",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir durumun veya konunun bilincinde olma, onu fark etme durumu.\n💡 İpucu: 'Farkında olmak' fiilinden türediğini düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bfarkındalık\\b",
+    "aliases": [
+      "bilinç"
+    ]
+  },
+  {
+    "id": "tde_cf89df3ce246f18b",
+    "base_id": "tde_cf89df3ce246f18b",
+    "term": "Tekrir",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir duyguyu güçlendirmek için aynı sözcüğün ya da sözün yinelenmesi sanatıdır.\n💡 İpucu: \"Tekrar eden sözcükler\" ifadesini görünce aklına Tekrir gelsin.",
+    "baglam_farki": null,
+    "pattern": "\\bTekrir\\b",
+    "aliases": [
+      "Tekrir (Yineleme)"
+    ]
+  },
+  {
+    "id": "tde_9981d05073f6298c",
+    "base_id": "tde_9981d05073f6298c",
+    "term": "Teşhis",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsan dışındaki varlıklara insana özgü duyuş ve davranış özellikleri yükleme sanatıdır.\n💡 İpucu: Doğadaki varlıklar konuşup üzülüyorsa Teşhis vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bTeşhis\\b",
+    "aliases": [
+      "Teşhis (Kişileştirme)"
+    ]
+  },
+  {
+    "id": "tde_9230f555cc00c834",
+    "base_id": "tde_9230f555cc00c834",
+    "term": "Tevriye",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir sözün uzak ve yakın iki anlamını da düşündürecek biçimde kullanılması sanatıdır.\n💡 İpucu: \"İki anlamı da kastedilerek\" ifadesi Tevriye'yi işaret eder.",
+    "baglam_farki": null,
+    "pattern": "\\bTevriye\\b",
+    "aliases": [
+      "Tevriye (İki Anlamlılık)"
+    ]
+  },
+  {
+    "id": "tde_a258f68446e01125",
+    "base_id": "tde_a258f68446e01125",
+    "term": "Tezat",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Anlamca birbirine karşıt kavramların bir arada kullanılması sanatıdır.\n💡 İpucu: \"Karşıt anlamlı sözcükler\" geçiyorsa Tezat ara.",
+    "baglam_farki": null,
+    "pattern": "\\bTezat\\b",
+    "aliases": [
+      "Tezat (Karşıtlık)"
+    ]
+  },
+  {
+    "id": "tde_915dec0864714b0b",
+    "base_id": "tde_915dec0864714b0b",
+    "term": "Surnâme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Düğün, şenlik ve sünnet törenlerini anlatan edebî türdür.\n💡 İpucu: \"Şenlik/tören anlatan eser\" sorusunda Surnâme'yi düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bSurnâme\\b",
+    "aliases": [
+      "Surname"
+    ]
+  },
+  {
+    "id": "tde_3f5f5f365b3c0642",
+    "base_id": "tde_3f5f5f365b3c0642",
+    "term": "Pendnâme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Öğüt vermek amacıyla yazılan öğretici nitelikli eser türüdür.\n💡 İpucu: \"Öğüt kitabı\" denince Pendnâme gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bPendnâme\\b",
+    "aliases": [
+      "Pendname"
+    ]
+  },
+  {
+    "id": "tde_3c33c1d5307c77bd",
+    "base_id": "tde_3c33c1d5307c77bd",
+    "term": "Kıyafetnâme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanların dış görünüşünden yola çıkarak karakterini çözümlemeyi konu alan türdür.\n💡 İpucu: \"Yüzden karakter okuma\" konulu eser Kıyafetnâme'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bKıyafetnâme\\b",
+    "aliases": [
+      "Kıyafetname"
+    ]
+  },
+  {
+    "id": "tde_95b7efc28ad4f2f2",
+    "base_id": "tde_95b7efc28ad4f2f2",
+    "term": "Gazavatnâme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Savaşları ve kahramanlıkları anlatan tarihî-edebî türdür.\n💡 İpucu: \"Savaş anlatan eser\" sorusunda Gazavatnâme'yi seç.",
+    "baglam_farki": null,
+    "pattern": "\\bGazavatnâme\\b",
+    "aliases": [
+      "Gazavatname"
+    ]
+  },
+  {
+    "id": "tde_c9a65d11fa15e212",
+    "base_id": "tde_c9a65d11fa15e212",
+    "term": "Mecmua",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çeşitli yazı ve şiirlerin bir araya getirildiği derleme niteliğindeki eserdir.\n💡 İpucu: \"Derleme dergi/kitap\" anlamına gelen Mecmua'yı hatırla.",
+    "baglam_farki": null,
+    "pattern": "\\bMecmua\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_ef1e9564b9a9d0eb",
+    "base_id": "tde_ef1e9564b9a9d0eb",
+    "term": "Mersiye",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ölen birinin ardından duyulan üzüntüyü dile getiren ağıt türü şiirdir.\n💡 İpucu: \"Ölüm ardından yazılan ağıt\" Mersiye'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bMersiye\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_96355d4f23c90e54",
+    "base_id": "tde_96355d4f23c90e54",
+    "term": "Menakıbnâme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Velilerin ve kahramanların olağanüstü hallerini, menkıbelerini anlatan eser türüdür.\n💡 İpucu: \"Evliya menkıbeleri\" toplayan eser Menakıbnâme'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bMenakıbnâme\\b",
+    "aliases": [
+      "Menakıbname"
+    ]
+  },
+  {
+    "id": "tde_3cacdd05c2cb0d7b",
+    "base_id": "tde_3cacdd05c2cb0d7b",
+    "term": "Şehrengiz",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir şehrin güzelliklerini ve güzellerini anlatan divan edebiyatı türüdür.\n💡 İpucu: \"Şehir güzellerini anlatan tür\" Şehrengiz'dir.",
+    "baglam_farki": null,
+    "pattern": "\\bŞehrengiz\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_35f6fd5aa4a40934",
+    "base_id": "tde_35f6fd5aa4a40934",
+    "term": "Gazavatname",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İslam dünyasında peygamberin ve komutanların yaptığı savaşları anlatan destansı eserlerdir. Savaşların kahramanlık yönü öne çıkar.\n💡 İpucu: Adındaki 'gaza' kelimesi savaş anlamına gelir; eser savaş konuluysa gazavatname olabilir.",
+    "baglam_farki": null,
+    "pattern": "\\bGazavatname\\b",
+    "aliases": [
+      "gazavetname"
+    ]
+  },
+  {
+    "id": "tde_cbe2c9023756eb85",
+    "base_id": "tde_cbe2c9023756eb85",
+    "term": "Menakıbname",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Din büyüklerinin ve velilerin yaşamlarını, kerametlerini anlatan eserlerdir. Örnekseme yoluyla ahlak dersi vermeyi amaçlar.\n💡 İpucu: Bir velinin ya da ermiş kişinin olağanüstü halleri anlatılıyorsa menakıbname düşün.",
+    "baglam_farki": null,
+    "pattern": "\\bMenakıbname\\b",
+    "aliases": [
+      "menkıbename",
+      "velayetname"
+    ]
+  },
+  {
+    "id": "tde_5e2259b2ed7d869a",
+    "base_id": "tde_5e2259b2ed7d869a",
+    "term": "Sefaretname",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Osmanlı elçilerinin yabancı ülkelere gidişlerinde gördüklerini ve yaptıkları görüşmeleri anlattıkları rapor niteliğindeki eserlerdir. Diplomatik tarihe ışık tutar.\n💡 İpucu: 'Sefir' elçi demektir; elçinin yazdığı eserse sefaretname olur.",
+    "baglam_farki": null,
+    "pattern": "\\bSefaretname\\b",
+    "aliases": [
+      "elçilikname"
+    ]
+  },
+  {
+    "id": "tde_a2ac0fbdacc1579b",
+    "base_id": "tde_a2ac0fbdacc1579b",
+    "term": "Pendname",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Öğüt vermek amacıyla yazılmış manzum eserlerdir. Okuyucuya ahlaklı yaşam konusunda yol göstermeyi hedefler.\n💡 İpucu: 'Pend' öğüt demektir; eser nasihat içeriyorsa pendname olabilir.",
+    "baglam_farki": null,
+    "pattern": "\\bPendname\\b",
+    "aliases": [
+      "pendnâme"
+    ]
+  },
+  {
+    "id": "tde_0de161a6c2040899",
+    "base_id": "tde_0de161a6c2040899",
+    "term": "Ruzname",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Günlük olarak tutulan, her günün olaylarının tarih sırasıyla kaydedildiği yazma eserlerdir. Osmanlı'da resmî yahut kişisel günlük anlamında kullanılmıştır.\n💡 İpucu: 'Ruz' gün demektir; gün gün tutulan kayıtlar ruznamedir.",
+    "baglam_farki": null,
+    "pattern": "\\bRuzname\\b",
+    "aliases": [
+      "rûznâme",
+      "yevmiye"
+    ]
+  },
+  {
+    "id": "tde_6b61c6755ae963e1",
+    "base_id": "tde_6b61c6755ae963e1",
+    "term": "Fütüvvetname",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahilik teşkilatının kurallarını, ahlakını ve törenlerini anlatan eserlerdir. Gençlere yiğitlik ve cömertlik gibi erdemleri öğretmeyi amaçlar.\n💡 İpucu: 'Feta' yiğit ve cömert genç demektir; eser ahlak kuralları öğretiyorsa fütüvvetname olabilir.",
+    "baglam_farki": null,
+    "pattern": "\\bFütüvvetname\\b",
+    "aliases": [
+      "fütüvvetnâme"
+    ]
+  },
+  {
+    "id": "tde_9b37990b1a509ec8",
+    "base_id": "tde_9b37990b1a509ec8",
+    "term": "İydiye",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bayram günlerini ve bayram sevincini konu alan manzum eserlerdir. Divan edebiyatında bayramları kutlamak için yazılır.\n💡 İpucu: 'İyd' bayram demektir; bayram konulu şiir iydiyedir.",
+    "baglam_farki": null,
+    "pattern": "\\bİydiye\\b",
+    "aliases": [
+      "iydnâme"
+    ]
+  },
+  {
+    "id": "tde_16eceabb737ab485",
+    "base_id": "tde_16eceabb737ab485",
+    "term": "Divân-ı Hikmet",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hoca Ahmed Yesevî'nin didaktik şiirlerinden oluşan, tasavvufi Türkçe ilk eserlerden biridir. Her dörtlüğünde 'hikmet' adı verilen öğütler yer alır.\n💡 İpucu: Yesevî'ye bağlanan ve dörtlüklerle öğüt veren eser Divân-ı Hikmet'tir.",
+    "baglam_farki": null,
+    "pattern": "\\bDivân-?ı\\s*Hikmet\\b",
+    "aliases": [
+      "Divanu'l-Hikmet",
+      "Hikmetler"
+    ]
+  },
+  {
+    "id": "tde_6c0fd0224a970355",
+    "base_id": "tde_6c0fd0224a970355",
+    "term": "Risaletü'n-Nushiye",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yunus Emre'nin tasavvuf konularını anlattığı manzum eseridir. Risaletü'n-Nushiye, öğüt veren risale anlamına gelir.\n💡 İpucu: Yunus Emre'nin Divan dışındaki manzum eseri olarak bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bRisaletü'n-?\\s*Nushiye\\b",
+    "aliases": [
+      "Risaletün Nushiyye"
+    ]
+  },
+  {
+    "id": "tde_e3c4546a2ac55e4c",
+    "base_id": "tde_e3c4546a2ac55e4c",
+    "term": "Vesiletü'n Necât",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Süleyman Çelebi'nin Hz. Muhammed'in doğumunu ve üstünlüğünü anlattığı mevlid türündeki eseridir. Türk halkı arasında 'Mevlid' adıyla bilinir ve okunur.\n💡 İpucu: Mevlid kandillerinde okunan eser Vesiletü'n Necât'tır.",
+    "baglam_farki": null,
+    "pattern": "\\bVesiletü'n\\s*Necât\\b",
+    "aliases": [
+      "Vesiletü'n-Necat",
+      " "
+    ]
+  },
+  {
+    "id": "tde_29220e5cd5777218",
+    "base_id": "tde_29220e5cd5777218",
+    "term": "Kün Togdı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kutadgu Bilig'de hükümdarı temsil eden ve adaleti simgeleyen karakterdir. Eserde devlet yönetimini ve doğru olmayı temsil eder.\n💡 İpucu: 'Kün' güneş demektir; güneş gibi herkese eşit bakan hükümdar Kün Togdı'dır.",
+    "baglam_farki": null,
+    "pattern": "\\bKün\\s*Togdı\\b",
+    "aliases": [
+      "Kün Togdı hükümdar"
+    ]
+  },
+  {
+    "id": "tde_9d5963cf5db348c9",
+    "base_id": "tde_9d5963cf5db348c9",
+    "term": "Ay Toldı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kutadgu Bilig'de veziri temsil eden ve mutluluğu simgeleyen karakterdir. Hükümdarın yol göstericisi ve devletin ikinci adamıdır.\n💡 İpucu: 'Ay' ay demektir; hükümdarın yanındaki vezir Ay Toldı'dır.",
+    "baglam_farki": null,
+    "pattern": "\\bAy\\s*Toldı\\b",
+    "aliases": [
+      "Ay Toldı vezir"
+    ]
+  },
+  {
+    "id": "tde_d08ad3e803ffc796",
+    "base_id": "tde_d08ad3e803ffc796",
+    "term": "Ögdülmiş",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kutadgu Bilig'de vezirin oğlu olup aklı simgeleyen karakterdir. Bilgelik ve akıl yürütme onun üzerinden anlatılır.\n💡 İpucu: 'Ög' akıl demektir; akıllı ve bilgeliği temsil eden kişi Ögdülmiş'tir.",
+    "baglam_farki": null,
+    "pattern": "\\bÖgdülmiş\\b",
+    "aliases": [
+      "Ögdülmiş vezir"
+    ]
+  },
+  {
+    "id": "tde_40e05f49d976b186",
+    "base_id": "tde_40e05f49d976b186",
+    "term": "Odgurmış",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kutadgu Bilig'de dervişi temsil eden ve kanaatkârlığı simgeleyen karakterdir. Dünyaya bağlanmama ve yetinme erdemi onunla anlatılır.\n💡 İpucu: Her şeyden vazgeçmiş, kanaatle yaşayan derviş Odgurmış'tır.",
+    "baglam_farki": null,
+    "pattern": "\\bOdgurmış\\b",
+    "aliases": [
+      "Odgurmış derviş"
+    ]
+  },
+  {
+    "id": "tde_509758498426a6cc",
+    "base_id": "tde_509758498426a6cc",
+    "term": "Divânu Lugati't-Türk",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kâşgarlı Mahmud'un Türkçeyi Araplara öğretmek için yazdığı ilk sözlük ve ansiklopedi niteliğindeki eserdir. Türk boyları, kültürü ve sözcükleri hakkında bilgi verir.\n💡 İpucu: 11. yüzyılda yazılmış ilk Türkçe sözlük olarak bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bDivânu?\\s*Lugati'?t-?Türk\\b",
+    "aliases": [
+      "Divanü Lügati't-Türk",
+      "Türkçe sözlük"
+    ]
+  },
+  {
+    "id": "tde_f9fe0eafa116e49d",
+    "base_id": "tde_f9fe0eafa116e49d",
+    "term": "Kaşgarlı Mahmut",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Divanü Lügati't-Türk'ün yazarı olan Türk dil bilgini.\n💡 İpucu: İlk Türkçe sözlük ve dil bilgisi kitabını yazmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bKaşgarlı\\s+Mahmut\\b",
+    "aliases": [
+      "Kaşgarlı Mahmud"
+    ]
+  },
+  {
+    "id": "tde_686232bd4946f898",
+    "base_id": "tde_686232bd4946f898",
+    "term": "Yusuf Has Hacip",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kutadgu Bilig adlı eserin yazarı olan Karahanlı dönemi şairi.\n💡 İpucu: İlk siyasetname sayılan eseri yazmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bYusuf\\s+Has\\s+Hacip\\b",
+    "aliases": [
+      "Yusuf Has Hacib"
+    ]
+  },
+  {
+    "id": "tde_944be572601456aa",
+    "base_id": "tde_944be572601456aa",
+    "term": "Şathiye",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tasavvufta Allah ile senli benli, alaycı bir dille yazılan şiir türü.\n💡 İpucu: Görünüşte saygısız ama derin anlam taşıyan tekke şiiridir.",
+    "baglam_farki": null,
+    "pattern": "\\bŞathiye\\b",
+    "aliases": [
+      "şathiye"
+    ]
+  },
+  {
+    "id": "tde_5139635ddb93d5c9",
+    "base_id": "tde_5139635ddb93d5c9",
+    "term": "Münacaat",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'a yalvarıp yakarmak için yazılan şiir türü.\n💡 İpucu: Divan edebiyatında Tanrı'ya seslenen şiirlerdir.",
+    "baglam_farki": null,
+    "pattern": "\\bMünacaat\\b",
+    "aliases": [
+      "münacat",
+      "Münacat"
+    ]
+  },
+  {
+    "id": "tde_88876815a985352a",
+    "base_id": "tde_88876815a985352a",
+    "term": "Devriye",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tasavvufta varlığın Tanrı'dan çıkıp yine O'na dönüşünü anlatan şiir türü.\n💡 İpucu: Varlık döngüsünü konu alan tekke şiiridir.",
+    "baglam_farki": null,
+    "pattern": "\\bDevriye\\b",
+    "aliases": [
+      "devriye"
+    ]
+  },
+  {
+    "id": "tde_41532af00c1f7223",
+    "base_id": "tde_41532af00c1f7223",
+    "term": "Ferhat ile Şirin",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ferhat'ın Şirin uğruna dağları delmesini anlatan halk hikâyesi.\n💡 İpucu: Aşk uğruna imkânsızı başarma sembolüdür.",
+    "baglam_farki": null,
+    "pattern": "\\bFerhat\\s+ile\\s+Şirin\\b",
+    "aliases": [
+      "Ferhat ve Şirin"
+    ]
+  },
+  {
+    "id": "tde_42adcb3a617a8f95",
+    "base_id": "tde_42adcb3a617a8f95",
+    "term": "Kerem ile Aslı",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kerem'in Aslı'ya kavuşmak için çektiği çileleri anlatan halk hikâyesi.\n💡 İpucu: Ateşle biten aşk hikâyesi olarak bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bKerem\\s+ile\\s+Aslı\\b",
+    "aliases": [
+      "Kerem ve Aslı"
+    ]
+  },
+  {
+    "id": "tde_9c275bffd508998c",
+    "base_id": "tde_9c275bffd508998c",
+    "term": "Arzu ile Kamber",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Arzu ile Kamber'in aşkını anlatan Anadolu halk hikâyesi.\n💡 İpucu: Ayrılıkla biten halk hikâyelerinden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bArzu\\s+ile\\s+Kamber\\b",
+    "aliases": [
+      "Arzu ve Kamber"
+    ]
+  },
+  {
+    "id": "tde_a4f84c1efb6f684c",
+    "base_id": "tde_a4f84c1efb6f684c",
+    "term": "Tahir ile Zühre",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tahir ile Zühre'nin aşkını anlatan halk hikâyesi.\n💡 İpucu: Rüya motifiyle başlayan aşk hikâyesidir.",
+    "baglam_farki": null,
+    "pattern": "\\bTahir\\s+ile\\s+Zühre\\b",
+    "aliases": [
+      "Tahir ve Zühre"
+    ]
+  },
+  {
+    "id": "tde_f5034c6f6c4c786e",
+    "base_id": "tde_f5034c6f6c4c786e",
+    "term": "yek-ahenk gazel",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bütün beyitleri aynı söyleyiş ve anlam bütünlüğü içinde olan gazel.\n💡 İpucu: Beyitler arasında konu birliği bulunan gazeldir.",
+    "baglam_farki": null,
+    "pattern": "\\byek-ahenk\\s+gazel\\b",
+    "aliases": [
+      "yek ahenk gazel"
+    ]
+  },
+  {
+    "id": "tde_95a9529ac39590db",
+    "base_id": "tde_95a9529ac39590db",
+    "term": "yek-avaz gazel",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Beyitleri arasında konu ve anlam birliği bulunan gazel türü.\n💡 İpucu: Yek-ahenkle karıştırılır; konu bütünlüğü esas alınır.",
+    "baglam_farki": null,
+    "pattern": "\\byek-avaz\\s+gazel\\b",
+    "aliases": [
+      "yek avaz gazel"
+    ]
+  },
+  {
+    "id": "tde_5d177104d77ffa6f",
+    "base_id": "tde_5d177104d77ffa6f",
+    "term": "rindane gazel",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dünya zevklerini ve hayatın geçiciliğini işleyen gazel türü.\n💡 İpucu: Rind tipinin dünya görüşünü yansıtır.",
+    "baglam_farki": null,
+    "pattern": "\\brindane\\s+gazel\\b",
+    "aliases": [
+      "rindâne gazel"
+    ]
+  },
+  {
+    "id": "tde_1848745dd4fb0c44",
+    "base_id": "tde_1848745dd4fb0c44",
+    "term": "âşıkane gazel",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Aşkın acılarını ve sevgiliye duyulan özlemi işleyen gazel türü.\n💡 İpucu: Lirik ve duygusal gazel çeşididir.",
+    "baglam_farki": null,
+    "pattern": "\\bâşıkane\\s+gazel\\b",
+    "aliases": [
+      "aşıkane gazel"
+    ]
+  },
+  {
+    "id": "tde_18b7389572714b66",
+    "base_id": "tde_18b7389572714b66",
+    "term": "beytü'l gazel",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gazelin en güzel ve en etkileyici beyti.\n💡 İpucu: Gazelin 'altın beyti' olarak da anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bbeytü'l\\s+gazel\\b",
+    "aliases": [
+      "beytül gazel"
+    ]
+  },
+  {
+    "id": "tde_7a526873ca88cd13",
+    "base_id": "tde_7a526873ca88cd13",
+    "term": "Şikâyetname",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fuzûlî'nin rüşvet ve iltimas düzenini eleştirdiği mektup türündeki eseri.\n💡 İpucu: Edebiyatımızda ilk edebî mektup sayılır.",
+    "baglam_farki": null,
+    "pattern": "\\bŞikâyetname\\b",
+    "aliases": [
+      "Şikayetname"
+    ]
+  },
+  {
+    "id": "tde_4a94e8565bc7cff2",
+    "base_id": "tde_4a94e8565bc7cff2",
+    "term": "Rind ü Zâhid",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fuzûlî'nin rint ile zahit tiplerini karşılaştırdığı eseri.\n💡 İpucu: İki zıt hayat görüşünü tartıştırır.",
+    "baglam_farki": null,
+    "pattern": "\\bRind\\s+ü\\s+Zâhid\\b",
+    "aliases": [
+      "Rind ü Zahid"
+    ]
+  },
+  {
+    "id": "tde_6112ddbb021cd44b",
+    "base_id": "tde_6112ddbb021cd44b",
+    "term": "Hadîkatü's-Süeda",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fuzûlî'nin Kerbela olayını anlattığı maktel türündeki eseri.\n💡 İpucu: Türk edebiyatının en ünlü maktelidir.",
+    "baglam_farki": null,
+    "pattern": "\\bHadîkatü's-Süeda\\b",
+    "aliases": [
+      "Hadikatü's-Süeda"
+    ]
+  },
+  {
+    "id": "tde_0b5d8adb3bb05ee7",
+    "base_id": "tde_0b5d8adb3bb05ee7",
+    "term": "Beng ü Bade",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fuzûlî'nin esrar ile şarabı kişileştirip tartıştırdığı eseri.\n💡 İpucu: Alegorik bir münazara eseridir.",
+    "baglam_farki": null,
+    "pattern": "\\bBeng\\s+ü\\s+Bade\\b",
+    "aliases": [
+      "Beng ü Bâde"
+    ]
+  },
+  {
+    "id": "tde_f4567acf6c268f0d",
+    "base_id": "tde_f4567acf6c268f0d",
+    "term": "Leyla vü Mecnun",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fuzûlî'nin Leyla ile Mecnun aşkını işlediği mesnevisi.\n💡 İpucu: Türk edebiyatında bu konunun en ünlü işlenişidir.",
+    "baglam_farki": null,
+    "pattern": "\\bLeyla\\s+vü\\s+Mecnun\\b",
+    "aliases": [
+      "Leyla vü Mecnûn"
+    ]
+  },
+  {
+    "id": "tde_84053956f48784f7",
+    "base_id": "tde_84053956f48784f7",
+    "term": "Makâlât",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hacı Bektaş Veli'nin tasavvufi görüşlerini anlattığı eseri.\n💡 İpucu: Dört kapı kırk makam anlayışını işler.",
+    "baglam_farki": null,
+    "pattern": "\\bMakâlât\\b",
+    "aliases": [
+      "Makalat"
+    ]
+  },
+  {
+    "id": "tde_44a1473434df7a44",
+    "base_id": "tde_44a1473434df7a44",
+    "term": "Garibnâme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Âşık Paşa'nın tasavvufi konuları işlediği mesnevisi.\n💡 İpucu: Türkçe yazılmış ilk büyük tasavvufi mesnevilerdendir.",
+    "baglam_farki": null,
+    "pattern": "\\bGaribnâme\\b",
+    "aliases": [
+      "Garipname"
+    ]
+  },
+  {
+    "id": "tde_74da594839e3b843",
+    "base_id": "tde_74da594839e3b843",
+    "term": "Mantıku't-Tayr",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kuşların Simurg'u aramasını anlatan alegorik tasavvufi mesnevi.\n💡 İpucu: Gülşehrî'nin Türkçe versiyonuyla da bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bMantıku't-Tayr\\b",
+    "aliases": [
+      "Mantıkut Tayr"
+    ]
+  },
+  {
+    "id": "tde_0782c9766ef3008b",
+    "base_id": "tde_0782c9766ef3008b",
+    "term": "Dânişmendnâme",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Danişmend Gazi'nin Anadolu'daki fetihlerini anlatan destani eser.\n💡 İpucu: Anadolu'nun Türkleşmesini konu alır.",
+    "baglam_farki": null,
+    "pattern": "\\bDânişmendnâme\\b",
+    "aliases": [
+      "Danişmendname"
+    ]
+  },
+  {
+    "id": "tde_8391e1a6e7c7b422",
+    "base_id": "tde_8391e1a6e7c7b422",
+    "term": "Atebetü'l-Hakâyık",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Edip Ahmet Yükneki'nin ahlak ve öğüt konulu didaktik eseri.\n💡 İpucu: Karahanlı döneminde yazılmış öğüt kitabıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bAtebetü'l-Hakâyık\\b",
+    "aliases": [
+      "Atebetül Hakayık"
+    ]
+  },
+  {
+    "id": "tde_d0391157daf76013",
+    "base_id": "tde_d0391157daf76013",
+    "term": "Şeyhi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "XV. yüzyıl divan şairi; mesnevi türünde yazdığı 'Harname' adlı eseriyle tanınır.\n💡 İpucu: Harname'de eşeğiyle alay edilen bir âlim üzerinden toplum eleştirisi yapılır.",
+    "baglam_farki": null,
+    "pattern": "\\bŞeyh[iİ]?\\b",
+    "aliases": [
+      "Şeyhi"
+    ]
+  },
+  {
+    "id": "tde_8388f38bf66ef375",
+    "base_id": "tde_8388f38bf66ef375",
+    "term": "Hamdullah Hamdi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "XV. yüzyıl divan şairi; 'Yusuf u Züleyha' adlı mesnevisiyle ünlüdür.\n💡 İpucu: Mesnevi tarzında aşk temalı dinî-kıssacı bir eser yazmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bHamdullah Hamdi\\b",
+    "aliases": [
+      "Hamdî"
+    ]
+  },
+  {
+    "id": "tde_9015a7a33e15dc58",
+    "base_id": "tde_9015a7a33e15dc58",
+    "term": "Necati",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "XV. yüzyılın en güçlü divan şairlerinden; lirik şiirleri ve kaside ustalığıyla tanınır.\n💡 İpucu: 'Necatî Divanı' dönemin en beğenilen divanlarındandır.",
+    "baglam_farki": null,
+    "pattern": "\\bNecat[iİ]?\\b",
+    "aliases": [
+      "Necâtî"
+    ]
+  },
+  {
+    "id": "tde_2a106a328cafeacb",
+    "base_id": "tde_2a106a328cafeacb",
+    "term": "Ahmet Paşa",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "XV. yüzyıl divan şairi; kasideleriyle ve 'kerem' redifli gazeliyle ünlüdür.\n💡 İpucu: Fatih Devri şairlerindendir.",
+    "baglam_farki": null,
+    "pattern": "\\bAhmet Paşa\\b",
+    "aliases": [
+      "Ahmed Paşa"
+    ]
+  },
+  {
+    "id": "tde_fb319f85981453bb",
+    "base_id": "tde_fb319f85981453bb",
+    "term": "Taşlıcalı Yahya",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "XVI. yüzyıl divan şairi; 'Şah u Geda' mesnevisi ve kahramanlık konulu şiirleriyle tanınır.\n💡 İpucu: Hem gazel hem de 'şehrengiz' türünde eserler vermiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bTaşlıcalı Yahya\\b",
+    "aliases": [
+      "Taşlıcalı Yahyâ"
+    ]
+  },
+  {
+    "id": "tde_61c7cfcecf67abdc",
+    "base_id": "tde_61c7cfcecf67abdc",
+    "term": "Naat",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Muhammed'i övmek için yazılan dinî şiir türüdür.\n💡 İpucu: Divan edebiyatında tevhitten sonra gelir, peygamber övgüsüdür.",
+    "baglam_farki": null,
+    "pattern": "\\bNaat\\b",
+    "aliases": [
+      "naat"
+    ]
+  },
+  {
+    "id": "tde_914ab51702386425",
+    "base_id": "tde_914ab51702386425",
+    "term": "Tevhit",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın birliğini ve büyüklüğünü anlatan dinî şiir türüdür.\n💡 İpucu: Divan şiirinde dinî konulu şiirlerin başında gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bTevh[iİ]t\\b",
+    "aliases": [
+      "tevhid"
+    ]
+  },
+  {
+    "id": "tde_a3320afa97338814",
+    "base_id": "tde_a3320afa97338814",
+    "term": "Methiye",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir kişiyi övmek amacıyla yazılan şiirdir; kasidenin en uzun bölümünü oluşturur.\n💡 İpucu: Padişah ve devlet büyükleri için yazılan övgü şiirleridir.",
+    "baglam_farki": null,
+    "pattern": "\\bMeth[iİ]ye\\b",
+    "aliases": [
+      "kaside",
+      "medhiye"
+    ]
+  },
+  {
+    "id": "tde_63aae7b36c7c73b8",
+    "base_id": "tde_63aae7b36c7c73b8",
+    "term": "Münacat",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'a yalvarma ve yakarış niteliği taşıyan dinî şiir türüdür.\n💡 İpucu: Divan edebiyatında dinî içerikli şiirlerin sonunda yer alır.",
+    "baglam_farki": null,
+    "pattern": "\\bMünacat\\b",
+    "aliases": [
+      "münacat"
+    ]
+  },
+  {
+    "id": "tde_659f32e6a5db8859",
+    "base_id": "tde_659f32e6a5db8859",
+    "term": "Sebk-i Hindi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Divan şiirinde anlamı güçleştirerek, süslü ve kapalı bir anlatımla yazılan üsluptur.\n💡 İpucu: XVII. yüzyılda yaygınlaşır; Nef'î ve Nailî bu üslubun temsilcilerindendir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]ebk[- ]?[iİ]h[iİ]nd[iİ]\\b",
+    "aliases": [
+      "sebkihindi",
+      "Hint üslubu"
+    ]
+  },
+  {
+    "id": "tde_58680906a3334660",
+    "base_id": "tde_58680906a3334660",
+    "term": "Murabba",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dört dizelik bendlerden oluşan divan şiiri biçimidir.\n💡 İpucu: Bent sayısı genellikle 3-7 arasındadır ve kafiyelenişi 'bbba' şeklindedir.",
+    "baglam_farki": null,
+    "pattern": "\\bMurabba\\b",
+    "aliases": [
+      "murabba"
+    ]
+  },
+  {
+    "id": "tde_b6e65131c96a90f2",
+    "base_id": "tde_b6e65131c96a90f2",
+    "term": "Terkibibent",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Her bendi farklı şairin yazdığı, bent sonlarında aynı beytin tekrarlandığı divan şiiri biçimidir.\n💡 İpucu: Beyit sayısı 5-10 arasında değişir ve her bendin sonunda aynı beyit tekrarlanır.",
+    "baglam_farki": null,
+    "pattern": "\\bTerk[iİ]b[iİ]bent\\b",
+    "aliases": [
+      "terkib-i bent",
+      "terkibibent"
+    ]
+  },
+  {
+    "id": "tde_6f4c7d286fb05dc4",
+    "base_id": "tde_6f4c7d286fb05dc4",
+    "term": "Hayrabad",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "XVIII. yüzyılda Şeyh Galib'in yazdığı mesnevidir.\n💡 İpucu: Şeyh Galib'in başyapıtı olarak kabul edilir.",
+    "baglam_farki": null,
+    "pattern": "\\bHayrabad\\b",
+    "aliases": [
+      "Hayr-âbâd"
+    ]
+  },
+  {
+    "id": "tde_893f4da5963df5e1",
+    "base_id": "tde_893f4da5963df5e1",
+    "term": "Risaletü'n-Nushiyye",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yunus Emre'nin dinî-tasavvufi öğütler veren mesnevisidir.\n💡 İpucu: Yunus Emre'nin iki eserinden biridir; diğeri Divan'dır.",
+    "baglam_farki": null,
+    "pattern": "\\bRisaletü'?n-?Nushiyye\\b",
+    "aliases": [
+      "Risaletü'n-Nushiyye",
+      "Risâletü'n-Nusḥiyye"
+    ]
+  },
+  {
+    "id": "tde_39d33e94f7f75cd3",
+    "base_id": "tde_39d33e94f7f75cd3",
+    "term": "Vesiletü'n-Necat",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Süleyman Çelebi'nin Hz. Muhammed'in doğumunu anlatan mevlid türü eseridir.\n💡 İpucu: 'Mevlid' adıyla da bilinir ve dinî Türk edebiyatının en ünlü eserlerindendir.",
+    "baglam_farki": null,
+    "pattern": "\\bVes[iİ]letü'?n-?Necat\\b",
+    "aliases": [
+      "Vesîletü'n-Necât",
+      "Mevlid"
+    ]
+  },
+  {
+    "id": "tde_73e3717dc85b1b7d",
+    "base_id": "tde_73e3717dc85b1b7d",
+    "term": "Siham-ı Kaza",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Nâbî'nin hiciv türündeki eseridir.\n💡 İpucu: Nâbî, hikemî şiirin öncüsü olduğu gibi bu eseriyle hicivde de ustalık göstermiştir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss][iİ]ham-? ?[iİ]? ?Kaza\\b",
+    "aliases": [
+      "Sihâm-ı Kazâ",
+      "Siham-ı Kaza"
+    ]
+  },
+  {
+    "id": "tde_f7c6494aa9afc267",
+    "base_id": "tde_f7c6494aa9afc267",
+    "term": "Hayriyye",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Nâbî'nin oğlu Ebû'l-Hayr için yazdığı öğüt niteliğindeki mesnevisidir.\n💡 İpucu: Hikemî tarzın en önemli örneklerinden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bHayriyye\\b",
+    "aliases": [
+      "Hayriyye",
+      "Hayrî",
+      "Hayriye"
+    ]
+  },
+  {
+    "id": "tde_d1c6e9b3ae4f4201",
+    "base_id": "tde_d1c6e9b3ae4f4201",
+    "term": "Ahmet Vefik Paşa",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tanzimat döneminde Molière'den çeviri ve uyarlama tiyatro eserleri yapan devlet adamı-yazardır.\n💡 İpucu: Bursa'da tiyatro faaliyetlerini desteklemiştir.",
+    "baglam_farki": null,
+    "pattern": "\\bAhmet Vef[iİ]k Paşa\\b",
+    "aliases": [
+      "Ahmed Vefik Paşa"
+    ]
+  },
+  {
+    "id": "tde_75c598178654d3a3",
+    "base_id": "tde_75c598178654d3a3",
+    "term": "Direktör Ali Bey",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tanzimat dönemi tiyatro yazarı; Molière uyarlamalarıyla tanınır.\n💡 İpucu: 'Geveze' adlı oyunuyla bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bD[iİ]rektör Al[iİ] Bey\\b",
+    "aliases": [
+      "Direktör Âli Bey"
+    ]
+  },
+  {
+    "id": "tde_821d3f797f18751e",
+    "base_id": "tde_821d3f797f18751e",
+    "term": "Akif Bey",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namık Kemal'in yazdığı tiyatro eseridir.\n💡 İpucu: Namık Kemal'in tiyatro türündeki eserlerinden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bAk[iİ]f Bey\\b",
+    "aliases": [
+      "Akif Bey"
+    ]
+  },
+  {
+    "id": "tde_5413b0174f596da7",
+    "base_id": "tde_5413b0174f596da7",
+    "term": "Vatan yahut Silistre",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namık Kemal'in en ünlü tiyatro eseridir; vatan sevgisi ve kahramanlık temasını işler.\n💡 İpucu: 1873'te sahnelendiğinde halkı coşturmuş, Namık Kemal'in sürgününe neden olmuştur.",
+    "baglam_farki": null,
+    "pattern": "\\bVatan yahut [Ss][iİ]l[iİ]stre\\b",
+    "aliases": [
+      "Vatan Yahut Silistre",
+      "Vatan veya Silistre"
+    ]
+  },
+  {
+    "id": "tde_6dcf2b4f2277112f",
+    "base_id": "tde_6dcf2b4f2277112f",
+    "term": "Celâlettin Harzemşah",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namık Kemal'in yazdığı tarihi tiyatro eseridir.\n💡 İpucu: Moğol istilasına direnen Celâlettin Harzemşah'ın hayatını konu alır.",
+    "baglam_farki": null,
+    "pattern": "\\bCelâlett[iİ]n Harzemşah\\b",
+    "aliases": [
+      "Celaleddin Harzemşah",
+      "Celâlâddin Harezmşah"
+    ]
+  },
+  {
+    "id": "tde_a3242ee9a432202c",
+    "base_id": "tde_a3242ee9a432202c",
+    "term": "Müşahedat",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahmet Mithat Efendi'nin gözleme dayalı, gerçekçi anlatımlı romanıdır.\n💡 İpucu: Ahmet Mithat Efendi'nin romantizmden realizme geçişini gösteren eseridir.",
+    "baglam_farki": null,
+    "pattern": "\\bMüşahedat\\b",
+    "aliases": [
+      "Müşahedat"
+    ]
+  },
+  {
+    "id": "tde_228d9a00874a7e44",
+    "base_id": "tde_228d9a00874a7e44",
+    "term": "Esaret",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sami Paşazade Sezai'nin realizm etkisindeki küçük romanıdır.\n💡 İpucu: Sami Paşazade Sezai'nin 'Sergüzeşt' ile birlikte anılan eseridir.",
+    "baglam_farki": null,
+    "pattern": "\\bEsaret\\b",
+    "aliases": [
+      "Esaret",
+      "esaret"
+    ]
+  },
+  {
+    "id": "tde_1f3ff403c5460759",
+    "base_id": "tde_1f3ff403c5460759",
+    "term": "Gülnihal",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namık Kemal'in yazdığı tiyatro eseridir.\n💡 İpucu: Namık Kemal'in 'Vatan yahut Silistre'den sonraki önemli oyunudur.",
+    "baglam_farki": null,
+    "pattern": "\\bGüln[iİ]hal\\b",
+    "aliases": [
+      "Gülnihal"
+    ]
+  },
+  {
+    "id": "tde_8df37aed3bee83b4",
+    "base_id": "tde_8df37aed3bee83b4",
+    "term": "adiyö",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Şiirde yabancı bir kelimenin (Fransızca 'adiyö') kullanılmasıdır.\n💡 İpucu: Tanzimat sonrası şiirde Batı etkisinin dilde görülen örneğidir.",
+    "baglam_farki": null,
+    "pattern": "\\badiyö\\b",
+    "aliases": [
+      "adiyö"
+    ]
+  },
+  {
+    "id": "tde_82db86fd28b9fb2f",
+    "base_id": "tde_82db86fd28b9fb2f",
+    "term": "Şemsettin Sami",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tanzimat Dönemi yazar ve dil bilimcisidir; ilk Türkçe romanlardan Taaşşuk-ı Talat ve Fitnat ile Kamus-ı Türkî sözlüğünü yazmıştır.\n💡 İpucu: İlk Türkçe roman ve ilk kapsamlı Türkçe sözlük denince akla gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bŞemsettin\\s+Sami\\b",
+    "aliases": [
+      "Şemseddin Sami"
+    ]
+  },
+  {
+    "id": "tde_fbb4f6daf7773c0c",
+    "base_id": "tde_fbb4f6daf7773c0c",
+    "term": "Ziya Paşa",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tanzimat Dönemi şair ve yazarıdır; Harabat antolojisi ve Terkib-i Bend ile tanınır.\n💡 İpucu: Divan şiirini savunan Harabat'ın yazarı olarak bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bZiya\\s+Paşa\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_adb94aa5a77e6f3d",
+    "base_id": "tde_adb94aa5a77e6f3d",
+    "term": "Muallim Naci",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tanzimat'ın ikinci döneminde eski şiir geleneğini savunan şair ve yazardır; Lügat-i Naci sözlüğünü hazırlamıştır.\n💡 İpucu: Recaizade ile girdiği eski-yeni tartışmasıyla anılır.",
+    "baglam_farki": null,
+    "pattern": "\\bMuallim\\s+Naci\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_90f60c6a605a11a2",
+    "base_id": "tde_90f60c6a605a11a2",
+    "term": "Sahra",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Abdülhak Hamit Tarhan'ın çöl ve doğa tasvirleriyle öne çıkan şiir kitabıdır.\n💡 İpucu: Şair-i Âzam'ın çöl temalı şiir kitabı.",
+    "baglam_farki": null,
+    "pattern": "\\bSahra\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_fdcd4e6036875156",
+    "base_id": "tde_fdcd4e6036875156",
+    "term": "Ah Nijad",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Recaizade Mahmut Ekrem'in oğlu Nijad'ın ölümü üzerine yazdığı şiirlerini topladığı eserdir.\n💡 İpucu: Oğlunun ardından yazılan ağıt şiirleriyle bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bAh\\s+Nijad\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_4b4b02a221d2ea04",
+    "base_id": "tde_4b4b02a221d2ea04",
+    "term": "Hürriyet Kasidesi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namık Kemal'in özgürlük ve vatan temalarını işlediği ünlü kasidesidir.\n💡 İpucu: Vatan Şairi'nin özgürlük üzerine yazdığı kaside.",
+    "baglam_farki": null,
+    "pattern": "\\bHürriyet\\s+Kasidesi\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_4538feb1800fd36e",
+    "base_id": "tde_4538feb1800fd36e",
+    "term": "Vaveyla",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namık Kemal'in toplumsal acıları ve feryadı dile getiren şiiridir.\n💡 İpucu: Adı 'feryat' anlamına gelen Namık Kemal şiiri.",
+    "baglam_farki": null,
+    "pattern": "\\bVaveyla\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_56ea8a612e86cf97",
+    "base_id": "tde_56ea8a612e86cf97",
+    "term": "Felatun Bey ile Rakım Efendi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ahmet Mithat Efendi'nin yanlış Batılılaşmayı alaycı bir dille eleştirdiği romanıdır; Felatun ve Rakım zıt karakterlerdir.\n💡 İpucu: Alafranga Felatun ile olgun Rakım'ın karşılaştırıldığı roman.",
+    "baglam_farki": null,
+    "pattern": "\\bFelatun\\b|\\bRakım\\b",
+    "aliases": [
+      "Felatun Bey",
+      "Rakım Efendi"
+    ]
+  },
+  {
+    "id": "tde_969c9724cbd1e73f",
+    "base_id": "tde_969c9724cbd1e73f",
+    "term": "Bihruz",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Araba Sevdası romanının Fransızca özentisi, yüzeysel Batılılaşmayı temsil eden başkarakteridir.\n💡 İpucu: Araba Sevdası'nın alafranga tipi.",
+    "baglam_farki": null,
+    "pattern": "\\bBihruz\\b",
+    "aliases": [
+      "Bihruz Bey"
+    ]
+  },
+  {
+    "id": "tde_f6cc648ae522de08",
+    "base_id": "tde_f6cc648ae522de08",
+    "term": "Şık",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hüseyin Rahmi Gürpınar'ın Batı taklitçiliğini eleştirdiği romanıdır.\n💡 İpucu: Hüseyin Rahmi'nin züppe tipini işlediği roman.",
+    "baglam_farki": null,
+    "pattern": "\\bŞık\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_79737ea03f34b983",
+    "base_id": "tde_79737ea03f34b983",
+    "term": "Kırık Hayatlar",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Halit Ziya Uşaklıgil'in toplumsal sorunları ve aile dramlarını işlediği romanıdır.\n💡 İpucu: Servetifünun romancısının aile temalı eseri.",
+    "baglam_farki": null,
+    "pattern": "\\bKırık\\s+Hayatlar\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_3b42de903df08aa0",
+    "base_id": "tde_3b42de903df08aa0",
+    "term": "Sözde Kızlar",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Peyami Safa'nın Mütareke dönemini ve ahlaki çöküşü anlatan romanıdır.\n💡 İpucu: Peyami Safa'nın erken dönem romanlarından.",
+    "baglam_farki": null,
+    "pattern": "\\bSözde\\s+Kızlar\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_a1fca59b2a5277d4",
+    "base_id": "tde_a1fca59b2a5277d4",
+    "term": "İstanbul'un İç Yüzü",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Refik Halit Karay'ın İstanbul'un sosyal hayatını ve çarpık yönlerini yansıtan romanıdır.\n💡 İpucu: Refik Halit'in İstanbul'u anlatan romanı.",
+    "baglam_farki": null,
+    "pattern": "\\bİstanbul'un\\s+İç\\s+Yüzü\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_42f88cd19345029b",
+    "base_id": "tde_42f88cd19345029b",
+    "term": "Çalıkuşu",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Reşat Nuri Güntekin'in Anadolu'da öğretmenlik yapan Feride'nin hikâyesini anlatan ünlü romanıdır.\n💡 İpucu: Feride karakteriyle anılan Anadolu romanı.",
+    "baglam_farki": null,
+    "pattern": "\\bÇalıkuşu\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_ef4b123ddd9db9ba",
+    "base_id": "tde_ef4b123ddd9db9ba",
+    "term": "Celal Sahir Erozan",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Fecriati ve sonrasında Milli Edebiyat döneminde şiirler yazan şairdir.\n💡 İpucu: Fecriati şairi olarak bilinir.",
+    "baglam_farki": null,
+    "pattern": "\\bCelal\\s+Sahir\\s+Erozan\\b",
+    "aliases": [
+      "Celal Sahir"
+    ]
+  },
+  {
+    "id": "tde_bc1985b2182752d3",
+    "base_id": "tde_bc1985b2182752d3",
+    "term": "Hüseyin Cahit Yalçın",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Servetifünun yazarı ve gazetecisidir; Edebiyat-ı Cedide'nin kapatılmasına yol açan 'Edebiyat ve Hukuk' makalesini yazmıştır.\n💡 İpucu: Servetifünun'u kapattıran makalenin yazarı.",
+    "baglam_farki": null,
+    "pattern": "\\bHüseyin\\s+Cahit\\s+Yalçın\\b",
+    "aliases": [
+      "Hüseyin Cahit"
+    ]
+  },
+  {
+    "id": "tde_b405d569579c5d48",
+    "base_id": "tde_b405d569579c5d48",
+    "term": "Hüseyin Rahmi Gürpınar",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İstanbul'un gündelik hayatını mizahi ve gerçekçi bir dille anlatan roman ve hikâye yazarıdır.\n💡 İpucu: Şık ve Mürebbiye romanlarıyla tanınır.",
+    "baglam_farki": null,
+    "pattern": "\\bHüseyin\\s+Rahmi\\s+Gürpınar\\b",
+    "aliases": [
+      "Hüseyin Rahmi"
+    ]
+  },
+  {
+    "id": "tde_a55dc50385cfda87",
+    "base_id": "tde_a55dc50385cfda87",
+    "term": "Mehmet Akif Ersoy",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Milli Mücadele'yi ve Anadolu'yu işleyen, İstiklal Marşı'nın yazarı olan şairdir.\n💡 İpucu: İstiklal Marşı'nın şairi.",
+    "baglam_farki": null,
+    "pattern": "\\bMehmet\\s+Akif\\s+Ersoy\\b",
+    "aliases": [
+      "Mehmet Akif"
+    ]
+  },
+  {
+    "id": "tde_a39ab15c9809b724",
+    "base_id": "tde_a39ab15c9809b724",
+    "term": "Talim-i Edebiyat",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Recaizade Mahmut Ekrem'in edebiyat kuramı ve retoriği anlatan eseridir.\n💡 İpucu: Recaizade'nin edebiyat ders kitabı.",
+    "baglam_farki": null,
+    "pattern": "\\bTalim-i\\s+Edebiyat\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_0efe2288f3ab4dac",
+    "base_id": "tde_0efe2288f3ab4dac",
+    "term": "Çok Bilen Çok Yanılır",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Recaizade Mahmut Ekrem'in yazdığı tiyatro oyunudur.\n💡 İpucu: Recaizade'nin komedi türündeki oyunu.",
+    "baglam_farki": null,
+    "pattern": "\\bÇok\\s+Bilen\\s+Çok\\s+Yanılır\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_4d2ae4cb25198398",
+    "base_id": "tde_4d2ae4cb25198398",
+    "term": "Kırk Yıl",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Halit Ziya Uşaklıgil'in anılarını topladığı eseridir.\n💡 İpucu: Halit Ziya'nın hatıra kitabı.",
+    "baglam_farki": null,
+    "pattern": "\\bKırk\\s+Yıl\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_0419272f7abd3012",
+    "base_id": "tde_0419272f7abd3012",
+    "term": "Saray ve Ötesi",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Halit Ziya Uşaklıgil'in saray çevresini anlattığı hatıra eseridir.\n💡 İpucu: Halit Ziya'nın saray anıları.",
+    "baglam_farki": null,
+    "pattern": "\\bSaray\\s+ve\\s+Ötesi\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_b98a10ddd3734fb8",
+    "base_id": "tde_b98a10ddd3734fb8",
+    "term": "Kavgalarım",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hüseyin Cahit Yalçın'ın edebi tartışmalarını topladığı eseridir.\n💡 İpucu: Hüseyin Cahit'in polemik yazıları.",
+    "baglam_farki": null,
+    "pattern": "\\bKavgalarım\\b",
+    "aliases": []
+  },
+  {
+    "id": "tde_f3e6427e97f36616",
+    "base_id": "tde_f3e6427e97f36616",
+    "term": "Rübab-ı Şikeste",
+    "subject": "TDE",
+    "ders": "TDE",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Tevfik Fikret'in Servetifünun dönemindeki şiirlerini topladığı kitabıdır.\n💡 İpucu: Tevfik Fikret'in kırık saz anlamına gelen şiir kitabı.",
+    "baglam_farki": null,
+    "pattern": "\\bRübab-ı\\s+Şikeste\\b",
+    "aliases": []
+  }
+]

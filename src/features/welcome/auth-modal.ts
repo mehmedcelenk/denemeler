@@ -1,6 +1,5 @@
 import { getPendingRecoveryToken, submitRecovery } from './auth-recovery.ts';
 import { reconcileRequiredSetup, requireResponsibleCourses } from './profile-screen.ts';
-import { hydrateAccountRole } from './account-role.ts';
 import { state, onStateChange } from '../../app/state.ts';
 import { canStudyLocally, isGuest, isStudyGeneration } from './study-session.ts';
 import { writeString } from '../../app/storage.ts';
@@ -41,22 +40,21 @@ export function setAuthMode(mode: AuthMode): void {
   if (typeof document === 'undefined') return;
 
   const isSign = mode === 'signin';
-  const setTab = (id: string, active: boolean) => {
-    const el = document.getElementById(id);
-    el?.classList.toggle('is-active', active);
-    el?.setAttribute('aria-selected', String(active));
-  };
-  setTab('btnTabSignin', isSign);
-  setTab('btnTabSignup', mode === 'signup');
+  const isSignup = mode === 'signup';
   const setHidden = (id: string, hidden: boolean) => {
     const el = document.getElementById(id);
     if (el) el.hidden = hidden;
   };
-  setHidden('authTabs', mode === 'forgot' || mode === 'reset');
+  setHidden('btnAuthModeSwitch', !isSign && !isSignup);
   setHidden('btnForgotPassword', !isSign);
   setHidden('btnAuthBackToSignin', mode !== 'forgot' && mode !== 'reset');
   setHidden('btnGuestContinue', mode === 'reset');
   setHidden('authRecoveryTitle', mode !== 'reset');
+
+  const switchLabel = document.getElementById('authSwitchLabel');
+  const switchCta = document.getElementById('authSwitchCta');
+  if (switchLabel) switchLabel.textContent = isSignup ? 'Hesabın var mı?' : 'Hesabın yok mu?';
+  if (switchCta) switchCta.textContent = isSignup ? 'Giriş yap' : 'Kayıt ol';
 
   const userInput = document.getElementById('authUsernameInput') as HTMLInputElement | null;
   const emailInput = document.getElementById('authEmailInput') as HTMLInputElement | null;
@@ -217,7 +215,7 @@ export async function submitAuth(): Promise<void> {
     updateAuthUiState();
     requireResponsibleCourses();
     const activeGeneration = state.studyGeneration;
-    await Promise.all([syncCloudProgress().then(reconcileRequiredSetup), hydrateAccountRole().then(reconcileRequiredSetup)]);
+    await syncCloudProgress().then(reconcileRequiredSetup);
     if (!isStudyGeneration(activeGeneration)) return;
     reconcileRequiredSetup();
   } finally {
@@ -245,6 +243,7 @@ export function updateAuthUiState(): void {
   if (mainSection) mainSection.hidden = recovering || (!session && !guest);
   if (!session && !guest) document.body?.classList?.add('auth-gate-active');
   else document.body?.classList?.remove('auth-gate-active');
+  if (userDisplay && !session && !guest) userDisplay.textContent = 'Kullanıcı';
   if (userDisplay && guest) userDisplay.textContent = 'Misafir';
   document.querySelectorAll<HTMLElement>('[data-guest-notice]').forEach(el => { el.hidden = !guest; });
   document.querySelectorAll<HTMLElement>('[data-account-only]').forEach(el => { el.hidden = !session; });

@@ -1,5 +1,5 @@
 import { registerActions } from '../../app/actions.ts';
-import { cycleDockPosition, initDockPosition } from './dock-position.ts';
+import { cycleDockPosition, initDockPosition, toggleDockCollapsed } from './dock-position.ts';
 import { showSiteQr } from './site-qr.ts';
 import {
   cycleAccentColor,
@@ -23,6 +23,7 @@ export function initAppearance(): void {
   initialized = true;
   initDockPosition();
   registerActions({
+    'toggle-dock-collapse': () => { toggleDockCollapsed(); },
     'cycle-dock-position': () => { cycleDockPosition(); },
     'reset-canvas-zoom': () => resetBookletCanvasZoom(),
     'zoom-out': () => zoomOut(),

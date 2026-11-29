@@ -32,6 +32,7 @@ test('Welcome portal İlmihal program seçimini doğru yükler ve konuları list
   await ilmihalBtn.click();
   await expect(ilmihalBtn).toHaveClass(/active/);
   await saveSelectedProgram(page);
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await page.locator('#topCenterBadge').click();
   await expect(page.locator('#drawerOverlay')).toHaveClass(/open/);
@@ -59,6 +60,7 @@ test('Welcome portal Girişimcilik seçimini doğru yükler', async ({ page }) =
   await girBtn.click();
   await expect(girBtn).toHaveClass(/active/);
   await saveSelectedProgram(page);
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await page.locator('#topCenterBadge').click();
   await expect(page.locator('#drawerOverlay')).toHaveClass(/open/);

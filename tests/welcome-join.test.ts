@@ -71,7 +71,7 @@ test('welcome: Çevrim İçi modalı oda kur/katıl ve liste tıklamasını bekl
   const clickJoin = () => runAction('online-join-room', {} as HTMLElement, new Event('click'));
   try {
     initWelcome({
-      closeSubjectDrawer() {}, dismissResumeBanner() {}, getSavedSession: () => null,
+      closeSubjectDrawer() {}, getSavedSession: () => null,
       listOpenRooms: async () => [{ roomId: 'room-1', roomName: '12-A', participantCount: 3, createdAt: 100 }],
       createRoom: async (roomName, userName) => {
         calls.push({ mode: 'create', arg: roomName, userName });

@@ -45,6 +45,7 @@ test.beforeEach(async ({ page }) => {
 
 async function openTdeBooklet(page) {
   await page.goto('/');
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question').first()).toBeVisible();
 }
@@ -83,6 +84,7 @@ test('mobil görünümde Hoca Anlatımı soru altında sade inline açılır, me
 
   mockLessonId = firstQid;
   await page.reload();
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   await expect(page.locator('.booklet-question').first()).toBeVisible();
 
@@ -218,6 +220,7 @@ test('İHÖ yanlış cevapta açılır, yenilemede kapalı kalır ve cevaplar te
   await expect(button).toBeVisible();
   await expect(card.locator('[data-role="lesson-inline-panel"]')).toBeVisible();
   await page.reload();
+  await page.locator('#btnUnifiedTrigger').click();
   await page.locator('#btnBottomQuestions').click();
   const restored = page.locator(`.booklet-question[data-qid="${qid}"]`);
   await restored.locator('[data-action="toggle-question-features"]').click();

@@ -718,5 +718,2350 @@
     "sinav_ipucu": "Kurban bayramı günlerinde Allah'a yakınlaşmak için kesilen hayvan (Udhiyye); Hanefî'de vâciptir.",
     "pattern": "\\bkurban\\b|\\budhiyye\\b|\\beyyâm-ı nahr\\b|\\beyyam-ı nahr\\b",
     "aliases": []
+  },
+  {
+    "id": "aof_ibadet_0f9297289ca1e7ae",
+    "base_id": "aof_ibadet_0f9297289ca1e7ae",
+    "term": "haram li-zatihi",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Özü itibarıyla haram kılınan, hiçbir şekilde yapılması caiz olmayan fiildir.\n💡 İpucu: Başka bir sebebe bağlı olmadan doğrudan yasaklanan işler bu gruba girer.",
+    "baglam_farki": null,
+    "pattern": "\\bharam\\s+li[- ]zatihi\\b",
+    "aliases": [
+      "doğrudan haram",
+      "zatı itibarıyla haram"
+    ]
+  },
+  {
+    "id": "aof_ibadet_7621a1475a7e25af",
+    "base_id": "aof_ibadet_7621a1475a7e25af",
+    "term": "istihâza",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hayız ve nifâs dışında, hastalık sebebiyle gelen ve ibadete engel olmayan kandır.\n💡 İpucu: Bu kan hâlinde kadın namaz ve oruç gibi ibadetlerini yerine getirmeye devam eder.",
+    "baglam_farki": null,
+    "pattern": "\\bistih[âa]za\\b",
+    "aliases": [
+      "istihaze kanı"
+    ]
+  },
+  {
+    "id": "aof_ibadet_369d933df4ac7037",
+    "base_id": "aof_ibadet_369d933df4ac7037",
+    "term": "necâsetten tahâret",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Beden, elbise ve namaz kılınacak yerlerdeki maddi pisliklerin giderilmesidir.\n💡 İpucu: Namazın dışındaki farzlardan biridir; maddi kirliliğin temizlenmesini ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\bnec[âa]setten\\s+tah[âa]ret\\b",
+    "aliases": [
+      "necasetten taharet"
+    ]
+  },
+  {
+    "id": "aof_ibadet_31b354922f0cbc0c",
+    "base_id": "aof_ibadet_31b354922f0cbc0c",
+    "term": "hadesten tahâret",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Abdest, gusül veya teyemmüm yoluyla manevi kirlilikten arınmaktır.\n💡 İpucu: Namazın dışındaki farzlardan biridir; maddi değil manevi temizliği ifade eder.",
+    "baglam_farki": null,
+    "pattern": "\\bhadesten\\s+tah[âa]ret\\b",
+    "aliases": [
+      "hadesten taharet"
+    ]
+  },
+  {
+    "id": "aof_ibadet_7d3175f31c71eac4",
+    "base_id": "aof_ibadet_7d3175f31c71eac4",
+    "term": "setr-i avret",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazda ve dışarıda örtülmesi gereken vücut bölgelerinin örtülmesidir.\n💡 İpucu: Namazın dışındaki farzlardan biridir; örtülmesi gereken yerler cinsiyete göre değişir.",
+    "baglam_farki": null,
+    "pattern": "\\bsetr[- ]i\\s+avret\\b",
+    "aliases": [
+      "setri avret"
+    ]
+  },
+  {
+    "id": "aof_ibadet_4cb8c7ea7e31f852",
+    "base_id": "aof_ibadet_4cb8c7ea7e31f852",
+    "term": "istikbâl-i kıble",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namaz kılarken Kâbe yönüne dönmektir.\n💡 İpucu: Namazın dışındaki farzlardan biridir; kıbleye yönelmek namazın geçerlilik şartıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bistikb[âa]l[- ]i\\s+k[ıi]ble\\b",
+    "aliases": [
+      "istikbali kıble"
+    ]
+  },
+  {
+    "id": "aof_ibadet_8ad6c784f12beeab",
+    "base_id": "aof_ibadet_8ad6c784f12beeab",
+    "term": "ta'dil-i erkân",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazın rükû, secde gibi rükünlerini acele etmeden, her birinde yeterince durarak yerine getirmektir.\n💡 İpucu: Hanefîlere göre vacip sayılır; rükünlerin hakkını vermek anlamına gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bta[‘']?dil[- ]i\\s+erk[âa]n\\b",
+    "aliases": [
+      "tadili erkan"
+    ]
+  },
+  {
+    "id": "aof_ibadet_9651d7e1586a7134",
+    "base_id": "aof_ibadet_9651d7e1586a7134",
+    "term": "zamm-ı sûre",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazda Fâtiha'dan sonra Kur'an'dan en az üç ayet veya kısa bir sûre okumaktır.\n💡 İpucu: Hanefîlere göre vacip, Şâfiîlere göre sünnettir.",
+    "baglam_farki": null,
+    "pattern": "\\bzamm[- ]ı\\s+s[ûu]re\\b",
+    "aliases": [
+      "zammı sure"
+    ]
+  },
+  {
+    "id": "aof_ibadet_30da8205054c558f",
+    "base_id": "aof_ibadet_30da8205054c558f",
+    "term": "tahiyyat",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazın oturuşlarında okunan, selam ve dua içeren özel bir duadır.\n💡 İpucu: Namazın her oturuşunda okunur; son oturuşta okunması Hanefîlere göre vaciptir.",
+    "baglam_farki": null,
+    "pattern": "\\btahiyyat[ıi]?\\b",
+    "aliases": [
+      "tahiyyat duası",
+      "et-tehiyyat"
+    ]
+  },
+  {
+    "id": "aof_ibadet_90cdb3409bf6aeb6",
+    "base_id": "aof_ibadet_90cdb3409bf6aeb6",
+    "term": "salât-ü selâm",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'e yapılan dua ve selam anlamına gelen ifadedir.\n💡 İpucu: Namazın son oturuşunda okunması Hanefîlere göre sünnettir.",
+    "baglam_farki": null,
+    "pattern": "\\bsal[âa]t[- ]?[üu]\\s+sel[âa]m\\b",
+    "aliases": [
+      "salatu selam",
+      "salât ve selâm"
+    ]
+  },
+  {
+    "id": "aof_ibadet_da28af65ee38375a",
+    "base_id": "aof_ibadet_da28af65ee38375a",
+    "term": "müfsit",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Başlanmış bir ibadeti bozan, geçersiz kılan durum veya fiildir.\n💡 İpucu: Namazı bozan davranışlar için kullanılır; bozulan namazın kazası gerekir.",
+    "baglam_farki": null,
+    "pattern": "\\bm[üu]fsit\\b",
+    "aliases": [
+      "müfsid"
+    ]
+  },
+  {
+    "id": "aof_ibadet_d30ca7a7a32bf577",
+    "base_id": "aof_ibadet_d30ca7a7a32bf577",
+    "term": "Mesh",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Islak elle bir uzvun veya meshedilen bir nesnenin üzerinden sıvazlayarak geçmek demektir; abdestte mest ve teyemmümde toprak üzerine yapılır.\n💡 İpucu: Mesh 'ıslak elle sıvazlamak', yıkamak (gasl) ile karıştırılmaz.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]esh(?:etmek|etmeye|edilmesi)?\\b",
+    "aliases": [
+      "meshetmek",
+      "meshetmeye",
+      "mesh"
+    ]
+  },
+  {
+    "id": "aof_ibadet_066cd87f3cd21f30",
+    "base_id": "aof_ibadet_066cd87f3cd21f30",
+    "term": "Rekât",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazın içinde kıyam, rükû ve secde gibi bölümlerden oluşan her bir tekrar birimine rekât denir; namazlar rekât sayısına göre adlandırılır.\n💡 İpucu: Sabah 2, öğle 4, akşam 3 rekâtlıdır; rekât sayısı namazın farzını belirler.",
+    "baglam_farki": null,
+    "pattern": "\\b[Rr]ek(?:a|â)t\\w*\\b",
+    "aliases": [
+      "rekât",
+      "rekat",
+      "rek'at",
+      "rek‘at"
+    ]
+  },
+  {
+    "id": "aof_ibadet_68a356935e8ef41d",
+    "base_id": "aof_ibadet_68a356935e8ef41d",
+    "term": "Şükür secdesi",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin nimete kavuştuğu veya sıkıntıdan kurtulduğu zaman Allah'a teşekkür amacıyla yaptığı secdedir.\n💡 İpucu: Namazın parçası değildir; nimet ve kurtuluş karşılığı Allah'a şükran ifadesidir.",
+    "baglam_farki": null,
+    "pattern": "\\bŞükür secdesi\\b",
+    "aliases": [
+      "şükür secdesi",
+      "sükür secdesi"
+    ]
+  },
+  {
+    "id": "aof_ibadet_de1a9abf2cd2a487",
+    "base_id": "aof_ibadet_de1a9abf2cd2a487",
+    "term": "Vacip",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yapılması kesin olarak istenen, fakat farz kadar güçlü olmayan dini görevdir; terk edilmesi günah sayılır ama farz gibi kesin delille değil, kesin olmayan delille belirlenmiştir.\n💡 İpucu: Farz > vacip > sünnet > müstehap sıralamasında farzdan sonra gelir; vitir namazı ve kurban vacibe örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Vv]acib(?:in|leri)?\\b",
+    "aliases": [
+      "vacip",
+      "vâcip",
+      "vacibin"
+    ]
+  },
+  {
+    "id": "aof_ibadet_097196506a1172bc",
+    "base_id": "aof_ibadet_097196506a1172bc",
+    "term": "Kunut duası",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Vitir namazının son rekâtında ve bazı mezheplere göre sabah namazında rükûdan sonra ayakta okunan duadır.\n💡 İpucu: Hanefîler'de sadece vitir namazında, Şâfiî ve Mâlikîler'de sabah namazında okunur.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]unut duası\\b",
+    "aliases": [
+      "kunut",
+      "kunût",
+      "kunut duası"
+    ]
+  },
+  {
+    "id": "aof_ibadet_5e8981e96917e352",
+    "base_id": "aof_ibadet_5e8981e96917e352",
+    "term": "Vitir namazı",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yatsı namazından sonra kılınan üç rekâtlı, tek sayıda olan vacip bir namazdır.\n💡 İpucu: 'Vitir' tek, tek sayı demektir; gecenin son namazı olarak kılınır ve Hanefîler'de vaciptir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Vv]itir namazı\\b",
+    "aliases": [
+      "vitir",
+      "vitir namazı",
+      "vitr namazı"
+    ]
+  },
+  {
+    "id": "aof_ibadet_4dfa5ec3b87aa51f",
+    "base_id": "aof_ibadet_4dfa5ec3b87aa51f",
+    "term": "İ'tikaf",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin bir mescitte veya camide ibadet niyetiyle belirli bir süre kalmaya devam etmesidir; genellikle Ramazan'ın son on gününde yapılır.\n💡 İpucu: İ'tikafın asıl amacı Allah'a yönelmek ve dünyevi işlerden uzaklaşmaktır; oruçlu olmak şartıyla mescidde yapılır.",
+    "baglam_farki": null,
+    "pattern": "\\bİ[''‘]?tikaf\\w*\\b",
+    "aliases": [
+      "i'tikaf",
+      "itikaf",
+      "i'tikâf",
+      "itikâf"
+    ]
+  },
+  {
+    "id": "aof_ibadet_3df370e9497dad3a",
+    "base_id": "aof_ibadet_3df370e9497dad3a",
+    "term": "Reşit olmak",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin ergin olup aklî ve bedenî olgunluğa ulaşarak hukuki işlemleri kendi başına yapabilme durumudur; dinî sorumluluğun şartlarındandır.\n💡 İpucu: Reşit olmayan (küçük) çocuklar dînen mükellef sayılmaz; oruç ve namaz onlara farz değildir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Rr]eşit olmak\\b",
+    "aliases": [
+      "reşit",
+      "reşit olmak",
+      "rüşd"
+    ]
+  },
+  {
+    "id": "aof_ibadet_e453cb2dd2d9e832",
+    "base_id": "aof_ibadet_e453cb2dd2d9e832",
+    "term": "Nifas",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kadının doğumdan sonra gördüğü kanamadır; bu haldeyken kadın oruç tutmaz, namaz kılmaz, sonra kaza eder.\n💡 İpucu: Hayız (adet) ile karıştırılmaz; nifas doğum sonrası kanamadır ve en çok kırk gün sürer.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]ifas\\b",
+    "aliases": [
+      "nifas",
+      "nifâs",
+      "lohusalık"
+    ]
+  },
+  {
+    "id": "aof_ibadet_47af7db18a57ebb2",
+    "base_id": "aof_ibadet_47af7db18a57ebb2",
+    "term": "Ubûdiyet",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'a teslimiyet, bağlılık ve kullukta bulunma anlamına gelir; kişinin Yaratıcısı karşısındaki kul olma bilincidir.\n💡 İpucu: 'Abd' (kul) kökünden gelir; ibadetin özünde ubûdiyet, yani kulluk şuuru yatar.",
+    "baglam_farki": null,
+    "pattern": "\\b[Uu]b[ûu]diyet\\b",
+    "aliases": [
+      "ubudiyet",
+      "ubûdiyet",
+      "kulluk"
+    ]
+  },
+  {
+    "id": "aof_ibadet_20f3835d10c1dc91",
+    "base_id": "aof_ibadet_20f3835d10c1dc91",
+    "term": "Zikir",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ı anmak, isimlerini ve yüceliğini hatırlayıp dil veya kalp ile söylemek demektir.\n💡 İpucu: Namaz sonrası tesbihler, dua ve Kur'an okuma zikir kapsamında değerlendirilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Zz]ikir\\b",
+    "aliases": [
+      "zikir",
+      "zikr",
+      "anmak"
+    ]
+  },
+  {
+    "id": "aof_ibadet_a2a4d4bdb2fb588c",
+    "base_id": "aof_ibadet_a2a4d4bdb2fb588c",
+    "term": "Amel",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İnsanın iradesiyle yaptığı davranış ve işlere denir; dinde iyi amel sevap, kötü amel günah sayılır.\n💡 İpucu: Amel hem ibadet hem de günlük davranışları kapsar; niyetle değer kazanır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]mel\\b",
+    "aliases": [
+      "amel",
+      "davranış",
+      "eylem"
+    ]
+  },
+  {
+    "id": "aof_ibadet_9c8134604daee90e",
+    "base_id": "aof_ibadet_9c8134604daee90e",
+    "term": "Tetavvu",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Farz ve vacip olmayıp sadece sevap kazanmak için yapılan nafile ibadet demektir.\n💡 İpucu: Nafile oruç, nafile namaz gibi ibadetler tetavvu kapsamındadır; terk edilmesi günah değildir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]etavvu\\b",
+    "aliases": [
+      "tetavvu",
+      "tatavvu",
+      "nafile ibadet"
+    ]
+  },
+  {
+    "id": "aof_ibadet_cb5e1fe005bbf189",
+    "base_id": "aof_ibadet_cb5e1fe005bbf189",
+    "term": "Müekked sünnet",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in devamlı yapıp nadiren terk ettiği, yapılması güçlü şekilde istenen sünnetlerdir; sabah, öğle ve ikindi namazlarının sünnetleri gibi.\n💡 İpucu: Müekked 'pekiştirilmiş, güçlendirilmiş' demektir; ara sıra terk edilenlere gayr-i müekked sünnet denir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]üekked sünnet\\w*\\b",
+    "aliases": [
+      "müekked sünnetler",
+      "müekked sünnet",
+      "sünnet-i müekked"
+    ]
+  },
+  {
+    "id": "aof_ibadet_e93c1a54a0b597c7",
+    "base_id": "aof_ibadet_e93c1a54a0b597c7",
+    "term": "Kazâ",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ibadeti, farz veya vâcip olduğu vaktin dışında, o vaktin geçmesinden sonra yerine getirmek demektir. Oruçta bozulan günün sonradan tutulması gibi.\n💡 İpucu: Kazâ gerektiren bozmalarda kefâret yoktur; sadece o günün orucu sonradan tutulur.",
+    "baglam_farki": null,
+    "pattern": "\\bkazâ\\w*",
+    "aliases": [
+      "kaza"
+    ]
+  },
+  {
+    "id": "aof_ibadet_f426f13d8216a741",
+    "base_id": "aof_ibadet_f426f13d8216a741",
+    "term": "Temyiz",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Çocuğun iyi ile kötüyü, faydalı ile zararlıyı ayırt edebilecek zihinsel olgunluğa ulaşmasıdır. Bu yeteneğe sahip olan çocuğun yaptığı ibadetler geçerli sayılır.\n💡 İpucu: Temyiz, ibadetin sıhhat şartıdır; vücûb (yükümlülük) için değil edâ (yerine getirme) içindir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]emyiz\\w*",
+    "aliases": [
+      "temyiz gücü"
+    ]
+  },
+  {
+    "id": "aof_ibadet_0bfd90feba759b56",
+    "base_id": "aof_ibadet_0bfd90feba759b56",
+    "term": "Rüşd",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin malını israf etmeden, yerinde ve doğru şekilde yönetebilme olgunluğudur. Genellikle ergenlikten sonra kazanılır.\n💡 İpucu: Rüşd, ibadetlerde mükellef olma şartı değildir; daha çok malî işlerde ehliyetle ilgilidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Rr]üşd\\w*",
+    "aliases": [
+      "rüşd"
+    ]
+  },
+  {
+    "id": "aof_ibadet_33d013174f9ac42d",
+    "base_id": "aof_ibadet_33d013174f9ac42d",
+    "term": "Ehliyet",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dinin yükümlülüklerini yerine getirmeye elverişli olma durumudur. Kişinin dinî yükümlülük altına girmesi ve ibadetleri geçerli şekilde yapabilmesi için gerekli vasıftır.\n💡 İpucu: Ehliyetin vücûb (yükümlü olma) ve edâ (yerine getirme) yönleri vardır; akıl ve bülûğ temel şartlarıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]hliyet\\w*",
+    "aliases": [
+      "ehliyet"
+    ]
+  },
+  {
+    "id": "aof_ibadet_18d44351f1af54b5",
+    "base_id": "aof_ibadet_18d44351f1af54b5",
+    "term": "Kifâî ibâdet",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Müslümanlardan bazılarının yapmasıyla diğerlerinden sorumluluğun düştüğü ibadettir. Cenaze namazı ve cihâd gibi.\n💡 İpucu: Kifâî ibadet, kişinin kendisi için değil toplum adına yapılır; bir kişi yapsa bile diğerleri sevap kazanır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]ifâî\\s+ibâdet\\w*",
+    "aliases": [
+      "kifai ibadet",
+      "farz-ı kifaye"
+    ]
+  },
+  {
+    "id": "aof_ibadet_9598c85e5d7355eb",
+    "base_id": "aof_ibadet_9598c85e5d7355eb",
+    "term": "Zevâid sünneti",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in peygamberliğiyle değil, insan olarak yaptığı; dinî tebliğ amacı taşımayan davranışlarıdır. Yeme-içme, giyinme tarzı gibi.\n💡 İpucu: Zevâid sünnetleri terk eden kınanmaz; sevap kazanmak için Hz. Peygamber'i örnek alma niyetiyle yapılmalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Zz]evâid\\s+sünnet\\w*",
+    "aliases": [
+      "zevaid sünneti",
+      "zevaid sünnetleri"
+    ]
+  },
+  {
+    "id": "aof_ibadet_4871dd6d0eb08f06",
+    "base_id": "aof_ibadet_4871dd6d0eb08f06",
+    "term": "Sünnet-i Hüdâ",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in, dinin bir emri olarak devamlı yaptığı ve terk edilmemesi gereken sünnetlerdir. Ezan okumak, cemaatle namaz kılmak gibi.\n💡 İpucu: Sünnet-i Hüdâ, ibadet türü davranışlardır; terk edilmesi hoş karşılanmaz.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]ünnet[-\\s]?i\\s*[Hh]üdâ\\w*",
+    "aliases": [
+      "sünnet-i hüda",
+      "hüda sünneti"
+    ]
+  },
+  {
+    "id": "aof_ibadet_81b9af89a969d830",
+    "base_id": "aof_ibadet_81b9af89a969d830",
+    "term": "Takrîrî sünnet",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in, kendisi yapmadığı veya söylemediği bir davranışı gördüğü veya duyduğu halde sessiz kalıp onaylamasıdır. Bu onay, o davranışın dinen uygun olduğuna delildir.\n💡 İpucu: Takrîrî sünnet, Hz. Peygamber'in söz ve fiilleri değil, onaylamasıdır; sünnetin üç çeşidinden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]akrîrî\\s+sünnet\\w*",
+    "aliases": [
+      "takriri sünnet",
+      "takrir sünneti"
+    ]
+  },
+  {
+    "id": "aof_ibadet_273d6cf64f6d65e8",
+    "base_id": "aof_ibadet_273d6cf64f6d65e8",
+    "term": "Gayr-i müekked sünnet",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in bazen yapıp bazen terk ettiği, devamlı olmadığı için vurgulu olmayan sünnetlerdir. İkindi namazının sünneti gibi.\nÖrnek: İkindi ve yatsı namazının ilk sünnetleri.\n💡 İpucu: Gayr-i müekked sünnetler terk edildiğinde kınama söz konusu değildir; nafile ibadet kapsamındadır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Gg]ayr[-\\s]?i\\s+müekked\\s+sünnet\\w*",
+    "aliases": [
+      "gayri müekked sünnet",
+      "müekked olmayan sünnet"
+    ]
+  },
+  {
+    "id": "aof_ibadet_d327c0cfc97e3690",
+    "base_id": "aof_ibadet_d327c0cfc97e3690",
+    "term": "Abdestin adabı",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Abdest alırken uyulması güzel görülen, ancak farz olmayan davranışlardır. Abdeste niyet etmek, kıbleye dönmek, abdest sonunda kelime-i şahadet getirmek gibi.\n💡 İpucu: Adabın terki abdesti bozmaz; ancak uymak sevap kazandırır. Farzlar ise abdestin sıhhati için şarttır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Aa]bdestin\\s+adab\\w*",
+    "aliases": [
+      "abdest adabı",
+      "abdestin edebi"
+    ]
+  },
+  {
+    "id": "aof_ibadet_6e95e21e23e363dc",
+    "base_id": "aof_ibadet_6e95e21e23e363dc",
+    "term": "Mukayyet su",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Belirli bir kap veya kaba alınmış, özelliği değişmiş veya içine başka maddeler karışmış sulara denir. Gül suyu gibi.\n💡 İpucu: Mukayyet su ile abdest almak Hanefîler'e göre caiz değildir; mutlak su ile abdest alınır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]ukayy?e?t\\s+su\\w*",
+    "aliases": [
+      "mukayyed su",
+      "bağlanmış su"
+    ]
+  },
+  {
+    "id": "aof_ibadet_9e8b6bc4bf5155ca",
+    "base_id": "aof_ibadet_9e8b6bc4bf5155ca",
+    "term": "Hükmî temizlik",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir şeyin gerçekten temiz olmamasına rağmen, dinen temiz sayılmasıdır. Teyemmümle elde edilen temizlik gibi.\n💡 İpucu: Hükmî temizlik, su bulunamadığı durumlarda geçerli olan bir ruhsattır; gerçek (hakikî) temizliğin yerini tutmaz.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]ükmî\\s+temizlik\\w*",
+    "aliases": [
+      "hükmi temizlik",
+      "manevi temizlik"
+    ]
+  },
+  {
+    "id": "aof_ibadet_a494cae6938ed679",
+    "base_id": "aof_ibadet_a494cae6938ed679",
+    "term": "Tezkiye",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Necâsetten temizleme işlemine verilen addır. Bir şeyin dinen pis sayılan maddelerden arındırılmasıdır.\n💡 İpucu: Tezkiye, maddî temizliği ifade eder; hükmî temizlikten farklı olarak su ile gerçek temizlik yapmayı gerektirir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]ezkiye\\w*",
+    "aliases": [
+      "tezkiye"
+    ]
+  },
+  {
+    "id": "aof_ibadet_6e00273a05541e4a",
+    "base_id": "aof_ibadet_6e00273a05541e4a",
+    "term": "Zevâl",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneşin tepe noktasından batıya doğru kaymaya başladığı andır. Öğle namazının vakti, zevalden sonra başlar.\n💡 İpucu: Zevâl, öğle ezanının okunma zamanının başlangıcıdır; kerâhet vaktiyle karıştırılmamalıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Zz]evâl\\w*",
+    "aliases": [
+      "zeval vakti"
+    ]
+  },
+  {
+    "id": "aof_ibadet_daacd2fcb7ebd3a9",
+    "base_id": "aof_ibadet_daacd2fcb7ebd3a9",
+    "term": "Bülûğ",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin ergenlik çağına ulaşmasıdır. Kızlarda ve erkeklerde farklı yaşlarda görülür ve kişiyi dinî yükümlülük altına sokar.\n💡 İpucu: Bülûğ, mükellef olmanın (yükümlü olmanın) temel şartıdır; ergen olmayan çocuklar ibadetle mükellef değildir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb]ülûğ\\w*",
+    "aliases": [
+      "bülüğ",
+      "ergenlik"
+    ]
+  },
+  {
+    "id": "aof_ibadet_b821040017c1cfb6",
+    "base_id": "aof_ibadet_b821040017c1cfb6",
+    "term": "Niyet",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ibadeti yapmaya kalben karar vermektir. Oruç, namaz ve gusül gibi ibadetlerin sıhhat şartıdır.\n💡 İpucu: Niyet, ibadetin ruhunu oluşturur; kalben yapılan bir karardır, mutlaka dil ile söylemek gerekmez.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]iyet\\s+etmek\\b|\\b[Nn]iyet\\b",
+    "aliases": [
+      "niyet etmek"
+    ]
+  },
+  {
+    "id": "aof_ibadet_d999878b9b22fb8d",
+    "base_id": "aof_ibadet_d999878b9b22fb8d",
+    "term": "İtikaf",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbadet niyetiyle, özellikle ramazanın son on gününde, mescitte bir süre kalmaktır. Kişi bu süre boyunca dünya işlerinden uzaklaşarak Allah'a yönelir.\n💡 İpucu: Namaz, oruç gibi belirli şekli olan ibadetlerdendir; yoksullara yardım gibi serbest ibadetlerden ayrılır.",
+    "baglam_farki": null,
+    "pattern": "\\bİ['’]?tikaf\\w*\\b",
+    "aliases": [
+      "İ'tikaf",
+      "İtikâf"
+    ]
+  },
+  {
+    "id": "aof_ibadet_c470e6823e597fb7",
+    "base_id": "aof_ibadet_c470e6823e597fb7",
+    "term": "Gusül",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bedenin tamamını su ile yıkayarak alınan büyük temizliktir. Cünüplük, hayız ve nifas gibi hallerin sonunda gereklidir.\n💡 İpucu: Guslü gerektiren durumlara 'hades-i ekber' (büyük kirlilik) denir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Gg]usl\\w*\\b",
+    "aliases": [
+      "gusül",
+      "gusletmek"
+    ]
+  },
+  {
+    "id": "aof_ibadet_fc1b16e7a29f7f84",
+    "base_id": "aof_ibadet_fc1b16e7a29f7f84",
+    "term": "İstihâza",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kadının normal adet dönemi dışında görülen, uzun süreli ve düzensiz kanamadır. Bu durumda kadın hasta sayılır ve ibadetlerini sürdürür.\n💡 İpucu: Hayız ve nifas kanı gibi adet görme sayılmaz; bu haldeki kadın oruç ve namazını bırakmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bİstih[âa]z\\w*\\b",
+    "aliases": [
+      "İstihâze",
+      "istihaze"
+    ]
+  },
+  {
+    "id": "aof_ibadet_c936533d01f113a4",
+    "base_id": "aof_ibadet_c936533d01f113a4",
+    "term": "Edep",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbadetlerde uyulması güzel görülen davranış ve terk edilmesi hoş karşılanmayan şeylerdir. Namazda gözü kapamak gibi; yapılması iyi, terki de günah olmayan davranışlardır.\n💡 İpucu: Namazın hükümleri farz, vacip, sünnet, edep (müstehap) ve müfsid olarak sıralanır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ee]dep\\b",
+    "aliases": [
+      "edeb"
+    ]
+  },
+  {
+    "id": "aof_ibadet_adde0c178d9927f3",
+    "base_id": "aof_ibadet_adde0c178d9927f3",
+    "term": "Kâmet",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazdan hemen önce erkekler tarafından okunan ikinci ezan benzeri çağrıdır. Farz namazların öncesinde okunur.\n💡 İpucu: Namazın rüknü değildir; namaz dışında okunduğu için rükünler arasında sayılmaz.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk][âa]met\\b",
+    "aliases": [
+      "kâmet getirmek",
+      "kamet"
+    ]
+  },
+  {
+    "id": "aof_ibadet_95fb8fec13873c6f",
+    "base_id": "aof_ibadet_95fb8fec13873c6f",
+    "term": "Revâtib namazlar",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Farz namazların öncesinde veya sonrasında kılınan düzenli sünnet namazlardır. Örneğin sabah namazının sünneti gibi.\n💡 İpucu: Kuşluk veya tesbih namazı gibi nafileler revâtib değildir; revâtib farzlara bağlıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Rr]ev[âa]tib\\w*\\b",
+    "aliases": [
+      "revâtib",
+      "revatib namazlar"
+    ]
+  },
+  {
+    "id": "aof_ibadet_b35f4efa63228e7d",
+    "base_id": "aof_ibadet_b35f4efa63228e7d",
+    "term": "Cem-i te'hîr",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki namazın, ikincisinin vaktinde birlikte kılınmasıdır. Örneğin öğle ile ikindiyi ikindi vaktinde kılmak gibi.\n💡 İpucu: Arafat'ta öğle-ikindi birleştirilmesi cem-i takdîm, Müzdelife'de akşam-yatsı birleştirilmesi cem-i te'hîr'dir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Cc]em-i te['’]?h[îi]r\\b",
+    "aliases": [
+      "cem-i tehır",
+      "te'hır cem'i"
+    ]
+  },
+  {
+    "id": "aof_ibadet_0e446f129186ff7f",
+    "base_id": "aof_ibadet_0e446f129186ff7f",
+    "term": "Sûrî cem",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki namazın peş peşe kılınmasıdır; ancak her biri kendi vaktinde değil, birinin vaktinde kılınır. Hanefilere göre geçerli değildir.\n💡 İpucu: 'Hakikî cem' ise iki namazın tek vakit ve tek ezanla kılınmasıdır; hacıların Arafat'ta yaptığı cem böyledir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss][ûu]r[îi] cem\\b",
+    "aliases": [
+      "suri cem",
+      "sureti cem"
+    ]
+  },
+  {
+    "id": "aof_ibadet_96695b02f6ff276a",
+    "base_id": "aof_ibadet_96695b02f6ff276a",
+    "term": "Mukîm",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yolculuk hali dışında, ikamet ettiği yerde bulunan kimsedir. Mukîm olan kişi yolcu ruhsatlarını kullanamaz.\n💡 İpucu: Mukîm olan kişi, oruç tutması ve namazları tam kılması bakımından yolcu (seferî) kişiden ayrılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]uk[îi]m\\b",
+    "aliases": [
+      "mukim olmak",
+      "mukim"
+    ]
+  },
+  {
+    "id": "aof_ibadet_358e8b0bb373d6e5",
+    "base_id": "aof_ibadet_358e8b0bb373d6e5",
+    "term": "Sadaka",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah rızası için ihtiyaç sahiplerine yapılan maddi ve manevi yardımdır. Farz olan zekât dışında kalan gönüllü yardımlardır.\n💡 İpucu: Orucun sünnetlerindendir; iftar yemeği vermek gibi cömertlik davranışlarıyla birlikte anılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]adaka\\b",
+    "aliases": [
+      "sadaka vermek"
+    ]
+  },
+  {
+    "id": "aof_ibadet_6ff877051b725f8f",
+    "base_id": "aof_ibadet_6ff877051b725f8f",
+    "term": "İftitah tekbiri",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namaza başlarken \"Allahuekber\" diyerek ellerin kaldırılması ve namaza giriş tekbiridir. Namazın farzlarındandır.\n💡 İpucu: \"İftitah\" başlama, açılış demektir; namazın kapısını açan tekbirdir.",
+    "baglam_farki": null,
+    "pattern": "\\b[İi]ftitah tekbir(?:i|inde)?\\b",
+    "aliases": [
+      "İftitah Tekbiri",
+      "Açılış tekbiri"
+    ]
+  },
+  {
+    "id": "aof_ibadet_fb354522a60f74a2",
+    "base_id": "aof_ibadet_fb354522a60f74a2",
+    "term": "Cem-i takdîm",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İki namazın, ilkinin vaktinde birleştirilerek kılınmasıdır; örneğin öğle ve ikindinin öğle vaktinde kılınması gibi.\n💡 İpucu: \"Takdîm\" öne alma demektir; ikinci namaz öne alınır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Cc]em[- ]i takd[îi]m\\b",
+    "aliases": [
+      "Cem-i takdim",
+      "Takdim cem'i"
+    ]
+  },
+  {
+    "id": "aof_ibadet_cff2b4fcb9f8ed91",
+    "base_id": "aof_ibadet_cff2b4fcb9f8ed91",
+    "term": "Cem-i sûrî",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazların fiilen değil, görünüşte veya takdirî olarak birleştirilmesi demektir; gerçek cem sayılmaz.\n💡 İpucu: \"Sûrî\" görünüşe ait demektir; özrü ortadan kalkınca her namaz kaza edilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Cc]em[- ]i s[ûu]r[îi]\\b",
+    "aliases": [
+      "Cem-i suri",
+      "Suri cem'i"
+    ]
+  },
+  {
+    "id": "aof_ibadet_18b456dfba4c18c2",
+    "base_id": "aof_ibadet_18b456dfba4c18c2",
+    "term": "Sâhib-i tertib",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kazaya bırakılmış bir borcu olmayıp namazlarını düzenli kılan kimse demektir. Böyle biri kaçırdığı namazı vakti girer girmez kılar.\n💡 İpucu: \"Tertib\" sıra, düzen demektir; namazları hep sırasıyla kılan kimsedir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss][âa]hib[- ]i tert[îi]b\\b",
+    "aliases": [
+      "Sahib-i tertib",
+      "Tertib sahibi"
+    ]
+  },
+  {
+    "id": "aof_ibadet_7bb54da0ad7b9ac0",
+    "base_id": "aof_ibadet_7bb54da0ad7b9ac0",
+    "term": "Kaza",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir ibadetin vakti çıktıktan sonra, o ibadetin sonradan yerine getirilmesidir; örneğin bozulan orucun daha sonra tutulması gibi.\n💡 İpucu: Vaktinde yapılan ibadete \"edâ\", vakti çıktıktan sonra yapılana \"kaza\" denir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Kk]az[âa](?:y(?:ı|i|ye|a))?\\b",
+    "aliases": [
+      "Kaza etmek",
+      "Kazaya bırakmak"
+    ]
+  },
+  {
+    "id": "aof_ibadet_72f06137c8c7d995",
+    "base_id": "aof_ibadet_72f06137c8c7d995",
+    "term": "Sünnet-i zevaid",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in insan olarak yaptığı, dinî tebliğ amacı taşımayan normal günlük davranışlarıdır; uyuma, yemek yeme gibi.\n💡 İpucu: \"Zevaid\" artıklar, ek davranışlar demektir; ibadet niyetiyle yapılması gerekmez.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ss]ünnet[- ]i zev[âa]id\\b",
+    "aliases": [
+      "Sünnet-i zevaid",
+      "Zevaid sünnetleri",
+      "Sünnet-i zeva'id"
+    ]
+  },
+  {
+    "id": "aof_ibadet_e295f9f67de1a5a0",
+    "base_id": "aof_ibadet_e295f9f67de1a5a0",
+    "term": "Mendub",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yapılması sevilen ve övülen, fakat yapılmaması günah olmayan davranış demektir; müstehab ile aynı anlamda kullanılır.\n💡 İpucu: Farz ve vacipten sonra gelen üçüncü derecedeki tavsiye edilmiş fiildir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]endub\\b",
+    "aliases": [
+      "Mendup",
+      "Müstehab"
+    ]
+  },
+  {
+    "id": "aof_ibadet_49eb440a74ae27e8",
+    "base_id": "aof_ibadet_49eb440a74ae27e8",
+    "term": "Müstehab",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yapılması hoş ve sevap olan, yapılmaması ise günah gerektirmeyen davranış demektir.\n💡 İpucu: \"Müstehab\" beğenilmiş, arzu edilmiş anlamındadır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]üstehab\\b",
+    "aliases": [
+      "Mendub",
+      "Müstehap"
+    ]
+  },
+  {
+    "id": "aof_ibadet_d9164869a12d5416",
+    "base_id": "aof_ibadet_d9164869a12d5416",
+    "term": "Farz-ı ayn",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Mükellef olan her Müslüman'ın bizzat kendisinin yapması gereken farzdır; namaz, oruç gibi.\n💡 İpucu: \"Ayn\" kişinin kendisi demektir; başkası yaparak borcu düşmez.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ff]arz[- ]ı ayn\\b",
+    "aliases": [
+      "Farz-ı ayn",
+      "Farz-ı ayın"
+    ]
+  },
+  {
+    "id": "aof_ibadet_c19c55bd581c3025",
+    "base_id": "aof_ibadet_c19c55bd581c3025",
+    "term": "Şükür",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah'ın verdiği bütün nimetlere karşı minnettarlık bildirmek ve teşekkür etmektir.\n💡 İpucu: Nimeti verenin Allah olduğunu bilip dil ve kalple teşekkür etmektir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Şş]ük[üu]r\\b",
+    "aliases": [
+      "Şükretmek",
+      "Minnettarlık"
+    ]
+  },
+  {
+    "id": "aof_ibadet_46954d79bb6e53d1",
+    "base_id": "aof_ibadet_46954d79bb6e53d1",
+    "term": "Fıtır sadakası",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ramazan bayramı öncesinde, ihtiyaç sahiplerine verilen mali bir ibadettir; fitre de denir.\n💡 İpucu: \"Fıtır\" oruç ile ilgilidir; bayram namazından önce verilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ff]ıtır sadakas(?:ı|ı)\\b",
+    "aliases": [
+      "Fitre",
+      "Sadaka-i fıtır"
+    ]
+  },
+  {
+    "id": "aof_ibadet_dc748f7d246b9817",
+    "base_id": "aof_ibadet_dc748f7d246b9817",
+    "term": "Loğusalık",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Doğumdan sonra kadınların geçirdiği, kanama ve özel hallerin bulunduğu dönemdir; bu halde olan kadın bazı ibadetlerden muaf tutulur.\n💡 İpucu: Doğum sonrası görülen kanamaya \"nifas\" denir; loğusalık bu dönemin adıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Ll]oğusal(?:ık|ığı)\\b",
+    "aliases": [
+      "Nifas",
+      "Loğusa hali"
+    ]
+  },
+  {
+    "id": "aof_ibadet_9a7025a2249d7585",
+    "base_id": "aof_ibadet_9a7025a2249d7585",
+    "term": "Bayram namazı",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yılda iki kez, Ramazan ve Kurban Bayramı sabahlarında cemaatle kılınan iki rekâtlık namazdır.\n💡 İpucu: Hanefîlere göre vacip, Şâfiîlere göre sünnettir; hutbe namazdan sonra okunur.",
+    "baglam_farki": null,
+    "pattern": "\\bBayram namaz[ıi]\\b",
+    "aliases": [
+      "bayram namazları",
+      "bayram namazına"
+    ]
+  },
+  {
+    "id": "aof_ibadet_7ebba5726040afb9",
+    "base_id": "aof_ibadet_7ebba5726040afb9",
+    "term": "Sünnet-i müekkede",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hz. Peygamber'in devamlı yapıp nadiren terk ettiği sünnetlerdir.\n💡 İpucu: Sabah ve akşam namazının sünnetleri gibi; özürsüz terk edilmesi hoş görülmez.",
+    "baglam_farki": null,
+    "pattern": "\\bsünnet-i müekked\\w*\\b",
+    "aliases": [
+      "sünnet-i müekkeddedir",
+      "müekked sünnet"
+    ]
+  },
+  {
+    "id": "aof_ibadet_e5acb3733b106c24",
+    "base_id": "aof_ibadet_e5acb3733b106c24",
+    "term": "Vaaz",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cami veya mescitte cemaate dinî konularda öğüt vermek amacıyla yapılan konuşmadır.\n💡 İpucu: Hutbeden farkı, cuma namazının şartı olmaması ve genellikle namaz dışında yapılmasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bVaaz\\b",
+    "aliases": [
+      "vaaz"
+    ]
+  },
+  {
+    "id": "aof_ibadet_1d138d3b94667f8e",
+    "base_id": "aof_ibadet_1d138d3b94667f8e",
+    "term": "Cemaat",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazı birlikte kılmak üzere bir imama uyan topluluktur.\n💡 İpucu: Cuma namazının sahih olması için belirli sayıda cemaat şarttır.",
+    "baglam_farki": null,
+    "pattern": "\\bCemaat\\b",
+    "aliases": [
+      "cemaat"
+    ]
+  },
+  {
+    "id": "aof_ibadet_c83f51e68d39fbea",
+    "base_id": "aof_ibadet_c83f51e68d39fbea",
+    "term": "Vakit",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Her namazın kendine ayrılmış, güneşin konumuna göre belirlenen zaman aralığıdır.\n💡 İpucu: Namazın farz olması için vaktin girmesi şarttır; vakitsiz kılınmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bVakit\\b",
+    "aliases": [
+      "vakit"
+    ]
+  },
+  {
+    "id": "aof_ibadet_da9bb290a9dd8c74",
+    "base_id": "aof_ibadet_da9bb290a9dd8c74",
+    "term": "Bâliğ",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ergenlik çağına ulaşmış, dinî sorumluluk yüklenen kimsedir.\n💡 İpucu: İbadetlerin farz olması için akıl ve ergenlik şarttır.",
+    "baglam_farki": null,
+    "pattern": "\\bBâliğ\\b",
+    "aliases": [
+      "baliğ",
+      "bâliğ olmak"
+    ]
+  },
+  {
+    "id": "aof_ibadet_1e1dec11c58f82f5",
+    "base_id": "aof_ibadet_1e1dec11c58f82f5",
+    "term": "Aynî",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Her mükellefin bizzat kendisinin yapmakla yükümlü olduğu ibadettir.\n💡 İpucu: Namaz ve oruç aynî ibadettir; başkası yerine yapamaz.",
+    "baglam_farki": null,
+    "pattern": "\\bAynî\\b",
+    "aliases": [
+      "aynî",
+      "ayni"
+    ]
+  },
+  {
+    "id": "aof_ibadet_6b48538dec725429",
+    "base_id": "aof_ibadet_6b48538dec725429",
+    "term": "Kifâî",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Müslümanlardan bir kısmının yapmasıyla diğerlerinden sorumluluğun kalktığı ibadettir.\n💡 İpucu: Farz-ı kifâye ile aynı anlamdadır; cenaze namazı örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bKifâî\\b",
+    "aliases": [
+      "kifâî",
+      "kifai"
+    ]
+  },
+  {
+    "id": "aof_ibadet_90bfa260d70226a8",
+    "base_id": "aof_ibadet_90bfa260d70226a8",
+    "term": "Müstehap",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dinî açıdan yapılması güzel görülen, yapılınca sevap kazanılan davranıştır.\n💡 İpucu: Yapılmaması günah değildir; sünnetten daha gevşek bir hükümdür.",
+    "baglam_farki": null,
+    "pattern": "\\bMüstehap\\b",
+    "aliases": [
+      "müstehap"
+    ]
+  },
+  {
+    "id": "aof_ibadet_a85fbf51081b06c5",
+    "base_id": "aof_ibadet_a85fbf51081b06c5",
+    "term": "Mubah",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yapılması veya yapılmaması dinen eşit olan, serbest bırakılmış davranıştır.\n💡 İpucu: Ne sevap ne günah vardır; yapan da yapmayan da sorumlu olmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bMubah\\b",
+    "aliases": [
+      "mubah"
+    ]
+  },
+  {
+    "id": "aof_ibadet_c7fe13802bb8e29c",
+    "base_id": "aof_ibadet_c7fe13802bb8e29c",
+    "term": "Nâfile",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Farz ve vacip dışında, isteğe bağlı olarak kılınan ibadettir.\n💡 İpucu: Nafile namazlar sevap kazandırır; terki günah değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bNâfile\\b",
+    "aliases": [
+      "nâfile",
+      "nafile"
+    ]
+  },
+  {
+    "id": "aof_ibadet_9763ae7357a0f6d5",
+    "base_id": "aof_ibadet_9763ae7357a0f6d5",
+    "term": "Özürlü",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sürekli bir mazereti nedeniyle abdesti sık sık bozulan kimsedir.\n💡 İpucu: Her namaz vakti için yeniden abdest alır; vakti çıkınca abdesti bozulur.",
+    "baglam_farki": null,
+    "pattern": "\\bÖzürlü\\w*\\b",
+    "aliases": [
+      "özürlü",
+      "özürlünün"
+    ]
+  },
+  {
+    "id": "aof_ibadet_b6be34002c120e92",
+    "base_id": "aof_ibadet_b6be34002c120e92",
+    "term": "Abdestin sünnetleri",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Abdest alırken yapılması övülen, farz ve vacip dışındaki davranışlardır.\n💡 İpucu: Besmele çekmek ve uzuvları üçer kez yıkamak bunlardandır; yüzü yıkamak ise farzdır.",
+    "baglam_farki": null,
+    "pattern": "\\bAbdestin sünnetleri\\w*\\b",
+    "aliases": [
+      "abdestin sünnetleri",
+      "abdestin sünnetlerinden"
+    ]
+  },
+  {
+    "id": "aof_ibadet_701471a6ae9250dc",
+    "base_id": "aof_ibadet_701471a6ae9250dc",
+    "term": "Rükû",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazda ayakta iken eğilip elleri dizlere koyarak beklemektir.\n💡 İpucu: Namazın rükünlerinden biridir; tesbihleri terk etmek namazı bozmaz ama sevabını azaltır.",
+    "baglam_farki": null,
+    "pattern": "\\bRükû\\b",
+    "aliases": [
+      "rükû",
+      "rükûda"
+    ]
+  },
+  {
+    "id": "aof_ibadet_34b07a8713d8a068",
+    "base_id": "aof_ibadet_34b07a8713d8a068",
+    "term": "Secde",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazda alnı, burnu, elleri, dizleri ve ayak parmaklarını yere koyarak eğilmektir.\n💡 İpucu: Namazın rükünlerindendir; her rekâtta iki kez yapılır.",
+    "baglam_farki": null,
+    "pattern": "\\bSecde\\w*\\b",
+    "aliases": [
+      "secde",
+      "secdede"
+    ]
+  },
+  {
+    "id": "aof_ibadet_9ee705da8961fea4",
+    "base_id": "aof_ibadet_9ee705da8961fea4",
+    "term": "Hutbe",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cuma ve bayram namazlarında minberde okunan dinî konuşmadır.\n💡 İpucu: Cuma hutbesi namazdan önce, bayram hutbesi namazdan sonra okunur.",
+    "baglam_farki": null,
+    "pattern": "\\bHutbe\\b",
+    "aliases": [
+      "hutbe"
+    ]
+  },
+  {
+    "id": "aof_ibadet_d0ffb95f5234587b",
+    "base_id": "aof_ibadet_d0ffb95f5234587b",
+    "term": "Hayız",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kadınların belirli günlerde gördüğü rahim kanamasıdır.\n💡 İpucu: Bu haldeyken namaz kılınmaz, oruç tutulmaz; oruç sonradan kaza edilir.",
+    "baglam_farki": null,
+    "pattern": "\\bHayız\\b",
+    "aliases": [
+      "hayız",
+      "hayız hali"
+    ]
+  },
+  {
+    "id": "aof_ibadet_e75cdfab7cab93fc",
+    "base_id": "aof_ibadet_e75cdfab7cab93fc",
+    "term": "Fidye",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Oruç tutamayacak kadar yaşlı veya hasta olanların her gün için verdiği sadakadır.\n💡 İpucu: İyileşme umudu olmayanlar fidye verir; sonradan tutabilecek olanlar kaza eder.",
+    "baglam_farki": null,
+    "pattern": "\\bFidye\\b",
+    "aliases": [
+      "fidye"
+    ]
+  },
+  {
+    "id": "aof_ibadet_14a9dc82e2a36296",
+    "base_id": "aof_ibadet_14a9dc82e2a36296",
+    "term": "Muhayyer ibadet",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dinin, mükellefi birkaç seçenekten birini yapmakta serbest bıraktığı ibadet türüdür. Kişi bu seçeneklerden dilediğini yerine getirdiğinde sorumluluğunu yerine getirmiş olur.\n💡 İpucu: 'Seçenekli ibadet' denince muhayyer akla gelmeli.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]uhayyer\\s+ibadet(?:ler|leri)?\\b",
+    "aliases": [
+      "muhayyer"
+    ]
+  },
+  {
+    "id": "aof_ibadet_12aba584369eb217",
+    "base_id": "aof_ibadet_12aba584369eb217",
+    "term": "Buluğ",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İbadetle yükümlü olabilmek için gerekli olan, akıl ve beden bakımından belli bir olgunluğa erişmiş olma şartıdır. Akıl ve buluğ çağına eren kişi dinî sorumluluk altına girer.\n💡 İpucu: 'Akıl + beden olgunluğu' şartı buluğ ile ilgilidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Bb][âa]l[iİ]?ğ\\s+olmak\\b|\\b[Bb]uluğ\\b",
+    "aliases": [
+      "akil ve bâliğ olmak",
+      "erginlik"
+    ]
+  },
+  {
+    "id": "aof_ibadet_7b8aab1749182094",
+    "base_id": "aof_ibadet_7b8aab1749182094",
+    "term": "Mekruh sular",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Temiz ve temizleyici olmakla birlikte kullanılması hoş görülmeyen (mekruh) sulara denir. Çaylak ve doğan gibi yırtıcı kuşların artığı sular bu grupta değerlendirilir.\n💡 İpucu: 'Yırtıcı kuş artığı su' mekruh sular grubuna girer.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]emiz\\s+ve\\s+temizleyici\\s+olmakla\\s+birlikte\\s+kullan[ıi]lmas[ıi]\\s+mekruh\\s+olan\\s+sular\\b",
+    "aliases": [
+      "yırtıcı kuş artığı sular"
+    ]
+  },
+  {
+    "id": "aof_ibadet_a401df9d1cddb504",
+    "base_id": "aof_ibadet_a401df9d1cddb504",
+    "term": "Meshetmek",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Islak elle bir yeri sıvazlayarak ıslatmak demektir. Abdestte başın ve mestlerin meshedilmesi buna örnektir.\n💡 İpucu: 'Islak elle sıvazlama' meshetmek kelimesinin anlamıdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Mm]esh(?:etmek|edilmesi|edilmesi)\\b",
+    "aliases": [
+      "mesh"
+    ]
+  },
+  {
+    "id": "aof_ibadet_966cdb8ca43f4bad",
+    "base_id": "aof_ibadet_966cdb8ca43f4bad",
+    "term": "Tavaf",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sözlükte bir işe yönelmek, bir şeyi kastetmek anlamlarına gelir. Dinî kullanımda Kâbe'nin etrafında dört köşesini belirleyen sınırlar içinde dönmeyi ifade eder.\n💡 İpucu: 'Yönelmek, kastetmek' sözlük anlamı tavaf kelimesine aittir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]avaf\\b",
+    "aliases": [
+      "tavaf etmek"
+    ]
+  },
+  {
+    "id": "aof_ibadet_7ab6736e4e39bed9",
+    "base_id": "aof_ibadet_7ab6736e4e39bed9",
+    "term": "Vaftiz",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hristiyanlıkta dine yeni giren kişinin kutsal suya batırılması ritüelidir. Hristiyanlıkta gusül ve abdest yerine geçen dinsel yıkanma biçimidir.\n💡 İpucu: 'Hristiyanlıkta kutsal suya batırma' vaftiz ritüelidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Vv]aftiz\\b",
+    "aliases": [
+      "vaftiz töreni"
+    ]
+  },
+  {
+    "id": "aof_ibadet_05e8db6f769788e6",
+    "base_id": "aof_ibadet_05e8db6f769788e6",
+    "term": "Necis",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Dinen kirlenmiş sayılan ve temizlenmesi gereken madde demektir. Kan, domuz, insan dışkısı gibi şeyler necistir.\n💡 İpucu: Necis olan bir şeye dokunan el, yıkanmadan namaza durulmaz.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]ecis\\b",
+    "aliases": [
+      "necis sayılan maddeler",
+      "pislik"
+    ]
+  },
+  {
+    "id": "aof_ibadet_68fcd27891ce6408",
+    "base_id": "aof_ibadet_68fcd27891ce6408",
+    "term": "Münferid",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cemaate katılmadan tek başına namaz kılan kişi demektir. İmama uyan kişi için kullanılmaz.\n💡 İpucu: 'Tek başına' anlamındadır; imama uyan değil, yalnız kılan kişiyi anlatır.",
+    "baglam_farki": null,
+    "pattern": "\\bM[üu]nferid\\b",
+    "aliases": [
+      "münferid"
+    ]
+  },
+  {
+    "id": "aof_ibadet_ac1ff31d49db040b",
+    "base_id": "aof_ibadet_ac1ff31d49db040b",
+    "term": "Muktedî",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cemaatle namazda imama uyan kişi anlamına gelir. İktida kökünden türemiştir.\n💡 İpucu: Me'mûm, müttebi ve mü'tem ile aynı anlamdadır; münferid ise zıt anlamlıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bMukted[îi]\\b",
+    "aliases": [
+      "muktedi",
+      "muktedî"
+    ]
+  },
+  {
+    "id": "aof_ibadet_7217e3ab2d38cef6",
+    "base_id": "aof_ibadet_7217e3ab2d38cef6",
+    "term": "Müttebi",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İmama uyan, imamı takip eden kişi anlamına gelir. İttibâ kökünden gelir.\n💡 İpucu: 'Uymak, tabi olmak' anlamındaki itibâ ile aynı köktendir.",
+    "baglam_farki": null,
+    "pattern": "\\bM[üu]ttebi\\b",
+    "aliases": [
+      "müttebi"
+    ]
+  },
+  {
+    "id": "aof_ibadet_19c367431ef9674c",
+    "base_id": "aof_ibadet_19c367431ef9674c",
+    "term": "Mü'tem",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İmama uyan kişi için kullanılan terimlerden biridir.\n💡 İpucu: Muktedî, me'mûm ve müttebi ile eş anlamlıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bM[üu]'?tem\\b",
+    "aliases": [
+      "mütem"
+    ]
+  },
+  {
+    "id": "aof_ibadet_474284ca9c7db8a1",
+    "base_id": "aof_ibadet_474284ca9c7db8a1",
+    "term": "Musallî",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namaz kılan kişi demektir. Salât kökünden türetilmiştir.\n💡 İpucu: Namaz kılan yere de 'musallâ' denir; aynı kökten gelir.",
+    "baglam_farki": null,
+    "pattern": "\\bMusall[îi]\\b",
+    "aliases": [
+      "musalli",
+      "musallî"
+    ]
+  },
+  {
+    "id": "aof_ibadet_9c592d2ffc296c7b",
+    "base_id": "aof_ibadet_9c592d2ffc296c7b",
+    "term": "Sucûd",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazda eğilerek alınla yere kapanma, secde demektir.\n💡 İpucu: Namazın rükünlerinden biridir; 'sâcid' secde eden kişi demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bSuc[ûu]d\\b",
+    "aliases": [
+      "sucud",
+      "secde"
+    ]
+  },
+  {
+    "id": "aof_ibadet_4a2ba5945c3085a8",
+    "base_id": "aof_ibadet_4a2ba5945c3085a8",
+    "term": "Nafile namazlar",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Farz ve vacip olmayıp sadece sevap için kılınan namazlar demektir. Teravih ve duha namazı gibi.\n💡 İpucu: Kılınmazsa sorumluluk yoktur; kılınırsa sevap yazılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Nn]afile namazlar\\b",
+    "aliases": [
+      "nafile namaz"
+    ]
+  },
+  {
+    "id": "aof_ibadet_210f2febee8eed17",
+    "base_id": "aof_ibadet_210f2febee8eed17",
+    "term": "İttibâ",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İmama uyma, imamı takip etme fiili demektir. İktidâ ile aynı anlamda kullanılır.\n💡 İpucu: 'Müttebi' kelimesi bu kökten gelir; uyan kişiye denir.",
+    "baglam_farki": null,
+    "pattern": "\\b[İi]ttib[âa]\\b",
+    "aliases": [
+      "ittiba"
+    ]
+  },
+  {
+    "id": "aof_ibadet_45b96a131b4bf0a4",
+    "base_id": "aof_ibadet_45b96a131b4bf0a4",
+    "term": "İktidâ",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İmama uyma, imamın arkasında namaza durma demektir. İttibâ ile eş anlamlıdır.\n💡 İpucu: 'Muktedî' kelimesi bu kökten gelir; imama uyan kişiye denir.",
+    "baglam_farki": null,
+    "pattern": "\\b[İi]ktid[âa]\\b",
+    "aliases": [
+      "iktidâ",
+      "iktida"
+    ]
+  },
+  {
+    "id": "aof_ibadet_823c4d203c22957b",
+    "base_id": "aof_ibadet_823c4d203c22957b",
+    "term": "Mümeyyiz",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "İyi ile kötüyü, faydalı ile zararlıyı ayırt edebilen, akıl gelişimini tamamlamış kişi demektir.\n💡 İpucu: Çocuğun namaza başlama yaşıyla ilgili şartlarda geçer.",
+    "baglam_farki": null,
+    "pattern": "\\bM[üu]meyyiz\\b",
+    "aliases": [
+      "mümeyyiz"
+    ]
+  },
+  {
+    "id": "aof_ibadet_967d924c063ef7e2",
+    "base_id": "aof_ibadet_967d924c063ef7e2",
+    "term": "Temkin süresi",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneşin doğup batmasında ışığın tam oturması için beklenen güvenlik süresi demektir. Namaz vakitlerinin başlangıcında ihtiyat payıdır.\n💡 İpucu: Güneş doğarken ve biterken ışık oynar; temkin bu yanılgıyı önlemek içindir.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]emkin s[üu]resi\\b",
+    "aliases": [
+      "temkin müddeti"
+    ]
+  },
+  {
+    "id": "aof_ibadet_970e283fba1164aa",
+    "base_id": "aof_ibadet_970e283fba1164aa",
+    "term": "Tağlis",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sabah namazını ortalık henüz karanlıkken, fecrin başında kılma uygulaması demektir.\n💡 İpucu: İkindi vaktiyle ilgisi yoktur; sabah namazıyla ilgili bir kavramdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[Tt]a[ğg]lis\\b",
+    "aliases": [
+      "tağlis"
+    ]
+  },
+  {
+    "id": "aof_ibadet_9255de7bd8ea7ec2",
+    "base_id": "aof_ibadet_9255de7bd8ea7ec2",
+    "term": "Asr-ı sani",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Gölge uzunluğunun, öğle vakti gölgesine iki kat olduğu zamandır; ikindi namazı vaktinin başlangıcıdır.\n💡 İpucu: Ülkemizde ikindi vakti bu esas alınarak belirlenir; 'sani' ikinci demektir.",
+    "baglam_farki": null,
+    "pattern": "\\bAsr-?ı?\\s*sani\\b",
+    "aliases": [
+      "asr-ı sani",
+      "asr-ı saniye",
+      "ikindi vakti"
+    ]
+  },
+  {
+    "id": "aof_ibadet_95d23af271e93dc8",
+    "base_id": "aof_ibadet_95d23af271e93dc8",
+    "term": "İstiva",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneşin tam tepe noktasına gelip gölgenin en kısa olduğu andır; öğle vaktinin başlangıcıdır.\n💡 İpucu: Bu anda zeval vakti başlar; ikindi değil öğle ile ilgilidir.",
+    "baglam_farki": null,
+    "pattern": "\\b[İi]stiva\\b",
+    "aliases": [
+      "istiva zamanı"
+    ]
+  },
+  {
+    "id": "aof_ibadet_f6a81d907f7c2738",
+    "base_id": "aof_ibadet_f6a81d907f7c2738",
+    "term": "İbrad",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Öğle namazını serinlik vaktine, sıcaklığın azaldığı zamana geciktirme uygulaması demektir.\n💡 İpucu: Sıcak bölgelerde uygulanır; ikindi vaktinin başlangıcıyla ilgisi yoktur.",
+    "baglam_farki": null,
+    "pattern": "\\b[İi]brad\\b",
+    "aliases": [
+      "ibrad"
+    ]
+  },
+  {
+    "id": "aof_ibadet_23384215aaf74965",
+    "base_id": "aof_ibadet_23384215aaf74965",
+    "term": "Mukim",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yolcu olmayan, bulunduğu yerde ikamet eden kişi demektir. Yolcuya 'misafir' veya 'seferî' denir.\n💡 İpucu: Cuma namazı mukim olanlara farzdır; seferî olanlara farz değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bMukim\\b",
+    "aliases": [
+      "mukîm",
+      "mukim olmak"
+    ]
+  },
+  {
+    "id": "aof_ibadet_507c3cca30119b97",
+    "base_id": "aof_ibadet_507c3cca30119b97",
+    "term": "Teravih namazı",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ramazan ayına ait, yatsı namazından sonra kılınan sünnet namazdır. Kılınması sevaptır ama farz değildir.\n💡 İpucu: Ramazan gecelerinin özel namazıdır; terk edilmesi günah gerektirmez.",
+    "baglam_farki": null,
+    "pattern": "\\bTeravih( namazı)?\\b",
+    "aliases": [
+      "Teravih"
+    ]
+  },
+  {
+    "id": "aof_ibadet_4428c1b004e859c9",
+    "base_id": "aof_ibadet_4428c1b004e859c9",
+    "term": "Mukim olmak",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bulunduğu yerde yerleşik/ikamet eden, seferi (yolcu) durumda olmayan kişi demektir.\n💡 İpucu: Cuma namazının sahih olma şartlarından biri, cemaatin mukim olmasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bMukim olmak\\b",
+    "aliases": [
+      "Mukim"
+    ]
+  },
+  {
+    "id": "aof_ibadet_d55a269991cf7082",
+    "base_id": "aof_ibadet_d55a269991cf7082",
+    "term": "Genel izin",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Devletin veya yetkilinin, ibadetin topluca yapılmasına herkese açık şekilde müsaade etmesi demektir.\n💡 İpucu: Cuma namazının sahih olması için devletin genel izni şartı bazı mezheplerde aranır.",
+    "baglam_farki": null,
+    "pattern": "\\bGenel izin\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ibadet_87983bb792022f6a",
+    "base_id": "aof_ibadet_87983bb792022f6a",
+    "term": "Nafile namaz",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Farz ve vacip olmayıp sevap için kılınan, kılınması güzel görülen namazlardır.\n💡 İpucu: Teravih, kuşluk ve teheccüd nafile namazlara örnektir.",
+    "baglam_farki": null,
+    "pattern": "\\bNafile( namazı)?\\b",
+    "aliases": [
+      "Nafile"
+    ]
+  },
+  {
+    "id": "aof_ibadet_0dc26d4ac5b77a7f",
+    "base_id": "aof_ibadet_0dc26d4ac5b77a7f",
+    "term": "el-Müzzemmil",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kur'an'ın 73. suresidir. Gece ibadetine kalkmayı emretmesiyle bilinir.\n💡 İpucu: Adını 'örtüsüne bürünen' anlamındaki ilk ayetten alır.",
+    "baglam_farki": null,
+    "pattern": "\\bel-?Müzzemmil\\b",
+    "aliases": [
+      "Müzzemmil suresi"
+    ]
+  },
+  {
+    "id": "aof_ibadet_20b0bab22f4e7e25",
+    "base_id": "aof_ibadet_20b0bab22f4e7e25",
+    "term": "el-Kıyâme",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kur'an'ın 75. suresidir. Kıyamet gününde yaşanacakları anlatır.\n💡 İpucu: Ölümden sonra diriliş ve amel defterlerinin açılması bu surede işlenir.",
+    "baglam_farki": null,
+    "pattern": "\\bel-?Kıyâme\\b",
+    "aliases": [
+      "Kıyamet suresi"
+    ]
+  },
+  {
+    "id": "aof_ibadet_16a5fc544d0e5b15",
+    "base_id": "aof_ibadet_16a5fc544d0e5b15",
+    "term": "el-Müddessir",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kur'an'ın 74. suresidir. 'Örtüsüne bürünen' anlamına gelir ve Hz. Peygamber'e hitaben inmiştir.\n💡 İpucu: İlk inen surelerden biridir; Müzzemmil ile ad benzerliği vardır.",
+    "baglam_farki": null,
+    "pattern": "\\bel-?Müddessir\\b",
+    "aliases": [
+      "Müddessir suresi"
+    ]
+  },
+  {
+    "id": "aof_ibadet_0cccedda191e6e2a",
+    "base_id": "aof_ibadet_0cccedda191e6e2a",
+    "term": "Nezir",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Kişinin dinen yükümlü olmadığı bir ibadeti yapmayı Allah'a söz vererek kendine vacip kılmasıdır.\n💡 İpucu: Adak olarak bilinir; nezredilen ibadetin yerine getirilmesi vacip olur.",
+    "baglam_farki": null,
+    "pattern": "\\bNezir\\b",
+    "aliases": [
+      "adak"
+    ]
+  },
+  {
+    "id": "aof_ibadet_1cacdcd0e1adb727",
+    "base_id": "aof_ibadet_1cacdcd0e1adb727",
+    "term": "Şehid",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Allah yolunda veya belirli sebeplerle öldüğünde büyük mükâfat kazanacağına inanılan kişidir.\n💡 İpucu: Savaşta ölenler dışında salgın hastalık, suda boğulma gibi ölümler de şehidlik sayılır.",
+    "baglam_farki": null,
+    "pattern": "\\bŞehid\\b",
+    "aliases": [
+      "şehit"
+    ]
+  },
+  {
+    "id": "aof_ibadet_134e2c573e67030c",
+    "base_id": "aof_ibadet_134e2c573e67030c",
+    "term": "Mekruh",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Yapılması dinen hoş görülmeyen, terk edilmesi tercih edilen davranış demektir.\n💡 İpucu: Haram gibi yasak değildir ama isabetli olan yapılmamasıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bMekruh\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ibadet_b7cdcf5691e32ff6",
+    "base_id": "aof_ibadet_b7cdcf5691e32ff6",
+    "term": "Keffâret orucu",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ramazan orucunu bilerek bozan kişinin günahının bağışlanması için tutması gereken oruçtur.\n💡 İpucu: Ardı ardına altmış gün oruç tutmayı gerektirir.",
+    "baglam_farki": null,
+    "pattern": "\\bkeffâret oruçları\\b|\\bkeffâret orucu\\b",
+    "aliases": [
+      "keffaret oruçları"
+    ]
+  },
+  {
+    "id": "aof_ibadet_842e872597341c0b",
+    "base_id": "aof_ibadet_842e872597341c0b",
+    "term": "Kudsî hadis",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Sözü Hz. Peygamber'e ait olup anlamı Allah'tan gelen hadis türüdür.\n💡 İpucu: Kudsî hadiste Allah birinci ağızdan konuşur ama söz Kur'an değildir.",
+    "baglam_farki": null,
+    "pattern": "\\bKudsî hadis(ler)?\\b|\\bkudsî hadiste\\b",
+    "aliases": [
+      "kudsi hadis"
+    ]
+  },
+  {
+    "id": "aof_ibadet_d952773b4d46962b",
+    "base_id": "aof_ibadet_d952773b4d46962b",
+    "term": "Enfiye",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Buruna çekilerek kullanılan toz şeklindeki tütün ürünüdür.\n💡 İpucu: Oruçluyken enfiye çekmek orucu bozar ve keffaret gerektirir.",
+    "baglam_farki": null,
+    "pattern": "\\bEnfiye\\b",
+    "aliases": [
+      "enfiye çekmek"
+    ]
+  },
+  {
+    "id": "aof_ibadet_8a50b75138ff2609",
+    "base_id": "aof_ibadet_8a50b75138ff2609",
+    "term": "İstihâre Namazı",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Bir işin hayırlı olup olmadığını anlamak için iki rekât namaz kılıp sonra dua edilerek Allah'tan karar için işaret beklenen nafile namazdır.\n💡 İpucu: Kararsız kalınan önemli seçimler öncesi kılınır; 'hayırlısını göster' duasıyla yapılır.",
+    "baglam_farki": null,
+    "pattern": "\\bİstihâre(\\s+Namazı)?\\b",
+    "aliases": [
+      "İstihare Namazı",
+      "İstihare"
+    ]
+  },
+  {
+    "id": "aof_ibadet_2904cea6e9a0fab4",
+    "base_id": "aof_ibadet_2904cea6e9a0fab4",
+    "term": "Kuşluk Namazı",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş doğup kerâhet vakti çıktıktan sonra, istivâ (güneşin tam tepede olması) vaktine kadar kılınan nafile namazdır.\n💡 İpucu: Sabah güneşi yükseldikten sonra kuşluk vaktinde kılındığı için bu adı almıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bKuşluk(\\s+Namazı)?\\b",
+    "aliases": [
+      "Duhâ Namazı",
+      "Kuşluk"
+    ]
+  },
+  {
+    "id": "aof_ibadet_f1a7a82caf3c77a2",
+    "base_id": "aof_ibadet_f1a7a82caf3c77a2",
+    "term": "Teravih",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Ramazan ayına mahsus olarak yatsı namazından sonra kılınan nafile bir namazdır.\n💡 İpucu: 'Rahatlamak, dinlenmek' anlamındaki 'raha' kökünden gelir; Ramazan'a özgüdür.",
+    "baglam_farki": null,
+    "pattern": "\\bTeravih\\b",
+    "aliases": [
+      "Teravih Namazı",
+      "Taravih"
+    ]
+  },
+  {
+    "id": "aof_ibadet_fc36702cc88c5115",
+    "base_id": "aof_ibadet_fc36702cc88c5115",
+    "term": "Küsûf",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneş veya ay tutulması sırasında kılınan, topluca yapılan nafile bir namazdır.\n💡 İpucu: 'Küsûf' güneş tutulması demektir; cemaatle kılınan az sayıdaki nafile namazdan biridir.",
+    "baglam_farki": null,
+    "pattern": "\\bKüsûf\\b",
+    "aliases": [
+      "Küsuf Namazı",
+      "Güneş Tutulması Namazı"
+    ]
+  },
+  {
+    "id": "aof_ibadet_442109e83fab6b0c",
+    "base_id": "aof_ibadet_442109e83fab6b0c",
+    "term": "Kerâhet Vakti",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Nafile namaz kılınması mekruh olan, güneşin doğuşu, batışı ve tam tepede bulunduğu vakitlerdir.\n💡 İpucu: 'Kerâhat' hoşlanılmayan, mekruh sayılan demektir; bu üç vakitte nafile kılınmaz.",
+    "baglam_farki": null,
+    "pattern": "\\bKerâhet(\\s+[Vv]akti)?\\b",
+    "aliases": [
+      "Kerahat Vakti",
+      "Kerâhet"
+    ]
+  },
+  {
+    "id": "aof_ibadet_c6f55c7a6c1bf2ed",
+    "base_id": "aof_ibadet_c6f55c7a6c1bf2ed",
+    "term": "İstivâ Vakti",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Güneşin gökyüzünde tam tepe noktasına gelip gölgeelerin kısaldığı, öğle vaktinin başlangıcı sayılan andır.\n💡 İpucu: Kuşluk namazının bitiş sınırı bu vakte kadardır; zeval vakti de denir.",
+    "baglam_farki": null,
+    "pattern": "\\bİstivâ(\\s+[Vv]akti)?\\b",
+    "aliases": [
+      "İstiva Vakti",
+      "Zeval Vakti"
+    ]
+  },
+  {
+    "id": "aof_ibadet_915320dfdd5b3b49",
+    "base_id": "aof_ibadet_915320dfdd5b3b49",
+    "term": "Hades",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Abdestsizlik veya gusülsüzlük halinde olma anlamına gelen hükmi (hükümsel) kirliliktir.\n💡 İpucu: Görünmeyen bu kirlilik abdest veya gusülle giderilir; küçük hades abdestsizlik, büyük hades gusülsüzlüktür.",
+    "baglam_farki": null,
+    "pattern": "\\b[Hh]ades\\b",
+    "aliases": [
+      "Hades-i Asgar",
+      "Hades-i Ekber",
+      "Hükmi Kirlilik"
+    ]
+  },
+  {
+    "id": "aof_ibadet_9d4ef0cdf44b6718",
+    "base_id": "aof_ibadet_9d4ef0cdf44b6718",
+    "term": "Ku'ud",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazda oturarak tahiyyat (et-Tahiyyâtü) okunan bölümdür.\n💡 İpucu: 'Oturmak' anlamındadır; namazın ka'de (oturuş) bölümünün adıdır.",
+    "baglam_farki": null,
+    "pattern": "\\bKu'?ud\\b",
+    "aliases": [
+      "Ka'de",
+      "Ka'dei",
+      "Oturmak"
+    ]
+  },
+  {
+    "id": "aof_ibadet_fc59909825fcf9da",
+    "base_id": "aof_ibadet_fc59909825fcf9da",
+    "term": "Reyyan",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Cennette oruç tutanların gireceği kapının adıdır.\n💡 İpucu: 'Reyyan' kapısı yalnızca oruçlulara ayrılmıştır.",
+    "baglam_farki": null,
+    "pattern": "\\bReyyan\\b",
+    "aliases": [
+      "Reyyân"
+    ]
+  },
+  {
+    "id": "aof_ibadet_7f0dc474269c1905",
+    "base_id": "aof_ibadet_7f0dc474269c1905",
+    "term": "İhram",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Hac veya umreye başlarken giyilen ve belirli yasakları beraberinde getiren özel giysi ve durumdur.\n💡 İpucu: İhrama girmek hac ibadetinin şartlarındandır.",
+    "baglam_farki": null,
+    "pattern": "\\b[iİ]hram\\b",
+    "aliases": []
+  },
+  {
+    "id": "aof_ibadet_e98c8ca7fc1458a4",
+    "base_id": "aof_ibadet_e98c8ca7fc1458a4",
+    "term": "İftitâh Tekbiri",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namaza başlarken 'Allahu ekber' diyerek ellerin kaldırılmasıyla alınan tekbirdir.\n💡 İpucu: Namazın ilk farzı olarak kabul edilir.",
+    "baglam_farki": null,
+    "pattern": "\\b[iİ]ftit[aâ]h\\s+[tT]ekbiri\\b",
+    "aliases": [
+      "iftitah tekbiri"
+    ]
+  },
+  {
+    "id": "aof_ibadet_fb52b40a8417f452",
+    "base_id": "aof_ibadet_fb52b40a8417f452",
+    "term": "Kıraat",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazda Kur'an'dan bir miktar ayet okumaktır.\n💡 İpucu: Kıraat, namazın rükünlerinden biridir.",
+    "baglam_farki": null,
+    "pattern": "\\b[kK][ıi]raat\\b",
+    "aliases": [
+      "kıraât"
+    ]
+  },
+  {
+    "id": "aof_ibadet_265beeb7276d5aa1",
+    "base_id": "aof_ibadet_265beeb7276d5aa1",
+    "term": "Kıyam",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Namazda ayakta durmaktır.\n💡 İpucu: Gücü yeten herkes için kıyam farzdır.",
+    "baglam_farki": null,
+    "pattern": "\\b[kK][ıi]yam\\b",
+    "aliases": [
+      "kıyâm"
+    ]
+  },
+  {
+    "id": "aof_ibadet_e2d453a949d78856",
+    "base_id": "aof_ibadet_e2d453a949d78856",
+    "term": "Kaza namazı",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Vaktinde kılınamayan farz namazların sonradan kılınmasıdır.\n💡 İpucu: Kaza namazı için ezan ve kamet okunmaz.",
+    "baglam_farki": null,
+    "pattern": "\\b[kK]aza\\s+namaz[ıi]\\b",
+    "aliases": [
+      "kaza"
+    ]
+  },
+  {
+    "id": "aof_ibadet_c038bd25f2e75023",
+    "base_id": "aof_ibadet_c038bd25f2e75023",
+    "term": "Kamet",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Farz namazlardan hemen önce okunan ve namazın başladığını bildiren çağrıdır.\n💡 İpucu: Kamet, ezandan biraz daha hızlı okunur.",
+    "baglam_farki": null,
+    "pattern": "\\b[kK][aâ]met\\b",
+    "aliases": [
+      "kâmet"
+    ]
+  },
+  {
+    "id": "aof_ibadet_bf13b4943059e750",
+    "base_id": "aof_ibadet_bf13b4943059e750",
+    "term": "İftar",
+    "subject": "AOF_IBADET",
+    "ders": "AOF_IBADET",
+    "ders_kodu": null,
+    "donem": 1,
+    "unite_no": null,
+    "sayfa": null,
+    "tanim": "Orucun sona erdiği ve yeme içmenin başladığı akşam vaktidir.\n💡 İpucu: İftar, akşam ezanıyla birlikte yapılır.",
+    "baglam_farki": null,
+    "pattern": "\\b[iİ]ftar\\b",
+    "aliases": []
   }
 ]
